@@ -44,8 +44,8 @@ export default function PrivacyPage() {
             address.
           </Item>
           <Item title="On your phone only">
-            Your category on the cut-offs page and your date of birth on the age checker are remembered in your own browser so you don&apos;t retype them. They are never
-            sent to us.
+            Your category on the cut-offs page and your date of birth on the age checker are remembered in your own browser so you don&apos;t retype them. So is a count of your visits, used only to offer &ldquo;Add to home
+            screen&rdquo; from your second visit (and to stop offering it if you say not now). None of this is sent to us.
           </Item>
         </div>
         <p className="mt-3 text-[14px] leading-6 text-[hsl(var(--muted))]">
