@@ -164,6 +164,8 @@ export default async function RankToolPage({ params }: PageProps) {
         />
       </div>
 
+      <LiveSections exam={exam} cutoffData={cutoffData} cutoffs={cutoffs} />
+
       <GroupList className="mt-8">
         <Row
           href={`/exams/${exam.examSlug}`}
@@ -187,6 +189,108 @@ export default async function RankToolPage({ params }: PageProps) {
         </div>
       </section>
     </div>
+  );
+}
+
+/**
+ * While the tool is open: how shared scores spread, the expected cut-off by
+ * category, and the paper's pattern. Read with the page (ISR), so the database
+ * sees one read per refresh however many people open it.
+ */
+function LiveSections({
+  exam,
+  cutoffData,
+  cutoffs,
+}: {
+  exam: NonNullable<ReturnType<typeof getRankExam>>;
+  cutoffData: Awaited<ReturnType<typeof getCutoffStats>>;
+  cutoffs: ReturnType<typeof expectedCutoffs> | null;
+}) {
+  const max = exam.totalQuestions * exam.marksPerCorrect;
+  const facts = getExamFacts(exam.examSlug);
+  const pattern = facts?.pattern;
+  const total = cutoffData?.stats.total ?? 0;
+  const om = cutoffs?.find((c) => c.category === "OM")?.cutoff;
+  const fmt = (n: number) => n.toLocaleString("en-IN");
+  const from = Math.max(0, Math.floor((max * 0.2) / 20) * 20);
+  const sorted = [...CATEGORIES].filter((c) => exam.categories.includes(c));
+
+  return (
+    <>
+      {cutoffData && om !== undefined && total >= 30 && (
+        <section className="mt-8" aria-labelledby="spread">
+          <h2 id="spread" className="text-[21px]">
+            How the {fmt(total)} shared scores spread
+          </h2>
+          <p className="mb-3 mt-1 text-[14.5px] text-[hsl(var(--muted))]">Updates every 15 minutes as more aspirants share.</p>
+          <ScoreSpread histogram={cutoffData.stats.histogram} cutoff={om} from={from} to={max - 5} />
+        </section>
+      )}
+
+      {cutoffs && cutoffData && total >= 30 && (
+        <section className="mt-8" aria-labelledby="by-category">
+          <h2 id="by-category" className="text-[21px]">
+            By category
+          </h2>
+          <div className="surface-card mt-3 overflow-x-auto">
+            <table className="w-full text-[14px]">
+              <thead>
+                <tr className="border-b text-left text-[12px] text-[hsl(var(--muted))]">
+                  <th className="px-3 py-2 font-medium">Category</th>
+                  <th className="px-3 py-2 text-right font-medium">Scores shared</th>
+                  <th className="px-3 py-2 text-right font-medium">Cut-off</th>
+                  <th className="px-3 py-2 text-right font-medium">Posts</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y">
+                {sorted.map((c) => {
+                  const co = cutoffs.find((x) => x.category === c);
+                  return (
+                    <tr key={c}>
+                      <td className="px-3 py-2 font-medium">{c}</td>
+                      <td className="px-3 py-2 text-right font-mono-num">{fmt(cutoffData.catCounts[c] ?? 0)}</td>
+                      <td className="px-3 py-2 text-right font-mono-num">{co ? Math.round(co.cutoff * 2) / 2 : "–"}</td>
+                      <td className="px-3 py-2 text-right font-mono-num">{co?.seats ?? "–"}</td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-2 text-[12.5px] text-[hsl(var(--muted))]">Cut-off out of {max}. OM posts are open merit, for everyone.</p>
+        </section>
+      )}
+
+      {pattern && (
+        <section className="mt-8" aria-labelledby="paper">
+          <h2 id="paper" className="text-[21px]">
+            The paper
+          </h2>
+          <p className="mb-3 mt-1 text-[14.5px] text-[hsl(var(--muted))]">
+            {pattern.questions ?? exam.totalQuestions} questions · {max} marks · +{exam.marksPerCorrect} right, −{exam.negativePerWrong} wrong
+            {pattern.durationMin ? ` · ${pattern.durationMin / 60} hours` : ""}
+          </p>
+          <div className="surface-card overflow-hidden">
+            <table className="w-full text-[14px]">
+              <thead>
+                <tr className="border-b text-left text-[12px] text-[hsl(var(--muted))]">
+                  <th className="px-3 py-2 font-medium">Section</th>
+                  <th className="px-3 py-2 text-right font-medium">{pattern.sectionUnit === "marks" ? "Marks" : "Questions"}</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y">
+                {pattern.sections.map(([name, n]) => (
+                  <tr key={name}>
+                    <td className="px-3 py-2">{name}</td>
+                    <td className="px-3 py-2 text-right font-mono-num">{n}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )}
+    </>
   );
 }
 

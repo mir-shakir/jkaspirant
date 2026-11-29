@@ -27,6 +27,27 @@ const HOME_EXAMS_NOTICE = `${PDF}/notice_01082026.pdf`;
 
 export const contentNotifications: ContentNotification[] = [
   {
+    slug: "jk-police-si-rank-predictor-open-2026",
+    title: "JK Police SI rank predictor is open: check your expected rank and cut-off",
+    category: "notification",
+    published_at: "2026-11-29T11:30:00+05:30",
+    summary:
+      "Enter how many questions you got right and wrong to see your score out of 200, your expected rank and where you stand in your category. 669 posts, 267 in open merit.",
+    body: `
+<p>The JK Police Sub-Inspector written exam is today, 29 November 2026. Once you are out of the hall, our <a href="/tools/jk-police-sub-inspector-rank-predictor">SI rank predictor</a> shows your score, expected rank and the expected cut-off for every category.</p>
+<h2>How it works</h2>
+<ul>
+  <li>Enter the number of questions you got <strong>right</strong> and <strong>wrong</strong>. Your score is worked out with the official marking: <strong>2 marks</strong> for each right answer and <strong>0.5 off</strong> for each wrong one, out of 200.</li>
+  <li>Pick your category to see your expected overall rank and your rank in your category.</li>
+  <li>No sign-up. The more candidates share their scores, the sharper the expected cut-off gets.</li>
+</ul>
+<h2>Posts</h2>
+<p><strong>669 posts</strong>: 267 open merit, 53 SC, 67 ST-1, 67 ST-2, 54 OBC, 27 ALC/IB, 67 RBA and 67 EWS (Advertisement 02 of 2024).</p>
+<p>When JKSSB releases the answer key, check your answers and correct your score once.</p>`,
+    source_url: `${PDF}/Syllabus_SI_Home_Department_26122024.pdf`,
+    exam: { slug: "sub-inspector", title: "JK Police Sub-Inspector" },
+  },
+  {
     slug: "jkssb-class-iv-mts-last-date-extended-december-2026",
     title: "JKSSB Class-IV (MTS) and Sanitation Worker: last date extended to 4 December",
     category: "notification",
