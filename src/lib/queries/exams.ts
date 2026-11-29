@@ -80,6 +80,8 @@ export async function getExamSections(examId: string): Promise<ExamSections> {
 }
 
 export async function getSyllabusSections(examId: string): Promise<SyllabusSection[]> {
+  // Exams listed only in config have no database row (id "config:<slug>"), so nothing to query.
+  if (examId.startsWith("config:")) return [];
   try {
     const supabase = createServerClient();
     const { data } = await supabase.from("syllabus_sections").select("*").eq("exam_id", examId).order("sort_order");
@@ -88,6 +90,8 @@ export async function getSyllabusSections(examId: string): Promise<SyllabusSecti
 }
 
 export async function getPapers(examId: string): Promise<Paper[]> {
+  // Exams listed only in config have no database row (id "config:<slug>"), so nothing to query.
+  if (examId.startsWith("config:")) return [];
   try {
     const supabase = createServerClient();
     const { data } = await supabase.from("papers").select("*").eq("exam_id", examId).eq("is_published", true).order("year", { ascending: false });
@@ -111,6 +115,8 @@ export async function getLatestPapers(limit: number = 8): Promise<Paper[]> {
 }
 
 export async function getCutoffs(examId: string): Promise<Cutoff[]> {
+  // Exams listed only in config have no database row (id "config:<slug>"), so nothing to query.
+  if (examId.startsWith("config:")) return [];
   try {
     const supabase = createServerClient();
     const { data } = await supabase.from("cutoffs").select("*").eq("exam_id", examId).order("year", { ascending: false });
@@ -119,6 +125,8 @@ export async function getCutoffs(examId: string): Promise<Cutoff[]> {
 }
 
 export async function getExamDates(examId: string): Promise<ExamDate[]> {
+  // Exams listed only in config have no database row (id "config:<slug>"), so nothing to query.
+  if (examId.startsWith("config:")) return [];
   try {
     const supabase = createServerClient();
     const { data } = await supabase.from("exam_dates").select("*").eq("exam_id", examId).order("event_date");
