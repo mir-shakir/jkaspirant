@@ -18,15 +18,15 @@ export interface Spotlight {
 
 export const spotlight: Spotlight | null = {
   exam: "JK Police SI 2026",
-  headline: "Exam on 29 November.",
-  detail: "669 posts · admit cards from 26 Nov · 200 marks, OMR",
+  headline: "Rank predictor is open.",
+  detail: "Enter your right and wrong answers · 669 posts · answer key awaited",
   stages: [
     { label: "Applied", status: "done" },
-    { label: "Admit card", status: "current" },
-    { label: "Exam", status: "upcoming" },
-    { label: "Answer key", status: "upcoming" },
+    { label: "Admit card", status: "done" },
+    { label: "Exam", status: "done" },
+    { label: "Answer key", status: "current" },
     { label: "Result", status: "upcoming" },
   ],
-  primaryCta: { href: "/exams/sub-inspector#syllabus", label: "Syllabus & pattern" },
-  secondaryCta: { href: "/tools/jk-police-sub-inspector-rank-predictor", label: "Rank predictor · 29 Nov" },
+  primaryCta: { href: "/tools/jk-police-sub-inspector-rank-predictor", label: "Check your rank" },
+  secondaryCta: { href: "/exams/sub-inspector", label: "Exam details" },
 };

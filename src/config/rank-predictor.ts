@@ -151,14 +151,15 @@ export const rankExams: RankExamConfig[] = [
       RBA: { posts: 67, share: 0.16, gap: 2 },
       EWS: { posts: 67, share: 0.08, gap: 7 },
     },
-    // PLACEHOLDER model: there is no usable past SI cut-off (the 2021-22 exam was
-    // cancelled). Before setting isOpen, set anchorScore from expert/coaching
-    // estimates on exam evening; shared scores take over from 100 entries.
+    // Opening model (29 Nov): no usable past SI cut-off (the 2021-22 exam was
+    // cancelled). Anchor at 75% of 200, the level FAA's shared scores settled at
+    // (OM 93/120 with similar competition per seat and the same 25% negative
+    // marking). Shared scores take over from 100 entries.
     model: {
-      anchorScore: 130,
+      anchorScore: 150,
       anchorRank: 267,
       spread: 28,
-      uncertainty: 12,
+      uncertainty: 15,
       selectionTilt: 2.25,
       sampleDoubt: 0.6,
       topBoost: 40,
@@ -167,7 +168,7 @@ export const rankExams: RankExamConfig[] = [
     leaderboardMaxScore: 190,
     answerKeyReleased: false,
     patternVerified: true,
-    isOpen: false,
+    isOpen: true,
     opensOn: "29 Nov, after the exam",
   },
 ];
