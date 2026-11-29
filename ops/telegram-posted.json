@@ -74,6 +74,11 @@
           "at": "2026-11-27T18:09:53.783Z",
           "sent": true,
           "message_id": 15
+        },
+        "jk-police-si-rank-predictor-open-2026": {
+          "at": "2026-11-29T05:32:27.207Z",
+          "sent": true,
+          "message_id": 16
         }
       }
     },
@@ -142,6 +147,11 @@
         "jkssb-faa-exam-held-answer-key-awaited-2026": {
           "at": "2026-11-27T18:26:26.130Z",
           "sent": false
+        },
+        "jk-police-si-rank-predictor-open-2026": {
+          "at": "2026-11-29T05:32:27.918Z",
+          "sent": true,
+          "message_id": 1669
         }
       }
     }
