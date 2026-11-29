@@ -7,6 +7,7 @@ import { expectedCutoffs } from "@/lib/rank";
 import { getCutoffStats } from "@/lib/queries/rank";
 import { OpensIn } from "@/components/rank/OpensIn";
 import { ScoreSpread } from "@/components/rank/ResultCharts";
+import { CategoryTable, PaperSection, SpreadSection } from "@/components/rank/CutoffSections";
 import { SavedRank } from "@/components/rank/SavedRank";
 import { getRankSnapshot, type RankSnapshot } from "@/content/rank-snapshots";
 import { predict } from "@/lib/rank";
@@ -164,14 +165,26 @@ export default async function RankToolPage({ params }: PageProps) {
         />
       </div>
 
-      <LiveSections exam={exam} cutoffData={cutoffData} cutoffs={cutoffs} />
+      <SpreadSection exam={exam} data={cutoffData} cutoffs={cutoffs} />
+      <CategoryTable exam={exam} data={cutoffData} cutoffs={cutoffs} />
+      <PaperSection exam={exam} />
 
       <GroupList className="mt-8">
+        <Row
+          href={`/exams/${exam.examSlug}/expected-cut-off`}
+          title={`${exam.name} ${year} expected cut-off`}
+          sub="Category-wise, updated through the day"
+        />
         <Row
           href={`/exams/${exam.examSlug}`}
           title={`${exam.name} exam page`}
           sub={exam.answerKeyReleased ? "Answer key, objections and what comes next" : "Answer key awaited. We'll post it the day it's out."}
         />
+        {rankExams
+          .filter((t) => t.closedOn)
+          .map((t) => (
+            <Row key={t.toolSlug} href={`/tools/${t.toolSlug}`} title={`${t.fullName} ${t.examDate.slice(0, 4)}: cut-offs and scores`} sub="How the last JKSSB rank predictor ended" />
+          ))}
       </GroupList>
 
       <section className="mt-9">
@@ -189,108 +202,6 @@ export default async function RankToolPage({ params }: PageProps) {
         </div>
       </section>
     </div>
-  );
-}
-
-/**
- * While the tool is open: how shared scores spread, the expected cut-off by
- * category, and the paper's pattern. Read with the page (ISR), so the database
- * sees one read per refresh however many people open it.
- */
-function LiveSections({
-  exam,
-  cutoffData,
-  cutoffs,
-}: {
-  exam: NonNullable<ReturnType<typeof getRankExam>>;
-  cutoffData: Awaited<ReturnType<typeof getCutoffStats>>;
-  cutoffs: ReturnType<typeof expectedCutoffs> | null;
-}) {
-  const max = exam.totalQuestions * exam.marksPerCorrect;
-  const facts = getExamFacts(exam.examSlug);
-  const pattern = facts?.pattern;
-  const total = cutoffData?.stats.total ?? 0;
-  const om = cutoffs?.find((c) => c.category === "OM")?.cutoff;
-  const fmt = (n: number) => n.toLocaleString("en-IN");
-  const from = Math.max(0, Math.floor((max * 0.2) / 20) * 20);
-  const sorted = [...CATEGORIES].filter((c) => exam.categories.includes(c));
-
-  return (
-    <>
-      {cutoffData && om !== undefined && total >= 30 && (
-        <section className="mt-8" aria-labelledby="spread">
-          <h2 id="spread" className="text-[21px]">
-            How the {fmt(total)} shared scores spread
-          </h2>
-          <p className="mb-3 mt-1 text-[14.5px] text-[hsl(var(--muted))]">Updates every 15 minutes as more aspirants share.</p>
-          <ScoreSpread histogram={cutoffData.stats.histogram} cutoff={om} from={from} to={max - 5} />
-        </section>
-      )}
-
-      {cutoffs && cutoffData && total >= 30 && (
-        <section className="mt-8" aria-labelledby="by-category">
-          <h2 id="by-category" className="text-[21px]">
-            By category
-          </h2>
-          <div className="surface-card mt-3 overflow-x-auto">
-            <table className="w-full text-[14px]">
-              <thead>
-                <tr className="border-b text-left text-[12px] text-[hsl(var(--muted))]">
-                  <th className="px-3 py-2 font-medium">Category</th>
-                  <th className="px-3 py-2 text-right font-medium">Scores shared</th>
-                  <th className="px-3 py-2 text-right font-medium">Cut-off</th>
-                  <th className="px-3 py-2 text-right font-medium">Posts</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y">
-                {sorted.map((c) => {
-                  const co = cutoffs.find((x) => x.category === c);
-                  return (
-                    <tr key={c}>
-                      <td className="px-3 py-2 font-medium">{c}</td>
-                      <td className="px-3 py-2 text-right font-mono-num">{fmt(cutoffData.catCounts[c] ?? 0)}</td>
-                      <td className="px-3 py-2 text-right font-mono-num">{co ? Math.round(co.cutoff * 2) / 2 : "–"}</td>
-                      <td className="px-3 py-2 text-right font-mono-num">{co?.seats ?? "–"}</td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
-          </div>
-          <p className="mt-2 text-[12.5px] text-[hsl(var(--muted))]">Cut-off out of {max}. OM posts are open merit, for everyone.</p>
-        </section>
-      )}
-
-      {pattern && (
-        <section className="mt-8" aria-labelledby="paper">
-          <h2 id="paper" className="text-[21px]">
-            The paper
-          </h2>
-          <p className="mb-3 mt-1 text-[14.5px] text-[hsl(var(--muted))]">
-            {pattern.questions ?? exam.totalQuestions} questions · {max} marks · +{exam.marksPerCorrect} right, −{exam.negativePerWrong} wrong
-            {pattern.durationMin ? ` · ${pattern.durationMin / 60} hours` : ""}
-          </p>
-          <div className="surface-card overflow-hidden">
-            <table className="w-full text-[14px]">
-              <thead>
-                <tr className="border-b text-left text-[12px] text-[hsl(var(--muted))]">
-                  <th className="px-3 py-2 font-medium">Section</th>
-                  <th className="px-3 py-2 text-right font-medium">{pattern.sectionUnit === "marks" ? "Marks" : "Questions"}</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y">
-                {pattern.sections.map(([name, n]) => (
-                  <tr key={name}>
-                    <td className="px-3 py-2">{name}</td>
-                    <td className="px-3 py-2 text-right font-mono-num">{n}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </section>
-      )}
-    </>
   );
 }
 
@@ -603,9 +514,12 @@ function Closed({ exam, year, snap }: { exam: NonNullable<ReturnType<typeof getR
         <Row href="/notifications/jkssb-faa-exam-integrity-press-note-2026" title="JKSSB press note on the exam" sub="19 November 2026" />
         {rankExams
           .filter((t) => t.toolSlug !== exam.toolSlug && !t.closedOn)
-          .map((t) => (
-            <Row key={t.toolSlug} href={`/tools/${t.toolSlug}`} title={`${t.fullName} rank predictor`} sub={t.isOpen ? "Open now" : `Opens ${t.opensOn ?? "after the exam"}`} />
-          ))}
+          .flatMap((t) => [
+            <Row key={t.toolSlug} href={`/tools/${t.toolSlug}`} title={`${t.fullName} rank predictor`} sub={t.isOpen ? "Open now" : `Opens ${t.opensOn ?? "after the exam"}`} />,
+            ...(t.isOpen
+              ? [<Row key={`${t.toolSlug}-cut`} href={`/exams/${t.examSlug}/expected-cut-off`} title={`${t.fullName} ${t.examDate.slice(0, 4)} expected cut-off`} sub="Category-wise, updated through the day" />]
+              : []),
+          ])}
       </GroupList>
 
       <TelegramNudge className="mt-4" title="Get the result the day it's out" sub="Final key, result and cut-offs, on Telegram" />

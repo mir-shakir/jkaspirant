@@ -44,6 +44,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: url("/contact"), changeFrequency: "yearly", priority: 0.3 },
     { url: url("/tools"), changeFrequency: "weekly", priority: 0.7 },
     ...rankExams.map((t) => ({ url: url(`/tools/${t.toolSlug}`), lastModified: now, changeFrequency: "hourly" as const, priority: 0.9 })),
+    ...rankExams
+      .filter((t) => t.isOpen && !t.closedOn)
+      .map((t) => ({ url: url(`/exams/${t.examSlug}/expected-cut-off`), lastModified: now, changeFrequency: "hourly" as const, priority: 0.9 })),
     ...exams.map((e) => {
       const changed = examChanged(e.slug);
       return { url: url(`/exams/${e.slug}`), ...(changed.getTime() > 0 ? { lastModified: changed } : {}), changeFrequency: "daily" as const, priority: 0.8 };

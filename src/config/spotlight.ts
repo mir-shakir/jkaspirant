@@ -28,5 +28,5 @@ export const spotlight: Spotlight | null = {
     { label: "Result", status: "upcoming" },
   ],
   primaryCta: { href: "/tools/jk-police-sub-inspector-rank-predictor", label: "Check your rank" },
-  secondaryCta: { href: "/exams/sub-inspector", label: "Exam details" },
+  secondaryCta: { href: "/exams/sub-inspector/expected-cut-off", label: "Expected cut-off" },
 };

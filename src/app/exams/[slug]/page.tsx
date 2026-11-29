@@ -92,6 +92,12 @@ export default async function ExamOverviewPage({ params }: PageProps) {
         </Link>
       )}
 
+      {rankTool?.isOpen && !rankTool.closedOn && (
+        <GroupList className="mt-3">
+          <Row href={`/exams/${rankTool.examSlug}/expected-cut-off`} title={`Expected cut-off ${rankTool.examDate.slice(0, 4)}`} sub="Category-wise, updated through the day" />
+        </GroupList>
+      )}
+
       {nextEvent && (
         <p className="mt-5 flex items-center justify-between gap-3 rounded-2xl bg-[hsl(var(--panel-soft))] px-4 py-3.5 text-[14.5px]">
           <span>

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { siteConfig } from "@/config/site";
+import { InstallPrompt } from "@/components/InstallPrompt";
 
 const links = [
   { href: "/notifications", label: "Updates" },
@@ -15,6 +16,7 @@ export function Footer() {
   return (
     <footer className="mt-14 border-t">
       <div className="page-shell py-8">
+        <InstallPrompt />
         <p className="font-display text-xl font-semibold">JK Aspirant</p>
         <p className="mt-1.5 max-w-sm text-[13.5px] leading-6 text-[hsl(var(--muted))]">
           JKSSB exam updates and tools for J&amp;K aspirants. Every update links to the official notice.
