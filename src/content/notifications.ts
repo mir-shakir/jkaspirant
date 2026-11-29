@@ -27,6 +27,69 @@ const HOME_EXAMS_NOTICE = `${PDF}/notice_01082026.pdf`;
 
 export const contentNotifications: ContentNotification[] = [
   {
+    slug: "jk-police-si-provisional-answer-key-2026",
+    title: "JK Police SI provisional answer key released: objections from 30 November",
+    category: "answer_key",
+    published_at: "2026-11-30T00:15:00+05:30",
+    summary:
+      "JKSSB has released the provisional answer key for the Sub-Inspector (Home Department) exam held on 29 November, for Series A, B, C and D. Objections are accepted in person for three working days from Monday 30 November 2026.",
+    body: `
+<p>JKSSB released the <strong>provisional answer key</strong> for the Sub-Inspector (Home Department) OMR exam on 29 November 2026, the same day the exam was held (Advertisement Notification No. 02 of 2024, Item No. 07). It covers all four question paper series: A, B, C and D, 100 questions each.</p>
+<p><a href="${PDF}/PROV_ANSKEY_SI_29112026.pdf">Download the answer key (PDF, 5 pages)</a>. It includes the objection form.</p>
+<h2>How to raise an objection</h2>
+<ul>
+  <li><strong>When:</strong> three working days starting Monday 30 November 2026, so up to Wednesday 2 December unless there is a holiday. 11:00 AM to 5:00 PM.</li>
+  <li><strong>Where:</strong> in person only, at the JKSSB office at Muthi, Akhnoor Road, Jammu or Zamzam Building, Rambagh, Srinagar.</li>
+  <li><strong>Fee:</strong> ₹200 per question by demand draft in favour of the Accounts Officer, J&amp;K Services Selection Board. It is refunded if your objection is found correct.</li>
+  <li><strong>What to bring:</strong> the form at Annexure B of the notice, one form per question, with hard copies of your supporting proof.</li>
+</ul>
+<h2>Good to know</h2>
+<ul>
+  <li>If an objection is accepted, the key is revised for all candidates.</li>
+  <li>JKSSB will not tell candidates individually whether their objection was accepted.</li>
+  <li>Objections sent after the window or by any other mode are not considered.</li>
+</ul>
+<p>Once you have checked your answers, see where you stand with the <a href="/tools/jk-police-sub-inspector-rank-predictor">SI rank predictor</a> (+2 for each right answer, −0.5 for each wrong one).</p>
+<p>Notice No. JKSSB-COE0EXAM(UT)/06/2026-03, dated 29.11.2026.</p>`,
+    source_url: `${PDF}/PROV_ANSKEY_SI_29112026.pdf`,
+    exam: { slug: "sub-inspector", title: "JK Police Sub-Inspector" },
+  },
+  {
+    slug: "jkssb-junior-engineer-civil-how-to-apply-2026",
+    title: "JKSSB Junior Engineer (Civil): 458 posts, apply 30 November to 29 December with live face capture",
+    category: "notification",
+    published_at: "2026-11-30T00:10:00+05:30",
+    summary:
+      "Online forms for the 458 Junior Engineer (Civil) posts in Jal Shakti and PWD (R&B) open on 30 November and close on 29 December 2026 at 11:59 PM. Your photo is taken live with your device camera; uploaded photos are not accepted.",
+    body: `
+<p>JKSSB has issued instructions for applying to the <strong>458 Junior Engineer (Civil) posts</strong> in the Public Works (R&amp;B) and Jal Shakti Departments (Advertisement Notification No. 11 of 2026, dated 27.10.2026).</p>
+<h2>Key dates</h2>
+<ul>
+  <li><strong>Apply online:</strong> 30.11.2026 (12:00 AM) to 29.12.2026 (11:59 PM)</li>
+  <li><strong>Fee online:</strong> same window, last date 29.12.2026 (11:59 PM)</li>
+  <li><strong>Exam date:</strong> not announced yet</li>
+</ul>
+<h2>Photo: live face capture</h2>
+<ul>
+  <li>Your photo is taken <strong>live with your laptop or phone camera</strong> while you fill the form. Uploaded photos and screenshots are not allowed, and the form cannot be submitted until face verification succeeds.</li>
+  <li>Use the latest Chrome, Edge or Firefox, allow camera access, and sit in even light with your face centred and close to the camera.</li>
+  <li>No mask, cap, sunglasses or hands on the face, and only one face in the frame. You can retry until it passes; don't refresh the page during capture.</li>
+</ul>
+<h2>How to apply</h2>
+<ul>
+  <li>Online only, on jkssb.nic.in, through the "Log-in (Apply on Various Posts)" tab. Register with a valid email ID and mobile number, complete the One-Time Registration (OTR), then open "Active Advertisement" and apply.</li>
+  <li>Give your preference between <strong>Item Nos. 266 and 267</strong> (the two departments) in the form.</li>
+  <li>Signature: 10 to 20 KB (1.5 × 3.5 cm). Category and qualification certificates: PDF, up to 200 KB each, valid on the cut-off date.</li>
+  <li>The form cannot be edited after final submission. It is incomplete until the fee is paid (net banking, debit or credit card, or UPI); check that the fee shows "Submitted" on your dashboard.</li>
+  <li>No printout is needed now, except for in-service candidates, who send one through proper channel.</li>
+</ul>
+<p>Queries: ssbjk-grievance@jk.gov.in, or JKSSB helpdesk 0191-2461335 (Jammu), 0194-2435089 (Srinagar).</p>
+<p>See the <a href="/notifications/jkssb-junior-engineer-civil-notification-2026">posts, pay and eligibility</a>.</p>
+<p>Notice No. JKSSB-PLAN/15/2024-03, dated 29.11.2026.</p>`,
+    source_url: `${PDF}/Instruction_Notice_11OF2026_29112026.pdf`,
+    exam: { slug: "junior-engineer-civil", title: "Junior Engineer (Civil)" },
+  },
+  {
     slug: "jk-police-si-rank-predictor-open-2026",
     title: "JK Police SI 2026: predict your rank",
     category: "notification",

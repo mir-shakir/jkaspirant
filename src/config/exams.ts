@@ -34,7 +34,7 @@ export const liveExams: Record<string, LiveExam> = {
     title: "JK Police Sub-Inspector",
     board: "JKSSB",
     posts: 669,
-    status: "Exam held 29 Nov · answer key awaited",
+    status: "Answer key out · objections 30 Nov – 2 Dec",
   },
   "sub-inspector-telecom": {
     title: "JK Police Sub-Inspector (Telecommunication)",
@@ -86,7 +86,7 @@ export const liveExams: Record<string, LiveExam> = {
     title: "Junior Engineer (Civil)",
     board: "JKSSB",
     posts: 458,
-    status: "Apply 30 Nov – 29 Dec",
+    status: "Applications open · last date 29 Dec",
     awaited: true,
   },
   "junior-engineer-mechanical": {

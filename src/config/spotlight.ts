@@ -18,8 +18,8 @@ export interface Spotlight {
 
 export const spotlight: Spotlight | null = {
   exam: "JK Police SI 2026",
-  headline: "Rank predictor is open.",
-  detail: "Enter your right and wrong answers · 669 posts · answer key awaited",
+  headline: "Provisional answer key is out.",
+  detail: "Check your answers · objections in person from 30 Nov · 669 posts",
   stages: [
     { label: "Applied", status: "done" },
     { label: "Admit card", status: "done" },
@@ -28,5 +28,5 @@ export const spotlight: Spotlight | null = {
     { label: "Result", status: "upcoming" },
   ],
   primaryCta: { href: "/tools/jk-police-sub-inspector-rank-predictor", label: "Check your rank" },
-  secondaryCta: { href: "/exams/sub-inspector/expected-cut-off", label: "Expected cut-off" },
+  secondaryCta: { href: "/notifications/jk-police-si-provisional-answer-key-2026", label: "Answer key & objections" },
 };
