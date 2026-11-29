@@ -28,13 +28,13 @@ const HOME_EXAMS_NOTICE = `${PDF}/notice_01082026.pdf`;
 export const contentNotifications: ContentNotification[] = [
   {
     slug: "jk-police-si-rank-predictor-open-2026",
-    title: "JK Police SI exam done: check your expected rank with the SI rank predictor",
+    title: "JK Police SI rank predictor is open: check your expected rank and cut-off",
     category: "notification",
-    published_at: "2026-11-29T15:00:00+05:30",
+    published_at: "2026-11-29T11:30:00+05:30",
     summary:
       "Enter how many questions you got right and wrong to see your score out of 200, your expected rank and where you stand in your category. 669 posts, 267 in open merit.",
     body: `
-<p>The JK Police Sub-Inspector written exam was held today, 29 November 2026. Our <a href="/tools/jk-police-sub-inspector-rank-predictor">SI rank predictor</a> is now open.</p>
+<p>The JK Police Sub-Inspector written exam is today, 29 November 2026. Once you are out of the hall, our <a href="/tools/jk-police-sub-inspector-rank-predictor">SI rank predictor</a> shows your score, expected rank and the expected cut-off for every category.</p>
 <h2>How it works</h2>
 <ul>
   <li>Enter the number of questions you got <strong>right</strong> and <strong>wrong</strong>. Your score is worked out with the official marking: <strong>2 marks</strong> for each right answer and <strong>0.5 off</strong> for each wrong one, out of 200.</li>
