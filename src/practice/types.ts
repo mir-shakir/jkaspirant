@@ -1,0 +1,53 @@
+// Types and small helpers shared by the server pages and the client test.
+// No paper data here, so the test bundle carries only the paper it shows.
+
+export type Question = {
+  n: number;
+  section: string;
+  /** Text as printed. `[u]word[/u]` marks words underlined in the paper. */
+  text: string;
+  options: string[];
+  /** Official answer (final key): option index, several accepted indexes, or null if JKSSB dropped it. */
+  answer: number | number[] | null;
+  note?: string;
+  /** Picture the question depends on (public path). */
+  figure?: string;
+  /** When the options are pictures (public paths, A–D). */
+  optionFigures?: string[];
+  figureNote?: string;
+};
+
+export const accepted = (q: Question): number[] => (q.answer === null ? [] : Array.isArray(q.answer) ? q.answer : [q.answer]);
+export const isDropped = (q: Question) => q.answer === null;
+
+export type CutoffSource = {
+  /** Exam facts slug whose pastCutoffs to compare against. */
+  examSlug: string;
+  /** Label prefix shown to users, e.g. "Executive". */
+  name: string;
+  /** Only these tables (by label); all of them when left out. */
+  tables?: string[];
+};
+
+export type Paper = {
+  slug: string;
+  /** Name people search for, e.g. "JKP Constable". */
+  searchName: string;
+  title: string;
+  post: string;
+  year: number;
+  heldOn: string;
+  series: string;
+  durationMin: number;
+  marksPerCorrect: number;
+  negative: number;
+  sections: [string, number][];
+  questionPdf: string;
+  answerKeys: { label: string; url: string }[];
+  /** Exam pages this paper prepares for (exam facts slugs). */
+  forExams: string[];
+  cutoffs: CutoffSource[];
+  questions: Question[];
+};
+
+export const LETTERS = ["A", "B", "C", "D"];

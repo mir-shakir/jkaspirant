@@ -1,5 +1,4 @@
-import { CATEGORIES, getExamFacts } from "@/content/exams";
-import type { Paper } from "./papers";
+import { accepted, isDropped, type Paper } from "./types";
 
 /** Chosen option index per question number; missing = skipped. */
 export type Answers = Record<number, number>;
@@ -23,8 +22,13 @@ export function scorePaper(paper: Paper, answers: Answers): Score {
     bySection.set(q.section, s);
     s.of += paper.marksPerCorrect;
     const a = answers[q.n];
+    // A dropped question is left out of the count (JKSSB's notices decide its marks).
+    if (isDropped(q)) {
+      s.of -= paper.marksPerCorrect;
+      continue;
+    }
     if (a === undefined) s.skipped++;
-    else if (a === q.answer) {
+    else if (accepted(q).includes(a)) {
       s.correct++;
       correct++;
       s.marks += paper.marksPerCorrect;
@@ -34,39 +38,18 @@ export function scorePaper(paper: Paper, answers: Answers): Score {
       s.marks -= paper.negative;
     }
   }
-  const max = paper.questions.length * paper.marksPerCorrect;
+  const counted = paper.questions.filter((q) => !isDropped(q)).length;
+  const max = counted * paper.marksPerCorrect;
   return {
     total: correct * paper.marksPerCorrect - wrong * paper.negative,
     max,
     correct,
     wrong,
-    skipped: paper.questions.length - correct - wrong,
+    skipped: counted - correct - wrong,
     sections: Array.from(bySection.values()),
   };
 }
 
-export type CutoffList = { label: string; source: string; note?: string; rows: { category: string; cutoff: number; women: number | null }[] };
-
-/** The paper's past cut-off lists, e.g. "Executive · Jammu", "Armed/IRP". */
-export function cutoffLists(paper: Paper): CutoffList[] {
-  const lists: CutoffList[] = [];
-  for (const src of paper.cutoffs) {
-    const pc = getExamFacts(src.examSlug)?.pastCutoffs;
-    if (!pc) continue;
-    for (const t of pc.tables) {
-      const part = t.label.replace(/^Division /, "").replace(/^Constable \((.*)\)$/, "$1");
-      lists.push({
-        label: [src.name, part].filter(Boolean).join(" · "),
-        source: pc.source,
-        note: pc.note ?? undefined,
-        rows: CATEGORIES.flatMap((c) => {
-          const r = t.rows.find((x) => x[0] === c);
-          return r && typeof r[1] === "number" ? [{ category: c, cutoff: r[1], women: typeof r[2] === "number" ? r[2] : null }] : [];
-        }),
-      });
-    }
-  }
-  return lists;
-}
+export type { CutoffList } from "./cutoffs";
 
 export const fmtMarks = (n: number) => (Number.isInteger(n) ? String(n) : n.toFixed(2).replace(/0$/, ""));

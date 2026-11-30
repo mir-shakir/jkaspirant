@@ -4,45 +4,27 @@
 // (exam facts, past cut-offs), never change it.
 
 import constable2024 from "./data/jkp-constable-2024.json";
+import telecom2024 from "./data/jkp-constable-telecom-2024.json";
+import photographer2024 from "./data/jkp-constable-photographer-2024.json";
+import jeCivil2025 from "./data/jkssb-je-civil-2025.json";
 
-export type Question = {
-  n: number;
-  section: string;
-  /** Text as printed. `[u]word[/u]` marks words underlined in the paper. */
-  text: string;
-  options: string[];
-  /** Index into options of the official answer (final key). */
-  answer: number;
-  note?: string;
-};
+import type { Paper, Question } from "./types";
 
-export type CutoffSource = {
-  /** Exam facts slug whose pastCutoffs to compare against. */
-  examSlug: string;
-  /** Label prefix shown to users, e.g. "Executive". */
-  name: string;
-};
+export type { CutoffSource, Paper, Question } from "./types";
+export { LETTERS, accepted, isDropped } from "./types";
 
-export type Paper = {
-  slug: string;
-  /** Name people search for, e.g. "JKP Constable". */
-  searchName: string;
-  title: string;
-  post: string;
-  year: number;
-  heldOn: string;
-  series: string;
-  durationMin: number;
-  marksPerCorrect: number;
-  negative: number;
-  sections: [string, number][];
-  questionPdf: string;
-  answerKeys: { label: string; url: string }[];
-  /** Exam pages this paper prepares for (exam facts slugs). */
-  forExams: string[];
-  cutoffs: CutoffSource[];
-  questions: Question[];
-};
+/** Sections in the order they first appear, with question counts. */
+function sectionsOf(questions: Question[]): [string, number][] {
+  const out: [string, number][] = [];
+  for (const q of questions) {
+    const s = out.find((x) => x[0] === q.section);
+    if (s) s[1]++;
+    else out.push([q.section, 1]);
+  }
+  return out;
+}
+
+const constableCommon = { series: "A", durationMin: 120, marksPerCorrect: 1, negative: 0.25 };
 
 export const papers: Paper[] = [
   {
@@ -75,9 +57,62 @@ export const papers: Paper[] = [
     ],
     questions: constable2024.questions as Question[],
   },
+  {
+    slug: "jkp-constable-telecom-2024",
+    searchName: "JKP Constable Telecom",
+    title: "JKP Constable (Telecommunication) 2024 question paper",
+    post: "Constable (Telecommunication), Home Department",
+    year: 2024,
+    heldOn: "2024-12-08",
+    ...constableCommon,
+    sections: sectionsOf(telecom2024.questions as Question[]),
+    questionPdf: "https://jkssb.nic.in/Pdf/SET-A%20CONSTABLE%20TELECOMMUNICATIONS%2008-12-2024.pdf",
+    answerKeys: [
+      { label: "Provisional answer key (08.12.2024)", url: "https://jkssb.nic.in/Pdf/Provisional_Answer_Key_08122024.pdf" },
+      { label: "Final answer key (20.01.2025)", url: "https://jkssb.nic.in/Pdf/FAk_Telecommunications_20012025.pdf" },
+    ],
+    forExams: ["constable-telecom-photographer"],
+    cutoffs: [{ examSlug: "constable-telecom-photographer", name: "", tables: ["Constable (Telecommunication)"] }],
+    questions: telecom2024.questions as Question[],
+  },
+  {
+    slug: "jkp-constable-photographer-2024",
+    searchName: "JKP Constable Photographer",
+    title: "JKP Constable (Photographer) 2024 question paper",
+    post: "Constable (Photographer), Home Department",
+    year: 2024,
+    heldOn: "2024-12-22",
+    ...constableCommon,
+    sections: sectionsOf(photographer2024.questions as Question[]),
+    questionPdf: "https://jkssb.nic.in/Pdf/QP%20Series%20A%20Constable%20(Photography)%2022.12.2024.pdf",
+    answerKeys: [
+      { label: "Provisional answer key (22.12.2024)", url: "https://jkssb.nic.in/Pdf/Provisional_Answer_Key_22122024.pdf" },
+      { label: "Final answer key (20.01.2025)", url: "https://jkssb.nic.in/Pdf/FAK_Photographer_20012025.pdf" },
+    ],
+    forExams: ["constable-telecom-photographer"],
+    cutoffs: [],
+    questions: photographer2024.questions as Question[],
+  },
+  {
+    slug: "jkssb-je-civil-2025",
+    searchName: "JKSSB JE Civil",
+    title: "JKSSB Junior Engineer (Civil) 2025 question paper",
+    post: "Junior Engineer (Civil), Public Works (R&B) / Jal Shakti Department",
+    year: 2025,
+    heldOn: "2025-11-02",
+    ...constableCommon,
+    sections: sectionsOf(jeCivil2025.questions as Question[]),
+    questionPdf: "https://jkssb.nic.in/Pdf/Civil_30122025.pdf",
+    answerKeys: [
+      { label: "Provisional answer key (02.11.2025)", url: "https://jkssb.nic.in/Pdf/Provisional_ans_key_civil_02112025.pdf" },
+      { label: "Final answer key (24.11.2025)", url: "https://jkssb.nic.in/Pdf/Final_answer_key_civil_24112025.pdf" },
+    ],
+    forExams: ["junior-engineer-civil"],
+    cutoffs: [{ examSlug: "junior-engineer-civil", name: "" }],
+    questions: jeCivil2025.questions as Question[],
+  },
 ];
 
 export const getPaper = (slug: string) => papers.find((p) => p.slug === slug) ?? null;
 export const papersForExam = (examSlug: string) => papers.filter((p) => p.forExams.includes(examSlug));
 
-export const LETTERS = ["A", "B", "C", "D"];

@@ -6,9 +6,10 @@ import { GroupList, PageHeader, Row } from "@/components/ui";
 import { rankExams } from "@/config/rank-predictor";
 import { getExamFacts } from "@/content/exams";
 import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
-import { QuestionText } from "@/practice/components/QuestionText";
-import { LETTERS, getPaper, papers } from "@/practice/papers";
-import { cutoffLists, fmtMarks } from "@/practice/score";
+import { OptionContent, QuestionBody } from "@/practice/components/QuestionText";
+import { LETTERS, accepted, getPaper, papers } from "@/practice/papers";
+import { cutoffLists } from "@/practice/cutoffs";
+import { fmtMarks } from "@/practice/score";
 
 // The paper as an HTML page: every question with its official answer (behind
 // "Show answer"), so it can be read, searched and found, plus one button to
@@ -18,6 +19,18 @@ export const dynamicParams = false;
 
 export function generateStaticParams() {
   return papers.map((p) => ({ paper: p.slug }));
+}
+
+/** [1,2,3,7,8] -> "1–3, 7–8" */
+function numberRanges(ns: number[]) {
+  const out: string[] = [];
+  for (let i = 0; i < ns.length; i++) {
+    let j = i;
+    while (j + 1 < ns.length && ns[j + 1] === ns[j] + 1) j++;
+    out.push(i === j ? String(ns[i]) : `${ns[i]}–${ns[j]}`);
+    i = j;
+  }
+  return out.join(", ");
 }
 
 const heldLong = (iso: string) => new Date(iso).toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" });
@@ -75,12 +88,9 @@ export default function PaperPage({ params }: { params: { paper: string } }) {
     },
   ];
 
-  let offset = 0;
-  const sections = p.sections.map(([name, count]) => {
+  const sections = p.sections.map(([name]) => {
     const qs = p.questions.filter((q) => q.section === name);
-    const from = offset + 1;
-    offset += count;
-    return { name, qs, from, to: offset };
+    return { name, qs, range: numberRanges(qs.map((q) => q.n)) };
   });
 
   return (
@@ -117,20 +127,22 @@ export default function PaperPage({ params }: { params: { paper: string } }) {
             {s.name}
           </h2>
           <p className="mt-0.5 text-[13px] text-[hsl(var(--muted))]">
-            Questions {s.from}–{s.to}
+            Questions {s.range}
           </p>
           <ol className="mt-3 space-y-3">
             {s.qs.map((q) => (
               <li key={q.n} id={`q${q.n}`} className="surface-card scroll-mt-20 p-4">
                 <div className="flex gap-2 text-[15px] leading-6">
                   <span className="shrink-0 font-mono-num font-semibold text-[hsl(var(--muted))]">{q.n}.</span>
-                  <QuestionText text={q.text} />
+                  <QuestionBody q={q} />
                 </div>
                 <ol className="mt-2 space-y-1 pl-7 text-[14.5px] leading-6">
                   {q.options.map((o, k) => (
                     <li key={k} className="flex gap-2">
                       <span className="shrink-0 font-mono-num text-[hsl(var(--muted))]">{LETTERS[k]})</span>
-                      <span>{o}</span>
+                      <span>
+                        <OptionContent q={q} k={k} />
+                      </span>
                     </li>
                   ))}
                 </ol>
@@ -140,9 +152,15 @@ export default function PaperPage({ params }: { params: { paper: string } }) {
                     <span className="hidden group-open:inline">Answer</span>
                   </summary>
                   <p className="text-[14.5px] leading-6">
-                    <span className="font-semibold">
-                      {LETTERS[q.answer]}) {q.options[q.answer]}
-                    </span>
+                    {accepted(q).length === 0 ? (
+                      <span className="font-semibold">Dropped by JKSSB</span>
+                    ) : (
+                      accepted(q).map((k) => (
+                        <span key={k} className="block font-semibold">
+                          {LETTERS[k]}) {q.options[k]}
+                        </span>
+                      ))
+                    )}
                     {q.note && <span className="mt-1 block text-[13px] text-[hsl(var(--muted))]">{q.note}</span>}
                   </p>
                 </details>

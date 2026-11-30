@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
 import { Attempt } from "@/practice/components/Attempt";
 import { getPaper, papers } from "@/practice/papers";
-import { cutoffLists } from "@/practice/score";
+import { cutoffLists } from "@/practice/cutoffs";
 
 export const dynamicParams = false;
 

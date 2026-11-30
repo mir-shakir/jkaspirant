@@ -130,7 +130,7 @@ export default function PreviousCutoffPage({ params }: { params: { slug: string 
 
       <GroupList className="mt-8">
         {papersForExam(f.slug).map((pp) => (
-          <Row key={pp.slug} href={`/practice/${pp.slug}`} title={`Practise the ${pp.year} paper`} sub="Timed test, then see your score against these cut-offs" />
+          <Row key={pp.slug} href={`/practice/${pp.slug}`} title={`Practise the ${pp.searchName} ${pp.year} paper`} sub="Timed test, then see your score against these cut-offs" />
         ))}
         <Row href={pc.pdf} external title="Official final selection list (PDF)" sub={pc.source} />
         {tool && (

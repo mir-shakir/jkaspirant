@@ -104,7 +104,7 @@ export default async function ExamOverviewPage({ params }: PageProps) {
           )}
           {facts?.pastCutoffs && <Row href={`/exams/${exam.slug}/previous-cut-off`} title="Previous year cut-off" sub="Category-wise, from the last final selection list" />}
           {papersForExam(exam.slug).map((pp) => (
-            <Row key={pp.slug} href={`/practice/${pp.slug}`} title={`Practise the ${pp.year} paper`} sub="Timed test with official answers and your score" />
+            <Row key={pp.slug} href={`/practice/${pp.slug}`} title={`Practise the ${pp.searchName} ${pp.year} paper`} sub="Timed test with official answers and your score" />
           ))}
         </GroupList>
       )}

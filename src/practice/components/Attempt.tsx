@@ -3,8 +3,8 @@
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { track } from "@/lib/analytics";
-import { QuestionText } from "./QuestionText";
-import { LETTERS, type Paper } from "../papers";
+import { OptionContent, QuestionBody } from "./QuestionText";
+import { LETTERS, accepted, type Paper } from "../types";
 import { type Answers, type CutoffList, fmtMarks, scorePaper } from "../score";
 
 // A timed attempt of one paper. Everything stays on this phone (localStorage):
@@ -169,9 +169,11 @@ export function Attempt({ paper, lists }: { paper: Paper; lists: CutoffList[] })
         <p className="text-[13px] text-[hsl(var(--muted))]">
           Question {q.n} of {paper.questions.length} · {q.section}
         </p>
-        <QuestionText text={q.text} className="mt-2 text-[16px] leading-7" />
+        <div className="mt-2">
+          <QuestionBody q={q} className="text-[16px] leading-7" />
+        </div>
         <div className="mt-4 space-y-2" role="radiogroup" aria-label={`Options for question ${q.n}`}>
-          {q.options.map((o, k) => {
+          {q.options.map((_, k) => {
             const on = run.answers[q.n] === k;
             return (
               <button
@@ -187,7 +189,9 @@ export function Attempt({ paper, lists }: { paper: Paper; lists: CutoffList[] })
                 <span className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full border font-mono-num text-[13px] font-semibold ${on ? "border-transparent bg-[hsl(var(--accent-strong))] text-white" : ""}`}>
                   {LETTERS[k]}
                 </span>
-                <span>{o}</span>
+                <span>
+                  <OptionContent q={q} k={k} />
+                </span>
               </button>
             );
           })}
@@ -249,8 +253,9 @@ function Result({ paper, run, lists, onRestart }: { paper: Paper; run: Run; list
   const cl = lists[list];
   const shown = paper.questions.filter((q) => {
     const a = run.answers[q.n];
-    if (filter === "wrong") return a !== undefined && a !== q.answer;
-    if (filter === "skipped") return a === undefined;
+    const ok = accepted(q);
+    if (filter === "wrong") return a !== undefined && ok.length > 0 && !ok.includes(a);
+    if (filter === "skipped") return a === undefined && ok.length > 0;
     return true;
   });
 
@@ -307,7 +312,7 @@ function Result({ paper, run, lists, onRestart }: { paper: Paper; run: Run; list
             </table>
           </div>
           <p className="mt-2 text-[12.5px] leading-5 text-[hsl(var(--muted))]">
-            Lowest marks selected in each category ({cl.source}). They include NCC bonus marks; women&apos;s lists were lower. This year&apos;s cut-off will differ with the number of posts.
+            Lowest marks selected in each category ({cl.source}).{cl.note ? ` ${cl.note}` : ""} This year&apos;s cut-off will differ with the number of posts.
           </p>
         </section>
       )}
@@ -366,20 +371,22 @@ function Result({ paper, run, lists, onRestart }: { paper: Paper; run: Run; list
               <li key={q.n} className="surface-card p-4">
                 <div className="flex gap-2 text-[15px] leading-6">
                   <span className="shrink-0 font-mono-num font-semibold text-[hsl(var(--muted))]">{q.n}.</span>
-                  <QuestionText text={q.text} />
+                  <QuestionBody q={q} />
                 </div>
                 <ul className="mt-2 space-y-1 pl-7 text-[14.5px] leading-6">
-                  {q.options.map((o, k) => (
-                    <li
-                      key={k}
-                      className={
-                        k === q.answer ? "font-semibold text-emerald-700 dark:text-emerald-400" : k === a ? "text-red-600 line-through dark:text-red-400" : "text-[hsl(var(--muted))]"
-                      }
-                    >
-                      {LETTERS[k]}) {o}
-                      {k === q.answer ? " ✓" : k === a ? " (yours)" : ""}
-                    </li>
-                  ))}
+                  {q.options.map((_, k) => {
+                    const right = accepted(q).includes(k);
+                    return (
+                      <li
+                        key={k}
+                        className={right ? "font-semibold text-emerald-700 dark:text-emerald-400" : k === a ? "text-red-600 line-through dark:text-red-400" : "text-[hsl(var(--muted))]"}
+                      >
+                        {LETTERS[k]}) <OptionContent q={q} k={k} />
+                        {right ? " ✓" : ""}
+                        {k === a ? " (yours)" : ""}
+                      </li>
+                    );
+                  })}
                 </ul>
                 {q.note && <p className="mt-1 pl-7 text-[13px] text-[hsl(var(--muted))]">{q.note}</p>}
               </li>
