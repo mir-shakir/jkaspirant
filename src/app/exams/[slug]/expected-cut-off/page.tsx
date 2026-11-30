@@ -7,11 +7,15 @@ import { CategoryTable, PaperSection, SpreadSection, roundCut } from "@/componen
 import { TelegramNudge } from "@/components/TelegramNudge";
 import { GroupList, PageHeader, Row } from "@/components/ui";
 import { rankExams, type RankExamConfig } from "@/config/rank-predictor";
+import { CATEGORIES, getExamFacts } from "@/content/exams";
+import { CategoryTable as FactsTable } from "@/components/exam/ExamFactsView";
+import { OpensIn } from "@/components/rank/OpensIn";
 import { getCutoffStats } from "@/lib/queries/rank";
 import { expectedCutoffs } from "@/lib/rank";
 import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
 
-// Expected cut-off page for each exam whose rank predictor is open. People who
+// Expected cut-off page for each exam with a rank predictor that is open or
+// about to open (locked before the exam, so search engines find it early). People who
 // search for "expected cut-off" want the numbers first, not a form, so this
 // leads with them and sends people to the predictor for their own rank.
 // Same live data as the predictor, refreshed with the page every 15 minutes.
@@ -19,25 +23,29 @@ import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
 export const revalidate = 900;
 export const dynamicParams = false;
 
-const openTools = () => rankExams.filter((t) => t.isOpen && !t.closedOn);
-const toolFor = (slug: string) => openTools().find((t) => t.examSlug === slug) ?? null;
+const activeTools = () => rankExams.filter((t) => !t.closedOn);
+const toolFor = (slug: string) => activeTools().find((t) => t.examSlug === slug) ?? null;
 
 export function generateStaticParams() {
-  return openTools().map((t) => ({ slug: t.examSlug }));
+  return activeTools().map((t) => ({ slug: t.examSlug }));
 }
 
-const shortName = (t: RankExamConfig) => (t.examSlug === "sub-inspector" ? "SI" : t.name);
+const searchName = (t: RankExamConfig) => t.searchName ?? `${t.board} ${t.name}`;
+/** Heading form: drop the board prefix ("JKSSB SI" -> "SI"). */
+const shortName = (t: RankExamConfig) => searchName(t).replace(/^JKSSB /, "");
 
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const t = toolFor(params.slug);
   if (!t) return {};
   const year = t.examDate.slice(0, 4);
   return buildMetadata({
-    title: `${t.board} ${shortName(t)} Expected Cut-off ${year}: Category-wise (OM, SC, ST, OBC, RBA, EWS)`,
-    description: `${t.fullName} ${year} expected cut-off for every category, out of ${t.totalQuestions * t.marksPerCorrect}, from the scores aspirants are sharing. ${t.posts} posts. Updated through the day.`,
+    title: `${searchName(t)} Expected Cut-off ${year}: Category-wise (OM, SC, ST, OBC, RBA, EWS)`,
+    description: t.isOpen
+      ? `${t.fullName} ${year} expected cut-off for every category, out of ${t.totalQuestions * t.marksPerCorrect}, from the scores aspirants are sharing. ${t.posts} posts. Updated through the day.`
+      : `${t.fullName} ${year} expected cut-off, category-wise, from ${t.opensOn ?? "the exam day"}. Previous year cut-off, ${t.posts} posts by category and the exam pattern.`,
     canonicalPath: `/exams/${t.examSlug}/expected-cut-off`,
     keywords: [
-      `${t.board} ${shortName(t)} expected cut off ${year}`,
+      `${searchName(t)} expected cut off ${year}`,
       `${t.fullName} cut off ${year}`,
       `${t.board} ${t.name} cut off`,
       `${shortName(t)} category wise cut off`,
@@ -49,6 +57,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
 export default async function ExpectedCutoffPage({ params }: { params: { slug: string } }) {
   const exam = toolFor(params.slug);
   if (!exam) notFound();
+  if (!exam.isOpen) return <Locked exam={exam} />;
 
   const year = exam.examDate.slice(0, 4);
   const max = exam.totalQuestions * exam.marksPerCorrect;
@@ -62,7 +71,7 @@ export default async function ExpectedCutoffPage({ params }: { params: { slug: s
   const om = cut("OM");
   const others = cutoffs.filter((c) => c.category !== "OM").map((c) => `${c.category} ${roundCut(c.cutoff)}`).join(", ");
   const updated = new Intl.DateTimeFormat("en-IN", { timeZone: "Asia/Kolkata", day: "numeric", month: "short", hour: "numeric", minute: "2-digit" }).format(new Date());
-  const name = `${exam.board} ${shortName(exam)} ${year}`;
+  const name = `${searchName(exam)} ${year}`;
 
   const breadcrumbItems = [
     { name: "Exams", path: "/exams" },
@@ -140,6 +149,109 @@ export default async function ExpectedCutoffPage({ params }: { params: { slug: s
       </GroupList>
 
       <TelegramNudge className="mt-4" title="Get the answer key the day it's out" sub="Answer keys, results and cut-offs, on Telegram" />
+
+      <section className="mt-9">
+        <h2 className="text-[21px]">Common questions</h2>
+        <div className="mt-1 divide-y border-b">
+          {faqs.map((f) => (
+            <details key={f.q} className="group">
+              <summary className="flex min-h-[52px] cursor-pointer list-none items-center justify-between gap-3 py-2 text-[15px] font-medium [&::-webkit-details-marker]:hidden">
+                {f.q}
+                <span className="text-xl leading-none text-[hsl(var(--muted))] transition-transform group-open:rotate-45">+</span>
+              </summary>
+              <p className="pb-4 text-[14.5px] leading-6 text-[hsl(var(--muted))]">{f.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+    </div>
+  );
+}
+
+/**
+ * Before the exam: say when the expected cut-off appears, and give what helps
+ * now: last recruitment's cut-off, posts by category and the paper.
+ */
+function Locked({ exam }: { exam: RankExamConfig }) {
+  const year = exam.examDate.slice(0, 4);
+  const max = exam.totalQuestions * exam.marksPerCorrect;
+  const facts = getExamFacts(exam.examSlug);
+  const pc = facts?.pastCutoffs;
+  const pastYear = pc?.source.match(/of (20\d\d)/)?.[1] ?? "";
+  const opens = new Date(exam.examDate).toLocaleDateString("en-IN", { day: "numeric", month: "long", timeZone: "Asia/Kolkata" });
+  const seats = CATEGORIES.map((c) => (c === "OM" ? exam.openSeats : exam.reserved[c]?.posts ?? null));
+  const breadcrumbItems = [
+    { name: "Exams", path: "/exams" },
+    { name: exam.fullName, path: `/exams/${exam.examSlug}` },
+    { name: "Expected cut-off", path: `/exams/${exam.examSlug}/expected-cut-off` },
+  ];
+  const omPast = pc?.tables
+    .map((t) => {
+      const v = t.rows.find((r) => r[0] === "OM")?.[1];
+      return v !== undefined && v !== null ? `${v} (${t.label.replace(/^Division /, "")})` : null;
+    })
+    .filter(Boolean)
+    .join(" and ");
+  const faqs = [
+    {
+      q: `When will the ${shortName(exam)} expected cut-off ${year} be out?`,
+      a: `On ${opens}, after the exam. Enter your right and wrong answers in the rank predictor and the expected cut-off for every category appears here, updated through the day.`,
+    },
+    ...(omPast ? [{ q: `What was the ${shortName(exam)} cut-off last time?`, a: `In the ${pastYear || "last"} recruitment the lowest open merit (OM) marks selected were ${omPast}, out of ${pc!.outOf}.` }] : []),
+    {
+      q: "How many posts are there in each category?",
+      a: `${exam.posts} posts: ${CATEGORIES.map((c, i) => (seats[i] !== null ? `${seats[i]} ${c}` : null)).filter(Boolean).join(", ")}.`,
+    },
+  ];
+  const faqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+  };
+
+  return (
+    <div className="page-shell max-w-xl py-4 sm:py-8">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(buildBreadcrumbJsonLd(breadcrumbItems)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
+      <Breadcrumb items={breadcrumbItems} />
+
+      <PageHeader kicker={`${exam.board} · ${exam.fullName}`} title={`${shortName(exam)} expected cut-off ${year}`} lede={`Category-wise, out of ${max}. ${exam.posts} posts.`} />
+
+      <section className="mt-5 rounded-3xl bg-[hsl(var(--focus))] p-5 text-[hsl(var(--focus-fg))]" aria-label="When it opens">
+        <p className="text-[19px] font-semibold leading-snug">Expected cut-off from {opens}, after the exam</p>
+        <p className="mt-1.5 text-[14px] opacity-80">It comes from the scores candidates enter in the rank predictor.</p>
+        <p className="mt-3 inline-flex rounded-full bg-[hsl(var(--focus-fg)/0.12)] px-3 py-1.5 text-[13.5px] font-semibold">
+          <OpensIn iso={exam.examDate} />
+        </p>
+      </section>
+
+      {pc && (
+        <section className="mt-8" aria-labelledby="last-time">
+          <h2 id="last-time" className="text-[21px]">
+            Last time{pastYear ? ` (${pastYear})` : ""}
+          </h2>
+          <p className="mb-3 mt-1 text-[14.5px] text-[hsl(var(--muted))]">Lowest marks selected, out of {pc.outOf}.</p>
+          <FactsTable columns={pc.tables.map((t) => t.label.replace(/^Division /, ""))} values={pc.tables.map((t) => CATEGORIES.map((c) => t.rows.find((r) => r[0] === c)?.[1] ?? null))} />
+          {pc.note && <p className="mt-2 text-[13px] text-[hsl(var(--muted))]">{pc.note}</p>}
+        </section>
+      )}
+
+      <section className="mt-8" aria-labelledby="posts">
+        <h2 id="posts" className="mb-3 text-[21px]">
+          Posts this time
+        </h2>
+        <FactsTable columns={["Posts"]} values={[seats]} />
+      </section>
+
+      <PaperSection exam={exam} />
+
+      <GroupList className="mt-8">
+        {pc && <Row href={`/exams/${exam.examSlug}/previous-cut-off`} title={`${shortName(exam)} previous year cut-off`} sub="Category-wise, with women's list cut-offs" />}
+        <Row href={`/tools/${exam.toolSlug}`} title={`${exam.fullName} rank predictor`} sub={`Opens ${exam.opensOn ?? "after the exam"}`} />
+        <Row href={`/exams/${exam.examSlug}`} title={`${exam.fullName} exam page`} sub="Exam date, admit card, syllabus and official notices" />
+      </GroupList>
+
+      <TelegramNudge className="mt-4" title="Get the admit card and answer key the day they're out" sub="JKSSB updates on Telegram" />
 
       <section className="mt-9">
         <h2 className="text-[21px]">Common questions</h2>

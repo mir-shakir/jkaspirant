@@ -26,7 +26,7 @@ function Pairs({ rows }: { rows: [string, string][] }) {
 }
 
 /** Categories down the side, one column per table; fits a phone screen. */
-function CategoryTable({
+export function CategoryTable({
   columns,
   values,
   unit,

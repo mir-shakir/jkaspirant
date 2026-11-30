@@ -513,7 +513,7 @@ export const contentNotifications: ContentNotification[] = [
   },
   {
     slug: "jkssb-police-constable-exam-dates-2026",
-    title: "JK Police Constable exams from 13 December: full schedule",
+    title: "JKP Constable Exam Date 2026: 13, 20, 27 and 30 December (full schedule)",
     category: "notification",
     published_at: "2026-11-15T16:00:00+05:30",
     summary:

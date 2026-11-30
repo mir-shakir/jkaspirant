@@ -82,6 +82,11 @@ if (!wanted.length) {
   process.exit(0);
 }
 
+// Links carry a Telegram tag so Analytics can tell Telegram visits apart from
+// "direct" ones (app taps send no referrer). The page itself is unchanged.
+const tagged = (url, channel) => `${url}?utm_source=telegram&utm_medium=social&utm_campaign=${encodeURIComponent(channel.replace(/^@/, "").toLowerCase())}`;
+const textFor = (p, channel) => `<b>${escapeHtml(p.title)}</b>\n\n${escapeHtml(p.summary)}\n\nFull details and the official notice:\n<a href="${tagged(p.url, channel)}">${escapeHtml(p.url.replace(/^https:\/\//, ""))}</a>`;
+
 // 2. Build each post from the live page
 const posts = new Map();
 for (const slug of wanted) {
@@ -98,11 +103,11 @@ for (const slug of wanted) {
     console.log(`skip ${slug}: no title on the page`);
     continue;
   }
-  posts.set(slug, `<b>${escapeHtml(title)}</b>\n\n${escapeHtml(summary)}\n\nFull details and the official notice:\n${url}`);
+  posts.set(slug, { title, summary, url });
 }
 
 if (!send) {
-  for (const c of channels) for (const s of freshFor(c).slice(0, MAX_PER_RUN)) if (posts.has(s)) console.log(`--- would post to ${c}: ${s}\n${posts.get(s)}\n`);
+  for (const c of channels) for (const s of freshFor(c).slice(0, MAX_PER_RUN)) if (posts.has(s)) console.log(`--- would post to ${c}: ${s}\n${textFor(posts.get(s), c)}\n`);
   console.log("dry run. add --send to post.");
   process.exit(0);
 }
@@ -117,8 +122,9 @@ for (const c of channels) {
   const list = freshFor(c);
   if (list.length > MAX_PER_RUN) console.log(`${c}: ${list.length - MAX_PER_RUN} more waiting for the next run`);
   for (const slug of list.slice(0, MAX_PER_RUN)) {
-    const text = posts.get(slug);
-    if (!text) continue;
+    const post = posts.get(slug);
+    if (!post) continue;
+    const text = textFor(post, c);
     const res = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
       method: "POST",
       headers: { "content-type": "application/json" },

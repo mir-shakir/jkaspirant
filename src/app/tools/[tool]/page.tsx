@@ -309,6 +309,8 @@ function NotOpenYet({ exam, year }: { exam: NonNullable<ReturnType<typeof getRan
       <TelegramNudge className="mt-4" title="Get a message when it opens" sub="Exam updates, the answer key and this predictor, on Telegram" />
 
       <GroupList className="mt-6">
+        <Row href={`/exams/${exam.examSlug}/expected-cut-off`} title={`${exam.name} expected cut-off ${year}`} sub={`From ${exam.opensOn ?? "exam day"}`} />
+        {facts?.pastCutoffs && <Row href={`/exams/${exam.examSlug}/previous-cut-off`} title={`${exam.name} previous year cut-off`} sub="Category-wise, from the last final selection list" />}
         <Row href={`/exams/${exam.examSlug}`} title={`${exam.fullName} exam page`} sub="Pattern, syllabus, selection steps and official notices" />
       </GroupList>
 

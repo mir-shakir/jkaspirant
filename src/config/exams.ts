@@ -21,6 +21,8 @@ export interface LiveExam {
   parts?: string[];
   /** Keep the page but leave it out of exam lists (e.g. a hub whose parts are listed). */
   unlisted?: boolean;
+  /** Search title in the words people use, for pages without exam facts (e.g. a hub). */
+  seoTitle?: string;
 }
 
 export const liveExams: Record<string, LiveExam> = {
@@ -67,6 +69,7 @@ export const liveExams: Record<string, LiveExam> = {
     status: "Three exams: 13, 20, 27 and 30 Dec",
     parts: ["constable-executive", "constable-armed-irp-sdrf", "constable-telecom-photographer"],
     unlisted: true,
+    seoTitle: "JKP Constable Exam Date 2026: 13, 20, 27 & 30 Dec, Admit Card, Previous Cut-off",
   },
   "class-iv-mts": {
     title: "Class-IV (MTS) & Sanitation Worker",
