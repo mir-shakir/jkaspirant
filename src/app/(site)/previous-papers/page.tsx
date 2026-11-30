@@ -4,6 +4,7 @@ import { buildMetadata, buildBreadcrumbJsonLd } from "@/lib/seo";
 import { siteConfig } from "@/config/site";
 import { examFacts } from "@/content/exams";
 import papersData from "@/content/papers.json";
+import { papers as practicePapers } from "@/practice/papers";
 
 // Every question paper JKSSB has published on its official "Previous Question Papers" page.
 // We link the official PDFs and never re-host them. Refresh with scripts/sources/jkssb-papers.mjs.
@@ -60,6 +61,14 @@ export default function PreviousPapersPage() {
           </a>
         ))}
       </nav>
+
+      <Section title="Practise with answers">
+        <GroupList>
+          {practicePapers.map((pp) => (
+            <Row key={pp.slug} href={`/practice/${pp.slug}`} title={`${pp.searchName} ${pp.year} paper`} sub="All questions with official answers, or take it as a timed test" />
+          ))}
+        </GroupList>
+      </Section>
 
       <Section title="For exams on this site">
         <GroupList>

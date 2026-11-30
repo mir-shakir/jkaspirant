@@ -10,6 +10,7 @@ import { getNotificationsForExam } from "@/lib/queries/notifications";
 import { getToolForExamSlug } from "@/config/rank-predictor";
 import { nextEventForExam, relativeDay } from "@/content/calendar";
 import { getExamFacts } from "@/content/exams";
+import { papersForExam } from "@/practice/papers";
 import { examFaqJsonLd, examSeoDescription, examSeoTitle } from "@/content/exams/seo";
 import { liveExams } from "@/config/exams";
 import { AtAGlance, ExamFactsView } from "@/components/exam/ExamFactsView";
@@ -102,6 +103,9 @@ export default async function ExamOverviewPage({ params }: PageProps) {
             />
           )}
           {facts?.pastCutoffs && <Row href={`/exams/${exam.slug}/previous-cut-off`} title="Previous year cut-off" sub="Category-wise, from the last final selection list" />}
+          {papersForExam(exam.slug).map((pp) => (
+            <Row key={pp.slug} href={`/practice/${pp.slug}`} title={`Practise the ${pp.year} paper`} sub="Timed test with official answers and your score" />
+          ))}
         </GroupList>
       )}
 

@@ -1,9 +1,6 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import { ThemeProvider } from "@/components/ThemeProvider";
-import { Header } from "@/components/Header";
-import { Footer } from "@/components/Footer";
-import { MobileBottomNav } from "@/components/MobileBottomNav";
 import { Analytics } from "@/components/Analytics";
 import { siteConfig } from "@/config/site";
 import "./globals.css";
@@ -46,6 +43,8 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
+// The public site and the practice section each wrap pages in their own
+// chrome: see app/(site)/layout.tsx and app/(practice)/practice/layout.tsx.
 export default function RootLayout({
   children,
 }: {
@@ -55,12 +54,7 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <body className={`${geistSans.variable} ${geistMono.variable} ${newsreader.variable}`}>
         <ThemeProvider>
-          <div className="flex min-h-screen flex-col">
-            <Header />
-            <main className="flex-1 pb-20 lg:pb-0">{children}</main>
-            <Footer />
-            <MobileBottomNav />
-          </div>
+          {children}
         </ThemeProvider>
         <Analytics />
       </body>

@@ -1,0 +1,30 @@
+import { notFound } from "next/navigation";
+import type { Metadata } from "next";
+import { buildMetadata } from "@/lib/seo";
+import { Attempt } from "@/practice/components/Attempt";
+import { getPaper, papers } from "@/practice/papers";
+import { cutoffLists } from "@/practice/score";
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return papers.map((p) => ({ paper: p.slug }));
+}
+
+// The test screen itself stays out of search; the paper page is the one to rank.
+export function generateMetadata({ params }: { params: { paper: string } }): Metadata {
+  const p = getPaper(params.paper);
+  if (!p) return {};
+  return buildMetadata({
+    title: `${p.searchName} ${p.year} timed test`,
+    description: `Attempt the ${p.searchName} ${p.year} paper in ${p.durationMin / 60} hours with negative marking.`,
+    canonicalPath: `/practice/${p.slug}/attempt`,
+    noIndex: true,
+  });
+}
+
+export default function AttemptPage({ params }: { params: { paper: string } }) {
+  const p = getPaper(params.paper);
+  if (!p) notFound();
+  return <Attempt paper={p} lists={cutoffLists(p)} />;
+}
