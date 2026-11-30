@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const facts = getExamFacts(exam.slug);
   const live = liveExams[exam.slug];
   return buildMetadata({
-    title: facts ? examSeoTitle(facts) : live?.parts ? `${exam.title} 2026: Exam Dates, Posts, Syllabus & Cut-offs` : `${exam.title}: Latest Updates & Exam Dates`,
+    title: facts ? examSeoTitle(facts) : live?.seoTitle ? live.seoTitle : live?.parts ? `${exam.title} 2026: Exam Dates, Posts, Syllabus & Cut-offs` : `${exam.title}: Latest Updates & Exam Dates`,
     description: facts
       ? examSeoDescription(facts)
       : live?.parts
@@ -92,9 +92,16 @@ export default async function ExamOverviewPage({ params }: PageProps) {
         </Link>
       )}
 
-      {rankTool?.isOpen && !rankTool.closedOn && (
+      {((rankTool && !rankTool.closedOn) || facts?.pastCutoffs) && (
         <GroupList className="mt-3">
-          <Row href={`/exams/${rankTool.examSlug}/expected-cut-off`} title={`Expected cut-off ${rankTool.examDate.slice(0, 4)}`} sub="Category-wise, updated through the day" />
+          {rankTool && !rankTool.closedOn && (
+            <Row
+              href={`/exams/${rankTool.examSlug}/expected-cut-off`}
+              title={`Expected cut-off ${rankTool.examDate.slice(0, 4)}`}
+              sub={rankTool.isOpen ? "Category-wise, updated through the day" : `From ${rankTool.opensOn ?? "exam day"}`}
+            />
+          )}
+          {facts?.pastCutoffs && <Row href={`/exams/${exam.slug}/previous-cut-off`} title="Previous year cut-off" sub="Category-wise, from the last final selection list" />}
         </GroupList>
       )}
 

@@ -10,6 +10,8 @@ export interface RankExamConfig {
   examSlug: string; // links to /exams/<examSlug>
   name: string; // short display name
   fullName: string;
+  /** Name in the words people search, used in page titles (e.g. "JKSSB SI", "JKP Constable (Executive)"). */
+  searchName?: string;
   board: "JKSSB" | "JKPSC";
   examDate: string; // ISO date
   totalQuestions: number;
@@ -128,6 +130,7 @@ export const rankExams: RankExamConfig[] = [
     examSlug: "sub-inspector",
     name: "Sub-Inspector",
     fullName: "JK Police Sub-Inspector",
+    searchName: "JKSSB SI",
     board: "JKSSB",
     examDate: "2026-11-29",
     // Syllabus notice (26.12.2024): 100 questions x 2 marks, 0.5 off per wrong answer.
@@ -172,6 +175,101 @@ export const rankExams: RankExamConfig[] = [
     patternVerified: true,
     isOpen: true,
     opensOn: "29 Nov, after the exam",
+  },
+  {
+    toolSlug: "jkp-constable-executive-rank-predictor",
+    examKey: "jkp-constable-executive-2026",
+    examSlug: "constable-executive",
+    name: "Constable (Executive)",
+    fullName: "JK Police Constable (Executive)",
+    searchName: "JKP Constable (Executive)",
+    board: "JKSSB",
+    examDate: "2026-12-13",
+    // Advertisement 12 of 2025 and the syllabus notice: 100 questions x 1 mark, 0.25 off per wrong answer.
+    totalQuestions: 100,
+    marksPerCorrect: 1,
+    negativePerWrong: 0.25,
+    posts: 1815,
+    // PLACEHOLDER until exam day: no official applicant or attendance figure yet.
+    registered: 0,
+    appeared: 150000,
+    categories: JK_CATEGORIES,
+    // Advertisement 12 of 2025, both divisions together: 728 + 145 + 181 + 181 + 147 + 72 + 181 + 180 = 1815.
+    // Merit lists are division-wise (Jammu / Kashmir): decide how to handle that before opening.
+    openSeats: 728,
+    reserved: {
+      SC: { posts: 145, share: 0.07, gap: 8 },
+      "ST-1": { posts: 181, share: 0.08, gap: 7 },
+      "ST-2": { posts: 181, share: 0.07, gap: 4 },
+      OBC: { posts: 147, share: 0.07, gap: 1 },
+      "ALC/IB": { posts: 72, share: 0.04, gap: 5 },
+      RBA: { posts: 181, share: 0.16, gap: 1 },
+      EWS: { posts: 180, share: 0.08, gap: 4 },
+    },
+    // PLACEHOLDER model, set properly on exam day. Reference: 2024 final list OM
+    // cut-off 65.25 (Jammu) and 70.25 (Kashmir) out of 100.
+    model: {
+      anchorScore: 68,
+      anchorRank: 728,
+      spread: 14,
+      uncertainty: 6,
+      selectionTilt: 2.25,
+      sampleDoubt: 0.6,
+      topBoost: 40,
+      ignoreScoresFrom: 97,
+    },
+    leaderboardMaxScore: 95,
+    answerKeyReleased: false,
+    patternVerified: true,
+    isOpen: false,
+    opensOn: "13 Dec, after the exam",
+  },
+  {
+    toolSlug: "jkp-constable-armed-irp-sdrf-rank-predictor",
+    examKey: "jkp-constable-armed-2026",
+    examSlug: "constable-armed-irp-sdrf",
+    name: "Constable (Armed/IRP & SDRF)",
+    fullName: "JK Police Constable (Armed/IRP & SDRF)",
+    searchName: "JKP Constable Armed/IRP & SDRF",
+    board: "JKSSB",
+    examDate: "2026-12-20",
+    totalQuestions: 100,
+    marksPerCorrect: 1,
+    negativePerWrong: 0.25,
+    posts: 487,
+    // PLACEHOLDER until exam day.
+    registered: 0,
+    appeared: 100000,
+    categories: JK_CATEGORIES,
+    // Advertisement 14 of 2025, Armed/IRP and SDRF together: 196 + 39 + 49 + 49 + 38 + 20 + 48 + 48 = 487.
+    // Armed/IRP and SDRF have separate merit lists: decide how to handle that before opening.
+    openSeats: 196,
+    reserved: {
+      SC: { posts: 39, share: 0.07, gap: 8 },
+      "ST-1": { posts: 49, share: 0.08, gap: 7 },
+      "ST-2": { posts: 49, share: 0.07, gap: 4 },
+      OBC: { posts: 38, share: 0.07, gap: 1 },
+      "ALC/IB": { posts: 20, share: 0.04, gap: 5 },
+      RBA: { posts: 48, share: 0.16, gap: 1 },
+      EWS: { posts: 48, share: 0.08, gap: 4 },
+    },
+    // PLACEHOLDER model. Reference: 2024 OM cut-off 62.75 (Armed/IRP) and 71
+    // (SDRF), with far more posts then (1,689 + 100 against 421 + 66 now).
+    model: {
+      anchorScore: 68,
+      anchorRank: 196,
+      spread: 14,
+      uncertainty: 7,
+      selectionTilt: 2.25,
+      sampleDoubt: 0.6,
+      topBoost: 40,
+      ignoreScoresFrom: 97,
+    },
+    leaderboardMaxScore: 95,
+    answerKeyReleased: false,
+    patternVerified: true,
+    isOpen: false,
+    opensOn: "20 Dec, after the exam",
   },
 ];
 

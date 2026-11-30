@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { siteConfig } from "@/config/site";
 import { rankExams } from "@/config/rank-predictor";
+import { examFacts } from "@/content/exams";
 import { resultSheets } from "@/content/results";
 import { getAllExams, getExamSections } from "@/lib/queries/exams";
 import { getAllPublishedNotifications } from "@/lib/queries/notifications";
@@ -45,8 +46,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: url("/tools"), changeFrequency: "weekly", priority: 0.7 },
     ...rankExams.map((t) => ({ url: url(`/tools/${t.toolSlug}`), lastModified: now, changeFrequency: "hourly" as const, priority: 0.9 })),
     ...rankExams
-      .filter((t) => t.isOpen && !t.closedOn)
-      .map((t) => ({ url: url(`/exams/${t.examSlug}/expected-cut-off`), lastModified: now, changeFrequency: "hourly" as const, priority: 0.9 })),
+      .filter((t) => !t.closedOn)
+      .map((t) => ({ url: url(`/exams/${t.examSlug}/expected-cut-off`), lastModified: now, changeFrequency: (t.isOpen ? "hourly" : "daily") as "hourly" | "daily", priority: 0.9 })),
+    ...Object.values(examFacts)
+      .filter((f) => f.pastCutoffs)
+      .map((f) => ({ url: url(`/exams/${f.slug}/previous-cut-off`), changeFrequency: "monthly" as const, priority: 0.8 })),
     ...exams.map((e) => {
       const changed = examChanged(e.slug);
       return { url: url(`/exams/${e.slug}`), ...(changed.getTime() > 0 ? { lastModified: changed } : {}), changeFrequency: "daily" as const, priority: 0.8 };

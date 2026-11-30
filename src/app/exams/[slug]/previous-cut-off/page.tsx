@@ -1,0 +1,161 @@
+import { notFound } from "next/navigation";
+import type { Metadata } from "next";
+import { Breadcrumb } from "@/components/Breadcrumb";
+import { CategoryTable } from "@/components/exam/ExamFactsView";
+import { TelegramNudge } from "@/components/TelegramNudge";
+import { GroupList, PageHeader, Row } from "@/components/ui";
+import { rankExams } from "@/config/rank-predictor";
+import { CATEGORIES, examFacts, getExamFacts, type ExamFacts } from "@/content/exams";
+import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
+
+// Previous-year cut-off page for every exam with a past final selection list.
+// People search for it well before the exam ("jkp constable previous year cut
+// off"), so it leads with the official numbers, category by category.
+
+export const dynamicParams = false;
+
+const withCutoffs = () => Object.values(examFacts).filter((f) => f.pastCutoffs);
+
+export function generateStaticParams() {
+  return withCutoffs().map((f) => ({ slug: f.slug }));
+}
+
+/** The name people search, e.g. "JKP Constable (Executive)". */
+function searchName(f: ExamFacts) {
+  const tool = rankExams.find((t) => t.examSlug === f.slug);
+  if (tool?.searchName) return tool.searchName;
+  const t = f.title.replace(/\s*\(\d[\d,]* posts\)/, "");
+  if (t.startsWith("JK Police Constable")) return t.replace("JK Police Constable", "JKP Constable");
+  return t.startsWith("JK Police") ? t : `JKSSB ${t}`;
+}
+
+/** Year of the past recruitment, e.g. "Advt 01 of 2024" -> "2024". */
+const pastYear = (f: ExamFacts) => f.pastCutoffs?.source.match(/of (20\d\d)/)?.[1] ?? f.pastCutoffs?.source.match(/20\d\d/)?.[0] ?? "";
+
+export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
+  const f = getExamFacts(params.slug);
+  if (!f?.pastCutoffs) return {};
+  const name = searchName(f);
+  const year = pastYear(f);
+  const labels = f.pastCutoffs.tables.map((t) => t.label.replace(/^Division /, "")).join(", ");
+  return buildMetadata({
+    title: `${name} Previous Year Cut-off${year ? ` (${year})` : ""}: Category-wise${f.pastCutoffs.tables.length > 1 ? `, ${labels}` : ""}`,
+    description: `Official category-wise cut-off marks for ${name}${year ? ` from the ${year} recruitment` : ""}, out of ${f.pastCutoffs.outOf}: OM, SC, ST-1, ST-2, OBC, RBA, ALC/IB and EWS, with women's list cut-offs. From JKSSB's final selection list.`,
+    canonicalPath: `/exams/${f.slug}/previous-cut-off`,
+    keywords: [`${name} previous year cut off`, `${name} cut off ${year}`, `${name} cut off`, `${f.title} cut off`],
+  });
+}
+
+export default function PreviousCutoffPage({ params }: { params: { slug: string } }) {
+  const f = getExamFacts(params.slug);
+  if (!f?.pastCutoffs) notFound();
+  const pc = f.pastCutoffs;
+  const name = searchName(f);
+  const year = pastYear(f);
+  const tool = rankExams.find((t) => t.examSlug === f.slug && !t.closedOn);
+  const hasWomen = pc.tables.some((t) => t.rows.some((r) => r[2] !== null));
+  const om = (t: (typeof pc.tables)[number]) => t.rows.find((r) => r[0] === "OM")?.[1];
+
+  const breadcrumbItems = [
+    { name: "Exams", path: "/exams" },
+    { name: f.title, path: `/exams/${f.slug}` },
+    { name: "Previous year cut-off", path: `/exams/${f.slug}/previous-cut-off` },
+  ];
+
+  const omLine = pc.tables
+    .map((t) => (om(t) !== undefined && om(t) !== null ? `${om(t)} (${t.label.replace(/^Division /, "")})` : null))
+    .filter(Boolean)
+    .join(" and ");
+  const faqs = [
+    {
+      q: `What was the ${name} cut-off${year ? ` in ${year}` : ""}?`,
+      a: `The lowest open merit (OM) marks selected were ${omLine}, out of ${pc.outOf}. Reserved categories were lower; the full category-wise list is above.`,
+    },
+    ...(hasWomen
+      ? [{ q: "Was there a separate cut-off for women?", a: "Yes. Women had their own lists, and their cut-offs are shown under \"Women's list\" for each category." }]
+      : []),
+    ...(pc.note ? [{ q: "Will the cut-off be the same this time?", a: pc.note }] : []),
+    {
+      q: "Where do these numbers come from?",
+      a: `From JKSSB's ${pc.source.replace(/^Final/, "final")}. They are the lowest marks selected in each category.`,
+    },
+  ];
+  const faqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((x) => ({ "@type": "Question", name: x.q, acceptedAnswer: { "@type": "Answer", text: x.a } })),
+  };
+
+  return (
+    <div className="page-shell max-w-xl py-4 sm:py-8">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(buildBreadcrumbJsonLd(breadcrumbItems)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
+      <Breadcrumb items={breadcrumbItems} />
+
+      <PageHeader
+        kicker={`${f.board} · ${f.title}`}
+        title={`${name.replace(/^JKSSB /, "")} previous year cut-off`}
+        lede={`Lowest marks selected in each category, out of ${pc.outOf}${year ? `, in the ${year} recruitment` : ""}.`}
+      />
+
+      {pc.tables.length > 0 && (
+        <div className="mt-5 grid gap-2" style={{ gridTemplateColumns: `repeat(${Math.min(pc.tables.length, 2)}, minmax(0, 1fr))` }}>
+          {pc.tables.map((t) => (
+            <div key={t.label} className="rounded-2xl bg-[hsl(var(--accent)/0.12)] px-4 py-3">
+              <p className="text-[12.5px] text-[hsl(var(--muted))]">{t.label.replace(/^Division /, "")} · OM</p>
+              <p className="font-mono-num text-[28px] font-semibold leading-tight text-[hsl(var(--accent-strong))] dark:text-[hsl(var(--accent))]">{om(t) ?? "–"}</p>
+            </div>
+          ))}
+        </div>
+      )}
+
+      <section className="mt-8" aria-labelledby="by-category">
+        <h2 id="by-category" className="mb-3 text-[21px]">
+          By category
+        </h2>
+        <CategoryTable columns={pc.tables.map((t) => t.label.replace(/^Division /, ""))} values={pc.tables.map((t) => CATEGORIES.map((c) => t.rows.find((r) => r[0] === c)?.[1] ?? null))} />
+      </section>
+
+      {hasWomen && (
+        <section className="mt-8" aria-labelledby="women">
+          <h2 id="women" className="mb-3 text-[21px]">
+            Women&apos;s list
+          </h2>
+          <CategoryTable columns={pc.tables.map((t) => t.label.replace(/^Division /, ""))} values={pc.tables.map((t) => CATEGORIES.map((c) => t.rows.find((r) => r[0] === c)?.[2] ?? null))} />
+        </section>
+      )}
+
+      {pc.note && <p className="mt-3 text-[13.5px] leading-5 text-[hsl(var(--muted))]">{pc.note}</p>}
+
+      <GroupList className="mt-8">
+        <Row href={pc.pdf} external title="Official final selection list (PDF)" sub={pc.source} />
+        {tool && (
+          <Row
+            href={`/exams/${f.slug}/expected-cut-off`}
+            title={`${name.replace(/^JKSSB /, "")} expected cut-off ${tool.examDate.slice(0, 4)}`}
+            sub={tool.isOpen ? "Category-wise, updated through the day" : `Opens ${tool.opensOn ?? "after the exam"}`}
+          />
+        )}
+        {tool && <Row href={`/tools/${tool.toolSlug}`} title={`${tool.fullName} rank predictor`} sub={tool.isOpen ? "Open now" : `Opens ${tool.opensOn ?? "after the exam"}`} />}
+        <Row href={`/exams/${f.slug}`} title={`${f.title} exam page`} sub="Exam date, posts, syllabus and official notices" />
+      </GroupList>
+
+      <TelegramNudge className="mt-4" title="Get the admit card and answer key the day they're out" sub="JKSSB updates on Telegram" />
+
+      <section className="mt-9">
+        <h2 className="text-[21px]">Common questions</h2>
+        <div className="mt-1 divide-y border-b">
+          {faqs.map((x) => (
+            <details key={x.q} className="group">
+              <summary className="flex min-h-[52px] cursor-pointer list-none items-center justify-between gap-3 py-2 text-[15px] font-medium [&::-webkit-details-marker]:hidden">
+                {x.q}
+                <span className="text-xl leading-none text-[hsl(var(--muted))] transition-transform group-open:rotate-45">+</span>
+              </summary>
+              <p className="pb-4 text-[14.5px] leading-6 text-[hsl(var(--muted))]">{x.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+    </div>
+  );
+}
