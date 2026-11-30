@@ -1,0 +1,219 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import type { Metadata } from "next";
+import { Breadcrumb } from "@/components/Breadcrumb";
+import { GroupList, PageHeader, Row } from "@/components/ui";
+import { rankExams } from "@/config/rank-predictor";
+import { getExamFacts } from "@/content/exams";
+import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
+import { OptionContent, QuestionBody } from "@/practice/components/QuestionText";
+import { LETTERS, accepted, getPaper, papers } from "@/practice/papers";
+import { cutoffLists } from "@/practice/cutoffs";
+import { fmtMarks } from "@/practice/score";
+
+// The paper as an HTML page: every question with its official answer (behind
+// "Show answer"), so it can be read, searched and found, plus one button to
+// attempt it as a timed test.
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return papers.map((p) => ({ paper: p.slug }));
+}
+
+/** [1,2,3,7,8] -> "1–3, 7–8" */
+function numberRanges(ns: number[]) {
+  const out: string[] = [];
+  for (let i = 0; i < ns.length; i++) {
+    let j = i;
+    while (j + 1 < ns.length && ns[j + 1] === ns[j] + 1) j++;
+    out.push(i === j ? String(ns[i]) : `${ns[i]}–${ns[j]}`);
+    i = j;
+  }
+  return out.join(", ");
+}
+
+const heldLong = (iso: string) => new Date(iso).toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" });
+
+export function generateMetadata({ params }: { params: { paper: string } }): Metadata {
+  const p = getPaper(params.paper);
+  if (!p) return {};
+  return buildMetadata({
+    title: `${p.searchName} Previous Year Paper ${p.year} with Answers + Free Mock Test`,
+    description: `All ${p.questions.length} questions of the ${p.searchName} written exam held on ${heldLong(p.heldOn)}, with answers checked against JKSSB's final answer key. Attempt it as a ${p.durationMin / 60}-hour timed test with negative marking and see where you'd stand against the ${p.year} cut-offs.`,
+    canonicalPath: `/practice/${p.slug}`,
+    keywords: [
+      `${p.searchName} previous year paper`,
+      `${p.searchName} question paper ${p.year}`,
+      `${p.searchName} previous year paper with answers`,
+      `${p.searchName} answer key ${p.year}`,
+      `${p.searchName} mock test`,
+    ],
+  });
+}
+
+export default function PaperPage({ params }: { params: { paper: string } }) {
+  const p = getPaper(params.paper);
+  if (!p) notFound();
+  const lists = cutoffLists(p);
+  const omLine = lists
+    .map((l) => ({ l, om: l.rows.find((r) => r.category === "OM")?.cutoff }))
+    .filter((x) => x.om !== undefined)
+    .map((x) => `${x.l.label} ${fmtMarks(x.om!)}`)
+    .join(", ");
+  const tools = rankExams.filter((t) => p.forExams.includes(t.examSlug) && !t.closedOn);
+  const exams = p.forExams.map((s) => getExamFacts(s)).filter((e): e is NonNullable<typeof e> => !!e);
+
+  const breadcrumbItems = [
+    { name: "Practice", path: "/practice" },
+    { name: `${p.searchName} ${p.year}`, path: `/practice/${p.slug}` },
+  ];
+  const corrected = p.questions.filter((q) => q.officialKey !== undefined).map((q) => q.n);
+  const faqs = [
+    {
+      q: `Where are the answers from?`,
+      a: `From JKSSB's provisional answer key (${heldLong(p.heldOn)}) with the changes made in the final answer key after objections. Both are linked below.${
+        corrected.length
+          ? ` Where JKSSB's key is plainly wrong we give the correct answer instead (question${corrected.length > 1 ? "s" : ""} ${corrected.join(", ")}), so your score here can differ by a mark or two from the official marking.`
+          : ""
+      }`,
+    },
+    {
+      q: "How is the test marked?",
+      a: `+${p.marksPerCorrect} for a right answer, −${p.negative} for a wrong one, 0 for a question left blank, the same as the real exam. You get ${p.durationMin / 60} hours.`,
+    },
+    ...(omLine ? [{ q: `What was the ${p.year} cut-off?`, a: `Open merit: ${omLine}, out of ${p.questions.length}. Your score card compares your marks with every category.` }] : []),
+  ];
+  const jsonLd = [
+    buildBreadcrumbJsonLd(breadcrumbItems),
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: faqs.map((x) => ({ "@type": "Question", name: x.q, acceptedAnswer: { "@type": "Answer", text: x.a } })),
+    },
+  ];
+
+  const sections = p.sections.map(([name]) => {
+    const qs = p.questions.filter((q) => q.section === name);
+    return { name, qs, range: numberRanges(qs.map((q) => q.n)) };
+  });
+
+  return (
+    <div className="page-shell max-w-xl py-4 sm:py-8">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <Breadcrumb items={breadcrumbItems} />
+      <PageHeader
+        kicker={`JKSSB · held ${heldLong(p.heldOn)}`}
+        title={`${p.searchName} ${p.year} question paper with answers`}
+        lede={`${p.post}. All ${p.questions.length} questions (Series ${p.series}), answers checked against JKSSB's final answer key.`}
+      />
+
+      <div className="surface-card mt-5 p-4">
+        <p className="text-[15px] font-medium">Attempt it like the real exam</p>
+        <p className="mt-1 text-[14px] leading-6 text-[hsl(var(--muted))]">
+          {p.durationMin / 60} hours · +{p.marksPerCorrect} right, −{p.negative} wrong · score card against the {p.year} cut-offs. Free, no sign-up.
+        </p>
+        <Link href={`/practice/${p.slug}/attempt`} className="btn-primary mt-3 w-full" data-event="practice_start_click" data-event-label={p.slug}>
+          Start the timed test
+        </Link>
+      </div>
+
+      <nav aria-label="Sections" className="no-scrollbar -mx-4 mt-6 flex gap-2 overflow-x-auto px-4">
+        {sections.map((s, i) => (
+          <a key={s.name} href={`#s${i + 1}`} className="chip">
+            {s.name.replace("General Knowledge", "GK")} · {s.qs.length}
+          </a>
+        ))}
+      </nav>
+
+      {sections.map((s, i) => (
+        <section key={s.name} id={`s${i + 1}`} className="mt-8 scroll-mt-20" aria-labelledby={`h${i + 1}`}>
+          <h2 id={`h${i + 1}`} className="text-[21px]">
+            {s.name}
+          </h2>
+          <p className="mt-0.5 text-[13px] text-[hsl(var(--muted))]">
+            Questions {s.range}
+          </p>
+          <ol className="mt-3 space-y-3">
+            {s.qs.map((q) => (
+              <li key={q.n} id={`q${q.n}`} className="surface-card scroll-mt-20 p-4">
+                <div className="flex gap-2 text-[15px] leading-6">
+                  <span className="shrink-0 font-mono-num font-semibold text-[hsl(var(--muted))]">{q.n}.</span>
+                  <QuestionBody q={q} />
+                </div>
+                <ol className="mt-2 space-y-1 pl-7 text-[14.5px] leading-6">
+                  {q.options.map((o, k) => (
+                    <li key={k} className="flex gap-2">
+                      <span className="shrink-0 font-mono-num text-[hsl(var(--muted))]">{LETTERS[k]})</span>
+                      <span>
+                        <OptionContent q={q} k={k} />
+                      </span>
+                    </li>
+                  ))}
+                </ol>
+                <details className="group mt-2 pl-7">
+                  <summary className="inline-flex min-h-[40px] cursor-pointer list-none items-center text-[14px] font-medium text-[hsl(var(--accent-strong))] dark:text-[hsl(var(--accent))] [&::-webkit-details-marker]:hidden">
+                    <span className="group-open:hidden">Show answer</span>
+                    <span className="hidden group-open:inline">Answer</span>
+                  </summary>
+                  <p className="text-[14.5px] leading-6">
+                    {accepted(q).length === 0 ? (
+                      <span className="font-semibold">Dropped by JKSSB</span>
+                    ) : (
+                      accepted(q).map((k) => (
+                        <span key={k} className="block font-semibold">
+                          {LETTERS[k]}) {q.options[k]}
+                        </span>
+                      ))
+                    )}
+                    {q.note && <span className="mt-1 block text-[13px] text-[hsl(var(--muted))]">{q.note}</span>}
+                  </p>
+                </details>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ))}
+
+      <Link href={`/practice/${p.slug}/attempt`} className="btn-secondary mt-8 w-full">
+        Start the timed test
+      </Link>
+
+      <h2 className="mt-10 text-[21px]">Official sources</h2>
+      <GroupList className="mt-3">
+        <Row href={p.questionPdf} external title="Question paper (PDF)" sub={`Series ${p.series}, jkssb.nic.in`} />
+        {p.answerKeys.map((k) => (
+          <Row key={k.url} href={k.url} external title={k.label} sub="jkssb.nic.in" />
+        ))}
+      </GroupList>
+
+      <h2 className="mt-10 text-[21px]">For this year&apos;s exam</h2>
+      <GroupList className="mt-3">
+        {exams.map((e) => (
+          <Row key={e.slug} href={`/exams/${e.slug}`} title={e.title} sub="Exam date, admit card and official notices" />
+        ))}
+        {exams.filter((e) => e.pastCutoffs).map((e) => (
+          <Row key={`${e.slug}-pc`} href={`/exams/${e.slug}/previous-cut-off`} title={`${e.title}: ${p.year} cut-off`} sub="Category-wise, from the final selection list" />
+        ))}
+        {tools.map((t) => (
+          <Row key={t.toolSlug} href={`/tools/${t.toolSlug}`} title={`${t.fullName} rank predictor`} sub={t.isOpen ? "Open now" : `Opens ${t.opensOn ?? "after the exam"}`} />
+        ))}
+      </GroupList>
+
+      <section className="mt-9">
+        <h2 className="text-[21px]">Common questions</h2>
+        <div className="mt-1 divide-y border-b">
+          {faqs.map((x) => (
+            <details key={x.q} className="group">
+              <summary className="flex min-h-[52px] cursor-pointer list-none items-center justify-between gap-3 py-2 text-[15px] font-medium [&::-webkit-details-marker]:hidden">
+                {x.q}
+                <span className="text-xl leading-none text-[hsl(var(--muted))] transition-transform group-open:rotate-45">+</span>
+              </summary>
+              <p className="pb-4 text-[14.5px] leading-6 text-[hsl(var(--muted))]">{x.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+    </div>
+  );
+}

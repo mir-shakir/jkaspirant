@@ -1,0 +1,1460 @@
+{
+ "questions": [
+  {
+   "n": 1,
+   "section": "Surveying",
+   "text": "Which of the following set of terms does not relate to operation of a theodolite?",
+   "options": [
+    "Transiting and inverting",
+    "Face left and face right",
+    "Right swing and left swing",
+    "Gauging and sounding"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 2,
+   "section": "Surveying",
+   "text": "If the whole circle bearing is 315°20', its quadrantal bearing would be",
+   "options": [
+    "S 36°30' W",
+    "N 44°40' W",
+    "N 57°24' W",
+    "S 60°40' W"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 3,
+   "section": "Surveying",
+   "text": "Error due to inclination of line of collimation in levelling across a river can be eliminated by",
+   "options": [
+    "Reversion",
+    "Reciprocal ranging",
+    "Reciprocal levelling",
+    "Keeping level in middle"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 4,
+   "section": "Surveying",
+   "text": "The length of a survey line when measured with a chain of 20 m nominal length was found to be 841.5m. If the chain used is 0.1 m too long, the correct length of the measured line is",
+   "options": [
+    "845.7 m",
+    "837.3 m",
+    "841.6 m",
+    "839. 4 m"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 5,
+   "section": "Surveying",
+   "text": "In any closed traverse, if the survey work is error free, then\nI. The algebraic sum of all the latitudes should be equal to zero\nII. The algebraic sum of all the departures should be equal to zero\nIII. The sum of the northings should be equal to the sum of the southings\nWhich of the above statements are correct?",
+   "options": [
+    "I and II",
+    "I and III",
+    "II and III",
+    "I, II and III"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 6,
+   "section": "Surveying",
+   "text": "Consider the following statements:\nReciprocal leveling eliminates the effect of\nI. Errors due to earth's curvature\nII. Errors due to atmospheric refraction\nIII. Mistakes in taking levelling staff readings\nIV. Error due to line of collimation\nWhich of these statements are correct?",
+   "options": [
+    "I, II and III",
+    "I, III and IV",
+    "II, III and IV",
+    "I, II and IV"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 7,
+   "section": "Surveying",
+   "text": "Consider the following statements about the characteristics of contours:\nI. Closed contour lines with higher values inside show a lake\nII. Contour is an imaginary line joining points of equal elevations\nIII. Closely spaced contours indicate steep slope\nIV. Contour lines can cross each other in case an overhanging cliff\nWhich of these statements are correct?",
+   "options": [
+    "II, III and IV",
+    "I and II",
+    "I and IV",
+    "I, II and III"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 8,
+   "section": "Surveying",
+   "text": "Match List - I with List-II and select the correct answer using the codes given below the lists:\nList - I (Type of survey) | List - II (Purpose)\ni. Topographical survey | 1. To determine boundaries of fields, houses, etc.\nii. Reconnaissance survey | 2. To find relics of antiquity\niii. Cadastral survey | 3. To determine natural features of a country\niv. Archaeological survey | 4. To determine possibility and rough cost of the surveying system to be adopted\nChoose the correct option:",
+   "options": [
+    "(i) - 3, (ii) - 4, (iii) - 1, (iv) - 2",
+    "(i) - 3, (ii) - 1, (iii) - 4, (iv) - 2",
+    "(i) - 2, (ii) - 4, (iii) - 1, (iv) - 3",
+    "(i) - 2, (ii) - 1, (iii) - 4, (iv) - 3"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 9,
+   "section": "Surveying",
+   "text": "Match List - I with List-II and select the correct answer using the codes given below the lists:\nList - I (Statement) | List - II (Situation)\ni. Accurate centering in plane table surveying is necessary for | 1. Inaccessible points\nii. Exact orientation is more important than accurate centering for | 2. Open country with good intervisibility\niii. The intersection method of plane table surveying is particularly employed for | 3. Large scale maps\niv. Plane table survey is useful for | 4. Small scale maps\nChoose the correct option:",
+   "options": [
+    "(i) - 3, (ii) - 4, (iii) - 1, (iv) - 2",
+    "(i) - 4, (ii) - 3, (iii) - 2, (iv) - 1",
+    "(i) - 1, (ii) - 2, (iii) - 4, (iv) - 3",
+    "(i) - 3, (ii) - 2, (iii) - 1, (iv) - 4"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 10,
+   "section": "Surveying",
+   "text": "The following steps are necessary to obtain sufficient accuracy with the tape:\nI. Keeping uniform tension on tape for each measurement\nII. \"Breaking\" tape on slopes are necessary to keep the tape level\nIII. Keeping accurate count of the stations\nIV. Keeping the tape on the line being measured\nThe correct sequence of these steps is:",
+   "options": [
+    "IV, II, I, III",
+    "II, III, IV, I",
+    "IV, I, II, III",
+    "III, II, I, IV"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "note": "JKSSB's final answer key accepts more than one option."
+  },
+  {
+   "n": 11,
+   "section": "Mechanics & Structural Analysis",
+   "text": "Robert Hooke discovered experimentally that within elastic limit",
+   "options": [
+    "Stress = strain",
+    "Stress X strain = 1",
+    "Stress / Strain = a constant",
+    "None of the above"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 12,
+   "section": "Mechanics & Structural Analysis",
+   "text": "A circular bar is subjected to an axial pull of 100 kN. If the maximum intensity of shear stress on any oblique plane is not to exceed 60 MN/m², determine the diameter of the bar.",
+   "options": [
+    "21.6 mm",
+    "32.6 mm",
+    "45.6 mm",
+    "48.6 mm"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 13,
+   "section": "Mechanics & Structural Analysis",
+   "text": "In case of a circular section, the maximum shear stress is _____ percent more than the mean shear stress.",
+   "options": [
+    "10",
+    "20",
+    "33.33",
+    "66.66"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 14,
+   "section": "Mechanics & Structural Analysis",
+   "text": "In a rectangular section, the stress will be of the same sign throughout the section if the load lies within the _______ of the section.",
+   "options": [
+    "Middle third",
+    "Middle half",
+    "Both (A) and (B)",
+    "None of the above"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 15,
+   "section": "Mechanics & Structural Analysis",
+   "text": "A cantilever 1.5 m long carries a uniformly distributed load over the entire length. Find the deflection at the free end if the slope at the free end is 1.5°.",
+   "options": [
+    "21.88 mm",
+    "29.45 mm",
+    "36.48 mm",
+    "41.54 mm"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 16,
+   "section": "Mechanics & Structural Analysis",
+   "text": "The slope and deflection at a section in a loaded beam can be found out by which of the following methods?",
+   "options": [
+    "Double integration method",
+    "Moment area method",
+    "Macaulay's method",
+    "Any of the above"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 17,
+   "section": "Mechanics & Structural Analysis",
+   "text": "The material that exhibits the same elastic properties in all directions at a point is said to be ______",
+   "options": [
+    "homogeneous",
+    "orthotropic",
+    "viscoelastic",
+    "isotropic"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 18,
+   "section": "Mechanics & Structural Analysis",
+   "text": "If principal stresses in a two-dimensional case are -10 MPa and 20 MPa respectively, then maximum shear stress at the point is",
+   "options": [
+    "10 MPa",
+    "15 MPa",
+    "20 MPa",
+    "30 MPa"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 19,
+   "section": "Mechanics & Structural Analysis",
+   "text": "All the members of the planar truss (see figure), have the same properties in terms of area of cross-section (A) and modulus of elasticity (E),\nFor the loads shown on the truss, the statements that correctly represents the nature of forces in the members of the truss is:",
+   "options": [
+    "There are 3 members in tension, and 2 members in compression",
+    "There are 2 members in tension, and 2 members in compression, 1 zero-force member",
+    "There are 2 members in tension, 1 member in compression, and 2 zero-force members",
+    "There are 2 members in tension, and 3 zero-force members"
+   ],
+   "answer": 3,
+   "figure": "/practice/jkssb-je-civil-2025/q19.png",
+   "figureNote": "Square planar truss of side L with one diagonal from bottom-left to top-right, pin support at bottom-left, vertical wall support at top-right, horizontal leftward load P at top-left joint, and horizontal rightward load P at bottom-right joint. Cropped to figures/q19.png."
+  },
+  {
+   "n": 20,
+   "section": "Mechanics & Structural Analysis",
+   "text": "The following statement are related to bending of beams\nI. The slope of the bending moment diagram is equal to the shear force\nII. The slope of the shear force diagram is equal to the load intensity\nIII. The slope of the curvature is equal to the flexural rotation\nIV. The second derivative of the deflection is equal to the curvature\nThe only FALSE statement is",
+   "options": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 21,
+   "section": "Mechanics & Structural Analysis",
+   "text": "A circular solid shaft of span L = 5 m is fixed at one end and free at the other end. A twisting moment T = 100 kN-m is applied at the free end. The torsional rigidity GJ is 50000 kN-m²/rad. Following statements are made for this shaft:\n1. The maximum rotation is 0.01 rad\n2. The torsional strain energy is 1 kN-m\nWith reference to the above statements, which of the following applies?",
+   "options": [
+    "Both statements are true",
+    "Statement 1 is true but 2 is false",
+    "Statement 2 is true but 1 is false",
+    "Both statements are false"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 22,
+   "section": "Mechanics & Structural Analysis",
+   "text": "Consider the following statements:\nI. On a principal plane, only normal stress acts\nII. On a principal plane, both normal and shear stresses act\nIII. On a principal plane, only shear stress acts\nIV. Isotropic state of stress is independent of frame of reference\nWhich of these statements is/are correct?",
+   "options": [
+    "I and IV",
+    "II only",
+    "II and IV",
+    "II and III"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 23,
+   "section": "Mechanics & Structural Analysis",
+   "text": "The \"Plane section remain plane\" assumption in bending theory implies",
+   "options": [
+    "Stress profile is linear",
+    "Strain profile is linear",
+    "Both profiles are linear",
+    "Shear deformation is neglected"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 24,
+   "section": "Mechanics & Structural Analysis",
+   "text": "List-I shows different loads acting on a beam and List-II shows different bending moment distributions. Match the load with the corresponding bending moment diagram.",
+   "options": [
+    "A - 4, B - 2, C - 1, D - 3",
+    "A - 4, B - 3, C - 1, D - 2",
+    "A - 2, B - 3, C - 4, D - 1",
+    "None of the above"
+   ],
+   "answer": 3,
+   "figure": "/practice/jkssb-je-civil-2025/q24.png",
+   "figureNote": "Two-column diagram table: List-I shows four simply supported beams (A: concentrated moment at midspan, B: central point load, C: UDL over entire span, D: UVL triangular load); List-II shows four bending moment diagrams (1: parabolic curve, 2: step-reversal at midspan, 3: cubic curve, 4: triangular peak). Cropped to figures/q24.png."
+  },
+  {
+   "n": 25,
+   "section": "Mechanics & Structural Analysis",
+   "text": "Four columns of the same material and having identical geometric properties are supported in different ways as shown below:\n[figure]\nIt is required to arrange these four columns in the increasing order of their respective first buckling loads. The correct order is given by",
+   "options": [
+    "I, II, III, IV",
+    "III, IV, I, II",
+    "II, I, IV, III",
+    "I, II, IV, III"
+   ],
+   "answer": 3,
+   "figure": "/practice/jkssb-je-civil-2025/q25.png",
+   "figureNote": "Four column end-support diagrams labeled (I) fixed at base & free at top, (II) pinned-pinned, (III) fixed-fixed, and (IV) fixed at base & pinned at top. Cropped to figures/q25.png."
+  },
+  {
+   "n": 26,
+   "section": "Irrigation Engineering",
+   "text": "Find the delta for a crop when its duty is 864 hectares/cumec on the field, the base period of this crop is 120 days.",
+   "options": [
+    "104 cm",
+    "120 cm",
+    "138 cm",
+    "720 cm"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 27,
+   "section": "Irrigation Engineering",
+   "text": "The depth of penetration along the length of a boarder strip at points 30 meters apart were probed. Their observed values are 2.0, 1.9, 1.8, 1.6 and 1.5 meters. Compute the water distribution efficiency.",
+   "options": [
+    "0.168",
+    "0.905",
+    "1.760",
+    "2.105"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 28,
+   "section": "Irrigation Engineering",
+   "text": "A tile drainage system draining 12 hectares, flows at a design capacity for two days, following a storm. If the system is designed using a drainage coefficient of 1.25 cm, how many cubic meters of water will be removed during this period?",
+   "options": [
+    "1000 m³",
+    "2000 m³",
+    "3000 m³",
+    "4000 m³"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 29,
+   "section": "Irrigation Engineering",
+   "text": "The recharging rate of ground water depends upon _______________ and on the depth of water stored, and is generally less.",
+   "options": [
+    "the permeability of the spread area",
+    "Renney type wells",
+    "Infiltration tube springs",
+    "None of the above"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 30,
+   "section": "Irrigation Engineering",
+   "text": "The lake of water which is formed upstream is often called a _____",
+   "options": [
+    "creep",
+    "reservoir",
+    "side flanks",
+    "swift trinity"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 31,
+   "section": "Irrigation Engineering",
+   "text": "The following statements are related to cross drainage works and their types.\nStatement - 1: The culvert length or width of aqueduct is maximum in Type I and minimum in Type III. An intermediate value exists in Type II.\nStatement - 2: In Type III, earthen section of the canal is discontinued and the canal water is carried in a masonry or a flumed in this case.\nChoose the correct option:",
+   "options": [
+    "Statement 1 is correct and Statement 2 is incorrect",
+    "Statement 2 is correct and Statement 1 is incorrect",
+    "Statement 1 and 2 are correct",
+    "Statement 1 and 2 are incorrect"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 32,
+   "section": "Irrigation Engineering",
+   "text": "Consider the following Statements:\nStatement - 1: The length of the guide bank on the downstream side should be between 0.1 L to 0.2 L. L indicates the length of structure between the abutments.\nStatement - 2: The top level of guide banks is governed by HFL, afflux, velocity head, and freeboard. It can be obtained by adding all these four values.\nChoose the correct option:",
+   "options": [
+    "Statement 1 is correct and Statement 2 is incorrect",
+    "Statement 2 is correct and Statement 1 is incorrect",
+    "Statement 1 and 2 are correct",
+    "Statement 1 and 2 are incorrect"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 33,
+   "section": "Irrigation Engineering",
+   "text": "The drainage water intercepting the canal can be disposed in different ways. And the type of cross-drainage works with their function is given below. Match List - I with List-II and select the correct answer using the codes given below the lists:\nList - I (Function/Places) | List - II (Accomplished)\n1. By passing the canal over the drainage | i. Either through a level crossing or through inlets and outlets\n2. By passing the canal below the drainage | ii. Either through a super-passage or through a canal syphon\n3. By passing the drain through a canal | iii. Either through an aqueduct or through a syphon-aqueduct\nChoose the correct option:",
+   "options": [
+    "(1) - i, (2) - ii, (3) - iii",
+    "(1) - ii, (2) - iii, (3) - i",
+    "(1) - iii, (2) - i, (3) - ii",
+    "(1) - iii, (2) - ii, (3) - i"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 34,
+   "section": "Irrigation Engineering",
+   "text": "Match List - I with List-II and select the correct answer using the codes given below the lists:\nList-I(Classification of River Training) | List - II (Purpose)\n1. High water training | i. Sediment (efficient disposal of suspended load and bed load)\n2. Low water training | ii. Discharge (flood control)\n3. Mean water training | iii. Depth (provide sufficient water depth)\nChoose the correct option:",
+   "options": [
+    "(1) - i, (2) - ii, (3) - iii",
+    "(1) - ii, (2) - iii, (3) - i",
+    "(1) - iii, (2) - i, (3) - ii",
+    "(1) - iii, (2) - ii, (3) - i"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 35,
+   "section": "Irrigation Engineering",
+   "text": "___(i)___ evaporates water, and ___(ii)___, by causing and controlling winds, circulates the evaporated water vapour, and thus, helping in its ___(iii)___ at different places.\nChoose the correct option to fill out i, ii, iii in order.",
+   "options": [
+    "Sun, hydro cycle, filtration",
+    "Sun, Coriolis force, filtration",
+    "Sun, cycle, precipitation",
+    "Sun, Coriolis force, reprecipitation"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 36,
+   "section": "Environmental Engineering",
+   "text": "In a domestic wastewater sample, COD and BOD were measured. Generally, which of the following statement is true for their relative magnitude?",
+   "options": [
+    "COD = BOD",
+    "COD > BOD",
+    "COD < BOD",
+    "None of the above"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 37,
+   "section": "Environmental Engineering",
+   "text": "The portable water is prepared from turban surface water by adopting the following treatment sequence.",
+   "options": [
+    "Turbid surface water - Coagulation - Flocculation - Sedimentation - Filtration - Disinfection - Storage and Supply",
+    "Turbid surface water -Sedimentation - Coagulation - Flocculation - Filtration - Disinfection - Storage and Supply",
+    "Turbid surface water -Flocculation - Coagulation -Filtration - Disinfection - Sedimentation - Storage and Supply",
+    "Turbid surface water - Coagulation - Flocculation -Filtration - Disinfection - Sedimentation - Storage and Supply"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 38,
+   "section": "Environmental Engineering",
+   "text": "A 1% solution of sewage sample is incubated for 5 days at 20°C. The depletion of oxygen was found to be 3ppm. Determine the BOD of raw sewage.",
+   "options": [
+    "60 ppm",
+    "150 ppm",
+    "300 ppm",
+    "600 ppm"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 39,
+   "section": "Environmental Engineering",
+   "text": "As per Noise Pollution (Regulation and Control) Rules 2000 of India, the day time noise limit for a residential zone, expressed in dB (A) L_eq, is",
+   "options": [
+    "45",
+    "55",
+    "65",
+    "75"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 40,
+   "section": "Environmental Engineering",
+   "text": "When the depth of trench exceeds 1.5 to 2m, and when excavations is made with side vertical, it becomes necessary to support the side by sheeting and bracing. This operation is known as ______",
+   "options": [
+    "shafts of trench",
+    "electro-osmosis",
+    "boning of trench",
+    "timbering of trench"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 41,
+   "section": "Environmental Engineering",
+   "text": "The following two statements are relevant to method of sewage disposal.\nStatement - 1: The three principal processes of land treatment of wastewater are (i) Broad irrigation or sewage farming, (ii) Rapid infiltration, and (iii) Overland runoff.\nStatement - 2: The ratio of quantity of receiving water to that of wastewater or effluent discharge is called the dilution factor.\nChoose the correct option:",
+   "options": [
+    "Statement 1 is correct and Statement 2 is incorrect",
+    "Statement 2 is correct and Statement 1 is incorrect",
+    "Statement 1 and 2 are correct",
+    "Statement 1 and 2 are incorrect"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 42,
+   "section": "Environmental Engineering",
+   "text": "Match List - I with List-II and select the correct answer using the codes given below the lists:\nList - I (Water properties) | List - II (Titrants)\ni. Alkalinity | 1. N/35.5 AgNO₃\nii. Hardness | 2. N/40 Na₂S₂O₃\niii. Chlorine | 3. N/50 H₂SO₄\niv. Dissolved Oxygen | 4. N/50 EDTA\nChoose the correct option:",
+   "options": [
+    "(i) - 2, (ii) - 4, (iii) - 3, (iv) - 1",
+    "(i) - 3, (ii) - 4, (iii) - 1, (iv) - 2",
+    "(i) - 1, (ii) - 2, (iii) - 4, (iv) - 3",
+    "(i) - 4, (ii) - 3, (iii) - 2, (iv) - 1"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 43,
+   "section": "Environmental Engineering",
+   "text": "Match List - I with List-II and select the correct answer using the codes given below the lists:\nList - I (Materials and Air pollutants) | List - II (Effects)\n1. Materials: Metals; and Pollutants: SO₂ | i. Embrittlement\n2. Materials: Paper; and Pollutants: SO₂ | ii. Reduction in tensile strength\n3. Materials: Textiles; and Pollutants: SO₂ | iii. Tarnishing of surfaces\nChoose the correct option:",
+   "options": [
+    "(1) - i, (2) - ii, (3) - iii",
+    "(1) - ii, (2) - iii, (3) - i",
+    "(1) - iii, (2) - i, (3) - ii",
+    "(1) - iii, (2) - ii, (3) - i"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 44,
+   "section": "Environmental Engineering",
+   "text": "Match List - I with List-II and select the correct answer using the codes given below the lists:\nList - I (Type of water impurity) | List - II (Method of treatment)\ni. Hardness | 1. Reverse Osmosis\nii. Brackish water from sea | 2. Chlorination\niii. Residual MPN from filters | 3. Zeolite treatment\niv. Turbidity | 4. Coagulation, Flocculation and Filtration\nChoose the correct option:",
+   "options": [
+    "(i) - 1, (ii) - 4, (iii) - 3, (iv) - 2",
+    "(i) - 4, (ii) - 3, (iii) - 1, (iv) - 2",
+    "(i) - 2, (ii) - 1, (iii) - 4, (iv) - 3",
+    "(i) - 3, (ii) - 1, (iii) - 2, (iv) - 4"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 45,
+   "section": "Environmental Engineering",
+   "text": "Particles may settle out of a suspension in four ways, depending upon the concentration of the suspension and the flocculating properties of the particles. Arrange the four types in order with respect to decreasing of settling depth vs increasing of settling time.\nChoose the correct order.",
+   "options": [
+    "Discreate settling, Flocculant settling, Zone settling, Compression settling",
+    "Compression settling, Flocculant settling, Discreate settling, Zone settling",
+    "Zone settling, Flocculant settling, Discreate settling, Compression settling",
+    "Discreate settling, Zone settling, Flocculant settling, Compression settling"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 46,
+   "section": "RCC & Building Materials",
+   "text": "Gap grading of aggregate is one, in which",
+   "options": [
+    "At least one intermediate aggregate fraction is absent",
+    "% passing fall within a narrow limit of size fractions",
+    "Combines different fractions of fine and coarse aggregates",
+    "All the aggregate are of same size"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 47,
+   "section": "RCC & Building Materials",
+   "text": "As per limit state design method the ultimate strain in the outermost compression fiber of concrete in bending is taken as",
+   "options": [
+    "0.0020",
+    "0.0120",
+    "0.0035",
+    "0.0520"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 48,
+   "section": "RCC & Building Materials",
+   "text": "A frame having (M) number of member and joints (J) is said to be perfect frame if it follows the equation as given below",
+   "options": [
+    "J = 2M - 3",
+    "M = 2J - 3",
+    "M = 3J - 2",
+    "J = M + 3"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 49,
+   "section": "RCC & Building Materials",
+   "text": "Consider the following pairs, for a cantilever beam of length (l), loaded by point load (w) and flexural rigidity (EI).\ni. Maximum Bending Moment | 1. wl\nii. Strain Energy | 2. wl²/(2EI)\niii. Maximum slop | 3. wl³/(3EI)\niv. Maximum deflection | 4. w²l³/(6EI)\nWhich of the pair given below is correctly matched?",
+   "options": [
+    "(i)-(1), (ii)-(4), (iii)-(3), (iv)-(2)",
+    "(i)-(1), (ii)-(4), (iii)-(2), (iv)-(3)",
+    "(i)-(4), (ii)-(2), (iii)-(1), (iv)-(3)",
+    "(i)-(4), (ii)-(3), (iii)-(1), (iv)-(2)"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 50,
+   "section": "RCC & Building Materials",
+   "text": "The constituent compounds of cement in decreasing order of rate of hydration are",
+   "options": [
+    "C₂S, C₃S and C₃A",
+    "C₃S, C₃A and C₂S",
+    "C₃A, C₂S and C₃S",
+    "C₃A, C₃S and C₂S"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 51,
+   "section": "RCC & Building Materials",
+   "text": "Which of the following Indian Standard (IS) code used for wind load analysis for designing building structure",
+   "options": [
+    "IS 456",
+    "IS 800",
+    "IS 875",
+    "IS 1893"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 52,
+   "section": "RCC & Building Materials",
+   "text": "In a cantilever RCC beam design, tensile reinforcement is provided",
+   "options": [
+    "On the top of the beam",
+    "On the bottom of the beam",
+    "In the middle of the beam",
+    "On the top and bottom of the beam"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 53,
+   "section": "RCC & Building Materials",
+   "text": "For construction of structure under water the type of lime used is",
+   "options": [
+    "Hydraulic lime",
+    "Fat lime",
+    "Quick lime",
+    "Pure lime"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 54,
+   "section": "RCC & Building Materials",
+   "text": "The standard size of the brick as per IS standard is",
+   "options": [
+    "10 × 9 × 9 cm",
+    "18 × 9 × 9 cm",
+    "19 × 9 × 9 cm",
+    "23 × 12 × 8 cm"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 55,
+   "section": "RCC & Building Materials",
+   "text": "Inadequate compaction during concrete casting results in",
+   "options": [
+    "Segregation",
+    "Rutting",
+    "Bleeding",
+    "Honey combing"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 56,
+   "section": "RCC & Building Materials",
+   "text": "Side face reinforcement is required when the depth of the web of a beam is",
+   "options": [
+    "Greater than 750 mm",
+    "Greater than 900 mm",
+    "Greater than 950 mm",
+    "Greater than 1000 mm"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 57,
+   "section": "RCC & Building Materials",
+   "text": "Distribution of shear stress intensity over a rectangular section of a loaded beam follows diagrammatically",
+   "options": [
+    "A circular curve",
+    "A straight line",
+    "A parabolic curve",
+    "An elliptical curve"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 58,
+   "section": "RCC & Building Materials",
+   "text": "The compressive strength of 100 mm cube as compared to 150 mm cube is always",
+   "options": [
+    "More",
+    "Less",
+    "Same",
+    "Unpredictable"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 59,
+   "section": "RCC & Building Materials",
+   "text": "Which of the following is a tensile test of a cylindrical concrete sample,",
+   "options": [
+    "Compaction factor test",
+    "Le Chatelier's test",
+    "Splitting test",
+    "Autoclave test"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 60,
+   "section": "RCC & Building Materials",
+   "text": "The main reinforcement of a RC slab consists of 6 mm bars at 10 cm spacing if it is desired to replace 6 mm bars by 12 mm bars, then spacing of 12 mm bars should be",
+   "options": [
+    "10 cm",
+    "40 cm",
+    "60 cm",
+    "120 cm"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 61,
+   "section": "Soil Mechanics & Geotechnical Engineering",
+   "text": "The void ratio of a fully saturated soil sample having a porosity of 0.3 is",
+   "options": [
+    "0.26",
+    "0.66",
+    "0.43",
+    "1.0"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 62,
+   "section": "Soil Mechanics & Geotechnical Engineering",
+   "text": "The soil has a bulk density of 55 kN/m³ and water content 10%. The dry density of soil is",
+   "options": [
+    "5.5 kN/m³",
+    "10 kN/m³",
+    "50 kN/m³",
+    "55 kN/m³"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 63,
+   "section": "Soil Mechanics & Geotechnical Engineering",
+   "text": "Lime stabilization is very effective in treating",
+   "options": [
+    "Sandy soil",
+    "Silty soil",
+    "Non-plastic soil",
+    "Plastic clayey soil"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 64,
+   "section": "Soil Mechanics & Geotechnical Engineering",
+   "text": "Soil which contains finest grain particles",
+   "options": [
+    "Fine sand",
+    "Sand",
+    "Clay",
+    "Silt"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 65,
+   "section": "Soil Mechanics & Geotechnical Engineering",
+   "text": "The minimum water content at which the soil just begins to crumble when rolled into threads of 3 mm in diameter, is known as",
+   "options": [
+    "Liquid limit",
+    "Plastic limit",
+    "Shrinkage limit",
+    "Permeability limit"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 66,
+   "section": "Soil Mechanics & Geotechnical Engineering",
+   "text": "Consider soil as a three-phase system, the ratio of (Liquid Limit - Natural water Content) / (Plasticity index) for the soil mass is called",
+   "options": [
+    "Liquidity index",
+    "Shrinkage ratio",
+    "Consistency index",
+    "Toughness index"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 67,
+   "section": "Soil Mechanics & Geotechnical Engineering",
+   "text": "Which of the following is a measure of particle size range?",
+   "options": [
+    "Effective size",
+    "Uniformity coefficient",
+    "Effective diameter",
+    "Elongation index"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 68,
+   "section": "Soil Mechanics & Geotechnical Engineering",
+   "text": "From a laboratory proctor compaction test data, the mass of the soil and water content is found to be 1100 g and 10% respectively. The volume of the proctor mould used is 1000 cm³, then the dry density (γ_d)of the soil is",
+   "options": [
+    "1 g/cm³",
+    "1.10 g/cm³",
+    "1.50 g/cm³",
+    "1.15 g/cm³"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 69,
+   "section": "Soil Mechanics & Geotechnical Engineering",
+   "text": "In an unconfined compression test, a saturated clay sample, fails under a load of 150N. Consider final cross-section area (A_f) = 2250 mm². Then the shear resistance (cohesion) of the sample is",
+   "options": [
+    "66.21 kPa",
+    "34.95 kPa",
+    "33.33 kPa",
+    "15 kPa"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 70,
+   "section": "Soil Mechanics & Geotechnical Engineering",
+   "text": "Consider the following pairs\ni. Standard Proctor Test | 1. [C, φ ], apparent cohesion and angle of internal friction\nii. Modified Proctor Test | 2. 03 layers, 310 mm height of drop\niii. Direct Shear Test | 3. 05 layers, 450 mm height of drop\niv. Triaxial Test | 4. [C', φ' ],strength parameter\nWhich of the pair given below is correctly matched?",
+   "options": [
+    "(i)-(1), (ii)-(2), (iii)-(4), (iv)-(3)",
+    "(i)-(2), (ii)-(3), (iii)-(1), (iv)-(4)",
+    "(i)-(3), (ii)-(2), (iii)-(1), (iv)-(4)",
+    "(i)-(4), (ii)-(3), (iii)-(1), (iv)-(2)"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 71,
+   "section": "Fluid Mechanics & Hydraulics",
+   "text": "A fluid is said to be Newtonian fluid when its shear stress is",
+   "options": [
+    "Inversely proportional to the velocity gradient",
+    "Proportional to the velocity gradient",
+    "Independent to the velocity gradient",
+    "Inversely proportional to the shear stress rate"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 72,
+   "section": "Fluid Mechanics & Hydraulics",
+   "text": "Pascal-second (Pa.s) is the unit of",
+   "options": [
+    "Pressure",
+    "Specific gravity",
+    "Dynamic viscosity",
+    "Compressibility"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 73,
+   "section": "Fluid Mechanics & Hydraulics",
+   "text": "If specific gravity of a fluid is 0.5, and dynamic viscosity is 0.5 poise, then the kinematic viscosity of that fluid is",
+   "options": [
+    "0.25 stokes",
+    "0.50 stokes",
+    "1.0 stokes",
+    "25 stokes"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 74,
+   "section": "Fluid Mechanics & Hydraulics",
+   "text": "A uniformly tapering vessel is filled with liquid of density 900 kg/m³. Then the force that act on the base of the vessel due to the liquid (g = 10 m/sec² ) is",
+   "options": [
+    "3.6 N",
+    "7.2 N",
+    "9.8 N",
+    "15.4 N"
+   ],
+   "answer": 1,
+   "figure": "/practice/jkssb-je-civil-2025/q74.png",
+   "figureNote": "Conical tapering vessel of height h = 0.4 m with top Area = 10⁻³ m² and Base Area = 2 × 10⁻³ m². Cropped to figures/q74.png."
+  },
+  {
+   "n": 75,
+   "section": "Fluid Mechanics & Hydraulics",
+   "text": "The velocity of the upper layer of water in a river is 36 km h⁻¹. Shearing stress between horizontal layers of water is 10⁻³ Nm⁻². Consider co-efficient of viscosity of water is 10⁻² Pa-s. Then depth of the river is",
+   "options": [
+    "100 m",
+    "200 m",
+    "360 m",
+    "3600 m"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 76,
+   "section": "Fluid Mechanics & Hydraulics",
+   "text": "Open tank contains 1 m deep water with 50 cm depth of oil of specific gravity 0.6 above it, then the intensity of pressure at the bottom of tank is (taken, g = 1000 cm s⁻² )",
+   "options": [
+    "3 kN/m²",
+    "13 kN/m²",
+    "30 kN/m²",
+    "40 kN/m²"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 77,
+   "section": "Fluid Mechanics & Hydraulics",
+   "text": "The following figure shows a venturimeter, through which water is flowing. The speed of water at \"X\" is 2 cm s⁻¹ and height difference between \"X\" and \"Y\" is 5.1 mm. Then the speed of water at \"Y\" is (taken, g = 1000 cm s⁻² )",
+   "options": [
+    "23 cm s⁻¹",
+    "32 cm s⁻¹",
+    "101 cm s⁻¹",
+    "1024 cm s⁻¹"
+   ],
+   "answer": 1,
+   "figure": "/practice/jkssb-je-civil-2025/q77.png",
+   "figureNote": "Horizontal venturimeter showing water flow from wide section X to narrow throat Y, with two vertical piezometer tubes indicating a liquid head difference of 5.1 mm. Cropped to figures/q77.png."
+  },
+  {
+   "n": 78,
+   "section": "Fluid Mechanics & Hydraulics",
+   "text": "An open tank filled with water (density = ρ and g = 9.81 m/sec²) has a narrow hole at a depth of \"h\" below the water surface. Then the velocity of water flowing out is",
+   "options": [
+    "√(2gh)",
+    "ρgh",
+    "2 gh",
+    "gh"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 79,
+   "section": "Fluid Mechanics & Hydraulics",
+   "text": "The Reynold's number for fluid flow in a pipe is independent of",
+   "options": [
+    "The viscosity of the fluid",
+    "The velocity of the fluid",
+    "The length of the pipe",
+    "The diameter of the pipe"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 80,
+   "section": "Fluid Mechanics & Hydraulics",
+   "text": "The point in the immerse body through which the resultant of the total pressure of the liquid be taken to act is known as",
+   "options": [
+    "Metacenter",
+    "Centre of gravity",
+    "Centre of buoyancy",
+    "Centre of pressure"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 81,
+   "section": "Fluid Mechanics & Hydraulics",
+   "text": "Bernouli's principle is derived from the law of conservation of",
+   "options": [
+    "Energy",
+    "Mass",
+    "Linear momentum",
+    "Angular momentum"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 82,
+   "section": "Fluid Mechanics & Hydraulics",
+   "text": "If a mercury droop is divided into 8 equal parts, then it's total energy",
+   "options": [
+    "Remains same",
+    "Becomes twice",
+    "Decreases by a factor of 8",
+    "Increases by a factor of 8"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 83,
+   "section": "Fluid Mechanics & Hydraulics",
+   "text": "The continuity equation is based on which of the following principle",
+   "options": [
+    "Conservation of mass",
+    "Conservation of static energy",
+    "Conservation of kinetic energy",
+    "Conservation of momentum"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 84,
+   "section": "Fluid Mechanics & Hydraulics",
+   "text": "The major causes for the loss of energy in long pipe is due to",
+   "options": [
+    "Sudden contraction",
+    "Sudden enlargement",
+    "Loss at the exit of the pipe",
+    "Friction in the pipe"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 85,
+   "section": "Fluid Mechanics & Hydraulics",
+   "text": "Consider the following pairs\ni. Pitot tube | 1. Flow and viscous property of fluid\nii. Rheometer | 2. Flowing fluid velocity at any point\niii. Hydrometer | 3. Pressure of the pipeline\niv. Manometer | 4. Specific gravity or density of a liquid\nWhich of the pair given below is correctly matched?",
+   "options": [
+    "(i)-(1), (ii)-(2), (iii)-(3), (iv)-(4)",
+    "(i)-(1), (ii)-(4), (iii)-(3), (iv)-(2)",
+    "(i)-(2), (ii)-(1), (iii)-(4), (iv)-(3)",
+    "(i)-(4), (ii)-(3), (iii)-(2), (iv)-(1)"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 86,
+   "section": "Highway & Transportation Engineering",
+   "text": "If N = Number of layers, W = Weight of the hammer, H = Height of fall, then which of the following option is correct for California Bearing Ratio (CBR) Test using heavy compaction?",
+   "options": [
+    "N =3, W=4.89 kg and H = 31 cm",
+    "N =3, W=4.89 kg and H = 45 cm",
+    "N =5, W=4.89 kg and H = 45 cm",
+    "N =5, W= 4.89 kg and H = 31 cm"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 87,
+   "section": "Highway & Transportation Engineering",
+   "text": "The coefficient of uniformity is defined as",
+   "options": [
+    "Cu = D₃₀ / D₁₀",
+    "Cu = D₆₀ / D₁₀",
+    "Cu = [D₃₀]² / D₁₀",
+    "Cu = D₃₀ / (D₁₀ × D₆₀)"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 88,
+   "section": "Highway & Transportation Engineering",
+   "text": "For a vehicle negotiating a curve, centrifugal force \"P\", is\ni. Directly proportional to the weight of vehicle\nii. Inversely proportional to square of velocity\niii. Inversely proportional to radius of curve\nWhich of the above statements are true?",
+   "options": [
+    "(i) and (ii)",
+    "(ii) and (iii)",
+    "(i) and (iii)",
+    "(i), (ii) and (iii)"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 89,
+   "section": "Highway & Transportation Engineering",
+   "text": "The penetration test of bitumen is conducted at X, measuring the penetration of needle loaded with Y load for Z time.\nThe correct values are",
+   "options": [
+    "X= 25°C; Y= 100 gm; Z= 5 sec",
+    "X= 25°C; Y=100 gm; Z=10 sec",
+    "X= 27°C; Y= 50 gm; Z= 60 sec",
+    "X= 27°C; Y= 100 gm; Z= 10 sec"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 90,
+   "section": "Highway & Transportation Engineering",
+   "text": "For carrying out bituminous patch work during rainy season, the most suitable binder is",
+   "options": [
+    "Bitumen",
+    "Bituminous emulsion",
+    "Cutback bitumen",
+    "Road tar"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 91,
+   "section": "Highway & Transportation Engineering",
+   "text": "Pick the right sequence of the different layers of a flexible pavement construction\ni. Base course construction\nii. Subbase course construction\niii. Surface course and seal coat application\niv. Natural subgrade and compacted subgrade construction\nv. Prime coat, binder course and tack coat application\nChoose the correct answer from the options given below",
+   "options": [
+    "(i), (ii), (iii), (iv), (v)",
+    "(i), (iii), (v), (ii), (iv)",
+    "(iv), (ii), (i), (v), (iii)",
+    "(iv), (v), (i), (ii), (iii)"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 92,
+   "section": "Highway & Transportation Engineering",
+   "text": "Alligator or map cracking is the most common type of failure in",
+   "options": [
+    "Bituminous surfacing",
+    "Water Bound Macadam (WBM) surfacing",
+    "Wet Mix Macadam (WMM) surfacing",
+    "Telford and Macadam surfacing"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 93,
+   "section": "Highway & Transportation Engineering",
+   "text": "A vehicle was stopped in 2 second by fully jamming the break and skid marks measured 20 m then average skid resistance is (consider g = 10 m/sec²)",
+   "options": [
+    "0.35",
+    "0.50",
+    "1.0",
+    "2.2"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 94,
+   "section": "Highway & Transportation Engineering",
+   "text": "The wall which are necessary on the hill side of roadway where natural earth has to be retained from sliding is known as",
+   "options": [
+    "Retaining wall",
+    "Breast wall",
+    "Parapet wall",
+    "Cavity wall"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 95,
+   "section": "Highway & Transportation Engineering",
+   "text": "Consider the following pairs\ni. Los angeles abrasion | 1. Gradation\nii. Size | 2. Toughness\niii. Durability | 3. Hardness\niv. Impact | 4. Soundness\nWhich of the pair given below is correctly matched?",
+   "options": [
+    "(i)-(2), (ii)-(1), (iii)-(3), (iv)-(4)",
+    "(i)-(2), (ii)-(4), (iii)-(3), (iv)-(1)",
+    "(i)-(3), (ii)-(1), (iii)-(4), (iv)-(2)",
+    "(i)-(3), (ii)-(4), (iii)-(1), (iv)-(2)"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 96,
+   "section": "Highway & Transportation Engineering",
+   "text": "The fundamental relationship between space-mean speed (u), traffic density (k) and traffic flow (q) is",
+   "options": [
+    "q = u × k",
+    "q = u / k",
+    "q = k / u",
+    "q = k² / u"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 97,
+   "section": "Railway Engineering",
+   "text": "Which of the following rails is most preferred by Indian railway",
+   "options": [
+    "Flat footed rails",
+    "Bull head rails",
+    "Double headed rails",
+    "Thin headed rails"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 98,
+   "section": "Railway Engineering",
+   "text": "Gauge is the horizontal distance measured between",
+   "options": [
+    "Centre to center of two rails",
+    "Inner or running faces of two rails",
+    "Outer to inner face of two rails",
+    "Inner to Outer face of two rails"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 99,
+   "section": "Railway Engineering",
+   "text": "Two major constituents in the composition of steel used in rail are",
+   "options": [
+    "Carbon and Silicon",
+    "Carbon and Sulphur",
+    "Carbon and Manganese",
+    "Carbon and Lithium"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 100,
+   "section": "Railway Engineering",
+   "text": "The rising gradient on which a moving train takes the advantage of the preceding falling gradient, usually referred as",
+   "options": [
+    "Pusher gradient",
+    "Neutral gradient",
+    "Ruling gradient",
+    "Momentum gradient"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 101,
+   "section": "Railway Engineering",
+   "text": "The longitudinally movement of rails in a track is technically referred as,",
+   "options": [
+    "Hogging",
+    "Buckling",
+    "Creeping",
+    "Tilting"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 102,
+   "section": "Railway Engineering",
+   "text": "The sleeping of driving wheels of locomotives on the rail surface causes,",
+   "options": [
+    "Wheel burns",
+    "Hogging of rail",
+    "Corrugation of rail",
+    "Buckling of rail"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 103,
+   "section": "Railway Engineering",
+   "text": "The wear of the rail is maximum at",
+   "options": [
+    "Tunnel",
+    "Sharp curve",
+    "Coastal area",
+    "Square crossing"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 104,
+   "section": "Railway Engineering",
+   "text": "Which among the following organization is the Research and Development (R&D) wing of Indian Railways",
+   "options": [
+    "IRCTC",
+    "DRDO",
+    "RDSO",
+    "CRIS"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 105,
+   "section": "Railway Engineering",
+   "text": "Consider the following pairs\ni. Ballast | 1. Rail fastenings with concrete sleeper\nii. Sleeper | 2. To hold the rail in proper gauge\niii. Jim crow | 3. To bend the rail\niv. Pandrol clip | 4. To Provide cushion effect to the track\nWhich of the pair given below is correctly matched?",
+   "options": [
+    "(i)-(2), (ii)-(1), (iii)-(3), (iv)-(4)",
+    "(i)-(2), (ii)-(4), (iii)-(3), (iv)-(1)",
+    "(i)-(3), (ii)-(1), (iii)-(4), (iv)-(2)",
+    "(i)-(4), (ii)-(2), (iii)-(3), (iv)-(1)"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 106,
+   "section": "Estimation, Costing & Construction Management",
+   "text": "What is the portion of a brick obtained by cutting the brick longitudinally into two equal parts?",
+   "options": [
+    "Queen closer",
+    "King closer",
+    "Half bat",
+    "Bewelled closer"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 107,
+   "section": "Estimation, Costing & Construction Management",
+   "text": "In long and short wall method of estimation, the length of long wall is the center to center distance between the wall and",
+   "options": [
+    "breadth of the wall",
+    "half breadth of the wall on each side",
+    "one forth breadth of the wall on each side",
+    "one fifth breadth of the wall on each side"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 108,
+   "section": "Estimation, Costing & Construction Management",
+   "text": "The Damp Proof Course (D.P.C) is measure in",
+   "options": [
+    "Cubic meter",
+    "Square meter",
+    "Meters",
+    "Rupees per meter"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 109,
+   "section": "Estimation, Costing & Construction Management",
+   "text": "While submitting a tender the contractor is required to deposit some amount with the department, as guarantee of the tender, known as",
+   "options": [
+    "Bank guarantee",
+    "Caution money",
+    "Security deposit",
+    "Earnest money"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 110,
+   "section": "Estimation, Costing & Construction Management",
+   "text": "Estimated value of a built up property at the end of its useful life without being dismantled is known as,",
+   "options": [
+    "Scrap value",
+    "Salvage Value",
+    "Market value",
+    "Book value"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 111,
+   "section": "Estimation, Costing & Construction Management",
+   "text": "In a network diagram, an activity having a dotted arrow between two activity is referred as,",
+   "options": [
+    "Important activity",
+    "Risky activity",
+    "Dummy activity",
+    "Delayed activity"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 112,
+   "section": "Estimation, Costing & Construction Management",
+   "text": "In the following network, choose the Critical Path from given options, (the number on the arrow shows duration of activity)\nThe correct option is:",
+   "options": [
+    "A - B - C - D - E - F",
+    "A - B - D - E - F",
+    "A - B - C - E - F",
+    "A - B - D - C - E - F"
+   ],
+   "answer": 0,
+   "figure": "/practice/jkssb-je-civil-2025/q112.png",
+   "figureNote": "Directed project network diagram with circular nodes A, B, C, D, E, F and activity durations: A→B (2), B→C (3), B→D (3), C→D (2), C→E (4), D→E (3), E→F (2). Cropped to figures/q112.png."
+  },
+  {
+   "n": 113,
+   "section": "Estimation, Costing & Construction Management",
+   "text": "If the optimistic time (t_o), most likely or probable time (t_m), and pessimistic time (t_p), for activity (A) are 2, 5 and 14 days respectively, then expected duration and variance of the activity are",
+   "options": [
+    "2 and 5 days",
+    "6 and 4 days",
+    "14 and 7 days",
+    "16 and 5 days"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 114,
+   "section": "Estimation, Costing & Construction Management",
+   "text": "As per Critical Path Methodology (CPM) the earliest start time for an event (I) is 10 weeks. Activity (I-J) takes 4 weeks for completion. Event (J) starts after 20 weeks. Then the total float for activity (I-J) is,",
+   "options": [
+    "2 weeks",
+    "6 weeks",
+    "12 weeks",
+    "16 weeks"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 115,
+   "section": "Estimation, Costing & Construction Management",
+   "text": "The difference between Late Start and Early Start Time of an activity is referred as,",
+   "options": [
+    "Float",
+    "Progress of an activity",
+    "Task of a work",
+    "PERT task"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 116,
+   "section": "Estimation, Costing & Construction Management",
+   "text": "A scheduled activity may begin 10 days before the predecessor activity finishes. Then it's referred as an example of,",
+   "options": [
+    "Finish to start",
+    "Finish to finish",
+    "Start to finish",
+    "Start to start"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 117,
+   "section": "Estimation, Costing & Construction Management",
+   "text": "Following is a Rate list for an earth excavation work:\nS.No | Item : earth work | Rate | Variable rate\nI | Manual excavation | Rs.10 /cum | Nil\nII | Machine excavation | Rs. 4000 fixed | Rs.2 /cum\nAs per above rate list, estimated quantity of earth, for which the cost of excavation by machine will be equal to the cost of manual excavation, considering variable rate is",
+   "options": [
+    "500 cum",
+    "1000 cum",
+    "2500 cum",
+    "3000 cum"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 118,
+   "section": "Estimation, Costing & Construction Management",
+   "text": "The cost slop is defined as",
+   "options": [
+    "(Crash cost - Normal cost) / Normal time",
+    "(Crash cost - Normal cost) / Crash time",
+    "Crash cost / (Normal time - Crash time)",
+    "(Crash cost - Normal cost) / (Normal time - Crash time)"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 119,
+   "section": "Estimation, Costing & Construction Management",
+   "text": "Which among the following, means statistical quality control of RCC work at civil construction site?",
+   "options": [
+    "Minimizing cost for removal of defective work",
+    "Appling theory of probability to sample testing or inspection",
+    "Minimizing in wastage of inspection cost",
+    "Calculating risk probably to minimize utilization"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 120,
+   "section": "Estimation, Costing & Construction Management",
+   "text": "Consider the following pairs\ni. Net working | 1. actual performance of the task and consume time or resources, represented by an arrow\nii. Activity | 2. an arrow diagram obtained by connecting all the activities of a project in a logical sequence\niii. Event | 3. sequential relationship between other activities but does not consume resources, and represented by a circle\niv. Dummy activity | 4. start or completion of tasks and does not consume time or resources, and represent precedence relationship between real activities.\nWhich of the pair given below is correctly matched",
+   "options": [
+    "(i)-(2), (ii)-(1), (iii)-(3), (iv)-(4)",
+    "(i)-(2), (ii)-(4), (iii)-(3), (iv)-(1)",
+    "(i)-(3), (ii)-(1), (iii)-(4), (iv)-(2)",
+    "(i)-(3), (ii)-(4), (iii)-(1), (iv)-(2)"
+   ],
+   "answer": 0
+  }
+ ]
+}
