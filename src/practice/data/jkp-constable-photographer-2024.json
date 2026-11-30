@@ -598,7 +598,8 @@
     "Both A and R are true and R is the correct explanation of A",
     "Both A and R are true but R is not the correct explanation of A"
    ],
-   "answer": 2
+   "answer": 1,
+   "officialKey": 2
   },
   {
    "n": 51,
@@ -838,7 +839,8 @@
     "The digital sensor",
     "The hyper focal distance"
    ],
-   "answer": 1
+   "answer": 0,
+   "officialKey": 1
   },
   {
    "n": 71,

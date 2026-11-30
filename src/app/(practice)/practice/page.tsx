@@ -14,7 +14,7 @@ export default function PracticeHome() {
     <div className="page-shell max-w-xl py-6 sm:py-10">
       <PageHeader
         title="Practise with real JKSSB papers"
-        lede="Official previous-year papers as timed tests. Answers from JKSSB's final answer key, with negative marking, and a score card against the last cut-offs."
+        lede="Official previous-year papers as timed tests. Answers checked against JKSSB's final answer key, negative marking, and a score card against the last cut-offs."
       />
       <GroupList className="mt-6">
         {papers.map((p) => (

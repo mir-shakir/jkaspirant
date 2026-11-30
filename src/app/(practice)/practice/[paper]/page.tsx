@@ -39,8 +39,8 @@ export function generateMetadata({ params }: { params: { paper: string } }): Met
   const p = getPaper(params.paper);
   if (!p) return {};
   return buildMetadata({
-    title: `${p.searchName} Previous Year Paper ${p.year} with Answers (Official Key) + Free Test`,
-    description: `All ${p.questions.length} questions of the ${p.searchName} written exam held on ${heldLong(p.heldOn)}, with answers from JKSSB's final answer key. Attempt it as a ${p.durationMin / 60}-hour timed test with negative marking and see where you'd stand against the ${p.year} cut-offs.`,
+    title: `${p.searchName} Previous Year Paper ${p.year} with Answers + Free Mock Test`,
+    description: `All ${p.questions.length} questions of the ${p.searchName} written exam held on ${heldLong(p.heldOn)}, with answers checked against JKSSB's final answer key. Attempt it as a ${p.durationMin / 60}-hour timed test with negative marking and see where you'd stand against the ${p.year} cut-offs.`,
     canonicalPath: `/practice/${p.slug}`,
     keywords: [
       `${p.searchName} previous year paper`,
@@ -68,10 +68,15 @@ export default function PaperPage({ params }: { params: { paper: string } }) {
     { name: "Practice", path: "/practice" },
     { name: `${p.searchName} ${p.year}`, path: `/practice/${p.slug}` },
   ];
+  const corrected = p.questions.filter((q) => q.officialKey !== undefined).map((q) => q.n);
   const faqs = [
     {
       q: `Where are the answers from?`,
-      a: `From JKSSB's provisional answer key (${heldLong(p.heldOn)}) with the changes made in the final answer key after objections. Both are linked below.`,
+      a: `From JKSSB's provisional answer key (${heldLong(p.heldOn)}) with the changes made in the final answer key after objections. Both are linked below.${
+        corrected.length
+          ? ` Where JKSSB's key is plainly wrong we give the correct answer instead (question${corrected.length > 1 ? "s" : ""} ${corrected.join(", ")}), so your score here can differ by a mark or two from the official marking.`
+          : ""
+      }`,
     },
     {
       q: "How is the test marked?",
@@ -100,7 +105,7 @@ export default function PaperPage({ params }: { params: { paper: string } }) {
       <PageHeader
         kicker={`JKSSB · held ${heldLong(p.heldOn)}`}
         title={`${p.searchName} ${p.year} question paper with answers`}
-        lede={`${p.post}. All ${p.questions.length} questions (Series ${p.series}), answers from the final answer key.`}
+        lede={`${p.post}. All ${p.questions.length} questions (Series ${p.series}), answers checked against JKSSB's final answer key.`}
       />
 
       <div className="surface-card mt-5 p-4">

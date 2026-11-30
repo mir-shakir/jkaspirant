@@ -10,6 +10,8 @@ export type Question = {
   /** Official answer (final key): option index, several accepted indexes, or null if JKSSB dropped it. */
   answer: number | number[] | null;
   note?: string;
+  /** JKSSB's keyed option, kept for the record when its key is plainly wrong and `answer` holds the correct one. Not shown. */
+  officialKey?: number;
   /** Picture the question depends on (public path). */
   figure?: string;
   /** When the options are pictures (public paths, A–D). */

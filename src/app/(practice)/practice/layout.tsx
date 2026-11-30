@@ -26,7 +26,7 @@ export default function PracticeLayout({ children }: { children: React.ReactNode
       <main className="flex-1">{children}</main>
       <footer className="mt-14 border-t">
         <div className="page-shell flex flex-wrap items-center justify-between gap-x-5 gap-y-1 py-6 text-sm text-[hsl(var(--muted))]">
-          <span>Official JKSSB papers, answers from the final answer key.</span>
+          <span>Official JKSSB papers with checked answers.</span>
           <span className="flex gap-x-5">
             <Link href="/" className="inline-flex min-h-[44px] items-center hover:text-[hsl(var(--foreground))]">JK Aspirant</Link>
             <Link href="/privacy" className="inline-flex min-h-[44px] items-center hover:text-[hsl(var(--foreground))]">Privacy</Link>
