@@ -113,6 +113,9 @@ export const papers: Paper[] = [
   },
 ];
 
+/** Bump when papers or answers change (sitemap lastModified). */
+export const practiceUpdated = new Date("2026-11-30");
+
 export const getPaper = (slug: string) => papers.find((p) => p.slug === slug) ?? null;
 export const papersForExam = (examSlug: string) => papers.filter((p) => p.forExams.includes(examSlug));
 

@@ -3,7 +3,7 @@ import { siteConfig } from "@/config/site";
 import { rankExams } from "@/config/rank-predictor";
 import { examFacts } from "@/content/exams";
 import { resultSheets } from "@/content/results";
-import { papers as practicePapers } from "@/practice/papers";
+import { papers as practicePapers, practiceUpdated } from "@/practice/papers";
 import { getAllExams, getExamSections } from "@/lib/queries/exams";
 import { getAllPublishedNotifications } from "@/lib/queries/notifications";
 
@@ -45,8 +45,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: url("/privacy"), changeFrequency: "yearly", priority: 0.2 },
     { url: url("/contact"), changeFrequency: "yearly", priority: 0.3 },
     { url: url("/tools"), changeFrequency: "weekly", priority: 0.7 },
-    { url: url("/practice"), changeFrequency: "weekly", priority: 0.7 },
-    ...practicePapers.map((p) => ({ url: url(`/practice/${p.slug}`), changeFrequency: "monthly" as const, priority: 0.8 })),
+    { url: url("/practice"), lastModified: practiceUpdated, changeFrequency: "weekly", priority: 0.7 },
+    ...practicePapers.map((p) => ({ url: url(`/practice/${p.slug}`), lastModified: practiceUpdated, changeFrequency: "monthly" as const, priority: 0.8 })),
     ...rankExams.map((t) => ({ url: url(`/tools/${t.toolSlug}`), lastModified: now, changeFrequency: "hourly" as const, priority: 0.9 })),
     ...rankExams
       .filter((t) => !t.closedOn)
