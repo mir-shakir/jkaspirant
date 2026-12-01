@@ -8,6 +8,7 @@ import telecom2024 from "./data/jkp-constable-telecom-2024.json";
 import photographer2024 from "./data/jkp-constable-photographer-2024.json";
 import jeCivil2025 from "./data/jkssb-je-civil-2025.json";
 import jeMech2023 from "./data/jkssb-je-mechanical-2023.json";
+import jeCivil2023 from "./data/jkssb-je-civil-2023.json";
 
 import type { Paper, Question } from "./types";
 
@@ -111,6 +112,25 @@ export const papers: Paper[] = [
     forExams: ["junior-engineer-civil"],
     cutoffs: [{ examSlug: "junior-engineer-civil", name: "" }],
     questions: jeCivil2025.questions as Question[],
+  },
+  {
+    slug: "jkssb-je-civil-2023",
+    searchName: "JKSSB JE Civil",
+    title: "JKSSB Junior Engineer (Civil) 2023 question paper",
+    post: "Junior Engineer (Civil), Public Works (R&B) Department",
+    year: 2023,
+    heldOn: "2023-11-19",
+    ...constableCommon,
+    sections: sectionsOf(jeCivil2023.questions as Question[]),
+    questionPdf: "https://jkssb.nic.in/Pdf/SET-A%20J.E%20(CIVIL)%2019-11-2023_0001.pdf",
+    answerKeys: [
+      { label: "Provisional answer key (19.11.2023)", url: "https://jkssb.nic.in/Pdf/Provisional_Answer_Key_for_the_post_of_JE_Civil_06_of_2022_19112023.pdf" },
+      { label: "Final answer key (07.12.2023)", url: "https://jkssb.nic.in/Pdf/Final_Answer_Key_Notice_JE_Civil_07122023.pdf" },
+    ],
+    forExams: ["junior-engineer-civil"],
+    // The site's JE Civil cut-offs are from the 2025 recruitment, not this one.
+    cutoffs: [],
+    questions: jeCivil2023.questions as Question[],
   },
   {
     slug: "jkssb-je-mechanical-2023",
