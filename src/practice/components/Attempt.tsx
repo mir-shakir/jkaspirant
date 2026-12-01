@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { track } from "@/lib/analytics";
 import { OptionContent, QuestionBody } from "./QuestionText";
-import { LETTERS, accepted, type Paper } from "../types";
+import { LETTERS, accepted, fmtDuration, type Paper } from "../types";
 import { type Answers, type CutoffList, fmtMarks, scorePaper } from "../score";
 
 // A timed attempt of one paper. Everything stays on this phone (localStorage):
@@ -95,9 +95,9 @@ export function Attempt({ paper, lists }: { paper: Paper; lists: CutoffList[] })
       <div className="page-shell max-w-xl py-6 sm:py-10">
         <h1 className="text-[28px] leading-tight">{paper.searchName} {paper.year}: timed test</h1>
         <ul className="mt-4 space-y-2 text-[15px] leading-6">
-          <li>{paper.questions.length} questions, {paper.durationMin / 60} hours. The timer keeps running if you leave the page.</li>
+          <li>{paper.questions.length} questions, {fmtDuration(paper.durationMin)}. The timer keeps running if you leave the page.</li>
           <li>+{paper.marksPerCorrect} for a right answer, −{paper.negative} for a wrong one, 0 if you leave it blank.</li>
-          <li>Your answers stay on this phone. At the end you see your score, each section, and where it stands against the {paper.year} cut-offs.</li>
+          <li>Your answers stay on this phone. At the end you see your score{lists.length ? `, each section, and where it stands against the ${paper.year} cut-offs` : " and each section"}.</li>
         </ul>
         <button
           type="button"

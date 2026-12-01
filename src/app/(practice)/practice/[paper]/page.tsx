@@ -7,7 +7,7 @@ import { rankExams } from "@/config/rank-predictor";
 import { getExamFacts } from "@/content/exams";
 import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
 import { OptionContent, QuestionBody } from "@/practice/components/QuestionText";
-import { LETTERS, accepted, getPaper, papers } from "@/practice/papers";
+import { LETTERS, accepted, fmtDuration, getPaper, papers } from "@/practice/papers";
 import { cutoffLists } from "@/practice/cutoffs";
 import { fmtMarks } from "@/practice/score";
 
@@ -40,7 +40,7 @@ export function generateMetadata({ params }: { params: { paper: string } }): Met
   if (!p) return {};
   return buildMetadata({
     title: `${p.searchName} Previous Year Paper ${p.year} with Answers + Free Mock Test`,
-    description: `All ${p.questions.length} questions of the ${p.searchName} written exam held on ${heldLong(p.heldOn)}, with answers checked against JKSSB's final answer key. Attempt it as a ${p.durationMin / 60}-hour timed test with negative marking and see where you'd stand against the ${p.year} cut-offs.`,
+    description: `All ${p.questions.length} questions of the ${p.searchName} written exam held on ${heldLong(p.heldOn)}, with answers checked against JKSSB's final answer key. Attempt it as a ${fmtDuration(p.durationMin)} timed test with negative marking${p.cutoffs.length ? ` and see where you'd stand against the ${p.year} cut-offs` : ""}.`,
     canonicalPath: `/practice/${p.slug}`,
     keywords: [
       `${p.searchName} previous year paper`,
@@ -80,7 +80,7 @@ export default function PaperPage({ params }: { params: { paper: string } }) {
     },
     {
       q: "How is the test marked?",
-      a: `+${p.marksPerCorrect} for a right answer, −${p.negative} for a wrong one, 0 for a question left blank, the same as the real exam. You get ${p.durationMin / 60} hours.`,
+      a: `+${p.marksPerCorrect} for a right answer, −${p.negative} for a wrong one, 0 for a question left blank, the same as the real exam. You get ${fmtDuration(p.durationMin)}.`,
     },
     ...(omLine ? [{ q: `What was the ${p.year} cut-off?`, a: `Open merit: ${omLine}, out of ${p.questions.length}. Your score card compares your marks with every category.` }] : []),
   ];
@@ -105,13 +105,13 @@ export default function PaperPage({ params }: { params: { paper: string } }) {
       <PageHeader
         kicker={`JKSSB · held ${heldLong(p.heldOn)}`}
         title={`${p.searchName} ${p.year} question paper with answers`}
-        lede={`${p.post}. All ${p.questions.length} questions (Series ${p.series}), answers checked against JKSSB's final answer key.`}
+        lede={`${p.post}. ${p.note ? `${p.questions.length}` : `All ${p.questions.length}`} questions (Series ${p.series}), answers checked against JKSSB's final answer key.${p.note ? ` ${p.note}` : ""}`}
       />
 
       <div className="surface-card mt-5 p-4">
         <p className="text-[15px] font-medium">Attempt it like the real exam</p>
         <p className="mt-1 text-[14px] leading-6 text-[hsl(var(--muted))]">
-          {p.durationMin / 60} hours · +{p.marksPerCorrect} right, −{p.negative} wrong · score card against the {p.year} cut-offs. Free, no sign-up.
+          {fmtDuration(p.durationMin)} · +{p.marksPerCorrect} right, −{p.negative} wrong · {p.cutoffs.length ? `score card against the ${p.year} cut-offs` : "score by section"}. Free, no sign-up.
         </p>
         <Link href={`/practice/${p.slug}/attempt`} className="btn-primary mt-3 w-full" data-event="practice_start_click" data-event-label={p.slug}>
           Start the timed test

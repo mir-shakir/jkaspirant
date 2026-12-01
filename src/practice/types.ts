@@ -48,8 +48,18 @@ export type Paper = {
   answerKeys: { label: string; url: string }[];
   /** Exam pages this paper prepares for (exam facts slugs). */
   forExams: string[];
+  /** One plain line about the paper itself, e.g. pages missing from JKSSB's scan. */
+  note?: string;
   cutoffs: CutoffSource[];
   questions: Question[];
 };
 
 export const LETTERS = ["A", "B", "C", "D"];
+
+/** 120 -> "2 hours", 113 -> "1 hr 53 min". */
+export const fmtDuration = (min: number) => {
+  const h = Math.floor(min / 60);
+  const m = min % 60;
+  if (!m) return `${h} hour${h === 1 ? "" : "s"}`;
+  return h ? `${h} hr ${m} min` : `${m} min`;
+};

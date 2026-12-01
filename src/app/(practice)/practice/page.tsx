@@ -1,7 +1,7 @@
 import { GroupList, PageHeader, Row } from "@/components/ui";
 import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
 import { siteConfig } from "@/config/site";
-import { papers } from "@/practice/papers";
+import { fmtDuration, papers } from "@/practice/papers";
 
 export const metadata = buildMetadata({
   title: "JKSSB Previous Year Papers: Free Practice Tests with Answers",
@@ -37,7 +37,7 @@ export default function PracticeHome() {
             key={p.slug}
             href={`/practice/${p.slug}`}
             title={`${p.searchName} ${p.year} paper`}
-            sub={`${p.questions.length} questions · ${p.durationMin / 60} hours · held ${new Date(p.heldOn).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" })}`}
+            sub={`${p.questions.length} questions · ${fmtDuration(p.durationMin)} · held ${new Date(p.heldOn).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" })}`}
           />
         ))}
       </GroupList>

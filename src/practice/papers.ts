@@ -7,11 +7,12 @@ import constable2024 from "./data/jkp-constable-2024.json";
 import telecom2024 from "./data/jkp-constable-telecom-2024.json";
 import photographer2024 from "./data/jkp-constable-photographer-2024.json";
 import jeCivil2025 from "./data/jkssb-je-civil-2025.json";
+import jeMech2023 from "./data/jkssb-je-mechanical-2023.json";
 
 import type { Paper, Question } from "./types";
 
 export type { CutoffSource, Paper, Question } from "./types";
-export { LETTERS, accepted, isDropped } from "./types";
+export { LETTERS, accepted, fmtDuration, isDropped } from "./types";
 
 /** Sections in the order they first appear, with question counts. */
 function sectionsOf(questions: Question[]): [string, number][] {
@@ -110,6 +111,27 @@ export const papers: Paper[] = [
     forExams: ["junior-engineer-civil"],
     cutoffs: [{ examSlug: "junior-engineer-civil", name: "" }],
     questions: jeCivil2025.questions as Question[],
+  },
+  {
+    slug: "jkssb-je-mechanical-2023",
+    searchName: "JKSSB JE Mechanical",
+    title: "JKSSB Junior Engineer (Mechanical) 2023 question paper",
+    post: "Junior Engineer (Mechanical), Public Works (R&B) Department",
+    year: 2023,
+    heldOn: "2023-10-01",
+    ...constableCommon,
+    // JKSSB's scan skips printed pages 18–19, so the test runs 113 questions at a minute each.
+    durationMin: 113,
+    note: "JKSSB's published copy is missing printed pages 18–19 (questions 64–70), so this test has 113 questions and 113 minutes.",
+    sections: sectionsOf(jeMech2023.questions as Question[]),
+    questionPdf: "https://jkssb.nic.in/Pdf/SET-A%20JUNIOR%20ENGINEER%20MECHANICAL%2001-10-2023_0001.pdf",
+    answerKeys: [
+      { label: "Provisional answer key (01.10.2023)", url: "https://jkssb.nic.in/Pdf/Answer_key_notice_JE_Mechanical_01102023.pdf" },
+      { label: "Final answer key (12.10.2023)", url: "https://jkssb.nic.in/Pdf/REVISED_ANSWER_KEY_JE_MECH_12102023.pdf" },
+    ],
+    forExams: ["junior-engineer-mechanical"],
+    cutoffs: [],
+    questions: jeMech2023.questions as Question[],
   },
 ];
 
