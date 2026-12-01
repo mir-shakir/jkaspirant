@@ -40,7 +40,7 @@ const questions = d.questions.map((x) => {
     q.figureNote = x.figure_note;
   }
   if (x.answer_status === "revised") q.note = `Answer changed in JKSSB's final answer key.`;
-  if (x.answer_status === "dropped") q.note = "Dropped by JKSSB in the final answer key.";
+  // Dropped questions need no note: the answer itself reads "Dropped by JKSSB".
   if (x.answer_status === "multiple") q.note = "JKSSB's final answer key accepts more than one option.";
   if (x.confidence !== "high") problems.push(`Q${x.n}: confidence ${x.confidence} ${JSON.stringify(x.flags)}`);
   if (q.options.some((o) => o === undefined)) problems.push(`Q${x.n}: missing option`);

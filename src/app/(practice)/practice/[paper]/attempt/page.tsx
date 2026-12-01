@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
 import { Attempt } from "@/practice/components/Attempt";
-import { getPaper, papers } from "@/practice/papers";
+import { fmtDuration, getPaper, papers } from "@/practice/papers";
 import { cutoffLists } from "@/practice/cutoffs";
 
 export const dynamicParams = false;
@@ -17,7 +17,7 @@ export function generateMetadata({ params }: { params: { paper: string } }): Met
   if (!p) return {};
   return buildMetadata({
     title: `${p.searchName} ${p.year} timed test`,
-    description: `Attempt the ${p.searchName} ${p.year} paper in ${p.durationMin / 60} hours with negative marking.`,
+    description: `Attempt the ${p.searchName} ${p.year} paper in ${fmtDuration(p.durationMin)} with negative marking.`,
     canonicalPath: `/practice/${p.slug}/attempt`,
     noIndex: true,
   });
