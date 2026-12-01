@@ -63,13 +63,20 @@ export function Attempt({ paper, lists }: { paper: Paper; lists: CutoffList[] })
   );
 
   const submit = useCallback(
-    (r: Run, at: number) => {
+    (r: Run, at: number, finishedBy: "submit" | "time_up") => {
       update({ ...r, submittedAt: at });
       setConfirming(false);
-      track("practice_submitted", { paper: paper.slug });
+      // How the test went, for Analytics: no score and nothing about the person.
+      track("practice_submitted", {
+        paper: paper.slug,
+        finished_by: finishedBy,
+        answered: Object.keys(r.answers).length,
+        total_questions: paper.questions.length,
+        minutes_taken: Math.round((at - r.startedAt) / 60_000),
+      });
       window.scrollTo({ top: 0 });
     },
-    [paper.slug, update],
+    [paper.slug, paper.questions.length, update],
   );
 
   // Tick while running; hand the paper in when time is up (also on a return visit).
@@ -77,13 +84,13 @@ export function Attempt({ paper, lists }: { paper: Paper; lists: CutoffList[] })
     if (!run || run.submittedAt) return;
     const end = run.startedAt + limit;
     if (Date.now() >= end) {
-      submit(run, end);
+      submit(run, end, "time_up");
       return;
     }
     const t = setInterval(() => {
       const n = Date.now();
       setNow(n);
-      if (n >= end) submit(run, end);
+      if (n >= end) submit(run, end, "time_up");
     }, 1000);
     return () => clearInterval(t);
   }, [run, limit, submit]);
@@ -158,7 +165,7 @@ export function Attempt({ paper, lists }: { paper: Paper; lists: CutoffList[] })
             <button type="button" className="btn-secondary" onClick={() => setConfirming(false)}>
               Keep going
             </button>
-            <button type="button" className="btn-primary" onClick={() => submit(run, Date.now())}>
+            <button type="button" className="btn-primary" onClick={() => submit(run, Date.now(), "submit")}>
               Submit
             </button>
           </div>

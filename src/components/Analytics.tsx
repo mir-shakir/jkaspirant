@@ -13,6 +13,8 @@ import { track } from "@/lib/analytics";
  *
  * Any link or button can report a click without client code by carrying
  * data-event="name" (plus optional data-event-label).
+ *
+ * Nothing is sent from local development hosts, so testing doesn't count.
  */
 export function Analytics() {
   const pathname = usePathname();
@@ -34,10 +36,12 @@ export function Analytics() {
     <>
       <Script src={`https://www.googletagmanager.com/gtag/js?id=${id}`} strategy="afterInteractive" />
       <Script id="ga4-init" strategy="afterInteractive">
-        {`window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
+        {`if (['localhost', '127.0.0.1', '[::1]'].indexOf(location.hostname) < 0 && !location.hostname.endsWith('.localhost')) {
+window.dataLayer = window.dataLayer || [];
+window.gtag = function(){dataLayer.push(arguments);};
 gtag('js', new Date());
-gtag('config', '${id}');`}
+gtag('config', '${id}');
+}`}
       </Script>
     </>
   );
