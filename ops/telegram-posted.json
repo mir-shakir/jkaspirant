@@ -89,6 +89,11 @@
           "at": "2026-11-29T18:44:23.868Z",
           "sent": true,
           "message_id": 19
+        },
+        "jkssb-advt-12-2026-notification": {
+          "at": "2026-12-02T16:44:33.292Z",
+          "sent": true,
+          "message_id": 20
         }
       }
     },
@@ -172,6 +177,11 @@
           "at": "2026-11-29T18:44:24.552Z",
           "sent": true,
           "message_id": 1679
+        },
+        "jkssb-advt-12-2026-notification": {
+          "at": "2026-12-02T16:44:34.574Z",
+          "sent": true,
+          "message_id": 1798
         }
       }
     }
