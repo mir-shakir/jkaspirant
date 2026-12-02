@@ -26,6 +26,7 @@ const ADVT04_UPDATE = "/notifications/jkssb-advt-04-2026-apply-dates";
 const SI_KEY_UPDATE = "/notifications/jk-police-si-provisional-answer-key-2026";
 const JE_CIVIL_APPLY = "/notifications/jkssb-junior-engineer-civil-how-to-apply-2026";
 const FAA_KEY_UPDATE = "/notifications/jkssb-faa-provisional-answer-key-2026";
+const ADVT12_UPDATE = "/notifications/jkssb-advt-12-2026-notification";
 
 export const calendarEvents: CalendarEvent[] = [
   { date: "2026-11-15", title: "Accounts Assistant (Finance) exam", board: "JKSSB", kind: "exam", examSlug: "finance-accounts-assistant", href: "/notifications/jkssb-faa-exam-held-answer-key-awaited-2026" },
@@ -48,6 +49,8 @@ export const calendarEvents: CalendarEvent[] = [
   { date: "2026-12-29", title: "Junior Engineer (Civil): last date to apply", board: "JKSSB", kind: "deadline", note: "11:59 PM", examSlug: "junior-engineer-civil", href: JE_CIVIL_APPLY },
   { date: "2026-12-30", title: "Constable (Photographer) exam", board: "JKSSB", kind: "exam", examSlug: "constable-telecom-photographer", href: CONSTABLE_UPDATE },
   { date: "2027-01-14", title: "Machineman, Binder, Head Weaver & more: last date to apply", board: "JKSSB", kind: "deadline", note: "Advt 04 of 2026 · 11:59 PM", href: ADVT04_UPDATE },
+  { date: "2027-01-19", title: "X-Ray Technician, Driver, Warder Driver & more: applications open", board: "JKSSB", kind: "deadline", note: "Advt 12 of 2026 · 178 posts", href: ADVT12_UPDATE },
+  { date: "2027-02-17", title: "X-Ray Technician, Driver, Warder Driver & more: last date to apply", board: "JKSSB", kind: "deadline", note: "Advt 12 of 2026", href: ADVT12_UPDATE },
 ];
 
 /** Today's date in IST as YYYY-MM-DD. */

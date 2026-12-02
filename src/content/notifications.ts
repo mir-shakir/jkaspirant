@@ -27,6 +27,42 @@ const HOME_EXAMS_NOTICE = `${PDF}/notice_01082026.pdf`;
 
 export const contentNotifications: ContentNotification[] = [
   {
+    slug: "jkssb-advt-12-2026-notification",
+    title: "JKSSB Junior X-Ray Technician, Driver, Warder Driver, Radiographer and more: 178 posts, apply from 19 January",
+    category: "notification",
+    published_at: "2026-12-02T22:15:00+05:30",
+    summary:
+      "JKSSB has advertised 178 posts in eight departments under Advertisement 12 of 2026, including Junior X-Ray Technician, Driver, Warder Driver, Field Assistant and Junior Radiographer. Apply online from 19 January to 17 February 2027.",
+    body: `
+<p>JKSSB has advertised <strong>178 UT, divisional and district cadre posts</strong> in eight departments under Advertisement Notification No. 12 of 2026, dated 02.12.2026.</p>
+<h2>Key dates</h2>
+<ul>
+  <li><strong>Apply online:</strong> 19.01.2027 to 17.02.2027</li>
+  <li><strong>Exam date:</strong> not announced yet</li>
+</ul>
+<h2>Posts</h2>
+<ul>
+  <li><strong>Health &amp; Medical Education, 89:</strong> Junior X-Ray Technician 40 (ten Kashmir districts), Junior Radiographer 13, Anaesthesiology Technical Assistant/Technician 7, ANM 6, Electrician 5, Junior Theatre Assistant 3, Lab Attendant 3, Driver Grade-II 3, Deployment Monitor Grade-II 2, and one each of Semi-Skilled Worker, Turner, Plumber, Fitter, Assistant Cameraman, Compositor Grade-II and Plaster Assistant</li>
+  <li><strong>Transport (State Motor Garages), 32:</strong> Driver Grade-II 30, Dent Beater 1, Solderer 1</li>
+  <li><strong>Agriculture Production, 27:</strong> Field Assistant-III / Plant Protection Operator / Field Supervisor Mushroom / Assistant Store Keeper 18 (Kashmir), Driver 3, Plant Protection Operator 2, Draftsman Grade-II 2, Agriculture Overseer / Fieldman 1, Artist 1</li>
+  <li><strong>Home (Prisons), 17:</strong> Warder Driver 15, Assistant Superintendent Jail 2</li>
+  <li><strong>Tourism, 9:</strong> Driver Grade-II (Jammu division)</li>
+  <li><strong>Geology &amp; Mining, 2:</strong> Assistant Draftsman</li>
+  <li><strong>Law, Justice and Parliamentary Affairs, 1:</strong> Library Assistant</li>
+  <li><strong>Science &amp; Technology (JAKEDA), 1:</strong> Driver-II</li>
+</ul>
+<p>Category-wise posts: OM 89, SC 25, ST-1 15, ST-2 17, OBC 9, ALC/IB 3, RBA 12, EWS 8. Cadre, pay level and qualification for each post are in Annexure A of the advertisement (Items 268 to 319).</p>
+<h2>Who can apply</h2>
+<ul>
+  <li><strong>Domicile:</strong> a valid J&amp;K domicile certificate on or before 17.02.2027.</li>
+  <li><strong>Maximum age as on 01.01.2026:</strong> OM 40; SC, ST-1, ST-2, RBA, ALC/IB, EWS and OBC 43; physically challenged 42.</li>
+  <li><strong>Fee:</strong> ₹600; ₹500 for SC, ST-1, ST-2, EWS and PwBD.</li>
+  <li><strong>Exam:</strong> objective OMR, English only, with negative marking of one-fourth per wrong answer. Syllabus will be notified separately.</li>
+  <li><strong>Drivers:</strong> driver posts need a valid HGV/PSV licence, and candidates must pass a driving test before the written exam.</li>
+</ul>`,
+    source_url: `${PDF}/ADVT_12OF2026_02122026.pdf`,
+  },
+  {
     slug: "jk-police-si-provisional-answer-key-2026",
     title: "JK Police SI provisional answer key released: objections from 30 November",
     category: "answer_key",
