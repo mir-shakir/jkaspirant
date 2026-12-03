@@ -19,7 +19,7 @@ export interface Spotlight {
 export const spotlight: Spotlight | null = {
   exam: "JK Police SI 2026",
   headline: "Provisional answer key is out.",
-  detail: "Check your answers · objections in person from 30 Nov · 669 posts",
+  detail: "Check your answers · objections closed 2 Dec · final key awaited · 669 posts",
   stages: [
     { label: "Applied", status: "done" },
     { label: "Admit card", status: "done" },
