@@ -360,7 +360,7 @@ function Closed({ exam, year, snap }: { exam: NonNullable<ReturnType<typeof getR
       a: `Our final estimate for open merit (OM) is about ${om} out of ${max}, most likely between ${omPred.cutoff.low} and ${omPred.cutoff.high}. Category estimates: ${cutoffs
         .filter((c) => c.category !== "OM")
         .map((c) => `${c.category} ${c.cutoff}`)
-        .join(", ")}. From ${snap.total} scores checked against the provisional answer key.`,
+        .join(", ")}. From ${snap.total} scores aspirants shared, most of them checked against the provisional answer key.`,
     },
     {
       q: `Is the ${exam.name} rank predictor still open?`,
@@ -372,7 +372,7 @@ function Closed({ exam, year, snap }: { exam: NonNullable<ReturnType<typeof getR
     },
     {
       q: "How were these estimates made?",
-      a: `Aspirants entered their right and wrong answers after checking them against the provisional key. We combined how those ${snap.total} scores spread with the ${exam.posts} posts by category and the number of candidates (about ${fmt(exam.registered)} registered), allowing for the fact that people who share scores tend to have done well. ${snap.excludedAsFake} obviously fake scores were left out.`,
+      a: `Aspirants entered their right and wrong answers after checking them against the provisional key. We combined how those ${snap.total} scores spread with the ${exam.posts} posts by category and the number of candidates${exam.registered ? ` (about ${fmt(exam.registered)} registered)` : ""}, allowing for the fact that people who share scores tend to have done well. ${snap.excludedAsFake} obviously fake scores were left out.`,
     },
   ];
   const jsonLd = [
@@ -454,7 +454,7 @@ function Closed({ exam, year, snap }: { exam: NonNullable<ReturnType<typeof getR
           Half scored {snap.median} or more; the top 10% scored {snap.p90} or more. On average people got {snap.avgCorrect} right and {snap.avgWrong} wrong out
           of {exam.totalQuestions}.
         </p>
-        <ScoreSpread histogram={snap.histogram} cutoff={om} from={20} to={110} />
+        <ScoreSpread histogram={snap.histogram} cutoff={om} from={Math.round(max / 6 / 5) * 5} to={max - 10} />
       </section>
 
       <section className="mt-8" aria-labelledby="by-category">
@@ -513,7 +513,7 @@ function Closed({ exam, year, snap }: { exam: NonNullable<ReturnType<typeof getR
       <GroupList className="mt-8">
         {exam.answerKeyUrl && <Row href={exam.answerKeyUrl} external title="Provisional answer key (PDF)" sub="Series A, B, C and D" />}
         <Row href={`/exams/${exam.examSlug}`} title={`${exam.fullName} exam page`} sub="What's official so far, posts, pattern and notices" />
-        <Row href="/notifications/jkssb-faa-exam-integrity-press-note-2026" title="JKSSB press note on the exam" sub="19 November 2026" />
+        {exam.examKey === "jkssb-faa-2026" && <Row href="/notifications/jkssb-faa-exam-integrity-press-note-2026" title="JKSSB press note on the exam" sub="19 November 2026" />}
         {rankExams
           .filter((t) => t.toolSlug !== exam.toolSlug && !t.closedOn)
           .flatMap((t) => [

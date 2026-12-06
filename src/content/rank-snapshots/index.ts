@@ -2,6 +2,7 @@
 // closing time so the page stays fast and never changes underneath. Made from the
 // score_submissions table (see CLAUDE.md, "Closing a rank tool").
 import faa2026 from "./jkssb-faa-2026.json";
+import si2026 from "./jkp-si-2026.json";
 
 export interface RankSnapshot {
   examKey: string;
@@ -23,7 +24,7 @@ export interface RankSnapshot {
   board: { name: string; score: number; category: string }[];
 }
 
-const all = [faa2026] as unknown as RankSnapshot[];
+const all = [faa2026, si2026] as unknown as RankSnapshot[];
 
 export function getRankSnapshot(examKey: string): RankSnapshot | null {
   return all.find((s) => s.examKey === examKey) ?? null;
