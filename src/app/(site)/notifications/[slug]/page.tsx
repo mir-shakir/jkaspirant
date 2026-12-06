@@ -5,7 +5,9 @@ import { TelegramNudge } from "@/components/TelegramNudge";
 import { GroupList, Row, categoryLabels, formatLongDate } from "@/components/ui";
 import { buildMetadata, buildBreadcrumbJsonLd } from "@/lib/seo";
 import { getNotificationBySlug, getNotificationSlugs } from "@/lib/queries/notifications";
-import { getRankExamForExamSlug } from "@/config/rank-predictor";
+import { rankExams } from "@/config/rank-predictor";
+import { upcomingEvents } from "@/content/calendar";
+import { papers as practicePapers } from "@/practice/papers";
 import { siteConfig } from "@/config/site";
 import { liveExams } from "@/config/exams";
 
@@ -39,7 +41,12 @@ export default async function NotificationDetailPage({ params }: PageProps) {
     { name: "Updates", path: "/notifications" },
     { name: notification.title, path: `/notifications/${notification.slug}` },
   ];
-  const rankTool = notification.exam ? getRankExamForExamSlug(notification.exam.slug) : null;
+  // The exam, plus its parts when the update is about a group (e.g. all Constable exams).
+  const covered = notification.exam ? [notification.exam.slug, ...(liveExams[notification.exam.slug]?.parts ?? [])] : [];
+  const rankTools = rankExams.filter((t) => t.isOpen && covered.includes(t.examSlug));
+  // Before the exam, point to its previous paper as a timed test.
+  const examAhead = upcomingEvents().some((e) => e.kind === "exam" && e.examSlug && covered.includes(e.examSlug));
+  const practice = examAhead ? practicePapers.filter((pp) => pp.forExams.some((s) => covered.includes(s))).slice(0, 2) : [];
   let sourceHost: string | null = null;
   try {
     if (notification.source_url) sourceHost = new URL(notification.source_url).hostname.replace(/^www\./, "");
@@ -77,9 +84,12 @@ export default async function NotificationDetailPage({ params }: PageProps) {
       )}
 
       <GroupList className="mt-8">
-        {rankTool && (
-          <Row href={`/tools/${rankTool.toolSlug}`} title={`Predict your ${rankTool.name} rank`} sub="Score and expected rank in under a minute" />
-        )}
+        {rankTools.map((t) => (
+          <Row key={t.toolSlug} href={`/tools/${t.toolSlug}`} title={`Predict your ${t.name} rank`} sub="Score and expected rank in under a minute" />
+        ))}
+        {practice.map((pp) => (
+          <Row key={pp.slug} href={`/practice/${pp.slug}`} title={`Practise the ${pp.searchName} ${pp.year} paper`} sub="Before the exam: timed test with answers and your score" />
+        ))}
         {notification.exam && (
           <Row href={`/exams/${notification.exam.slug}`} title={liveExams[notification.exam.slug]?.title ?? notification.exam.title} sub="All updates and dates for this exam" />
         )}

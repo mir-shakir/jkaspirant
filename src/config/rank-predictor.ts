@@ -52,10 +52,35 @@ export interface RankExamConfig {
    * results from src/content/rank-snapshots instead of the calculator; isOpen must be false.
    */
   closedOn?: string;
+  /**
+   * Set when an exam has more than one merit list (e.g. "Jammu" / "Kashmir"):
+   * each list is its own entry with its own examKey, sharing the examSlug.
+   */
+  list?: string;
 }
 
 // J&K vertical reservation categories, as in Annexure-A of the FAA notification.
 const JK_CATEGORIES = ["OM", "SC", "ST-1", "ST-2", "OBC", "ALC/IB", "RBA", "EWS"];
+
+/** JK Police Constable 2026 lists: same paper and marking, one entry per merit list. */
+function constable(c: Pick<RankExamConfig, "toolSlug" | "examKey" | "examSlug" | "list" | "name" | "fullName" | "searchName" | "examDate" | "opensOn" | "posts" | "openSeats" | "reserved" | "appeared"> & { anchorScore: number; uncertainty?: number }): RankExamConfig {
+  const { anchorScore, uncertainty, ...rest } = c;
+  return {
+    ...rest,
+    board: "JKSSB",
+    // Advertisements 12 and 14 of 2025 and the syllabus notice: 100 questions x 1 mark, 0.25 off per wrong answer.
+    totalQuestions: 100,
+    marksPerCorrect: 1,
+    negativePerWrong: 0.25,
+    registered: 0,
+    categories: JK_CATEGORIES,
+    model: { anchorScore, anchorRank: c.openSeats, spread: 14, uncertainty: uncertainty ?? 6, selectionTilt: 2.25, sampleDoubt: 0.6, topBoost: 40, ignoreScoresFrom: 97 },
+    leaderboardMaxScore: 95,
+    answerKeyReleased: false,
+    patternVerified: true,
+    isOpen: false,
+  };
+}
 
 export const rankExams: RankExamConfig[] = [
   {
@@ -173,104 +198,126 @@ export const rankExams: RankExamConfig[] = [
     answerKeyReleased: true,
     answerKeyUrl: "https://jkssb.nic.in/Pdf/PROV_ANSKEY_SI_29112026.pdf",
     patternVerified: true,
-    isOpen: true,
+    // Closed 6 Dec 2026 after new scores dropped to about 20 a day (692 in all).
+    isOpen: false,
     opensOn: "29 Nov, after the exam",
+    closedOn: "2026-12-06",
   },
-  {
-    toolSlug: "jkp-constable-executive-rank-predictor",
-    examKey: "jkp-constable-executive-2026",
+  // JK Police Constable 2026. Each merit list gets its own predictor, because
+  // candidates only compete inside their list: Executive is division-wise
+  // (Jammu / Kashmir); Armed/IRP and SDRF are separate UT-wide lists.
+  // Opening models (6 Dec 2026), calculated guesses to retune on exam evening:
+  // anchors start from the 2024 final list's open-merit cut-offs, raised for
+  // fewer posts this time. Category `gap`s were fitted so the model reproduces
+  // the 2024 category cut-offs with the `share` guesses below (capped at 15;
+  // the 2024 EWS lists went very low because seats went unfilled).
+  constable({
+    toolSlug: "jkp-constable-executive-jammu-rank-predictor",
+    examKey: "jkp-constable-executive-2026-jammu",
     examSlug: "constable-executive",
-    name: "Constable (Executive)",
-    fullName: "JK Police Constable (Executive)",
-    searchName: "JKP Constable (Executive)",
-    board: "JKSSB",
+    list: "Jammu",
+    name: "Constable (Executive) Jammu",
+    fullName: "JK Police Constable (Executive), Jammu division",
+    searchName: "JKP Constable (Executive) Jammu",
     examDate: "2026-12-13",
-    // Advertisement 12 of 2025 and the syllabus notice: 100 questions x 1 mark, 0.25 off per wrong answer.
-    totalQuestions: 100,
-    marksPerCorrect: 1,
-    negativePerWrong: 0.25,
-    posts: 1815,
-    // PLACEHOLDER until exam day: no official applicant or attendance figure yet.
-    registered: 0,
-    appeared: 150000,
-    categories: JK_CATEGORIES,
-    // Advertisement 12 of 2025, both divisions together: 728 + 145 + 181 + 181 + 147 + 72 + 181 + 180 = 1815.
-    // Merit lists are division-wise (Jammu / Kashmir): decide how to handle that before opening.
-    openSeats: 728,
-    reserved: {
-      SC: { posts: 145, share: 0.07, gap: 8 },
-      "ST-1": { posts: 181, share: 0.08, gap: 7 },
-      "ST-2": { posts: 181, share: 0.07, gap: 4 },
-      OBC: { posts: 147, share: 0.07, gap: 1 },
-      "ALC/IB": { posts: 72, share: 0.04, gap: 5 },
-      RBA: { posts: 181, share: 0.16, gap: 1 },
-      EWS: { posts: 180, share: 0.08, gap: 4 },
-    },
-    // PLACEHOLDER model, set properly on exam day. Reference: 2024 final list OM
-    // cut-off 65.25 (Jammu) and 70.25 (Kashmir) out of 100.
-    model: {
-      anchorScore: 68,
-      anchorRank: 728,
-      spread: 14,
-      uncertainty: 6,
-      selectionTilt: 2.25,
-      sampleDoubt: 0.6,
-      topBoost: 40,
-      ignoreScoresFrom: 97,
-    },
-    leaderboardMaxScore: 95,
-    answerKeyReleased: false,
-    patternVerified: true,
-    isOpen: false,
     opensOn: "13 Dec, after the exam",
-  },
-  {
-    toolSlug: "jkp-constable-armed-irp-sdrf-rank-predictor",
-    examKey: "jkp-constable-armed-2026",
-    examSlug: "constable-armed-irp-sdrf",
-    name: "Constable (Armed/IRP & SDRF)",
-    fullName: "JK Police Constable (Armed/IRP & SDRF)",
-    searchName: "JKP Constable Armed/IRP & SDRF",
-    board: "JKSSB",
-    examDate: "2026-12-20",
-    totalQuestions: 100,
-    marksPerCorrect: 1,
-    negativePerWrong: 0.25,
-    posts: 487,
-    // PLACEHOLDER until exam day.
-    registered: 0,
-    appeared: 100000,
-    categories: JK_CATEGORIES,
-    // Advertisement 14 of 2025, Armed/IRP and SDRF together: 196 + 39 + 49 + 49 + 38 + 20 + 48 + 48 = 487.
-    // Armed/IRP and SDRF have separate merit lists: decide how to handle that before opening.
-    openSeats: 196,
+    // Advertisement 12 of 2025, Division Jammu: 375 + 75 + 93 + 93 + 75 + 37 + 93 + 93 = 934.
+    posts: 934,
+    openSeats: 375,
     reserved: {
-      SC: { posts: 39, share: 0.07, gap: 8 },
-      "ST-1": { posts: 49, share: 0.08, gap: 7 },
-      "ST-2": { posts: 49, share: 0.07, gap: 4 },
-      OBC: { posts: 38, share: 0.07, gap: 1 },
-      "ALC/IB": { posts: 20, share: 0.04, gap: 5 },
-      RBA: { posts: 48, share: 0.16, gap: 1 },
-      EWS: { posts: 48, share: 0.08, gap: 4 },
+      SC: { posts: 75, share: 0.12, gap: 9 },
+      "ST-1": { posts: 93, share: 0.1, gap: 11 },
+      "ST-2": { posts: 93, share: 0.05, gap: 0 },
+      OBC: { posts: 75, share: 0.08, gap: 10 },
+      "ALC/IB": { posts: 37, share: 0.08, gap: 0 },
+      RBA: { posts: 93, share: 0.18, gap: 0 },
+      EWS: { posts: 93, share: 0.06, gap: 15 },
     },
-    // PLACEHOLDER model. Reference: 2024 OM cut-off 62.75 (Armed/IRP) and 71
-    // (SDRF), with far more posts then (1,689 + 100 against 421 + 66 now).
-    model: {
-      anchorScore: 68,
-      anchorRank: 196,
-      spread: 14,
-      uncertainty: 7,
-      selectionTilt: 2.25,
-      sampleDoubt: 0.6,
-      topBoost: 40,
-      ignoreScoresFrom: 97,
+    // PLACEHOLDER: no attendance figure yet.
+    appeared: 90000,
+    // 2024 OM cut-off 65.25 (Jammu); fewer posts now (934).
+    anchorScore: 67,
+  }),
+  constable({
+    toolSlug: "jkp-constable-executive-kashmir-rank-predictor",
+    examKey: "jkp-constable-executive-2026-kashmir",
+    examSlug: "constable-executive",
+    list: "Kashmir",
+    name: "Constable (Executive) Kashmir",
+    fullName: "JK Police Constable (Executive), Kashmir division",
+    searchName: "JKP Constable (Executive) Kashmir",
+    examDate: "2026-12-13",
+    opensOn: "13 Dec, after the exam",
+    // Advertisement 12 of 2025, Division Kashmir: 353 + 70 + 88 + 88 + 72 + 35 + 88 + 87 = 881.
+    posts: 881,
+    openSeats: 353,
+    reserved: {
+      SC: { posts: 70, share: 0.01, gap: 6 },
+      "ST-1": { posts: 88, share: 0.08, gap: 15 },
+      "ST-2": { posts: 88, share: 0.05, gap: 11 },
+      OBC: { posts: 72, share: 0.06, gap: 9 },
+      "ALC/IB": { posts: 35, share: 0.03, gap: 11 },
+      RBA: { posts: 88, share: 0.28, gap: 0 },
+      EWS: { posts: 87, share: 0.04, gap: 15 },
     },
-    leaderboardMaxScore: 95,
-    answerKeyReleased: false,
-    patternVerified: true,
-    isOpen: false,
+    appeared: 130000,
+    // 2024 OM cut-off 70.25 (Kashmir); fewer posts now (881).
+    anchorScore: 72,
+  }),
+  constable({
+    toolSlug: "jkp-constable-armed-irp-rank-predictor",
+    examKey: "jkp-constable-armed-irp-2026",
+    examSlug: "constable-armed-irp-sdrf",
+    list: "Armed/IRP",
+    name: "Constable (Armed/IRP)",
+    fullName: "JK Police Constable (Armed/IRP)",
+    searchName: "JKP Constable Armed/IRP",
+    examDate: "2026-12-20",
     opensOn: "20 Dec, after the exam",
-  },
+    // Advertisement 14 of 2025, Armed/IRP: 169 + 34 + 42 + 42 + 33 + 17 + 42 + 42 = 421.
+    posts: 421,
+    openSeats: 169,
+    reserved: {
+      SC: { posts: 34, share: 0.07, gap: 8 },
+      "ST-1": { posts: 42, share: 0.09, gap: 12 },
+      "ST-2": { posts: 42, share: 0.05, gap: 6 },
+      OBC: { posts: 33, share: 0.07, gap: 10 },
+      "ALC/IB": { posts: 17, share: 0.05, gap: 6 },
+      RBA: { posts: 42, share: 0.22, gap: 0 },
+      EWS: { posts: 42, share: 0.05, gap: 15 },
+    },
+    appeared: 100000,
+    // 2024 OM cut-off 62.75 with 1,689 posts; only 421 now, so expect it well higher.
+    anchorScore: 70,
+    uncertainty: 7,
+  }),
+  constable({
+    toolSlug: "jkp-constable-sdrf-rank-predictor",
+    examKey: "jkp-constable-sdrf-2026",
+    examSlug: "constable-armed-irp-sdrf",
+    list: "SDRF",
+    name: "Constable (SDRF)",
+    fullName: "JK Police Constable (SDRF)",
+    searchName: "JKP Constable SDRF",
+    examDate: "2026-12-20",
+    opensOn: "20 Dec, after the exam",
+    // Advertisement 14 of 2025, SDRF: 27 + 5 + 7 + 7 + 5 + 3 + 6 + 6 = 66.
+    posts: 66,
+    openSeats: 27,
+    reserved: {
+      SC: { posts: 5, share: 0.07, gap: 8 },
+      "ST-1": { posts: 7, share: 0.09, gap: 12 },
+      "ST-2": { posts: 7, share: 0.05, gap: 6 },
+      OBC: { posts: 5, share: 0.07, gap: 10 },
+      "ALC/IB": { posts: 3, share: 0.05, gap: 6 },
+      RBA: { posts: 6, share: 0.22, gap: 0 },
+      EWS: { posts: 6, share: 0.05, gap: 15 },
+    },
+    appeared: 100000,
+    // 2024 OM cut-off 71 with 100 posts; 66 now.
+    anchorScore: 73,
+    uncertainty: 7,
+  }),
 ];
 
 export function getRankExam(toolSlug: string) {
@@ -288,4 +335,9 @@ export function getRankExamForExamSlug(examSlug: string) {
 /** Any tool for the exam, open or not yet open (score calculator only). */
 export function getToolForExamSlug(examSlug: string) {
   return rankExams.find((e) => e.examSlug === examSlug) ?? null;
+}
+
+/** Every tool for the exam: one per merit list (Jammu / Kashmir, Armed/IRP / SDRF). */
+export function getToolsForExamSlug(examSlug: string) {
+  return rankExams.filter((e) => e.examSlug === examSlug);
 }

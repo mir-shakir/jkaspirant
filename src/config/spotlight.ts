@@ -17,16 +17,16 @@ export interface Spotlight {
 }
 
 export const spotlight: Spotlight | null = {
-  exam: "JK Police SI 2026",
-  headline: "Provisional answer key is out.",
-  detail: "Check your answers · objections closed 2 Dec · final key awaited · 669 posts",
+  exam: "JK Police Constable 2026",
+  headline: "Executive exam on 13 Dec.",
+  detail: "Armed/IRP & SDRF 20 Dec · Telecom 27 Dec · Photographer 30 Dec · 2,484 posts",
   stages: [
     { label: "Applied", status: "done" },
-    { label: "Admit card", status: "done" },
-    { label: "Exam", status: "done" },
-    { label: "Answer key", status: "current" },
+    { label: "Admit card", status: "current" },
+    { label: "Exam", status: "upcoming" },
+    { label: "Answer key", status: "upcoming" },
     { label: "Result", status: "upcoming" },
   ],
-  primaryCta: { href: "/tools/jk-police-sub-inspector-rank-predictor", label: "Check your rank" },
-  secondaryCta: { href: "/notifications/jk-police-si-provisional-answer-key-2026", label: "Answer key & objections" },
+  primaryCta: { href: "/exams/police-constable", label: "Exam dates & admit card" },
+  secondaryCta: { href: "/practice/jkp-constable-2024", label: "Practise the 2024 paper" },
 };

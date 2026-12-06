@@ -7,10 +7,10 @@ import { GroupList, Row, Section } from "@/components/ui";
 import { buildMetadata, buildExamJsonLd, buildBreadcrumbJsonLd } from "@/lib/seo";
 import { getCutoffs, getExamBySlug, getExamSlugs, getExamSections } from "@/lib/queries/exams";
 import { getNotificationsForExam } from "@/lib/queries/notifications";
-import { getToolForExamSlug } from "@/config/rank-predictor";
-import { nextEventForExam, relativeDay } from "@/content/calendar";
+import { getToolsForExamSlug } from "@/config/rank-predictor";
+import { nextEventForExam, relativeDay, upcomingEvents } from "@/content/calendar";
 import { getExamFacts } from "@/content/exams";
-import { papersForExam } from "@/practice/papers";
+import { fmtDuration, papers as practicePapers } from "@/practice/papers";
 import { examFaqJsonLd, examSeoDescription, examSeoTitle } from "@/content/exams/seo";
 import { liveExams } from "@/config/exams";
 import { AtAGlance, ExamFactsView } from "@/components/exam/ExamFactsView";
@@ -60,10 +60,16 @@ export default async function ExamOverviewPage({ params }: PageProps) {
   ]);
 
   const facts = getExamFacts(exam.slug);
-  const rankTool = getToolForExamSlug(exam.slug);
+  const rankTools = getToolsForExamSlug(exam.slug);
+  const rankTool = rankTools[0] ?? null;
+  // Practice papers for this exam, or for any of its parts (the Constable page covers four exams).
+  const covered = [exam.slug, ...(liveExams[exam.slug]?.parts ?? [])];
+  const practice = practicePapers.filter((pp) => pp.forExams.some((s) => covered.includes(s)));
+  // Before the exam the papers sit near the top; once it is over they move to "Prepare".
+  const examAhead = upcomingEvents().some((e) => e.kind === "exam" && e.examSlug && covered.includes(e.examSlug));
   const nextEvent = nextEventForExam(exam.slug);
   const latestCutoffYear = cutoffs.length > 0 ? Math.max(...cutoffs.map((c) => c.year)) : null;
-  const hasPrepare = sections.syllabus + sections.papers + sections.cutoffs + sections.dates > 0;
+  const hasPrepare = sections.syllabus + sections.papers + sections.cutoffs + sections.dates > 0 || (!examAhead && practice.length > 0);
 
   return (
     <div className="page-shell py-4 sm:py-8">
@@ -72,10 +78,11 @@ export default async function ExamOverviewPage({ params }: PageProps) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(buildBreadcrumbJsonLd(examBreadcrumbs(exam, "overview"))) }} />
       <ExamHeader exam={exam} tab="overview" />
 
-      {rankTool && (
+      {rankTools.map((rankTool, i) => (
         <Link
+          key={rankTool.toolSlug}
           href={`/tools/${rankTool.toolSlug}`}
-          className="mt-5 flex items-center justify-between gap-3 rounded-2xl bg-[hsl(var(--focus))] px-4 py-4 text-[hsl(var(--focus-fg))]"
+          className={`${i === 0 ? "mt-5" : "mt-3"} flex items-center justify-between gap-3 rounded-2xl bg-[hsl(var(--focus))] px-4 py-4 text-[hsl(var(--focus-fg))]`}
         >
           <span>
             <span className="block text-[16px] font-semibold">{rankTool.closedOn ? `${rankTool.name} rank predictor` : rankTool.isOpen ? `Predict your ${rankTool.name} rank` : `${rankTool.name} rank predictor 🔒`}</span>
@@ -91,7 +98,7 @@ export default async function ExamOverviewPage({ params }: PageProps) {
             <path d="M4 10h12m-4.5-4.5L16 10l-4.5 4.5" />
           </svg>
         </Link>
-      )}
+      ))}
 
       {((rankTool && !rankTool.closedOn) || facts?.pastCutoffs) && (
         <GroupList className="mt-3">
@@ -103,9 +110,6 @@ export default async function ExamOverviewPage({ params }: PageProps) {
             />
           )}
           {facts?.pastCutoffs && <Row href={`/exams/${exam.slug}/previous-cut-off`} title="Previous year cut-off" sub="Category-wise, from the last final selection list" />}
-          {papersForExam(exam.slug).map((pp) => (
-            <Row key={pp.slug} href={`/practice/${pp.slug}`} title={`Practise the ${pp.searchName} ${pp.year} paper`} sub="Timed test with answers and your score" />
-          ))}
         </GroupList>
       )}
 
@@ -118,6 +122,24 @@ export default async function ExamOverviewPage({ params }: PageProps) {
           </span>
           <span className="shrink-0 font-mono-num text-[13px] font-semibold text-[hsl(var(--accent))]">{relativeDay(nextEvent.date)}</span>
         </p>
+      )}
+
+      {examAhead && practice.length > 0 && (
+        <section className="mt-6" aria-labelledby="practise">
+          <h2 id="practise" className="text-[19px]">
+            Practise before the exam
+          </h2>
+          <GroupList className="mt-2">
+            {practice.map((pp) => (
+              <Row
+                key={pp.slug}
+                href={`/practice/${pp.slug}`}
+                title={`${pp.searchName} ${pp.year} paper`}
+                sub={`Timed test · ${pp.questions.length} questions · ${fmtDuration(pp.durationMin)} · free`}
+              />
+            ))}
+          </GroupList>
+        </section>
       )}
 
       {facts && <AtAGlance facts={facts} />}
@@ -151,6 +173,10 @@ export default async function ExamOverviewPage({ params }: PageProps) {
               <Row href={`/exams/${exam.slug}/cut-offs`} title="Cut-offs" sub={`Category-wise, latest ${latestCutoffYear}`} />
             )}
             {sections.dates > 0 && <Row href={`/exams/${exam.slug}/important-dates`} title="Important dates" sub={plural(sections.dates, "date")} />}
+            {!examAhead &&
+              practice.map((pp) => (
+                <Row key={pp.slug} href={`/practice/${pp.slug}`} title={`Practice test: ${pp.searchName} ${pp.year}`} sub="The official paper as a timed test, with answers" />
+              ))}
           </GroupList>
         </Section>
       )}
