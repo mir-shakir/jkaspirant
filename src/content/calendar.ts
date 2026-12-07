@@ -40,6 +40,7 @@ export const calendarEvents: CalendarEvent[] = [
   { date: "2026-11-30", title: "Junior Engineer (Civil): applications open", board: "JKSSB", kind: "deadline", note: "Live face capture", examSlug: "junior-engineer-civil", href: JE_CIVIL_APPLY },
   { date: "2026-12-02", title: "SI objections: last day", board: "JKSSB", kind: "deadline", note: "Third working day from 30 Nov", examSlug: "sub-inspector", tentative: true, href: SI_KEY_UPDATE },
   { date: "2026-12-04", title: "Class-IV (MTS): last date to apply", board: "JKSSB", kind: "deadline", note: "Extended from 27 Nov", examSlug: "class-iv-mts", href: MTS_UPDATE },
+  { date: "2026-12-09", title: "Constable (Executive) admit card", board: "JKSSB", kind: "admit_card", note: "On jkssb.nic.in", examSlug: "constable-executive", href: "/notifications/jkp-constable-executive-admit-card-2026" },
   { date: "2026-12-13", title: "Constable (Executive) exam", board: "JKSSB", kind: "exam", examSlug: "constable-executive", href: CONSTABLE_UPDATE },
   { date: "2026-12-16", title: "Machineman, Binder, Head Weaver & more: applications open", board: "JKSSB", kind: "deadline", note: "Advt 04 of 2026 · 130 posts", href: ADVT04_UPDATE },
   { date: "2026-12-20", title: "Constable (Armed / IRP / SDRF) exam", board: "JKSSB", kind: "exam", examSlug: "constable-armed-irp-sdrf", href: CONSTABLE_UPDATE },
