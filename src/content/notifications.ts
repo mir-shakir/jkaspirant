@@ -27,6 +27,38 @@ const HOME_EXAMS_NOTICE = `${PDF}/notice_01082026.pdf`;
 
 export const contentNotifications: ContentNotification[] = [
   {
+    slug: "jkp-constable-executive-admit-card-2026",
+    title: "JK Police Constable (Executive) admit card from 9 December, exam on 13 December",
+    category: "admit_card",
+    published_at: "2026-12-07T19:30:00+05:30",
+    summary:
+      "JKSSB will release admit cards for the JK Police Constable (Executive) written exam from 9 December 2026. The OMR-based exam is on 13 December 2026.",
+    body: `
+<p>JKSSB has issued a notice on admit cards for the OMR-based written exam for <strong>Constable (Executive), Home Department</strong> (Advertisement Notification 12 of 2025, Items 273–274).</p>
+<h2>Key dates</h2>
+<ul>
+  <li><strong>Admit card available from:</strong> 09.12.2026</li>
+  <li><strong>Exam date:</strong> 13.12.2026</li>
+</ul>
+<h2>How to download</h2>
+<ul>
+  <li>Go to jkssb.nic.in and open the E-Admit Card link on the homepage.</li>
+  <li>Log in with your username and password, then enter the OTP sent to your registered email ID and mobile number.</li>
+  <li>Download and print the admit card. Bring a clear printed copy to the exam.</li>
+</ul>
+<h2>On exam day</h2>
+<ul>
+  <li>Reach your centre at least <strong>two hours</strong> before the exam time for biometric/facial checks.</li>
+  <li>After the exam, hand the admit card back to the invigilator, signed by you and the invigilator.</li>
+</ul>
+<h2>Can't download it?</h2>
+<p>Email <strong>ssbjk-grievance@jk.gov.in</strong> with your name, father's name, mother's name, date of birth, application number, post name and advertisement number, or visit the Board two days before the exam with proof that you applied and paid the fee. The same applies if the photo on the admit card is wrong. No claims are taken on exam day.</p>
+<p><a href="${PDF}/AdmitCard_07122026.pdf">Official notice (PDF)</a></p>
+<p>Notice No. JKSSB-COE0EXAM (UT)/25/2026-03 (7969594), dated 07.12.2026.</p>`,
+    source_url: `${PDF}/AdmitCard_07122026.pdf`,
+    exam: { slug: "constable-executive", title: "JK Police Constable (Executive)" },
+  },
+  {
     slug: "jkssb-advt-12-2026-notification",
     title: "JKSSB Junior X-Ray Technician, Driver, Warder Driver, Radiographer and more: 178 posts, apply from 19 January",
     category: "notification",
@@ -556,6 +588,7 @@ export const contentNotifications: ContentNotification[] = [
       "JKSSB has scheduled the JK Police Constable written exams for 13, 20, 27 and 30 December 2026, and Sub-Inspector (Telecommunication) for 23 December.",
     body: `
 <p>JKSSB announced these Home Department exam dates in its advance notice of 1 August 2026. All are OMR-based written exams. Admit cards can be downloaded 3 days before each exam (JKSSB cut this from 7 days in its notice of 25.11.2026). Dates can change, so confirm on the official site before you travel.</p>
+<p>Update, 7 December: Constable (Executive) admit cards are available from <strong>9 December 2026</strong> (<a href="/notifications/jkp-constable-executive-admit-card-2026">details</a>).</p>
 <h2>Exam dates</h2>
 <ul>
   <li><strong>13 December 2026:</strong> Constable (Executive), Notification 12 of 2025, Items 273–274</li>
