@@ -18,15 +18,15 @@ export interface Spotlight {
 
 export const spotlight: Spotlight | null = {
   exam: "JK Police Constable 2026",
-  headline: "Executive admit card from 9 Dec, exam on 13 Dec.",
+  headline: "Executive admit card is out. Exam on 13 Dec.",
   detail: "Armed/IRP & SDRF 20 Dec · Telecom 27 Dec · Photographer 30 Dec · 2,484 posts",
   stages: [
     { label: "Applied", status: "done" },
-    { label: "Admit card", status: "current" },
-    { label: "Exam", status: "upcoming" },
+    { label: "Admit card", status: "done" },
+    { label: "Exam", status: "current" },
     { label: "Answer key", status: "upcoming" },
     { label: "Result", status: "upcoming" },
   ],
-  primaryCta: { href: "/notifications/jkp-constable-executive-admit-card-2026", label: "Admit card details" },
+  primaryCta: { href: "/notifications/jkp-constable-executive-admit-card-2026", label: "Download admit card" },
   secondaryCta: { href: "/practice/jkp-constable-2024", label: "Practise the 2024 paper" },
 };
