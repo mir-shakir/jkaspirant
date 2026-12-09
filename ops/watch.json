@@ -1,0 +1,18 @@
+{
+ "_note": "Announced-for-a-date items the hourly sync confirms and acts on. See scripts/watch.mjs. The sync adds an item when it records an admit card notice with a date.",
+ "items": [
+  {
+   "id": "admit-constable-executive-2026",
+   "kind": "admit_card",
+   "exam": "constable-executive",
+   "name": "JKP Constable (Executive)",
+   "from": "2026-12-09",
+   "match": ["12 of 2025", "Executive"],
+   "update": "jkp-constable-executive-admit-card-2026",
+   "status": "done",
+   "link": "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx",
+   "postedAt": "2026-12-09 19:50",
+   "note": "Handled by hand on 9 Dec (first use of this flow)."
+  }
+ ]
+}

@@ -26,7 +26,13 @@ Add more sources here (JKBOSE, KU, JU, JKP) only after a script exists for them.
 5. Save as drafts: `node --env-file=.env.local scripts/publish-notification.mjs tmp/notifications/<slug>.json`
 6. Approval: list the drafts (title + one line each) to the owner and wait. Only after approval run again with `--publish --telegram`.
    (Once the owner says auto-publish is on, skip the wait for JKSSB/JKPSC items.)
-7. Report: what was new, what was published, any source that failed.
+7. Watch list (`ops/watch.json`, `scripts/watch.mjs`): things JKSSB announced for a date that we confirm on the day.
+   - **Adding:** when you record an admit card notice that gives a "from" date, add an item in the same change: `id` (`admit-<exam>-<year>`), `kind: "admit_card"`, `exam`, `name` (plain words, e.g. "JKP Constable (Armed/IRP & SDRF)"), `from` (ISO date), `match` (strings that must all appear in JKSSB's homepage "Download AdmitCard" menu entry: the advertisement number as JKSSB writes it, e.g. "14 of 2025", plus a post word, e.g. "Armed"), `update` (our update's slug), `status: "open"`.
+   - **Checking, every run:** `node scripts/watch.mjs --notify --write`. It only looks at open items whose date has come. Results: `waiting` (not in JKSSB's menu yet: do nothing), `live`, or `unsure` / late (it messages the owner; nothing is posted).
+   - **When an item is live:** in one branch, on the item's update in `src/content/notifications.ts`: add `action: { href: <item.link>, label: "Download admit card", note: "JKSSB's login page. Use the username and password from your application." }`, set `updated_at` to now, change the title to "… admit card out: download now, exam on <date>", the summary to say downloads are open, and add "<strong>Admit cards are out (<date>).</strong> Use the button above…" as the first line of the body. Move the homepage card on if this exam is in it (stage "Admit card" done, "Exam" current, main button "Download admit card" to the update). Commit with the `ops/watch.json` change, PR, merge (content and state only), wait for the deploy.
+   - **Then post:** `node scripts/watch.mjs --post <id> --send`. It refuses unless our live page shows the JKSSB link, posts a fixed message to every channel in `ops/telegram-channels.json`, and marks the item `done`. Commit `ops/watch.json` in the Telegram state PR.
+   - Never post a watch item any other way, never mark one live by hand, and never use other channels' posts as proof.
+8. Report: what was new, what was published, any source that failed, and each watch item checked (state and reason).
 
 ## Rules
 - Official sources and links only. Every item links to the original notice.
