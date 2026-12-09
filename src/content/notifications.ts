@@ -18,6 +18,13 @@ export interface ContentNotification {
   body: string;
   source_url: string;
   exam?: { slug: string; title: string };
+  /**
+   * The one thing to do, shown as the main button at the top of the page, e.g. the
+   * JKSSB admit card login once downloads are live. Official links only.
+   */
+  action?: { href: string; label: string; note?: string };
+  /** ISO date-time, IST: when the update last changed (defaults to published_at). */
+  updated_at?: string;
 }
 
 
@@ -28,12 +35,20 @@ const HOME_EXAMS_NOTICE = `${PDF}/notice_01082026.pdf`;
 export const contentNotifications: ContentNotification[] = [
   {
     slug: "jkp-constable-executive-admit-card-2026",
-    title: "JK Police Constable (Executive) admit card from 9 December, exam on 13 December",
+    title: "JK Police Constable (Executive) admit card out: download now, exam on 13 December",
     category: "admit_card",
     published_at: "2026-12-07T19:30:00+05:30",
+    updated_at: "2026-12-09T19:45:00+05:30",
     summary:
-      "JKSSB will release admit cards for the JK Police Constable (Executive) written exam from 9 December 2026. The OMR-based exam is on 13 December 2026.",
+      "Admit cards for the JK Police Constable (Executive) written exam can now be downloaded from JKSSB's site. The OMR-based exam is on 13 December 2026.",
+    // Live since the evening of 9 Dec: JKSSB's homepage "Download AdmitCard" menu lists Constable (Executive) (12 of 2025).
+    action: {
+      href: "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx",
+      label: "Download admit card",
+      note: "JKSSB's login page. Use the username and password from your application.",
+    },
     body: `
+<p><strong>Admit cards are out (9 December).</strong> Use the button above to go straight to JKSSB's admit card login.</p>
 <p>JKSSB has issued a notice on admit cards for the OMR-based written exam for <strong>Constable (Executive), Home Department</strong> (Advertisement Notification 12 of 2025, Items 273–274).</p>
 <h2>Key dates</h2>
 <ul>
@@ -42,7 +57,7 @@ export const contentNotifications: ContentNotification[] = [
 </ul>
 <h2>How to download</h2>
 <ul>
-  <li>Go to jkssb.nic.in and open the E-Admit Card link on the homepage.</li>
+  <li>Open JKSSB's admit card login (the button at the top of this page), or on jkssb.nic.in choose Download AdmitCard → Constable (Executive) (12 of 2025).</li>
   <li>Log in with your username and password, then enter the OTP sent to your registered email ID and mobile number.</li>
   <li>Download and print the admit card. Bring a clear printed copy to the exam.</li>
 </ul>

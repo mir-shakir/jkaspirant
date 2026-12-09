@@ -74,10 +74,27 @@ export default async function NotificationDetailPage({ params }: PageProps) {
       </p>
       <h1 className="mt-2 text-[28px] leading-[1.15] sm:text-[36px]">{notification.title}</h1>
 
+      {notification.action && (
+        <div className="mt-5">
+          <a
+            href={notification.action.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-primary w-full sm:w-auto"
+            data-event="update_action_click"
+            data-event-label={notification.slug}
+          >
+            {notification.action.label}
+            <span className="font-normal opacity-80">· {new URL(notification.action.href).hostname.replace(/^www\./, "")}</span>
+          </a>
+          {notification.action.note && <p className="mt-2 text-[13px] text-[hsl(var(--muted))]">{notification.action.note}</p>}
+        </div>
+      )}
+
       {notification.body && <div className="notice-body mt-4" dangerouslySetInnerHTML={{ __html: notification.body }} />}
 
       {notification.source_url && (
-        <a href={notification.source_url} target="_blank" rel="noopener noreferrer" className="btn-primary mt-7 w-full sm:w-auto">
+        <a href={notification.source_url} target="_blank" rel="noopener noreferrer" className={`${notification.action ? "btn-secondary" : "btn-primary"} mt-7 w-full sm:w-auto`}>
           Open official notice
           {sourceHost && <span className="font-normal opacity-80">· {sourceHost}</span>}
         </a>

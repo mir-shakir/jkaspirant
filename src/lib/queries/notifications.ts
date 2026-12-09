@@ -9,6 +9,7 @@ import { isLiveExam } from "@/config/exams";
 export type NotificationWithExam = Omit<Notification, "exam"> & {
   exam?: { slug: string; title: string } | null;
   summary?: string;
+  action?: { href: string; label: string; note?: string };
 };
 
 function fromContent(item: ContentNotification): NotificationWithExam {
@@ -28,9 +29,10 @@ function fromContent(item: ContentNotification): NotificationWithExam {
     auto_fetched: false,
     source_raw: null,
     created_at: item.published_at,
-    updated_at: item.published_at,
+    updated_at: item.updated_at ?? item.published_at,
     exam: item.exam ?? null,
     summary: item.summary,
+    action: item.action,
   };
 }
 
