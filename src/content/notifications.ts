@@ -35,12 +35,12 @@ const HOME_EXAMS_NOTICE = `${PDF}/notice_01082026.pdf`;
 export const contentNotifications: ContentNotification[] = [
   {
     slug: "jkp-constable-executive-admit-card-2026",
-    title: "JK Police Constable (Executive) admit card out: download now, exam on 13 December",
+    title: "JKP Constable Admit Card 2026 Out: Download Link, Exam 13 December",
     category: "admit_card",
     published_at: "2026-12-07T19:30:00+05:30",
-    updated_at: "2026-12-09T19:45:00+05:30",
+    updated_at: "2026-12-10T13:30:00+05:30",
     summary:
-      "Admit cards for the JK Police Constable (Executive) written exam can now be downloaded from JKSSB's site. The OMR-based exam is on 13 December 2026.",
+      "JKP Constable (Executive) admit card 2026 is out. Direct link to JKSSB's admit card login, how to download it and exam-day rules. Exam on 13 December 2026.",
     // Live since the evening of 9 Dec: JKSSB's homepage "Download AdmitCard" menu lists Constable (Executive) (12 of 2025).
     action: {
       href: "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx",
