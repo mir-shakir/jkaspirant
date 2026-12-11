@@ -99,6 +99,11 @@
           "at": "2026-12-07T13:50:04.023Z",
           "sent": true,
           "message_id": 22
+        },
+        "jkp-constable-executive-exam-day-instructions-2026": {
+          "at": "2026-12-11T14:37:06.226Z",
+          "sent": true,
+          "message_id": 24
         }
       }
     },
@@ -192,6 +197,11 @@
           "at": "2026-12-07T13:50:04.757Z",
           "sent": true,
           "message_id": 1919
+        },
+        "jkp-constable-executive-exam-day-instructions-2026": {
+          "at": "2026-12-11T14:37:06.776Z",
+          "sent": true,
+          "message_id": 1984
         }
       }
     }
