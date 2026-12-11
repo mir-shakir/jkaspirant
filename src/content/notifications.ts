@@ -34,6 +34,46 @@ const HOME_EXAMS_NOTICE = `${PDF}/notice_01082026.pdf`;
 
 export const contentNotifications: ContentNotification[] = [
   {
+    slug: "jkp-constable-executive-exam-day-instructions-2026",
+    title: "JKP Constable exam on 13 December: what to carry, when to reach and rules at the centre",
+    category: "notification",
+    published_at: "2026-12-11T20:15:00+05:30",
+    summary:
+      "Reach the centre at least 2 hours before gate closing for biometrics and frisking. Carry the original printed admit card (both pages), an original photo ID and 2 recent colour photos. Only a transparent water bottle, sanitiser up to 50 ml and a black or blue ball pen are allowed.",
+    body: `
+<p>JKSSB has issued instructions for candidates in the <strong>Constable (Executive), Home Department</strong> OMR exam on <strong>13 December 2026</strong>. Download your admit card from the <a href="/notifications/jkp-constable-executive-admit-card-2026">admit card page</a>.</p>
+<h2>When to reach</h2>
+<ul>
+  <li>Be at the centre <strong>at least 2 hours before the gate closing time</strong> for biometric fingerprint check, face capture and frisking.</li>
+  <li>No entry after the gate closes, and no one may leave the hall before the exam ends.</li>
+  <li>Check your centre's location a day before. Centres will not be changed.</li>
+</ul>
+<h2>What to carry</h2>
+<ul>
+  <li><strong>Original printed admit card, both pages</strong> (candidate and centre details, and the instructions page), with the self declaration. Scans and photocopies are not accepted. The centre keeps it after the exam, so keep a spare copy for yourself.</li>
+  <li><strong>One original photo ID:</strong> PAN, driving licence, voter ID, passport, Aadhaar or printed e-Aadhaar with photo, government or PSU employee ID, or college/university ID. Photocopies are not accepted, even if attested.</li>
+  <li><strong>2 recent colour photographs</strong>, not older than 6 months, with your name and date written on them. You must look like the photo in your application.</li>
+  <li>Allowed: a <strong>transparent water bottle</strong>, hand sanitiser up to 50 ml, and a simple <strong>black or blue ball pen</strong>.</li>
+</ul>
+<h2>Not allowed</h2>
+<ul>
+  <li>Phones, smart or digital watches, Bluetooth devices, earphones, calculators, pen drives or any electronic device.</li>
+  <li>Notes, papers or books, wallets, handbags, jewellery and food. Religious items are allowed, subject to frisking.</li>
+  <li>Thick-soled footwear and clothes with large metal buttons or hidden pockets.</li>
+  <li>Having a banned item counts as unfair means even if you don't use it, and cancels your candidature. There is no place to keep belongings at the centre.</li>
+</ul>
+<h2>At the centre</h2>
+<ul>
+  <li>A hologram is stuck on your admit card after the biometric check. Without it you cannot enter the hall.</li>
+  <li>Hold your admit card up clearly during identification. Centres have CCTV, jammers and face recognition, and frisking uses a handheld metal detector.</li>
+  <li>If your admit card photo is wrong, report it before exam day at JKSSB's office in Jammu or Srinagar, or email ssbjk-grievance@jk.gov.in. It cannot be fixed at the centre.</li>
+  <li>Don't share your JKSSB username and password with anyone.</li>
+</ul>
+<p>Important instructions for candidates, JKSSB, 11 December 2026.</p>`,
+    source_url: `${PDF}/Important_Instructions_candidates_11122026.pdf`,
+    exam: { slug: "constable-executive", title: "JK Police Constable (Executive)" },
+  },
+  {
     slug: "jkp-constable-executive-admit-card-2026",
     title: "JKP Constable Admit Card 2026 Out: Download Link, Exam 13 December",
     category: "admit_card",
@@ -68,6 +108,7 @@ export const contentNotifications: ContentNotification[] = [
   <li>Reach your centre at least <strong>two hours</strong> before the exam time for biometric/facial checks.</li>
   <li>After the exam, hand the admit card back to the invigilator, signed by you and the invigilator.</li>
 </ul>
+<p>Full list of what to carry and what is banned: <a href="/notifications/jkp-constable-executive-exam-day-instructions-2026">exam-day instructions</a>.</p>
 <h2>Can't download it?</h2>
 <p>Email <strong>ssbjk-grievance@jk.gov.in</strong> with your name, father's name, mother's name, date of birth, application number, post name and advertisement number, or visit the Board two days before the exam with proof that you applied and paid the fee. The same applies if the photo on the admit card is wrong. No claims are taken on exam day.</p>
 <p><a href="${PDF}/AdmitCard_07122026.pdf">Official notice (PDF)</a></p>
