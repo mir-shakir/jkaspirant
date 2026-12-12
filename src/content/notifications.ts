@@ -34,6 +34,27 @@ const HOME_EXAMS_NOTICE = `${PDF}/notice_01082026.pdf`;
 
 export const contentNotifications: ContentNotification[] = [
   {
+    slug: "jkp-constable-exam-centres-arrangements-2026",
+    title: "JKP Constable exam on 13 December: 530 centres in all 20 districts, prohibitory orders in place",
+    category: "notification",
+    published_at: "2026-12-12T17:15:00+05:30",
+    summary:
+      "The Constable (Executive) OMR exam on 13 December will be held at 530 centres across all 20 districts, with prohibitory orders under section 163 of BNSS around centres. Over 1.3 lakh of about 1.6 lakh applicants have downloaded their admit cards.",
+    body: `
+<p>JKSSB has reviewed preparations for the <strong>Constable (Executive)</strong> OMR exam on <strong>13 December 2026</strong>, held for more than 1,800 J&amp;K Police Constable posts.</p>
+<ul>
+  <li><strong>530 exam centres</strong> in all <strong>20 districts</strong>.</li>
+  <li>About <strong>1.6 lakh</strong> candidates applied; more than <strong>1.3 lakh</strong> have downloaded their admit cards so far.</li>
+  <li>District Magistrates have issued <strong>prohibitory orders under section 163 of BNSS 2023</strong> around exam centres.</li>
+  <li>Centres have biometric verification, CCTV, jammers and frisking. Mobile phones are banned.</li>
+  <li>The government has appointed 20 JKAS officers as General Observers in the districts.</li>
+</ul>
+<p>Before you go, read <a href="/notifications/jkp-constable-executive-exam-day-instructions-2026">what to carry and when to reach</a>. Haven't got your admit card yet? <a href="/notifications/jkp-constable-executive-admit-card-2026">Download it here</a>.</p>
+<p>Press note, JKSSB, 12 December 2026.</p>`,
+    source_url: `${PDF}/PressNote_12122026.pdf`,
+    exam: { slug: "constable-executive", title: "JK Police Constable (Executive)" },
+  },
+  {
     slug: "jkp-constable-executive-exam-day-instructions-2026",
     title: "JKP Constable exam on 13 December: what to carry, when to reach and rules at the centre",
     category: "notification",
