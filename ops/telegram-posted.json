@@ -104,6 +104,11 @@
           "at": "2026-12-11T14:37:06.226Z",
           "sent": true,
           "message_id": 24
+        },
+        "jkp-constable-exam-centres-arrangements-2026": {
+          "at": "2026-12-12T11:37:58.455Z",
+          "sent": true,
+          "message_id": 25
         }
       }
     },
@@ -202,6 +207,11 @@
           "at": "2026-12-11T14:37:06.776Z",
           "sent": true,
           "message_id": 1984
+        },
+        "jkp-constable-exam-centres-arrangements-2026": {
+          "at": "2026-12-12T11:37:59.038Z",
+          "sent": true,
+          "message_id": 1995
         }
       }
     }
