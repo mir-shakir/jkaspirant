@@ -63,8 +63,8 @@ export interface RankExamConfig {
 const JK_CATEGORIES = ["OM", "SC", "ST-1", "ST-2", "OBC", "ALC/IB", "RBA", "EWS"];
 
 /** JK Police Constable 2026 lists: same paper and marking, one entry per merit list. */
-function constable(c: Pick<RankExamConfig, "toolSlug" | "examKey" | "examSlug" | "list" | "name" | "fullName" | "searchName" | "examDate" | "opensOn" | "posts" | "openSeats" | "reserved" | "appeared"> & { anchorScore: number; uncertainty?: number; isOpen?: boolean }): RankExamConfig {
-  const { anchorScore, uncertainty, isOpen, ...rest } = c;
+function constable(c: Pick<RankExamConfig, "toolSlug" | "examKey" | "examSlug" | "list" | "name" | "fullName" | "searchName" | "examDate" | "opensOn" | "posts" | "openSeats" | "reserved" | "appeared"> & { anchorScore: number; uncertainty?: number; isOpen?: boolean; answerKeyReleased?: boolean; answerKeyUrl?: string }): RankExamConfig {
+  const { anchorScore, uncertainty, isOpen, answerKeyReleased, answerKeyUrl, ...rest } = c;
   return {
     ...rest,
     board: "JKSSB",
@@ -76,7 +76,9 @@ function constable(c: Pick<RankExamConfig, "toolSlug" | "examKey" | "examSlug" |
     categories: JK_CATEGORIES,
     model: { anchorScore, anchorRank: c.openSeats, spread: 14, uncertainty: uncertainty ?? 6, selectionTilt: 2.25, sampleDoubt: 0.6, topBoost: 40, ignoreScoresFrom: 97 },
     leaderboardMaxScore: 95,
-    answerKeyReleased: false,
+    // Set both on each list of the exam when JKSSB publishes its provisional key.
+    answerKeyReleased: answerKeyReleased ?? false,
+    ...(answerKeyUrl ? { answerKeyUrl } : {}),
     patternVerified: true,
     isOpen: isOpen ?? false,
   };

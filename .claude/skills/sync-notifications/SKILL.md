@@ -42,3 +42,6 @@ Add more sources here (JKBOSE, KU, JU, JKP) only after a script exists for them.
 - Never re-announce an item on Telegram (the script handles this; don't bypass it).
 - Big exams (lakh+ candidates): also update the exam hub page (`exams` / `exam_dates` tables) when dates change.
 - When the exam in focus moves a stage, update `src/config/spotlight.ts` and `src/content/calendar.ts` in the same change (see "Operations" in CLAUDE.md).
+- Only PDFs on jkssb.nic.in count. "Solved" or unofficial answer keys and question papers going round on social media are never a source, even when a post calls them provisional (13 Dec 2026: a solved Constable key circulated within hours of the exam).
+- **Answer key for an exam with a rank predictor:** in `src/config/rank-predictor.ts`, set `answerKeyReleased: true` and `answerKeyUrl: "<official PDF>"` on every entry of that exam (both lists when there are two, e.g. the two `constable({...})` calls for Jammu division and Kashmir division). Change nothing else in that file; never touch `isOpen` or the model. Link the predictor as `/exams/<examSlug>/expected-cut-off` (one page for all lists), not `/tools/...`.
+- Two merit lists for Jammu and Kashmir are always "Jammu division" and "Kashmir division" in titles, copy and Telegram. Never write "Jammu and Kashmir" or "Jammu or Kashmir" for them: on its own that means the whole UT.
