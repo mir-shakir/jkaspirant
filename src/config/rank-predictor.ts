@@ -63,8 +63,8 @@ export interface RankExamConfig {
 const JK_CATEGORIES = ["OM", "SC", "ST-1", "ST-2", "OBC", "ALC/IB", "RBA", "EWS"];
 
 /** JK Police Constable 2026 lists: same paper and marking, one entry per merit list. */
-function constable(c: Pick<RankExamConfig, "toolSlug" | "examKey" | "examSlug" | "list" | "name" | "fullName" | "searchName" | "examDate" | "opensOn" | "posts" | "openSeats" | "reserved" | "appeared"> & { anchorScore: number; uncertainty?: number }): RankExamConfig {
-  const { anchorScore, uncertainty, ...rest } = c;
+function constable(c: Pick<RankExamConfig, "toolSlug" | "examKey" | "examSlug" | "list" | "name" | "fullName" | "searchName" | "examDate" | "opensOn" | "posts" | "openSeats" | "reserved" | "appeared"> & { anchorScore: number; uncertainty?: number; isOpen?: boolean }): RankExamConfig {
+  const { anchorScore, uncertainty, isOpen, ...rest } = c;
   return {
     ...rest,
     board: "JKSSB",
@@ -78,7 +78,7 @@ function constable(c: Pick<RankExamConfig, "toolSlug" | "examKey" | "examSlug" |
     leaderboardMaxScore: 95,
     answerKeyReleased: false,
     patternVerified: true,
-    isOpen: false,
+    isOpen: isOpen ?? false,
   };
 }
 
@@ -233,10 +233,12 @@ export const rankExams: RankExamConfig[] = [
       RBA: { posts: 93, share: 0.18, gap: 0 },
       EWS: { posts: 93, share: 0.06, gap: 15 },
     },
-    // PLACEHOLDER: no attendance figure yet.
-    appeared: 90000,
+    // JKSSB press note 12 Dec: 1.6 lakh applied, 1.3 lakh admit cards downloaded (both divisions).
+    // Assume ~1.15 lakh sat, split ~41/59 Jammu/Kashmir (no official split).
+    appeared: 47000,
     // 2024 OM cut-off 65.25 (Jammu); fewer posts now (934).
     anchorScore: 67,
+    isOpen: true,
   }),
   constable({
     toolSlug: "jkp-constable-executive-kashmir-rank-predictor",
@@ -260,9 +262,10 @@ export const rankExams: RankExamConfig[] = [
       RBA: { posts: 88, share: 0.28, gap: 0 },
       EWS: { posts: 87, share: 0.04, gap: 15 },
     },
-    appeared: 130000,
+    appeared: 68000, // see the Jammu entry
     // 2024 OM cut-off 70.25 (Kashmir); fewer posts now (881).
     anchorScore: 72,
+    isOpen: true,
   }),
   constable({
     toolSlug: "jkp-constable-armed-irp-rank-predictor",
