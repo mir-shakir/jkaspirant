@@ -335,6 +335,7 @@ async function OpenLists({ exam, lists }: { exam: RankExamConfig; lists: RankExa
   const year = exam.examDate.slice(0, 4);
   const max = exam.totalQuestions * exam.marksPerCorrect;
   const { options, omByList } = await meritListOptions(lists);
+  const sharedAll = omByList.reduce((n, l) => n + l.shared, 0);
   const updated = new Intl.DateTimeFormat("en-IN", { timeZone: "Asia/Kolkata", day: "numeric", month: "short", hour: "numeric", minute: "2-digit" }).format(new Date());
   const breadcrumbItems = [
     { name: "Exams", path: "/exams" },
@@ -370,7 +371,7 @@ async function OpenLists({ exam, lists }: { exam: RankExamConfig; lists: RankExa
       <PageHeader
         kicker={`${exam.board} · ${exam.fullName}`}
         title={`${shortName(exam)} expected cut-off ${year}`}
-        lede={`Predict your rank and see category-wise cut-offs, out of ${max}, for each merit list. Updated ${updated} IST.`}
+        lede={`Predict your rank and see category-wise cut-offs, out of ${max}, for each merit list. Updated ${updated} IST${sharedAll > 0 ? ` from ${sharedAll.toLocaleString("en-IN")} shared scores` : ""}.`}
       />
 
       <MeritLists storeKey={exam.examSlug} options={options} />

@@ -47,7 +47,7 @@ export async function meritListOptions(lists: RankExamConfig[]) {
       cutoffs: (
         <>
           <p className="mb-3 text-[13px] text-[hsl(var(--muted))]">
-            {listLabel(r.t)} · {r.t.posts} posts{r.data?.stats.total ? ` · ${r.data.stats.total.toLocaleString("en-IN")} shared scores` : ""}
+            {listLabel(r.t)} · {r.t.posts} posts
           </p>
           <CutoffCard
             examLabel={`${r.t.searchName ?? `${r.t.board} ${r.t.name}`} ${r.t.examDate.slice(0, 4)}`}

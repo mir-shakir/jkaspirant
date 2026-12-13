@@ -146,6 +146,14 @@ async function getStats(supabase: Db, examKey: string, score: number, category: 
   };
 }
 
+/** Scores shared for the whole exam, all merit lists together (the count people see). */
+async function countAcrossLists(supabase: Db, exam: RankExamConfig): Promise<number | null> {
+  const keys = getToolsForExamSlug(exam.examSlug).map((t) => t.examKey);
+  if (keys.length < 2) return null;
+  const { count, error } = await supabase.from("score_submissions").select("id", { count: "exact", head: true }).in("exam_key", keys);
+  return error ? null : count ?? null;
+}
+
 /** Top scores from people who chose to appear. `ready` is false until migration 007 has run. */
 async function getLeaderboard(supabase: Db, exam: RankExamConfig) {
   const { data, error } = await supabase
@@ -185,9 +193,9 @@ export async function GET(req: NextRequest) {
       const stats = await getStats(supabase, exam.examKey, Number(row.score), row.category);
       return withDevice(NextResponse.json({ mine: publicRow(exam, row), stats }), deviceId);
     }
-    const [stats, board] = await Promise.all([getStats(supabase, exam.examKey, 0, exam.categories[0]), getLeaderboard(supabase, exam)]);
+    const [stats, board, examTotal] = await Promise.all([getStats(supabase, exam.examKey, 0, exam.categories[0]), getLeaderboard(supabase, exam), countAcrossLists(supabase, exam)]);
     return NextResponse.json(
-      { total: stats.total, histogram: stats.histogram, board, ok: true },
+      { total: stats.total, examTotal: examTotal ?? stats.total, histogram: stats.histogram, board, ok: true },
       { headers: { "cache-control": "public, max-age=10, s-maxage=20, stale-while-revalidate=60" } }
     );
   } catch (e) {
