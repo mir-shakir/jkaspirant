@@ -66,7 +66,10 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   if (!t) return {};
   const year = t.examDate.slice(0, 4);
   return buildMetadata({
-    title: `${searchName(t)} Expected Cut-off ${year}: Category-wise (OM, SC, ST, OBC, RBA, EWS)`,
+    title: t.isOpen
+      ? `${searchName(t)} Expected Cut-off ${year} & Rank Predictor: Category-wise`
+      : `${searchName(t)} Expected Cut-off ${year}: Category-wise (OM, SC, ST, OBC, RBA, EWS)`,
+    ogImage: `/og/rank/${t.examSlug}`,
     description: t.isOpen
       ? `${t.fullName} ${year} expected cut-off for every category, out of ${t.totalQuestions * t.marksPerCorrect}, from the scores aspirants are sharing. ${t.posts} posts. Updated through the day.`
       : `${t.fullName} ${year} expected cut-off, category-wise, from ${t.opensOn ?? "the exam day"}. Previous year cut-off, ${t.posts} posts by category and the exam pattern.`,
