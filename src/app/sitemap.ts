@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { siteConfig } from "@/config/site";
-import { rankExams } from "@/config/rank-predictor";
+import { rankExams, toolHref } from "@/config/rank-predictor";
 import { examFacts } from "@/content/exams";
 import { resultSheets } from "@/content/results";
 import { papers as practicePapers, practiceUpdated } from "@/practice/papers";
@@ -47,9 +47,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: url("/tools"), changeFrequency: "weekly", priority: 0.7 },
     { url: url("/practice"), lastModified: practiceUpdated, changeFrequency: "weekly", priority: 0.7 },
     ...practicePapers.map((p) => ({ url: url(`/practice/${p.slug}`), lastModified: practiceUpdated, changeFrequency: "monthly" as const, priority: 0.8 })),
-    ...rankExams.map((t) => ({ url: url(`/tools/${t.toolSlug}`), lastModified: now, changeFrequency: "hourly" as const, priority: 0.9 })),
+    // Per-list tools that redirect to the one expected cut-off page are left out.
+    ...rankExams
+      .filter((t) => toolHref(t) === `/tools/${t.toolSlug}`)
+      .map((t) => ({ url: url(`/tools/${t.toolSlug}`), lastModified: now, changeFrequency: "hourly" as const, priority: 0.9 })),
     ...rankExams
       .filter((t) => !t.closedOn)
+      .filter((t, i, all) => all.findIndex((x) => x.examSlug === t.examSlug && !x.closedOn) === i)
       .map((t) => ({ url: url(`/exams/${t.examSlug}/expected-cut-off`), lastModified: now, changeFrequency: (t.isOpen ? "hourly" : "daily") as "hourly" | "daily", priority: 0.9 })),
     ...Object.values(examFacts)
       .filter((f) => f.pastCutoffs)

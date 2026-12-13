@@ -344,3 +344,18 @@ export function getToolForExamSlug(examSlug: string) {
 export function getToolsForExamSlug(examSlug: string) {
   return rankExams.filter((e) => e.examSlug === examSlug);
 }
+
+/** URL value for a merit list, e.g. "Jammu" → "jammu", "Armed/IRP" → "armed-irp". */
+export const listParam = (list: string) => list.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+/**
+ * Where to send people for a tool. While an exam with several merit lists is
+ * open, everything lives on one page (the expected cut-off page with a list
+ * chooser); the per-list /tools pages redirect there.
+ */
+export function toolHref(t: RankExamConfig) {
+  if (t.list && t.isOpen && !t.closedOn && getToolsForExamSlug(t.examSlug).filter((x) => x.isOpen).length > 1) {
+    return `/exams/${t.examSlug}/expected-cut-off?list=${listParam(t.list)}`;
+  }
+  return `/tools/${t.toolSlug}`;
+}

@@ -1,9 +1,7 @@
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import type { Metadata } from "next";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { RankPredictor } from "@/components/rank/RankPredictor";
-import { MeritLists } from "@/components/rank/MeritLists";
-import { meritListOptions } from "@/components/rank/meritListOptions";
 import { CutoffCard } from "@/components/rank/CutoffCard";
 import { expectedCutoffs } from "@/lib/rank";
 import { getCutoffStats } from "@/lib/queries/rank";
@@ -17,7 +15,7 @@ import { TelegramNudge } from "@/components/TelegramNudge";
 import { CATEGORIES, getExamFacts } from "@/content/exams";
 import { GroupList, PageHeader, Row } from "@/components/ui";
 import { buildMetadata, buildBreadcrumbJsonLd } from "@/lib/seo";
-import { getRankExam, getToolsForExamSlug, rankExams } from "@/config/rank-predictor";
+import { getRankExam, rankExams, toolHref } from "@/config/rank-predictor";
 
 interface PageProps {
   params: { tool: string };
@@ -82,10 +80,9 @@ export default async function RankToolPage({ params }: PageProps) {
   const snap = exam.closedOn ? getRankSnapshot(exam.examKey) : null;
   if (snap) return <Closed exam={exam} year={year} snap={snap} />;
   if (!exam.isOpen) return <NotOpenYet exam={exam} year={year} />;
-  // Exams with several merit lists (Jammu division / Kashmir division) use the
-  // same chooser as the expected cut-off page, opened on this page's list.
-  const openLists = exam.list ? getToolsForExamSlug(exam.examSlug).filter((t) => t.isOpen) : [];
-  const lists = openLists.length > 1 ? (await meritListOptions(openLists)).options : null;
+  // Open exams with several merit lists live on one page (expected cut-off, with a list chooser).
+  const home = toolHref(exam);
+  if (home !== `/tools/${exam.toolSlug}`) permanentRedirect(home);
   const cutoffData = await getCutoffStats(exam.examKey);
   const cutoffs = cutoffData ? expectedCutoffs(exam, cutoffData.stats, cutoffData.catCounts) : null;
   const breadcrumbItems = [
@@ -140,10 +137,6 @@ export default async function RankToolPage({ params }: PageProps) {
         </GroupList>
       )}
 
-      {lists ? (
-        <MeritLists storeKey={exam.examSlug} options={lists} initial={exam.list} />
-      ) : (
-        <>
       <div className="mt-5">
         <RankPredictor
           exam={{
@@ -177,8 +170,6 @@ export default async function RankToolPage({ params }: PageProps) {
 
       <SpreadSection exam={exam} data={cutoffData} cutoffs={cutoffs} />
       <CategoryTable exam={exam} data={cutoffData} cutoffs={cutoffs} />
-        </>
-      )}
       <PaperSection exam={exam} />
 
       <GroupList className="mt-8">
@@ -195,7 +186,7 @@ export default async function RankToolPage({ params }: PageProps) {
         {rankExams
           .filter((t) => t.closedOn)
           .map((t) => (
-            <Row key={t.toolSlug} href={`/tools/${t.toolSlug}`} title={`${t.fullName} ${t.examDate.slice(0, 4)}: cut-offs and scores`} sub="How the last JKSSB rank predictor ended" />
+            <Row key={t.toolSlug} href={toolHref(t)} title={`${t.fullName} ${t.examDate.slice(0, 4)}: cut-offs and scores`} sub="How the last JKSSB rank predictor ended" />
           ))}
       </GroupList>
 
@@ -529,7 +520,7 @@ function Closed({ exam, year, snap }: { exam: NonNullable<ReturnType<typeof getR
         {rankExams
           .filter((t) => t.toolSlug !== exam.toolSlug && !t.closedOn)
           .flatMap((t) => [
-            <Row key={t.toolSlug} href={`/tools/${t.toolSlug}`} title={`${t.fullName} rank predictor`} sub={t.isOpen ? "Open now" : `Opens ${t.opensOn ?? "after the exam"}`} />,
+            <Row key={t.toolSlug} href={toolHref(t)} title={`${t.fullName} rank predictor`} sub={t.isOpen ? "Open now" : `Opens ${t.opensOn ?? "after the exam"}`} />,
             ...(t.isOpen
               ? [<Row key={`${t.toolSlug}-cut`} href={`/exams/${t.examSlug}/expected-cut-off`} title={`${t.fullName} ${t.examDate.slice(0, 4)} expected cut-off`} sub="Category-wise, updated through the day" />]
               : []),

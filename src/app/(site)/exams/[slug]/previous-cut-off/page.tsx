@@ -4,7 +4,7 @@ import { Breadcrumb } from "@/components/Breadcrumb";
 import { CategoryTable } from "@/components/exam/ExamFactsView";
 import { TelegramNudge } from "@/components/TelegramNudge";
 import { GroupList, PageHeader, Row } from "@/components/ui";
-import { rankExams } from "@/config/rank-predictor";
+import { rankExams, toolHref } from "@/config/rank-predictor";
 import { CATEGORIES, examFacts, getExamFacts, type ExamFacts } from "@/content/exams";
 import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
 import { papersForExam } from "@/practice/papers";
@@ -140,7 +140,7 @@ export default function PreviousCutoffPage({ params }: { params: { slug: string 
             sub={tool.isOpen ? "Category-wise, updated through the day" : `Opens ${tool.opensOn ?? "after the exam"}`}
           />
         )}
-        {tool && <Row href={`/tools/${tool.toolSlug}`} title={`${tool.fullName} rank predictor`} sub={tool.isOpen ? "Open now" : `Opens ${tool.opensOn ?? "after the exam"}`} />}
+        {tool && <Row href={toolHref(tool)} title={`${tool.fullName} rank predictor`} sub={tool.isOpen ? "Open now" : `Opens ${tool.opensOn ?? "after the exam"}`} />}
         <Row href={`/exams/${f.slug}`} title={`${f.title} exam page`} sub="Exam date, posts, syllabus and official notices" />
       </GroupList>
 

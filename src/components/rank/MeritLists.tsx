@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { RankPredictor, type RankPredictorExam } from "@/components/rank/RankPredictor";
+import { listParam } from "@/config/rank-predictor";
 
 export interface MeritListOption {
   key: string;
@@ -31,6 +32,14 @@ export function MeritLists({ storeKey, options, initial }: { storeKey: string; o
   useEffect(() => {
     if (initial) return; // a page for one division opens on that division
     try {
+      // A link for one list (?list=kashmir, from the old per-list pages) opens on it.
+      const asked = new URLSearchParams(window.location.search).get("list");
+      const fromLink = asked ? options.find((o) => listParam(o.key) === asked.toLowerCase())?.key : undefined;
+      if (fromLink) {
+        setChosen(fromLink);
+        setView(fromLink);
+        return;
+      }
       const keep = window.localStorage.getItem(memory);
       const saved = keep ?? options.find((o) => window.localStorage.getItem(`jka:rank:${o.exam.examKey}`))?.key ?? null;
       if (saved && options.some((o) => o.key === saved)) {
