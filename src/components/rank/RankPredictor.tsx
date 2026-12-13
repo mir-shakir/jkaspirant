@@ -40,6 +40,8 @@ export interface Mine {
 
 interface PublicData {
   total: number;
+  /** All merit lists of the exam together: the count shown to people. */
+  examTotal: number;
   histogram: ShareStats["histogram"];
   board: Board;
 }
@@ -103,7 +105,7 @@ export function RankPredictor({ exam, aboveBoard }: { exam: RankPredictorExam; a
     fetch(`/api/rank?exam=${encodeURIComponent(exam.examKey)}`)
       .then((r) => (r.ok ? r.json() : null))
       .then((d) => {
-        if (d && Array.isArray(d.histogram)) setPub({ total: d.total ?? 0, histogram: d.histogram, board: d.board ?? { ready: false, entries: [] } });
+        if (d && Array.isArray(d.histogram)) setPub({ total: d.total ?? 0, examTotal: d.examTotal ?? d.total ?? 0, histogram: d.histogram, board: d.board ?? { ready: false, entries: [] } });
       })
       .catch(() => {});
   }, [exam.examKey]);
@@ -198,7 +200,7 @@ export function RankPredictor({ exam, aboveBoard }: { exam: RankPredictorExam; a
       if (data.locked && data.mine) setNote("This phone has already used its one correction, so your saved score is shown.");
       setMine(data.mine ?? localMine);
       setStats(data.stats ?? null);
-      if (data.board) setPub((prev) => (prev ? { ...prev, board: data.board, total: data.stats?.total ?? prev.total } : prev));
+      if (data.board) setPub((prev) => (prev ? { ...prev, board: data.board, total: data.stats?.total ?? prev.total, examTotal: prev.examTotal + Math.max(0, (data.stats?.total ?? prev.total) - prev.total) } : prev));
       remember(data.mine ?? localMine);
       track(editing ? "score_corrected" : "rank_predicted", {
         category,
@@ -355,7 +357,7 @@ export function RankPredictor({ exam, aboveBoard }: { exam: RankPredictorExam; a
 
       {aboveBoard}
 
-      {boardReady && pub && <Leaderboard board={pub.board} mine={mine} total={pub.total} onChange={setBoard} />}
+      {boardReady && pub && <Leaderboard board={pub.board} mine={mine} total={pub.examTotal} onChange={setBoard} />}
     </div>
   );
 }
@@ -559,7 +561,8 @@ function Details({ exam, prediction: p, stats, mine }: { exam: RankPredictorExam
   }, [stats]);
   const maxCount = Math.max(1, ...histogram.map((h) => h.count));
   const blank = exam.totalQuestions - mine.correct - mine.wrong;
-  const showShared = stats !== null && stats.total >= 10;
+  // A small "#3 of 19" undersells the tool; show the position once the list has enough scores.
+  const showShared = stats !== null && stats.total >= 50;
 
   return (
     <details className="group mt-4 border-y">
