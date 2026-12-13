@@ -216,9 +216,9 @@ export const rankExams: RankExamConfig[] = [
     examKey: "jkp-constable-executive-2026-jammu",
     examSlug: "constable-executive",
     list: "Jammu",
-    name: "Constable (Executive) Jammu",
+    name: "Constable (Executive), Jammu division",
     fullName: "JK Police Constable (Executive), Jammu division",
-    searchName: "JKP Constable (Executive) Jammu",
+    searchName: "JKP Constable (Executive) Jammu division",
     examDate: "2026-12-13",
     opensOn: "13 Dec, after the exam",
     // Advertisement 12 of 2025, Division Jammu: 375 + 75 + 93 + 93 + 75 + 37 + 93 + 93 = 934.
@@ -245,9 +245,9 @@ export const rankExams: RankExamConfig[] = [
     examKey: "jkp-constable-executive-2026-kashmir",
     examSlug: "constable-executive",
     list: "Kashmir",
-    name: "Constable (Executive) Kashmir",
+    name: "Constable (Executive), Kashmir division",
     fullName: "JK Police Constable (Executive), Kashmir division",
-    searchName: "JKP Constable (Executive) Kashmir",
+    searchName: "JKP Constable (Executive) Kashmir division",
     examDate: "2026-12-13",
     opensOn: "13 Dec, after the exam",
     // Advertisement 12 of 2025, Division Kashmir: 353 + 70 + 88 + 88 + 72 + 35 + 88 + 87 = 881.
@@ -343,4 +343,19 @@ export function getToolForExamSlug(examSlug: string) {
 /** Every tool for the exam: one per merit list (Jammu / Kashmir, Armed/IRP / SDRF). */
 export function getToolsForExamSlug(examSlug: string) {
   return rankExams.filter((e) => e.examSlug === examSlug);
+}
+
+/** URL value for a merit list, e.g. "Jammu" → "jammu", "Armed/IRP" → "armed-irp". */
+export const listParam = (list: string) => list.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+/**
+ * Where to send people for a tool. While an exam with several merit lists is
+ * open, everything lives on one page (the expected cut-off page with a list
+ * chooser); the per-list /tools pages redirect there.
+ */
+export function toolHref(t: RankExamConfig) {
+  if (t.list && t.isOpen && !t.closedOn && getToolsForExamSlug(t.examSlug).filter((x) => x.isOpen).length > 1) {
+    return `/exams/${t.examSlug}/expected-cut-off?list=${listParam(t.list)}`;
+  }
+  return `/tools/${t.toolSlug}`;
 }

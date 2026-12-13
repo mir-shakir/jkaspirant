@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { GroupList, PageHeader, Row } from "@/components/ui";
-import { rankExams } from "@/config/rank-predictor";
+import { rankExams, toolHref } from "@/config/rank-predictor";
 import { getExamFacts } from "@/content/exams";
 import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
 import { OptionContent, QuestionBody } from "@/practice/components/QuestionText";
@@ -196,7 +196,7 @@ export default function PaperPage({ params }: { params: { paper: string } }) {
           <Row key={`${e.slug}-pc`} href={`/exams/${e.slug}/previous-cut-off`} title={`${e.title}: ${p.year} cut-off`} sub="Category-wise, from the final selection list" />
         ))}
         {tools.map((t) => (
-          <Row key={t.toolSlug} href={`/tools/${t.toolSlug}`} title={`${t.fullName} rank predictor`} sub={t.isOpen ? "Open now" : `Opens ${t.opensOn ?? "after the exam"}`} />
+          <Row key={t.toolSlug} href={toolHref(t)} title={`${t.fullName} rank predictor`} sub={t.isOpen ? "Open now" : `Opens ${t.opensOn ?? "after the exam"}`} />
         ))}
       </GroupList>
 

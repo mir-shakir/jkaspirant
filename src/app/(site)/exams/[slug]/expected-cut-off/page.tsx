@@ -3,6 +3,8 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { CutoffCard } from "@/components/rank/CutoffCard";
+import { MeritLists } from "@/components/rank/MeritLists";
+import { listLabel, meritListOptions } from "@/components/rank/meritListOptions";
 import { CategoryTable, PaperSection, SpreadSection, roundCut } from "@/components/rank/CutoffSections";
 import { TelegramNudge } from "@/components/TelegramNudge";
 import { GroupList, PageHeader, Row } from "@/components/ui";
@@ -43,7 +45,6 @@ function toolFor(slug: string): RankExamConfig | null {
 }
 
 /** "Jammu" -> "Jammu division"; other lists keep their name. */
-const listLabel = (t: RankExamConfig) => (t.list === "Jammu" || t.list === "Kashmir" ? `${t.list} division` : t.list ?? "");
 
 /** Practice papers for the exam, as rows. */
 function PracticeRows({ slug }: { slug: string }) {
@@ -330,16 +331,7 @@ function Locked({ exam, lists }: { exam: RankExamConfig; lists: RankExamConfig[]
 async function OpenLists({ exam, lists }: { exam: RankExamConfig; lists: RankExamConfig[] }) {
   const year = exam.examDate.slice(0, 4);
   const max = exam.totalQuestions * exam.marksPerCorrect;
-  const results = await Promise.all(
-    lists.map(async (t) => {
-      const data = await getCutoffStats(t.examKey);
-      return { t, data, cutoffs: expectedCutoffs(t, data?.stats ?? null, data?.catCounts ?? {}) };
-    })
-  );
-  const omOf = (r: (typeof results)[number]) => {
-    const v = r.cutoffs.find((c) => c.category === "OM")?.cutoff;
-    return v === undefined ? "–" : String(roundCut(v));
-  };
+  const { options, omByList } = await meritListOptions(lists);
   const updated = new Intl.DateTimeFormat("en-IN", { timeZone: "Asia/Kolkata", day: "numeric", month: "short", hour: "numeric", minute: "2-digit" }).format(new Date());
   const breadcrumbItems = [
     { name: "Exams", path: "/exams" },
@@ -349,7 +341,7 @@ async function OpenLists({ exam, lists }: { exam: RankExamConfig; lists: RankExa
   const faqs = [
     {
       q: `What is the expected cut-off for ${searchName(exam)} ${year}?`,
-      a: `Open merit (OM), out of ${max}: ${results.map((r) => `${listLabel(r.t)} about ${omOf(r)}`).join(", ")}. Each list has its own merit list. These move as more aspirants share their scores.`,
+      a: `Open merit (OM), out of ${max}: ${omByList.map((r) => `${r.label} about ${r.om}`).join(", ")}. Each division has its own merit list. These move as more aspirants share their scores.`,
     },
     {
       q: "Will the cut-off change after the answer key?",
@@ -375,38 +367,10 @@ async function OpenLists({ exam, lists }: { exam: RankExamConfig; lists: RankExa
       <PageHeader
         kicker={`${exam.board} · ${exam.fullName}`}
         title={`${shortName(exam)} expected cut-off ${year}`}
-        lede={`Category-wise, out of ${max}, for each merit list. Updated ${updated} IST.`}
+        lede={`Predict your rank and see category-wise cut-offs, out of ${max}, for each merit list. Updated ${updated} IST.`}
       />
 
-      <nav aria-label="Merit lists" className="no-scrollbar -mx-4 mt-4 flex gap-2 overflow-x-auto px-4">
-        {results.map((r) => (
-          <a key={r.t.examKey} href={`#${r.t.examKey}`} className="chip">
-            {listLabel(r.t)} · OM {omOf(r)}
-          </a>
-        ))}
-      </nav>
-
-      {results.map((r) => (
-        <section key={r.t.examKey} id={r.t.examKey} className="mt-8 scroll-mt-20" aria-labelledby={`h-${r.t.examKey}`}>
-          <h2 id={`h-${r.t.examKey}`} className="text-[21px]">
-            {listLabel(r.t)}
-          </h2>
-          <p className="mb-3 mt-0.5 text-[13px] text-[hsl(var(--muted))]">
-            {r.t.posts} posts{r.data?.stats.total ? ` · ${r.data.stats.total.toLocaleString("en-IN")} shared scores` : ""}
-          </p>
-          <CutoffCard
-            examLabel={`${searchName(r.t)} ${year}`}
-            cutoffs={r.cutoffs.map((c) => ({ ...c, cutoff: roundCut(c.cutoff) }))}
-            shared={r.data?.stats.total ?? 0}
-            updatedAt={new Date()}
-            outOf={max}
-          />
-          <GroupList className="mt-3">
-            <Row href={`/tools/${r.t.toolSlug}`} title={`Predict your rank: ${listLabel(r.t)}`} sub="Enter your right and wrong answers" />
-          </GroupList>
-          <CategoryTable exam={r.t} data={r.data} cutoffs={r.cutoffs} headingId={`table-${r.t.examKey}`} />
-        </section>
-      ))}
+      <MeritLists storeKey={exam.examSlug} options={options} />
 
       {exam.answerKeyReleased && exam.answerKeyUrl && (
         <GroupList className="mt-6">

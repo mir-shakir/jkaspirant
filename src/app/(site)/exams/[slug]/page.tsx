@@ -7,7 +7,7 @@ import { GroupList, Row, Section } from "@/components/ui";
 import { buildMetadata, buildExamJsonLd, buildBreadcrumbJsonLd } from "@/lib/seo";
 import { getCutoffs, getExamBySlug, getExamSlugs, getExamSections } from "@/lib/queries/exams";
 import { getNotificationsForExam } from "@/lib/queries/notifications";
-import { getToolsForExamSlug } from "@/config/rank-predictor";
+import { getToolsForExamSlug, toolHref } from "@/config/rank-predictor";
 import { nextEventForExam, relativeDay, upcomingEvents } from "@/content/calendar";
 import { getExamFacts } from "@/content/exams";
 import { fmtDuration, papers as practicePapers } from "@/practice/papers";
@@ -81,7 +81,7 @@ export default async function ExamOverviewPage({ params }: PageProps) {
       {rankTools.map((rankTool, i) => (
         <Link
           key={rankTool.toolSlug}
-          href={`/tools/${rankTool.toolSlug}`}
+          href={toolHref(rankTool)}
           className={`${i === 0 ? "mt-5" : "mt-3"} flex items-center justify-between gap-3 rounded-2xl bg-[hsl(var(--focus))] px-4 py-4 text-[hsl(var(--focus-fg))]`}
         >
           <span>

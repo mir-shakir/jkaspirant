@@ -1,4 +1,4 @@
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import type { Metadata } from "next";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { RankPredictor } from "@/components/rank/RankPredictor";
@@ -15,7 +15,7 @@ import { TelegramNudge } from "@/components/TelegramNudge";
 import { CATEGORIES, getExamFacts } from "@/content/exams";
 import { GroupList, PageHeader, Row } from "@/components/ui";
 import { buildMetadata, buildBreadcrumbJsonLd } from "@/lib/seo";
-import { getRankExam, rankExams } from "@/config/rank-predictor";
+import { getRankExam, rankExams, toolHref } from "@/config/rank-predictor";
 
 interface PageProps {
   params: { tool: string };
@@ -80,6 +80,9 @@ export default async function RankToolPage({ params }: PageProps) {
   const snap = exam.closedOn ? getRankSnapshot(exam.examKey) : null;
   if (snap) return <Closed exam={exam} year={year} snap={snap} />;
   if (!exam.isOpen) return <NotOpenYet exam={exam} year={year} />;
+  // Open exams with several merit lists live on one page (expected cut-off, with a list chooser).
+  const home = toolHref(exam);
+  if (home !== `/tools/${exam.toolSlug}`) permanentRedirect(home);
   const cutoffData = await getCutoffStats(exam.examKey);
   const cutoffs = cutoffData ? expectedCutoffs(exam, cutoffData.stats, cutoffData.catCounts) : null;
   const breadcrumbItems = [
@@ -183,7 +186,7 @@ export default async function RankToolPage({ params }: PageProps) {
         {rankExams
           .filter((t) => t.closedOn)
           .map((t) => (
-            <Row key={t.toolSlug} href={`/tools/${t.toolSlug}`} title={`${t.fullName} ${t.examDate.slice(0, 4)}: cut-offs and scores`} sub="How the last JKSSB rank predictor ended" />
+            <Row key={t.toolSlug} href={toolHref(t)} title={`${t.fullName} ${t.examDate.slice(0, 4)}: cut-offs and scores`} sub="How the last JKSSB rank predictor ended" />
           ))}
       </GroupList>
 
@@ -517,7 +520,7 @@ function Closed({ exam, year, snap }: { exam: NonNullable<ReturnType<typeof getR
         {rankExams
           .filter((t) => t.toolSlug !== exam.toolSlug && !t.closedOn)
           .flatMap((t) => [
-            <Row key={t.toolSlug} href={`/tools/${t.toolSlug}`} title={`${t.fullName} rank predictor`} sub={t.isOpen ? "Open now" : `Opens ${t.opensOn ?? "after the exam"}`} />,
+            <Row key={t.toolSlug} href={toolHref(t)} title={`${t.fullName} rank predictor`} sub={t.isOpen ? "Open now" : `Opens ${t.opensOn ?? "after the exam"}`} />,
             ...(t.isOpen
               ? [<Row key={`${t.toolSlug}-cut`} href={`/exams/${t.examSlug}/expected-cut-off`} title={`${t.fullName} ${t.examDate.slice(0, 4)} expected cut-off`} sub="Category-wise, updated through the day" />]
               : []),

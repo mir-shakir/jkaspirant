@@ -5,7 +5,7 @@ import { TelegramNudge } from "@/components/TelegramNudge";
 import { GroupList, Row, categoryLabels, formatLongDate } from "@/components/ui";
 import { buildMetadata, buildBreadcrumbJsonLd } from "@/lib/seo";
 import { getNotificationBySlug, getNotificationSlugs } from "@/lib/queries/notifications";
-import { rankExams } from "@/config/rank-predictor";
+import { rankExams, toolHref } from "@/config/rank-predictor";
 import { upcomingEvents } from "@/content/calendar";
 import { papers as practicePapers } from "@/practice/papers";
 import { siteConfig } from "@/config/site";
@@ -102,7 +102,7 @@ export default async function NotificationDetailPage({ params }: PageProps) {
 
       <GroupList className="mt-8">
         {rankTools.map((t) => (
-          <Row key={t.toolSlug} href={`/tools/${t.toolSlug}`} title={`Predict your ${t.name} rank`} sub="Score and expected rank in under a minute" />
+          <Row key={t.toolSlug} href={toolHref(t)} title={`Predict your ${t.name} rank`} sub="Score and expected rank in under a minute" />
         ))}
         {practice.map((pp) => (
           <Row key={pp.slug} href={`/practice/${pp.slug}`} title={`Practise the ${pp.searchName} ${pp.year} paper`} sub="Before the exam: timed test with answers and your score" />

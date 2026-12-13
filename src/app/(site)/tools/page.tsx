@@ -1,7 +1,7 @@
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { GroupList, PageHeader, Row, Section } from "@/components/ui";
 import { buildMetadata, buildBreadcrumbJsonLd } from "@/lib/seo";
-import { rankExams } from "@/config/rank-predictor";
+import { rankExams, toolHref } from "@/config/rank-predictor";
 
 export const metadata = buildMetadata({
   title: "JKSSB Tools — Rank Predictor, Cut-offs, Result Search, Age Checker",
@@ -25,7 +25,7 @@ export default function ToolsPage() {
           {open.map((e) => (
             <Row
               key={e.toolSlug}
-              href={`/tools/${e.toolSlug}`}
+              href={toolHref(e)}
               title={`${e.board} ${e.name} ${e.examDate.slice(0, 4)}`}
               sub={
                 e.closedOn
