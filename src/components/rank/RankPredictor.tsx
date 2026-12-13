@@ -93,8 +93,10 @@ export function RankPredictor({ exam, aboveBoard }: { exam: RankPredictorExam; a
       try {
         storage()?.setItem(draftKey, JSON.stringify({ correct: m.correct, wrong: m.wrong, category: m.category, score: m.score }));
       } catch {}
+      // Lets a merit-list chooser lock to this list (one score per phone per exam).
+      if (typeof window !== "undefined") window.dispatchEvent(new CustomEvent("jka:rank-saved", { detail: exam.examKey }));
     },
-    [draftKey]
+    [draftKey, exam.examKey]
   );
 
   const loadPublic = useCallback(() => {
@@ -114,7 +116,7 @@ export function RankPredictor({ exam, aboveBoard }: { exam: RankPredictorExam; a
         body: JSON.stringify({ exam: exam.examKey, deviceId: getDeviceId(), ...payload }),
       });
       const data = await res.json();
-      if (!res.ok) throw new Error(data.error || "Something went wrong");
+      if (!res.ok) throw Object.assign(new Error(data.error || "Something went wrong"), { status: res.status });
       return data;
     },
     [exam.examKey]
@@ -204,7 +206,13 @@ export function RankPredictor({ exam, aboveBoard }: { exam: RankPredictorExam; a
         saved: !!data.saved && !data.locked,
         joined_board: !!(joinBoard && masked),
       });
-    } catch {
+    } catch (err) {
+      // Score already saved in the other merit list of this exam: say so, show nothing.
+      if ((err as { status?: number }).status === 409) {
+        setError((err as Error).message);
+        setBusy(false);
+        return;
+      }
       track("rank_predicted", { category, saved: false });
       // Still give the estimate; it just isn't counted yet.
       setMine(localMine);

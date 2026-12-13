@@ -24,6 +24,9 @@ export interface MeritListOption {
 export function MeritLists({ storeKey, options, initial }: { storeKey: string; options: MeritListOption[]; initial?: string }) {
   const [chosen, setChosen] = useState<string | null>(initial ?? null);
   const [view, setView] = useState(initial ?? options[0]?.key ?? "");
+  // The list this phone saved a score in. One score per phone per exam, so the
+  // choice locks once a rank is calculated; the cut-off switch below stays free.
+  const [savedIn, setSavedIn] = useState<string | null>(null);
   // "division" for Jammu division / Kashmir division; never "Jammu or Kashmir", which reads as the whole UT.
   const noun = options.every((o) => o.label.endsWith("division")) ? "division" : "merit list";
   const memory = `jka:list:${storeKey}`;
@@ -40,8 +43,15 @@ export function MeritLists({ storeKey, options, initial }: { storeKey: string; o
         setView(fromLink);
         return;
       }
+      const scored = options.find((o) => window.localStorage.getItem(`jka:rank:${o.exam.examKey}`))?.key ?? null;
+      if (scored) {
+        setSavedIn(scored);
+        setChosen(scored);
+        setView(scored);
+        return;
+      }
       const keep = window.localStorage.getItem(memory);
-      const saved = keep ?? options.find((o) => window.localStorage.getItem(`jka:rank:${o.exam.examKey}`))?.key ?? null;
+      const saved = keep;
       if (saved && options.some((o) => o.key === saved)) {
         setChosen(saved);
         setView(saved);
@@ -49,7 +59,18 @@ export function MeritLists({ storeKey, options, initial }: { storeKey: string; o
     } catch {}
   }, [memory, options, initial]);
 
+  // Lock as soon as a rank is calculated on this page.
+  useEffect(() => {
+    const onSaved = (e: Event) => {
+      const key = options.find((o) => o.exam.examKey === (e as CustomEvent<string>).detail)?.key;
+      if (key) setSavedIn((prev) => prev ?? key);
+    };
+    window.addEventListener("jka:rank-saved", onSaved);
+    return () => window.removeEventListener("jka:rank-saved", onSaved);
+  }, [options]);
+
   const choose = (key: string) => {
+    if (savedIn && key !== savedIn) return;
     setChosen(key);
     setView(key);
     try {
@@ -65,20 +86,26 @@ export function MeritLists({ storeKey, options, initial }: { storeKey: string; o
         <h2 id="predict-title" className="text-[21px]">
           Predict your rank
         </h2>
-        <p className="mb-3 mt-0.5 text-[13px] text-[hsl(var(--muted))]">{`Pick your ${noun} first. Each ${noun} has its own posts and cut-off.`}</p>
+        {savedIn ? (
+          <div className="mb-3" />
+        ) : (
+          <p className="mb-3 mt-0.5 text-[13px] text-[hsl(var(--muted))]">{`Pick your ${noun} first. Each ${noun} has its own posts and cut-off.`}</p>
+        )}
         <div role="radiogroup" aria-label={`Your ${noun}`} className="grid grid-cols-2 gap-2">
           {options.map((o) => {
             const on = o.key === chosen;
+            const locked = !!savedIn && o.key !== savedIn;
             return (
               <button
                 key={o.key}
                 type="button"
                 role="radio"
                 aria-checked={on}
+                disabled={locked}
                 onClick={() => choose(o.key)}
                 className={`min-h-[56px] rounded-xl border px-3 py-2 text-left transition-colors ${
                   on ? "border-[hsl(var(--accent))] bg-[hsl(var(--accent)/0.1)] ring-1 ring-[hsl(var(--accent))]" : "border-[hsl(var(--line))] bg-[hsl(var(--panel))]"
-                }`}
+                } ${locked ? "cursor-not-allowed opacity-45" : ""}`}
               >
                 <span className="block text-[15px] font-semibold">{on ? "✓ " : ""}{o.label}</span>
                 <span className="block text-[12.5px] text-[hsl(var(--muted))]">{o.sub}</span>
