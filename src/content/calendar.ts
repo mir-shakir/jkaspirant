@@ -26,6 +26,7 @@ const ADVT04_UPDATE = "/notifications/jkssb-advt-04-2026-apply-dates";
 const SI_KEY_UPDATE = "/notifications/jk-police-si-provisional-answer-key-2026";
 const JE_CIVIL_APPLY = "/notifications/jkssb-junior-engineer-civil-how-to-apply-2026";
 const FAA_KEY_UPDATE = "/notifications/jkssb-faa-provisional-answer-key-2026";
+const CONSTABLE_KEY_UPDATE = "/notifications/jkp-constable-executive-provisional-answer-key-2026";
 const ADVT12_UPDATE = "/notifications/jkssb-advt-12-2026-notification";
 
 export const calendarEvents: CalendarEvent[] = [
@@ -42,6 +43,8 @@ export const calendarEvents: CalendarEvent[] = [
   { date: "2026-12-04", title: "Class-IV (MTS): last date to apply", board: "JKSSB", kind: "deadline", note: "Extended from 27 Nov", examSlug: "class-iv-mts", href: MTS_UPDATE },
   { date: "2026-12-09", title: "Constable (Executive) admit card", board: "JKSSB", kind: "admit_card", note: "On jkssb.nic.in", examSlug: "constable-executive", href: "/notifications/jkp-constable-executive-admit-card-2026" },
   { date: "2026-12-13", title: "Constable (Executive) exam", board: "JKSSB", kind: "exam", examSlug: "constable-executive", href: CONSTABLE_UPDATE },
+  { date: "2026-12-14", title: "Constable (Executive) answer key objections open", board: "JKSSB", kind: "deadline", note: "Three working days, in person", examSlug: "constable-executive", href: CONSTABLE_KEY_UPDATE },
+  { date: "2026-12-16", title: "Constable (Executive) objections: last day", board: "JKSSB", kind: "deadline", note: "Third working day from 14 Dec", examSlug: "constable-executive", tentative: true, href: CONSTABLE_KEY_UPDATE },
   { date: "2026-12-16", title: "Machineman, Binder, Head Weaver & more: applications open", board: "JKSSB", kind: "deadline", note: "Advt 04 of 2026 · 130 posts", href: ADVT04_UPDATE },
   { date: "2026-12-20", title: "Constable (Armed / IRP / SDRF) exam", board: "JKSSB", kind: "exam", examSlug: "constable-armed-irp-sdrf", href: CONSTABLE_UPDATE },
   { date: "2026-12-22", title: "Junior Engineer (Mechanical): last date to apply", board: "JKSSB", kind: "deadline", note: "11:59 PM", examSlug: "junior-engineer-mechanical", href: JE_MECH_UPDATE },

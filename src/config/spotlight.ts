@@ -18,15 +18,15 @@ export interface Spotlight {
 
 export const spotlight: Spotlight | null = {
   exam: "JK Police Constable 2026",
-  headline: "Executive exam done. Check your expected rank.",
-  detail: "Armed/IRP & SDRF 20 Dec · Telecom 27 Dec · Photographer 30 Dec · 2,484 posts",
+  headline: "Executive answer key is out. Check your expected rank.",
+  detail: "Objections from 14 Dec · Armed/IRP & SDRF 20 Dec · Telecom 27 Dec · Photographer 30 Dec",
   stages: [
     { label: "Applied", status: "done" },
     { label: "Admit card", status: "done" },
     { label: "Exam", status: "done" },
-    { label: "Answer key", status: "current" },
-    { label: "Result", status: "upcoming" },
+    { label: "Answer key", status: "done" },
+    { label: "Result", status: "current" },
   ],
   primaryCta: { href: "/exams/constable-executive/expected-cut-off", label: "Check your rank" },
-  secondaryCta: { href: "/practice/jkp-constable-2024", label: "Practise the 2024 paper" },
+  secondaryCta: { href: "/notifications/jkp-constable-executive-provisional-answer-key-2026", label: "Answer key & objections" },
 };

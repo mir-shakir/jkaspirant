@@ -34,6 +34,34 @@ const HOME_EXAMS_NOTICE = `${PDF}/notice_01082026.pdf`;
 
 export const contentNotifications: ContentNotification[] = [
   {
+    slug: "jkp-constable-executive-provisional-answer-key-2026",
+    title: "JKP Constable (Executive) answer key 2026 released: objections from 14 December",
+    category: "answer_key",
+    published_at: "2026-12-14T00:05:00+05:30",
+    summary:
+      "JKSSB has released the provisional answer key for the Constable (Executive) exam held on 13 December, for Series A, B, C and D. Objections are accepted in person for three working days from Monday 14 December 2026.",
+    body: `
+<p>JKSSB released the <strong>provisional answer key</strong> for the Constable (Executive), Home Department OMR exam on 13 December 2026, the same day the exam was held (Advertisement Notification No. 12 of 2025, Item Nos. 273 and 274). It covers all four question paper series: A, B, C and D, 100 questions each.</p>
+<p><a href="${PDF}/PROV_ANSKEY_13122026.pdf">Download the answer key (PDF, 5 pages)</a>. It includes the objection form.</p>
+<h2>How to raise an objection</h2>
+<ul>
+  <li><strong>When:</strong> three working days starting Monday 14 December 2026, 11:00 AM to 5:00 PM.</li>
+  <li><strong>Where:</strong> in person only, at the JKSSB office at Muthi, Akhnoor Road, Jammu or Zamzam Building, Rambagh, Srinagar.</li>
+  <li><strong>Fee:</strong> ₹200 per question by demand draft in favour of the Accounts Officer, J&amp;K Services Selection Board. It is refunded if your objection is found correct.</li>
+  <li><strong>What to bring:</strong> the form at Annexure B of the notice, one form per question, with hard copies of your supporting proof.</li>
+</ul>
+<h2>Good to know</h2>
+<ul>
+  <li>If an objection is accepted, the key is revised for all candidates.</li>
+  <li>JKSSB will not tell candidates individually whether their objection was accepted.</li>
+  <li>Objections sent after the window or by any other mode are not considered.</li>
+</ul>
+<p>Once you have checked your answers, see where you stand in the Jammu division or Kashmir division list with the <a href="/exams/constable-executive/expected-cut-off">Constable rank predictor</a> (+1 for each right answer, −0.25 for each wrong one).</p>
+<p>Notice No. JKSSB-COE0EXAM(UT)/06/2026-03, dated 13.12.2026.</p>`,
+    source_url: `${PDF}/PROV_ANSKEY_13122026.pdf`,
+    exam: { slug: "constable-executive", title: "JK Police Constable (Executive)" },
+  },
+  {
     slug: "jkp-constable-exam-centres-arrangements-2026",
     title: "JKP Constable exam on 13 December: 530 centres in all 20 districts, prohibitory orders in place",
     category: "notification",

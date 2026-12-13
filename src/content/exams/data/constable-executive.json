@@ -106,6 +106,14 @@
   [
    "Admit card",
    "From 9 Dec 2026"
+  ],
+  [
+   "Provisional answer key",
+   "13 Dec 2026"
+  ],
+  [
+   "Answer key objections",
+   "3 working days from 14 Dec 2026, in person"
   ]
  ],
  "status": null,
@@ -300,6 +308,10 @@
   {
    "label": "Admit card notice, 07.12.2026 (PDF)",
    "url": "https://jkssb.nic.in/Pdf/AdmitCard_07122026.pdf"
+  },
+  {
+   "label": "Provisional answer key (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/PROV_ANSKEY_13122026.pdf"
   }
  ],
  "notes": [

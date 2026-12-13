@@ -241,6 +241,8 @@ export const rankExams: RankExamConfig[] = [
     // 2024 OM cut-off 65.25 (Jammu); fewer posts now (934).
     anchorScore: 67,
     isOpen: true,
+    answerKeyReleased: true,
+    answerKeyUrl: "https://jkssb.nic.in/Pdf/PROV_ANSKEY_13122026.pdf",
   }),
   constable({
     toolSlug: "jkp-constable-executive-kashmir-rank-predictor",
@@ -268,6 +270,8 @@ export const rankExams: RankExamConfig[] = [
     // 2024 OM cut-off 70.25 (Kashmir); fewer posts now (881).
     anchorScore: 72,
     isOpen: true,
+    answerKeyReleased: true,
+    answerKeyUrl: "https://jkssb.nic.in/Pdf/PROV_ANSKEY_13122026.pdf",
   }),
   constable({
     toolSlug: "jkp-constable-armed-irp-rank-predictor",
