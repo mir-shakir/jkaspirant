@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { createHash } from "node:crypto";
 import { createServerClient } from "@/lib/supabase/server";
-import { getRankExamByKey, type RankExamConfig } from "@/config/rank-predictor";
+import { getRankExamByKey, getToolsForExamSlug, type RankExamConfig } from "@/config/rank-predictor";
 import { BUCKET_WIDTH, cleanName, computeScore, maskName, validateCounts, type ShareStats } from "@/lib/rank";
 
 // Rank predictor backend.
@@ -253,6 +253,17 @@ export async function POST(req: NextRequest) {
     let locked = false;
 
     if (!existing) {
+      // One score per phone per exam: a phone that saved in one merit list
+      // (e.g. Kashmir division) can't add a score to the other.
+      const siblings = getToolsForExamSlug(exam.examSlug).filter((t) => t.examKey !== exam.examKey);
+      if (siblings.length) {
+        const { data: other } = await supabase.from("score_submissions").select("exam_key").in("exam_key", siblings.map((t) => t.examKey)).eq("device_id", deviceId).limit(1);
+        const otherList = other?.[0] ? siblings.find((t) => t.examKey === other[0].exam_key) : undefined;
+        if (otherList) {
+          const label = otherList.list === "Jammu" || otherList.list === "Kashmir" ? `${otherList.list} division` : otherList.list ?? otherList.name;
+          return NextResponse.json({ error: `Your score is in ${label}.` }, { status: 409 });
+        }
+      }
       const ipHash = hashIp(req);
       const since = new Date(Date.now() - 24 * 60 * 60 * 1000).toISOString();
       const { data: recent } = await supabase
