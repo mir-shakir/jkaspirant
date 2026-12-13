@@ -23,8 +23,13 @@ export const dynamic = "force-dynamic";
 
 const DEVICE_COOKIE = "jka_did";
 const DEVICE_RE = /^[a-zA-Z0-9-]{16,64}$/;
-// Mobile carriers share addresses between many users, so this stays generous.
-const MAX_NEW_DEVICES_PER_IP_PER_DAY = 12;
+// New phones per network address. Mobile carriers share addresses between many
+// users, so the daily cap can't be tiny; the burst cap catches one phone opening
+// private tabs in a row (13 Dec: 12 fake scores from one address in 2 seconds).
+// Rows moved to "<examKey>:excluded" by hand still count against the address.
+const MAX_NEW_DEVICES_PER_IP_PER_DAY = 6;
+const MAX_NEW_DEVICES_PER_IP_PER_BURST = 2;
+const BURST_WINDOW_MS = 10 * 60 * 1000;
 const LEADERBOARD_SIZE = 10;
 
 type Db = ReturnType<typeof createServerClient>;
@@ -250,13 +255,16 @@ export async function POST(req: NextRequest) {
     if (!existing) {
       const ipHash = hashIp(req);
       const since = new Date(Date.now() - 24 * 60 * 60 * 1000).toISOString();
-      const { count } = await supabase
+      const { data: recent } = await supabase
         .from("score_submissions")
-        .select("id", { count: "exact", head: true })
-        .eq("exam_key", exam.examKey)
+        .select("created_at")
+        .in("exam_key", [exam.examKey, `${exam.examKey}:excluded`])
         .eq("ip_hash", ipHash)
-        .gte("created_at", since);
-      if ((count ?? 0) >= MAX_NEW_DEVICES_PER_IP_PER_DAY) {
+        .gte("created_at", since)
+        .limit(50);
+      const burstSince = Date.now() - BURST_WINDOW_MS;
+      const inBurst = (recent ?? []).filter((r) => new Date(r.created_at as string).getTime() >= burstSince).length;
+      if ((recent?.length ?? 0) >= MAX_NEW_DEVICES_PER_IP_PER_DAY || inBurst >= MAX_NEW_DEVICES_PER_IP_PER_BURST) {
         saved = false;
       } else {
         const base = { exam_key: exam.examKey, device_id: deviceId, ip_hash: ipHash, category, correct, wrong, score, source };

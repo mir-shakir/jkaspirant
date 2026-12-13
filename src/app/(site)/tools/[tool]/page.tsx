@@ -15,7 +15,7 @@ import { TelegramNudge } from "@/components/TelegramNudge";
 import { CATEGORIES, getExamFacts } from "@/content/exams";
 import { GroupList, PageHeader, Row } from "@/components/ui";
 import { buildMetadata, buildBreadcrumbJsonLd } from "@/lib/seo";
-import { getRankExam, rankExams } from "@/config/rank-predictor";
+import { getRankExam, getToolsForExamSlug, rankExams } from "@/config/rank-predictor";
 
 interface PageProps {
   params: { tool: string };
@@ -127,6 +127,16 @@ export default async function RankToolPage({ params }: PageProps) {
         title="What rank will you get?"
         lede={exam.answerKeyReleased ? "Check your answers against the official key, then count your right and wrong." : "Count your right and wrong answers. We'll do the rest."}
       />
+
+      {exam.list && (
+        <GroupList className="mt-5">
+          {getToolsForExamSlug(exam.examSlug)
+            .filter((t) => t.toolSlug !== exam.toolSlug && t.isOpen)
+            .map((t) => (
+              <Row key={t.toolSlug} href={`/tools/${t.toolSlug}`} title={`Not ${exam.list}? ${t.list} predictor`} sub={`This one is for the ${exam.list} merit list only`} />
+            ))}
+        </GroupList>
+      )}
 
       {exam.answerKeyReleased && exam.answerKeyUrl && (
         <GroupList className="mt-5">

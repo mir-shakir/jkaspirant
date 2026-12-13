@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { CutoffCard } from "@/components/rank/CutoffCard";
+import { MeritLists } from "@/components/rank/MeritLists";
 import { CategoryTable, PaperSection, SpreadSection, roundCut } from "@/components/rank/CutoffSections";
 import { TelegramNudge } from "@/components/TelegramNudge";
 import { GroupList, PageHeader, Row } from "@/components/ui";
@@ -375,38 +376,47 @@ async function OpenLists({ exam, lists }: { exam: RankExamConfig; lists: RankExa
       <PageHeader
         kicker={`${exam.board} · ${exam.fullName}`}
         title={`${shortName(exam)} expected cut-off ${year}`}
-        lede={`Category-wise, out of ${max}, for each merit list. Updated ${updated} IST.`}
+        lede={`Predict your rank and see category-wise cut-offs, out of ${max}, for each merit list. Updated ${updated} IST.`}
       />
 
-      <nav aria-label="Merit lists" className="no-scrollbar -mx-4 mt-4 flex gap-2 overflow-x-auto px-4">
-        {results.map((r) => (
-          <a key={r.t.examKey} href={`#${r.t.examKey}`} className="chip">
-            {listLabel(r.t)} · OM {omOf(r)}
-          </a>
-        ))}
-      </nav>
-
-      {results.map((r) => (
-        <section key={r.t.examKey} id={r.t.examKey} className="mt-8 scroll-mt-20" aria-labelledby={`h-${r.t.examKey}`}>
-          <h2 id={`h-${r.t.examKey}`} className="text-[21px]">
-            {listLabel(r.t)}
-          </h2>
-          <p className="mb-3 mt-0.5 text-[13px] text-[hsl(var(--muted))]">
-            {r.t.posts} posts{r.data?.stats.total ? ` · ${r.data.stats.total.toLocaleString("en-IN")} shared scores` : ""}
-          </p>
-          <CutoffCard
-            examLabel={`${searchName(r.t)} ${year}`}
-            cutoffs={r.cutoffs.map((c) => ({ ...c, cutoff: roundCut(c.cutoff) }))}
-            shared={r.data?.stats.total ?? 0}
-            updatedAt={new Date()}
-            outOf={max}
-          />
-          <GroupList className="mt-3">
-            <Row href={`/tools/${r.t.toolSlug}`} title={`Predict your rank: ${listLabel(r.t)}`} sub="Enter your right and wrong answers" />
-          </GroupList>
-          <CategoryTable exam={r.t} data={r.data} cutoffs={r.cutoffs} headingId={`table-${r.t.examKey}`} />
-        </section>
-      ))}
+      <MeritLists
+        storeKey={exam.examSlug}
+        options={results.map((r) => ({
+          key: r.t.list ?? r.t.examKey,
+          label: r.t.list ?? r.t.name,
+          sub: `${r.t.posts} posts · OM ${omOf(r)}`,
+          exam: {
+            examKey: r.t.examKey,
+            name: r.t.name,
+            totalQuestions: r.t.totalQuestions,
+            marksPerCorrect: r.t.marksPerCorrect,
+            negativePerWrong: r.t.negativePerWrong,
+            posts: r.t.posts,
+            openSeats: r.t.openSeats,
+            reserved: r.t.reserved,
+            registered: r.t.registered,
+            appeared: r.t.appeared,
+            categories: r.t.categories,
+            model: r.t.model,
+            answerKeyReleased: r.t.answerKeyReleased,
+          },
+          cutoffs: (
+            <>
+              <p className="mb-3 text-[13px] text-[hsl(var(--muted))]">
+                {listLabel(r.t)} · {r.t.posts} posts{r.data?.stats.total ? ` · ${r.data.stats.total.toLocaleString("en-IN")} shared scores` : ""}
+              </p>
+              <CutoffCard
+                examLabel={`${searchName(r.t)} ${year}`}
+                cutoffs={r.cutoffs.map((c) => ({ ...c, cutoff: roundCut(c.cutoff) }))}
+                shared={r.data?.stats.total ?? 0}
+                updatedAt={new Date()}
+                outOf={max}
+              />
+              <CategoryTable exam={r.t} data={r.data} cutoffs={r.cutoffs} headingId={`table-${r.t.examKey}`} />
+            </>
+          ),
+        }))}
+      />
 
       {exam.answerKeyReleased && exam.answerKeyUrl && (
         <GroupList className="mt-6">
