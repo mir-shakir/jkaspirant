@@ -20,13 +20,16 @@ export interface MeritListOption {
  * it, the expected cut-offs with a switch between lists. Every list's cut-offs
  * are in the HTML (hidden, not removed) so search engines still read them.
  */
-export function MeritLists({ storeKey, options }: { storeKey: string; options: MeritListOption[] }) {
-  const [chosen, setChosen] = useState<string | null>(null);
-  const [view, setView] = useState(options[0]?.key ?? "");
+export function MeritLists({ storeKey, options, initial }: { storeKey: string; options: MeritListOption[]; initial?: string }) {
+  const [chosen, setChosen] = useState<string | null>(initial ?? null);
+  const [view, setView] = useState(initial ?? options[0]?.key ?? "");
+  // "division" for Jammu division / Kashmir division; never "Jammu or Kashmir", which reads as the whole UT.
+  const noun = options.every((o) => o.label.endsWith("division")) ? "division" : "merit list";
   const memory = `jka:list:${storeKey}`;
 
   // Come back to the list this phone picked (or saved a score in) before.
   useEffect(() => {
+    if (initial) return; // a page for one division opens on that division
     try {
       const keep = window.localStorage.getItem(memory);
       const saved = keep ?? options.find((o) => window.localStorage.getItem(`jka:rank:${o.exam.examKey}`))?.key ?? null;
@@ -35,7 +38,7 @@ export function MeritLists({ storeKey, options }: { storeKey: string; options: M
         setView(saved);
       }
     } catch {}
-  }, [memory, options]);
+  }, [memory, options, initial]);
 
   const choose = (key: string) => {
     setChosen(key);
@@ -53,8 +56,8 @@ export function MeritLists({ storeKey, options }: { storeKey: string; options: M
         <h2 id="predict-title" className="text-[21px]">
           Predict your rank
         </h2>
-        <p className="mb-3 mt-0.5 text-[13px] text-[hsl(var(--muted))]">Pick your merit list first. Each division has its own posts and cut-off.</p>
-        <div role="radiogroup" aria-label="Your merit list" className="grid grid-cols-2 gap-2">
+        <p className="mb-3 mt-0.5 text-[13px] text-[hsl(var(--muted))]">{`Pick your ${noun} first. Each ${noun} has its own posts and cut-off.`}</p>
+        <div role="radiogroup" aria-label={`Your ${noun}`} className="grid grid-cols-2 gap-2">
           {options.map((o) => {
             const on = o.key === chosen;
             return (
@@ -79,7 +82,7 @@ export function MeritLists({ storeKey, options }: { storeKey: string; options: M
             <RankPredictor key={picked.key} exam={picked.exam} />
           </div>
         ) : (
-          <p className="mt-3 text-[14px] text-[hsl(var(--muted))]">Choose Jammu or Kashmir to enter your score.</p>
+          <p className="mt-3 text-[14px] text-[hsl(var(--muted))]">{`Choose your ${noun} to enter your score.`}</p>
         )}
       </section>
 

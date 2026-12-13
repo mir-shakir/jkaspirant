@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { CutoffCard } from "@/components/rank/CutoffCard";
 import { MeritLists } from "@/components/rank/MeritLists";
+import { listLabel, meritListOptions } from "@/components/rank/meritListOptions";
 import { CategoryTable, PaperSection, SpreadSection, roundCut } from "@/components/rank/CutoffSections";
 import { TelegramNudge } from "@/components/TelegramNudge";
 import { GroupList, PageHeader, Row } from "@/components/ui";
@@ -44,7 +45,6 @@ function toolFor(slug: string): RankExamConfig | null {
 }
 
 /** "Jammu" -> "Jammu division"; other lists keep their name. */
-const listLabel = (t: RankExamConfig) => (t.list === "Jammu" || t.list === "Kashmir" ? `${t.list} division` : t.list ?? "");
 
 /** Practice papers for the exam, as rows. */
 function PracticeRows({ slug }: { slug: string }) {
@@ -331,16 +331,7 @@ function Locked({ exam, lists }: { exam: RankExamConfig; lists: RankExamConfig[]
 async function OpenLists({ exam, lists }: { exam: RankExamConfig; lists: RankExamConfig[] }) {
   const year = exam.examDate.slice(0, 4);
   const max = exam.totalQuestions * exam.marksPerCorrect;
-  const results = await Promise.all(
-    lists.map(async (t) => {
-      const data = await getCutoffStats(t.examKey);
-      return { t, data, cutoffs: expectedCutoffs(t, data?.stats ?? null, data?.catCounts ?? {}) };
-    })
-  );
-  const omOf = (r: (typeof results)[number]) => {
-    const v = r.cutoffs.find((c) => c.category === "OM")?.cutoff;
-    return v === undefined ? "–" : String(roundCut(v));
-  };
+  const { options, omByList } = await meritListOptions(lists);
   const updated = new Intl.DateTimeFormat("en-IN", { timeZone: "Asia/Kolkata", day: "numeric", month: "short", hour: "numeric", minute: "2-digit" }).format(new Date());
   const breadcrumbItems = [
     { name: "Exams", path: "/exams" },
@@ -350,7 +341,7 @@ async function OpenLists({ exam, lists }: { exam: RankExamConfig; lists: RankExa
   const faqs = [
     {
       q: `What is the expected cut-off for ${searchName(exam)} ${year}?`,
-      a: `Open merit (OM), out of ${max}: ${results.map((r) => `${listLabel(r.t)} about ${omOf(r)}`).join(", ")}. Each list has its own merit list. These move as more aspirants share their scores.`,
+      a: `Open merit (OM), out of ${max}: ${omByList.map((r) => `${r.label} about ${r.om}`).join(", ")}. Each division has its own merit list. These move as more aspirants share their scores.`,
     },
     {
       q: "Will the cut-off change after the answer key?",
@@ -379,44 +370,7 @@ async function OpenLists({ exam, lists }: { exam: RankExamConfig; lists: RankExa
         lede={`Predict your rank and see category-wise cut-offs, out of ${max}, for each merit list. Updated ${updated} IST.`}
       />
 
-      <MeritLists
-        storeKey={exam.examSlug}
-        options={results.map((r) => ({
-          key: r.t.list ?? r.t.examKey,
-          label: r.t.list ?? r.t.name,
-          sub: `${r.t.posts} posts · OM ${omOf(r)}`,
-          exam: {
-            examKey: r.t.examKey,
-            name: r.t.name,
-            totalQuestions: r.t.totalQuestions,
-            marksPerCorrect: r.t.marksPerCorrect,
-            negativePerWrong: r.t.negativePerWrong,
-            posts: r.t.posts,
-            openSeats: r.t.openSeats,
-            reserved: r.t.reserved,
-            registered: r.t.registered,
-            appeared: r.t.appeared,
-            categories: r.t.categories,
-            model: r.t.model,
-            answerKeyReleased: r.t.answerKeyReleased,
-          },
-          cutoffs: (
-            <>
-              <p className="mb-3 text-[13px] text-[hsl(var(--muted))]">
-                {listLabel(r.t)} · {r.t.posts} posts{r.data?.stats.total ? ` · ${r.data.stats.total.toLocaleString("en-IN")} shared scores` : ""}
-              </p>
-              <CutoffCard
-                examLabel={`${searchName(r.t)} ${year}`}
-                cutoffs={r.cutoffs.map((c) => ({ ...c, cutoff: roundCut(c.cutoff) }))}
-                shared={r.data?.stats.total ?? 0}
-                updatedAt={new Date()}
-                outOf={max}
-              />
-              <CategoryTable exam={r.t} data={r.data} cutoffs={r.cutoffs} headingId={`table-${r.t.examKey}`} />
-            </>
-          ),
-        }))}
-      />
+      <MeritLists storeKey={exam.examSlug} options={options} />
 
       {exam.answerKeyReleased && exam.answerKeyUrl && (
         <GroupList className="mt-6">

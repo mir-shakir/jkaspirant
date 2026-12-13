@@ -216,9 +216,9 @@ export const rankExams: RankExamConfig[] = [
     examKey: "jkp-constable-executive-2026-jammu",
     examSlug: "constable-executive",
     list: "Jammu",
-    name: "Constable (Executive) Jammu",
+    name: "Constable (Executive), Jammu division",
     fullName: "JK Police Constable (Executive), Jammu division",
-    searchName: "JKP Constable (Executive) Jammu",
+    searchName: "JKP Constable (Executive) Jammu division",
     examDate: "2026-12-13",
     opensOn: "13 Dec, after the exam",
     // Advertisement 12 of 2025, Division Jammu: 375 + 75 + 93 + 93 + 75 + 37 + 93 + 93 = 934.
@@ -245,9 +245,9 @@ export const rankExams: RankExamConfig[] = [
     examKey: "jkp-constable-executive-2026-kashmir",
     examSlug: "constable-executive",
     list: "Kashmir",
-    name: "Constable (Executive) Kashmir",
+    name: "Constable (Executive), Kashmir division",
     fullName: "JK Police Constable (Executive), Kashmir division",
-    searchName: "JKP Constable (Executive) Kashmir",
+    searchName: "JKP Constable (Executive) Kashmir division",
     examDate: "2026-12-13",
     opensOn: "13 Dec, after the exam",
     // Advertisement 12 of 2025, Division Kashmir: 353 + 70 + 88 + 88 + 72 + 35 + 88 + 87 = 881.

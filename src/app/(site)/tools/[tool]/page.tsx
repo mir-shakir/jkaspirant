@@ -2,6 +2,8 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { RankPredictor } from "@/components/rank/RankPredictor";
+import { MeritLists } from "@/components/rank/MeritLists";
+import { meritListOptions } from "@/components/rank/meritListOptions";
 import { CutoffCard } from "@/components/rank/CutoffCard";
 import { expectedCutoffs } from "@/lib/rank";
 import { getCutoffStats } from "@/lib/queries/rank";
@@ -80,6 +82,10 @@ export default async function RankToolPage({ params }: PageProps) {
   const snap = exam.closedOn ? getRankSnapshot(exam.examKey) : null;
   if (snap) return <Closed exam={exam} year={year} snap={snap} />;
   if (!exam.isOpen) return <NotOpenYet exam={exam} year={year} />;
+  // Exams with several merit lists (Jammu division / Kashmir division) use the
+  // same chooser as the expected cut-off page, opened on this page's list.
+  const openLists = exam.list ? getToolsForExamSlug(exam.examSlug).filter((t) => t.isOpen) : [];
+  const lists = openLists.length > 1 ? (await meritListOptions(openLists)).options : null;
   const cutoffData = await getCutoffStats(exam.examKey);
   const cutoffs = cutoffData ? expectedCutoffs(exam, cutoffData.stats, cutoffData.catCounts) : null;
   const breadcrumbItems = [
@@ -128,22 +134,16 @@ export default async function RankToolPage({ params }: PageProps) {
         lede={exam.answerKeyReleased ? "Check your answers against the official key, then count your right and wrong." : "Count your right and wrong answers. We'll do the rest."}
       />
 
-      {exam.list && (
-        <GroupList className="mt-5">
-          {getToolsForExamSlug(exam.examSlug)
-            .filter((t) => t.toolSlug !== exam.toolSlug && t.isOpen)
-            .map((t) => (
-              <Row key={t.toolSlug} href={`/tools/${t.toolSlug}`} title={`Not ${exam.list}? ${t.list} predictor`} sub={`This one is for the ${exam.list} merit list only`} />
-            ))}
-        </GroupList>
-      )}
-
       {exam.answerKeyReleased && exam.answerKeyUrl && (
         <GroupList className="mt-5">
           <Row href={exam.answerKeyUrl} external title="Official answer key (PDF)" sub="Provisional key for Series A, B, C and D" />
         </GroupList>
       )}
 
+      {lists ? (
+        <MeritLists storeKey={exam.examSlug} options={lists} initial={exam.list} />
+      ) : (
+        <>
       <div className="mt-5">
         <RankPredictor
           exam={{
@@ -177,6 +177,8 @@ export default async function RankToolPage({ params }: PageProps) {
 
       <SpreadSection exam={exam} data={cutoffData} cutoffs={cutoffs} />
       <CategoryTable exam={exam} data={cutoffData} cutoffs={cutoffs} />
+        </>
+      )}
       <PaperSection exam={exam} />
 
       <GroupList className="mt-8">
