@@ -6,7 +6,7 @@ import { TelegramNudge } from "@/components/TelegramNudge";
 import { GroupList, Row, categoryLabels, formatLongDate } from "@/components/ui";
 import { buildMetadata, buildBreadcrumbJsonLd } from "@/lib/seo";
 import { getNotificationBySlug, getNotificationSlugs } from "@/lib/queries/notifications";
-import { examStage, getToolsForExamSlug, toolHref } from "@/config/rank-predictor";
+import { examOgImage, examStage, getToolsForExamSlug, toolHref } from "@/config/rank-predictor";
 import { getExamFacts } from "@/content/exams";
 import { upcomingEvents } from "@/content/calendar";
 import { papers as practicePapers } from "@/practice/papers";
@@ -32,6 +32,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     description: notification.seo_description || `${notification.title} — full details and the official notice.`,
     canonicalPath: `/notifications/${notification.slug}`,
     keywords: notification.focus_keyword ? [notification.focus_keyword] : undefined,
+    ogImage: notification.exam ? examOgImage(notification.exam.slug, !!getExamFacts(notification.exam.slug)) : undefined,
   });
 }
 
