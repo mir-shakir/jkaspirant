@@ -23,8 +23,9 @@ export function generateStaticParams() {
 
 /** The name people search, e.g. "JKP Constable (Executive)". */
 function searchName(f: ExamFacts) {
-  const tool = rankExams.find((t) => t.examSlug === f.slug);
-  if (tool?.searchName) return tool.searchName;
+  const tools = rankExams.filter((t) => t.examSlug === f.slug);
+  // One list: its search name. Several lists (Jammu / Kashmir division): the exam's own name.
+  if (tools.length === 1 && tools[0].searchName) return tools[0].searchName;
   const t = f.title.replace(/\s*\(\d[\d,]* posts\)/, "");
   if (t.startsWith("JK Police Constable")) return t.replace("JK Police Constable", "JKP Constable");
   return t.startsWith("JK Police") ? t : `JKSSB ${t}`;
@@ -38,9 +39,12 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   if (!f?.pastCutoffs) return {};
   const name = searchName(f);
   const year = pastYear(f);
-  const labels = f.pastCutoffs.tables.map((t) => t.label.replace(/^Division /, "")).join(", ");
+  // Department tables (e.g. "Jal Shakti, PWD (R&B)") are search words worth keeping in the title;
+  // merit-list tables of an exam with rank tools (Jammu / Kashmir division) are not.
+  const hasLists = rankExams.some((t) => t.examSlug === f.slug && t.list);
+  const labels = f.pastCutoffs.tables.length > 1 && !hasLists ? `, ${f.pastCutoffs.tables.map((t) => t.label.replace(/^Division /, "")).join(", ")}` : "";
   return buildMetadata({
-    title: `${name} Previous Year Cut-off${year ? ` (${year})` : ""}: Category-wise${f.pastCutoffs.tables.length > 1 ? `, ${labels}` : ""}`,
+    title: `${name} Previous Year Cut-off${year ? ` (${year})` : ""}: Category-wise${labels}`,
     description: `Official category-wise cut-off marks for ${name}${year ? ` from the ${year} recruitment` : ""}, out of ${f.pastCutoffs.outOf}: OM, SC, ST-1, ST-2, OBC, RBA, ALC/IB and EWS, with women's list cut-offs. From JKSSB's final selection list.`,
     canonicalPath: `/exams/${f.slug}/previous-cut-off`,
     keywords: [`${name} previous year cut off`, `${name} cut off ${year}`, `${name} cut off`, `${f.title} cut off`],
@@ -140,7 +144,7 @@ export default function PreviousCutoffPage({ params }: { params: { slug: string 
             sub={tool.isOpen ? "Category-wise, updated through the day" : `Opens ${tool.opensOn ?? "after the exam"}`}
           />
         )}
-        {tool && <Row href={toolHref(tool)} title={`${tool.fullName} rank predictor`} sub={tool.isOpen ? "Open now" : `Opens ${tool.opensOn ?? "after the exam"}`} />}
+        {tool && toolHref(tool).startsWith("/tools/") && <Row href={toolHref(tool)} title={`${tool.fullName} rank predictor`} sub={tool.isOpen ? "Open now" : `Opens ${tool.opensOn ?? "after the exam"}`} />}
         <Row href={`/exams/${f.slug}`} title={`${f.title} exam page`} sub="Exam date, posts, syllabus and official notices" />
       </GroupList>
 

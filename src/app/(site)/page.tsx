@@ -18,6 +18,7 @@ export const metadata = buildMetadata({
   description:
     "Latest JKSSB updates, upcoming exam dates and a rank predictor for J&K aspirants. Fast, clean, no ads.",
   canonicalPath: "/",
+  absoluteTitle: true,
 });
 
 // The homepage answers three questions in order, and nothing else:

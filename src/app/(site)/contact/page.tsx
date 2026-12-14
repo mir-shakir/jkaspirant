@@ -7,6 +7,7 @@ export const metadata = buildMetadata({
   title: "Contact JK Aspirant",
   description: "Write to JK Aspirant with a correction, a question, a suggestion or a complaint. We read every message.",
   canonicalPath: "/contact",
+  absoluteTitle: true,
 });
 
 export default function ContactPage() {
