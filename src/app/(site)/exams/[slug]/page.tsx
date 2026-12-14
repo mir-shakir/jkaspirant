@@ -13,6 +13,7 @@ import { getExamFacts } from "@/content/exams";
 import { fmtDuration, papers as practicePapers } from "@/practice/papers";
 import { examFaqJsonLd, examSeoDescription, examSeoTitle } from "@/content/exams/seo";
 import { liveExams } from "@/config/exams";
+import { listLabel } from "@/components/rank/meritListOptions";
 import { AtAGlance, ExamFactsView } from "@/components/exam/ExamFactsView";
 
 interface PageProps {
@@ -62,6 +63,9 @@ export default async function ExamOverviewPage({ params }: PageProps) {
   const facts = getExamFacts(exam.slug);
   const rankTools = getToolsForExamSlug(exam.slug);
   const rankTool = rankTools[0] ?? null;
+  const stage = examStage(exam.slug);
+  // Several open or upcoming merit lists share the expected cut-off page (toolHref points there).
+  const oneListPage = rankTools.length > 1 && rankTools.every((t) => !t.closedOn && toolHref(t).startsWith(`/exams/${exam.slug}/expected-cut-off`));
   // Practice papers for this exam, or for any of its parts (the Constable page covers four exams).
   const covered = [exam.slug, ...(liveExams[exam.slug]?.parts ?? [])];
   const practice = practicePapers.filter((pp) => pp.forExams.some((s) => covered.includes(s)));
@@ -78,19 +82,32 @@ export default async function ExamOverviewPage({ params }: PageProps) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(buildBreadcrumbJsonLd(examBreadcrumbs(exam, "overview"))) }} />
       <ExamHeader exam={exam} tab="overview" />
 
-      {rankTools.map((rankTool, i) => (
+      {/* An exam with several merit lists has one page for all of them: one card, not one per list. */}
+      {(oneListPage ? rankTools.slice(0, 1) : rankTools).map((rankTool, i) => (
         <Link
           key={rankTool.toolSlug}
-          href={toolHref(rankTool)}
+          href={oneListPage ? `/exams/${exam.slug}/expected-cut-off` : toolHref(rankTool)}
           className={`${i === 0 ? "mt-5" : "mt-3"} flex items-center justify-between gap-3 rounded-2xl bg-[hsl(var(--focus))] px-4 py-4 text-[hsl(var(--focus-fg))]`}
         >
           <span>
-            <span className="block text-[16px] font-semibold">{rankTool.closedOn ? `${rankTool.name} rank predictor` : rankTool.isOpen ? `Predict your ${rankTool.name} rank` : `${rankTool.name} rank predictor 🔒`}</span>
+            <span className="block text-[16px] font-semibold">
+              {oneListPage
+                ? rankTool.isOpen
+                  ? "Predict your rank · expected cut-off"
+                  : "Rank predictor and expected cut-off 🔒"
+                : rankTool.closedOn
+                  ? `${rankTool.name} rank predictor`
+                  : rankTool.isOpen
+                    ? `Predict your ${rankTool.name} rank`
+                    : `${rankTool.name} rank predictor 🔒`}
+            </span>
             <span className="mt-0.5 block text-[13px] opacity-75">
               {rankTool.closedOn
                 ? "Closed · expected cut-off by category"
                 : rankTool.isOpen
-                  ? "Score and expected rank in under a minute"
+                  ? oneListPage
+                    ? `${rankTools.map((t) => listLabel(t)).join(" or ")} · category-wise, updated through the day`
+                    : "Score and expected rank in under a minute"
                   : `Opens ${rankTool.opensOn ?? "after the exam"}`}
             </span>
           </span>
@@ -102,7 +119,10 @@ export default async function ExamOverviewPage({ params }: PageProps) {
 
       {((rankTool && !rankTool.closedOn) || facts?.pastCutoffs) && (
         <GroupList className="mt-3">
-          {rankTool && !rankTool.closedOn && (
+          {stage === "key" && rankTool?.answerKeyUrl && (
+            <Row href={rankTool.answerKeyUrl} external title="Official answer key (PDF)" sub="Check your answers, then your rank" />
+          )}
+          {rankTool && !rankTool.closedOn && !oneListPage && (
             <Row
               href={`/exams/${rankTool.examSlug}/expected-cut-off`}
               title={`Expected cut-off ${rankTool.examDate.slice(0, 4)}`}
