@@ -379,3 +379,14 @@ export function toolHref(t: RankExamConfig) {
   }
   return `/tools/${t.toolSlug}`;
 }
+
+/**
+ * Share image for an exam's pages: the rank predictor card once the exam is held
+ * (or while it is locked, for the expected cut-off page), otherwise the exam card.
+ * Neither shows a number. Pages of exams without facts use the site default.
+ */
+export function examOgImage(examSlug: string, hasFacts = true): string | undefined {
+  const stage = examStage(examSlug);
+  if (stage === "held" || stage === "key") return `/og/rank/${examSlug}`;
+  return hasFacts ? `/og/exam/${examSlug}` : undefined;
+}

@@ -47,6 +47,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
     title: `${name} Previous Year Cut-off${year ? ` (${year})` : ""}: Category-wise${labels}`,
     description: `Official category-wise cut-off marks for ${name}${year ? ` from the ${year} recruitment` : ""}, out of ${f.pastCutoffs.outOf}: OM, SC, ST-1, ST-2, OBC, RBA, ALC/IB and EWS, with women's list cut-offs. From JKSSB's final selection list.`,
     canonicalPath: `/exams/${f.slug}/previous-cut-off`,
+    ogImage: `/og/exam/${f.slug}`,
     keywords: [`${name} previous year cut off`, `${name} cut off ${year}`, `${name} cut off`, `${f.title} cut off`],
   });
 }

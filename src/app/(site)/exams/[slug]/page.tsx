@@ -7,7 +7,7 @@ import { GroupList, Row, Section } from "@/components/ui";
 import { buildMetadata, buildExamJsonLd, buildBreadcrumbJsonLd } from "@/lib/seo";
 import { getCutoffs, getExamBySlug, getExamSlugs, getExamSections } from "@/lib/queries/exams";
 import { getNotificationsForExam } from "@/lib/queries/notifications";
-import { examStage, getToolsForExamSlug, toolHref } from "@/config/rank-predictor";
+import { examOgImage, examStage, getToolsForExamSlug, toolHref } from "@/config/rank-predictor";
 import { nextEventForExam, relativeDay, upcomingEvents } from "@/content/calendar";
 import { getExamFacts } from "@/content/exams";
 import { fmtDuration, papers as practicePapers } from "@/practice/papers";
@@ -39,7 +39,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
         : `${exam.title}: latest updates, exam dates and tools for J&K aspirants.`,
     canonicalPath: `/exams/${exam.slug}`,
     keywords: exam.seo_keywords || undefined,
-    ogImage: exam.og_image_url || undefined,
+    // Before the exam: the exam card; once it is held: the rank predictor card.
+    ogImage: exam.og_image_url || examOgImage(exam.slug, !!facts),
   });
 }
 

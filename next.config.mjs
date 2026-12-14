@@ -1,6 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  experimental: { outputFileTracingIncludes: { "/og/rank/[slug]": ["./src/og-fonts/**"] } },
+  experimental: { outputFileTracingIncludes: { "/og/rank/[slug]": ["./src/og-fonts/**"], "/og/exam/[slug]": ["./src/og-fonts/**"] } },
   images: {
     remotePatterns: [
       {
