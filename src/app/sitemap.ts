@@ -50,11 +50,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     // Per-list tools that redirect to the one expected cut-off page are left out.
     ...rankExams
       .filter((t) => toolHref(t) === `/tools/${t.toolSlug}`)
-      .map((t) => ({ url: url(`/tools/${t.toolSlug}`), lastModified: now, changeFrequency: "hourly" as const, priority: 0.9 })),
+      .map((t) => ({ url: url(`/tools/${t.toolSlug}`), ...(t.isOpen ? { lastModified: now } : {}), changeFrequency: (t.isOpen ? "hourly" : "weekly") as "hourly" | "weekly", priority: 0.9 })),
     ...rankExams
       .filter((t) => !t.closedOn)
       .filter((t, i, all) => all.findIndex((x) => x.examSlug === t.examSlug && !x.closedOn) === i)
-      .map((t) => ({ url: url(`/exams/${t.examSlug}/expected-cut-off`), lastModified: now, changeFrequency: (t.isOpen ? "hourly" : "daily") as "hourly" | "daily", priority: 0.9 })),
+      // Open predictors change every hour; a locked page only changes when it opens.
+      .map((t) => ({ url: url(`/exams/${t.examSlug}/expected-cut-off`), ...(rankExams.some((x) => x.examSlug === t.examSlug && x.isOpen) ? { lastModified: now } : {}), changeFrequency: (t.isOpen ? "hourly" : "daily") as "hourly" | "daily", priority: 0.9 })),
     ...Object.values(examFacts)
       .filter((f) => f.pastCutoffs)
       .map((f) => ({ url: url(`/exams/${f.slug}/previous-cut-off`), changeFrequency: "monthly" as const, priority: 0.8 })),

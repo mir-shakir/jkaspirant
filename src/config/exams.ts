@@ -66,7 +66,7 @@ export const liveExams: Record<string, LiveExam> = {
     title: "JK Police Constable",
     board: "JKSSB",
     posts: 2484,
-    status: "Three exams: 13, 20, 27 and 30 Dec",
+    status: "Exams on 13, 20, 27 and 30 Dec",
     parts: ["constable-executive", "constable-armed-irp-sdrf", "constable-telecom-photographer"],
     unlisted: true,
     seoTitle: "JKP Constable Exam Date 2026: 13, 20, 27 & 30 Dec, Admit Card, Previous Cut-off",

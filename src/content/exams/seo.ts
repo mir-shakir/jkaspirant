@@ -19,13 +19,30 @@ function year(f: ExamFacts) {
   return d ? d[0] : "";
 }
 
-export function examSeoTitle(f: ExamFacts) {
+/** "JK Police Constable (Executive)" -> "JKP Constable (Executive)": the short form people search. */
+function shortName(f: ExamFacts) {
+  return name(f).replace(/^JK Police /, "JKP ");
+}
+
+/**
+ * Exams with a rank tool change title once the exam is held: searches move from
+ * "exam date / admit card" to "answer key / expected cut-off". stage comes from
+ * examStage() in src/config/rank-predictor.ts.
+ */
+export function examSeoTitle(f: ExamFacts, stage?: "before" | "held" | "key" | null) {
+  if (stage === "key") return `${shortName(f)} Answer Key ${year(f)}, Expected Cut-off & Rank Predictor`;
+  if (stage === "held") return `${shortName(f)} ${year(f)}: Expected Cut-off, Rank Predictor & Answer Key`;
   if (f.seoTitle) return f.seoTitle;
   const parts = [`${f.postsTotal.toLocaleString("en-IN")} Posts`, f.pattern ? "Exam Pattern" : "Eligibility", f.pastCutoffs ? "Cut-off" : "Dates"];
   return `${name(f)} ${year(f)}: ${parts.join(", ")}`;
 }
 
-export function examSeoDescription(f: ExamFacts) {
+export function examSeoDescription(f: ExamFacts, stage?: "before" | "held" | "key" | null) {
+  const held = examDate(f).join(", ");
+  if (stage === "key")
+    return `${name(f)}: JKSSB's provisional answer key is out (exam held ${held}). Download it, check your score, then see the expected cut-off by category and predict your rank. ${fmt(f.postsTotal)} posts.`;
+  if (stage === "held")
+    return `${name(f)}: exam held ${held}. Expected cut-off by category and a rank predictor from the scores aspirants share. The answer key is posted here the day JKSSB releases it. ${fmt(f.postsTotal)} posts.`;
   const bits = [`${name(f)}: ${fmt(f.postsTotal)} posts (Advt ${f.advert.no}).`];
   const d = examDate(f).filter((x) => !/not announced/i.test(x));
   bits.push(d.length ? `Exam on ${d.join(", ")}.` : "Exam date awaited.");

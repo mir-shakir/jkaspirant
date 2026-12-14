@@ -7,7 +7,7 @@ import { GroupList, Row, Section } from "@/components/ui";
 import { buildMetadata, buildExamJsonLd, buildBreadcrumbJsonLd } from "@/lib/seo";
 import { getCutoffs, getExamBySlug, getExamSlugs, getExamSections } from "@/lib/queries/exams";
 import { getNotificationsForExam } from "@/lib/queries/notifications";
-import { getToolsForExamSlug, toolHref } from "@/config/rank-predictor";
+import { examStage, getToolsForExamSlug, toolHref } from "@/config/rank-predictor";
 import { nextEventForExam, relativeDay, upcomingEvents } from "@/content/calendar";
 import { getExamFacts } from "@/content/exams";
 import { fmtDuration, papers as practicePapers } from "@/practice/papers";
@@ -30,9 +30,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const facts = getExamFacts(exam.slug);
   const live = liveExams[exam.slug];
   return buildMetadata({
-    title: facts ? examSeoTitle(facts) : live?.seoTitle ? live.seoTitle : live?.parts ? `${exam.title} 2026: Exam Dates, Posts, Syllabus & Cut-offs` : `${exam.title}: Latest Updates & Exam Dates`,
+    title: facts ? examSeoTitle(facts, examStage(exam.slug)) : live?.seoTitle ? live.seoTitle : live?.parts ? `${exam.title} 2026: Exam Dates, Posts, Syllabus & Cut-offs` : `${exam.title}: Latest Updates & Exam Dates`,
     description: facts
-      ? examSeoDescription(facts)
+      ? examSeoDescription(facts, examStage(exam.slug))
       : live?.parts
         ? `${exam.title}: ${live.status}. Posts, exam pattern, eligibility and past cut-offs for each exam.`
         : `${exam.title}: latest updates, exam dates and tools for J&K aspirants.`,

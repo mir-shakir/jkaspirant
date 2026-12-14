@@ -8,7 +8,7 @@ import { listLabel, meritListOptions } from "@/components/rank/meritListOptions"
 import { CategoryTable, PaperSection, SpreadSection, roundCut } from "@/components/rank/CutoffSections";
 import { TelegramNudge } from "@/components/TelegramNudge";
 import { GroupList, PageHeader, Row } from "@/components/ui";
-import { rankExams, type RankExamConfig } from "@/config/rank-predictor";
+import { rankExams, toolHref, type RankExamConfig } from "@/config/rank-predictor";
 import { CATEGORIES, getExamFacts } from "@/content/exams";
 import { CategoryTable as FactsTable } from "@/components/exam/ExamFactsView";
 import { OpensIn } from "@/components/rank/OpensIn";
@@ -66,12 +66,10 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   if (!t) return {};
   const year = t.examDate.slice(0, 4);
   return buildMetadata({
-    title: t.isOpen
-      ? `${searchName(t)} Expected Cut-off ${year} & Rank Predictor: Category-wise`
-      : `${searchName(t)} Expected Cut-off ${year}: Category-wise (OM, SC, ST, OBC, RBA, EWS)`,
+    title: `${searchName(t)} Expected Cut-off ${year} & Rank Predictor: Category-wise`,
     ogImage: `/og/rank/${t.examSlug}`,
     description: t.isOpen
-      ? `${t.fullName} ${year} expected cut-off for every category, out of ${t.totalQuestions * t.marksPerCorrect}, from the scores aspirants are sharing. ${t.posts} posts. Updated through the day.`
+      ? `${t.fullName} ${year} expected cut-off for every category, out of ${t.totalQuestions * t.marksPerCorrect}, from the scores aspirants are sharing${t.answerKeyReleased ? ", with JKSSB's answer key" : ""}. Predict your rank. ${t.posts} posts. Updated through the day.`
       : `${t.fullName} ${year} expected cut-off, category-wise, from ${t.opensOn ?? "the exam day"}. Previous year cut-off, ${t.posts} posts by category and the exam pattern.`,
     canonicalPath: `/exams/${t.examSlug}/expected-cut-off`,
     keywords: [
@@ -301,9 +299,12 @@ function Locked({ exam, lists }: { exam: RankExamConfig; lists: RankExamConfig[]
 
       <GroupList className="mt-8">
         {pc && <Row href={`/exams/${exam.examSlug}/previous-cut-off`} title={`${shortName(exam)} previous year cut-off`} sub="Category-wise, with women's list cut-offs" />}
-        {lists.map((t) => (
-          <Row key={t.toolSlug} href={`/tools/${t.toolSlug}`} title={`${t.fullName} rank predictor`} sub={`Opens ${t.opensOn ?? "after the exam"}`} />
-        ))}
+        {/* Lists of a multi-list exam already live on this page; only a single-list tool has its own page. */}
+        {lists
+          .filter((t) => toolHref(t).startsWith("/tools/"))
+          .map((t) => (
+            <Row key={t.toolSlug} href={toolHref(t)} title={`${t.fullName} rank predictor`} sub={`Opens ${t.opensOn ?? "after the exam"}`} />
+          ))}
         <Row href={`/exams/${exam.examSlug}`} title={`${exam.fullName} exam page`} sub="Exam date, admit card, syllabus and official notices" />
       </GroupList>
 

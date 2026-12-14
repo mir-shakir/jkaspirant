@@ -8,6 +8,7 @@ export const metadata = buildMetadata({
   description:
     "Official JKSSB notices are hard to find and harder to read. JK Aspirant turns them into clear pages, using official notices only and linking every one so you can check it yourself.",
   canonicalPath: "/about",
+  absoluteTitle: true,
 });
 
 export default function AboutPage() {

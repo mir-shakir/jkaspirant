@@ -8,6 +8,8 @@ interface SEOParams {
   ogImage?: string;
   canonicalPath?: string;
   noIndex?: boolean;
+  /** The title already names the site (homepage, about, contact): skip the " | JK Aspirant" suffix. */
+  absoluteTitle?: boolean;
 }
 
 export function buildMetadata({
@@ -17,13 +19,14 @@ export function buildMetadata({
   ogImage,
   canonicalPath,
   noIndex = false,
+  absoluteTitle = false,
 }: SEOParams): Metadata {
   const url = canonicalPath
     ? `${siteConfig.url}${canonicalPath}`
     : siteConfig.url;
 
   return {
-    title,
+    title: absoluteTitle ? { absolute: title } : title,
     description,
     keywords: keywords || [...siteConfig.keywords],
     authors: [{ name: siteConfig.creator }],

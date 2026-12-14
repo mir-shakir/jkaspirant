@@ -351,16 +351,30 @@ export function getToolsForExamSlug(examSlug: string) {
   return rankExams.filter((e) => e.examSlug === examSlug);
 }
 
+/**
+ * Where an exam with a rank tool stands, for titles and the "next step" button:
+ * "before" (tool locked), "held" (tool open, no answer key), "key" (answer key out),
+ * or null (no tool, or every list closed).
+ */
+export type ExamStage = "before" | "held" | "key";
+export function examStage(examSlug: string): ExamStage | null {
+  const tools = getToolsForExamSlug(examSlug).filter((t) => !t.closedOn);
+  if (!tools.length) return null;
+  if (!tools.some((t) => t.isOpen)) return "before";
+  return tools.some((t) => t.answerKeyReleased) ? "key" : "held";
+}
+
 /** URL value for a merit list, e.g. "Jammu" → "jammu", "Armed/IRP" → "armed-irp". */
 export const listParam = (list: string) => list.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 /**
- * Where to send people for a tool. While an exam with several merit lists is
- * open, everything lives on one page (the expected cut-off page with a list
- * chooser); the per-list /tools pages redirect there.
+ * Where to send people for a tool. An exam with several merit lists has one page
+ * (the expected cut-off page with a list chooser) from before the exam until its
+ * lists close, so search engines settle on one URL early; the per-list /tools
+ * pages redirect there. A closed list gets its own /tools results page back.
  */
 export function toolHref(t: RankExamConfig) {
-  if (t.list && t.isOpen && !t.closedOn && getToolsForExamSlug(t.examSlug).filter((x) => x.isOpen).length > 1) {
+  if (t.list && !t.closedOn && getToolsForExamSlug(t.examSlug).filter((x) => !x.closedOn).length > 1) {
     return `/exams/${t.examSlug}/expected-cut-off?list=${listParam(t.list)}`;
   }
   return `/tools/${t.toolSlug}`;
