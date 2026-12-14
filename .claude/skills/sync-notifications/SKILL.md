@@ -35,7 +35,8 @@ Add more sources here (JKBOSE, KU, JU, JKP) only after a script exists for them.
      - Live: "<JKP/JKSSB post> Admit Card <year> Out: Download Link, Exam <day month>", e.g. "JKP Constable Admit Card 2026 Out: Download Link, Exam 13 December". The summary says it is out and mentions the direct login link, how to download and the exam-day rules.
    - **Then post:** `node scripts/watch.mjs --post <id> --send`. It refuses unless our live page shows the JKSSB link, posts a fixed message to every channel in `ops/telegram-channels.json`, and marks the item `done`. Commit `ops/watch.json` in the Telegram state PR.
    - Never post a watch item any other way, never mark one live by hand, and never use other channels' posts as proof.
-8. Report: what was new, what was published, any source that failed, and each watch item checked (state and reason).
+8. After any merge that changed the site, once the deploy is live: `node scripts/seo-check.mjs` (must exit 0; report any problem to the owner) and `node scripts/indexnow.mjs <each changed or new page path>` (e.g. the new update, its exam page, the expected cut-off page).
+9. Report: what was new, what was published, any source that failed, each watch item checked (state and reason), and the site check result.
 
 ## Rules
 - Official sources and links only. Every item links to the original notice.
