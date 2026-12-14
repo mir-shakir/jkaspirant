@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Metadata } from "next";
 import { Breadcrumb } from "@/components/Breadcrumb";
@@ -5,7 +6,8 @@ import { TelegramNudge } from "@/components/TelegramNudge";
 import { GroupList, Row, categoryLabels, formatLongDate } from "@/components/ui";
 import { buildMetadata, buildBreadcrumbJsonLd } from "@/lib/seo";
 import { getNotificationBySlug, getNotificationSlugs } from "@/lib/queries/notifications";
-import { rankExams, toolHref } from "@/config/rank-predictor";
+import { examStage, getToolsForExamSlug, toolHref } from "@/config/rank-predictor";
+import { getExamFacts } from "@/content/exams";
 import { upcomingEvents } from "@/content/calendar";
 import { papers as practicePapers } from "@/practice/papers";
 import { siteConfig } from "@/config/site";
@@ -43,7 +45,27 @@ export default async function NotificationDetailPage({ params }: PageProps) {
   ];
   // The exam, plus its parts when the update is about a group (e.g. all Constable exams).
   const covered = notification.exam ? [notification.exam.slug, ...(liveExams[notification.exam.slug]?.parts ?? [])] : [];
-  const rankTools = rankExams.filter((t) => t.isOpen && covered.includes(t.examSlug));
+  // The next step for the reader, right under the title, from where the exam stands now
+  // (so an old admit card update points to the rank predictor once the exam is held).
+  const next: { href: string; label: string; external?: boolean; primary?: boolean }[] = [];
+  let heldNote: string | null = null;
+  for (const slug of covered) {
+    const stage = examStage(slug);
+    if (stage !== "held" && stage !== "key") continue;
+    const tools = getToolsForExamSlug(slug).filter((t) => !t.closedOn);
+    const tool = tools[0];
+    const name = (getExamFacts(slug)?.title ?? tool.fullName).replace(/^JK Police /, "");
+    const rankHref = tools.length > 1 ? `/exams/${slug}/expected-cut-off` : toolHref(tool);
+    const keyUrl = stage === "key" ? tool.answerKeyUrl : undefined;
+    const isKeyUpdate = !!keyUrl && notification.source_url === keyUrl;
+    if (isKeyUpdate) next.push({ href: keyUrl, label: "Download the answer key (PDF)", external: true });
+    next.push({ href: rankHref, label: covered.length > 1 ? `Check your ${name} rank` : "Check your expected rank" });
+    if (keyUrl && !isKeyUpdate && !notification.action) next.push({ href: keyUrl, label: "Answer key (PDF)", external: true });
+    if (!heldNote && notification.published_at && notification.published_at.slice(0, 10) < tool.examDate)
+      heldNote = `The ${covered.length > 1 ? `${name} ` : ""}exam was held on ${formatLongDate(tool.examDate)}.`;
+  }
+  const nextSteps = next.slice(0, notification.action ? 1 : 2);
+  const leadNext = nextSteps.length > 0 && (!notification.action || !!heldNote);
   // Before the exam, point to its previous paper as a timed test.
   const examAhead = upcomingEvents().some((e) => e.kind === "exam" && e.examSlug && covered.includes(e.examSlug));
   const practice = examAhead ? practicePapers.filter((pp) => pp.forExams.some((s) => covered.includes(s))).slice(0, 2) : [];
@@ -62,6 +84,42 @@ export default async function NotificationDetailPage({ params }: PageProps) {
     publisher: { "@type": "Organization", name: siteConfig.name, url: siteConfig.url },
   };
 
+  const actionBlock = notification.action && (
+    <div className={leadNext ? "mt-3" : "mt-5"}>
+      <a
+        href={notification.action.href}
+        target="_blank"
+        rel="noopener noreferrer"
+        className={`${leadNext ? "btn-secondary" : "btn-primary"} w-full sm:w-auto`}
+        data-event="update_action_click"
+        data-event-label={notification.slug}
+      >
+        {notification.action.label}
+        <span className="font-normal opacity-80">· {new URL(notification.action.href).hostname.replace(/^www\./, "")}</span>
+      </a>
+      {notification.action.note && <p className="mt-2 text-[13px] text-[hsl(var(--muted))]">{notification.action.note}</p>}
+    </div>
+  );
+  const nextBlock = nextSteps.length > 0 && (
+    <div className={leadNext ? "mt-5" : "mt-3"}>
+      {heldNote && <p className="mb-2 text-[14px] font-medium">{heldNote}</p>}
+      <div className="flex flex-col gap-3 sm:flex-row">
+        {nextSteps.map((n, i) => {
+          const cls = `${leadNext && i === 0 ? "btn-primary" : "btn-secondary"} w-full sm:w-auto`;
+          return n.external ? (
+            <a key={n.href} href={n.href} target="_blank" rel="noopener noreferrer" className={cls} data-event="update_next_step" data-event-label={notification.slug}>
+              {n.label}
+            </a>
+          ) : (
+            <Link key={n.href} href={n.href} className={cls} data-event="update_next_step" data-event-label={notification.slug}>
+              {n.label}
+            </Link>
+          );
+        })}
+      </div>
+    </div>
+  );
+
   return (
     <article className="page-shell py-4 sm:py-8">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(buildBreadcrumbJsonLd(breadcrumbItems)) }} />
@@ -74,36 +132,30 @@ export default async function NotificationDetailPage({ params }: PageProps) {
       </p>
       <h1 className="mt-2 text-[28px] leading-[1.15] sm:text-[36px]">{notification.title}</h1>
 
-      {notification.action && (
-        <div className="mt-5">
-          <a
-            href={notification.action.href}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-primary w-full sm:w-auto"
-            data-event="update_action_click"
-            data-event-label={notification.slug}
-          >
-            {notification.action.label}
-            <span className="font-normal opacity-80">· {new URL(notification.action.href).hostname.replace(/^www\./, "")}</span>
-          </a>
-          {notification.action.note && <p className="mt-2 text-[13px] text-[hsl(var(--muted))]">{notification.action.note}</p>}
-        </div>
+      {/* The update's own button (e.g. admit card) leads until the exam is held; after that the
+          next step (rank, answer key) leads and the old button drops to second. */}
+      {leadNext ? (
+        <>
+          {nextBlock}
+          {actionBlock}
+        </>
+      ) : (
+        <>
+          {actionBlock}
+          {nextBlock}
+        </>
       )}
 
       {notification.body && <div className="notice-body mt-4" dangerouslySetInnerHTML={{ __html: notification.body }} />}
 
       {notification.source_url && (
-        <a href={notification.source_url} target="_blank" rel="noopener noreferrer" className={`${notification.action ? "btn-secondary" : "btn-primary"} mt-7 w-full sm:w-auto`}>
+        <a href={notification.source_url} target="_blank" rel="noopener noreferrer" className={`${notification.action || nextSteps.length ? "btn-secondary" : "btn-primary"} mt-7 w-full sm:w-auto`}>
           Open official notice
           {sourceHost && <span className="font-normal opacity-80">· {sourceHost}</span>}
         </a>
       )}
 
       <GroupList className="mt-8">
-        {rankTools.map((t) => (
-          <Row key={t.toolSlug} href={toolHref(t)} title={`Predict your ${t.name} rank`} sub="Score and expected rank in under a minute" />
-        ))}
         {practice.map((pp) => (
           <Row key={pp.slug} href={`/practice/${pp.slug}`} title={`Practise the ${pp.searchName} ${pp.year} paper`} sub="Before the exam: timed test with answers and your score" />
         ))}

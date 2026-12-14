@@ -98,7 +98,11 @@ export default function ResultPage({ params }: PageProps) {
       </Section>
 
       <GroupList className="mt-6">
+        {facts?.pastCutoffs && <Row href={`/exams/${s.examSlug}/previous-cut-off`} title="Previous year cut-off" sub="Category-wise, from the final selection list" />}
         {s.examSlug && <Row href={`/exams/${s.examSlug}`} title="Past cut-offs and the next exam" sub="Category-wise cut-offs, pattern and dates" />}
+        {/* No exam page for this post yet: point to the cut-offs and dates of the others. */}
+        {!s.examSlug && <Row href="/cut-offs" title="JKSSB previous cut-offs" sub="Category-wise, for every exam we cover" />}
+        {!s.examSlug && <Row href="/calendar" title="Upcoming JKSSB exams" sub="Exam, admit card and application dates" />}
         <Row href={s.pdf} external title="Official result (PDF)" sub="jkssb.nic.in" />
       </GroupList>
       <p className="mt-3 text-[12.5px] text-[hsl(var(--muted))]">

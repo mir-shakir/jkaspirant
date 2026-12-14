@@ -1,5 +1,6 @@
 import { DateBlock, Row } from "@/components/ui";
 import { relativeDay, daysUntil, type CalendarEvent } from "@/content/calendar";
+import { isLiveExam } from "@/config/exams";
 
 export function EventRow({ event }: { event: CalendarEvent }) {
   const days = daysUntil(event.date);
@@ -12,7 +13,9 @@ export function EventRow({ event }: { event: CalendarEvent }) {
       <span className={soon ? "font-semibold text-[hsl(var(--accent))]" : undefined}>{relativeDay(event.date)}</span>
     ),
   };
-  if (event.href) return <Row href={event.href} {...body} />;
+  // An exam date opens the exam's page (dates, admit card, then answer key and rank predictor).
+  const href = event.kind === "exam" && event.examSlug && isLiveExam(event.examSlug) ? `/exams/${event.examSlug}` : event.href;
+  if (href) return <Row href={href} {...body} />;
   return (
     <div className="row">
       {body.leading}
