@@ -34,6 +34,38 @@ const HOME_EXAMS_NOTICE = `${PDF}/notice_01082026.pdf`;
 
 export const contentNotifications: ContentNotification[] = [
   {
+    slug: "jkp-constable-armed-irp-sdrf-admit-card-2026",
+    title: "JKP Constable Armed/IRP & SDRF Admit Card 2026: Release Date, Download Link",
+    category: "admit_card",
+    published_at: "2026-12-15T22:45:00+05:30",
+    summary:
+      "JKP Constable (Armed/IRP & SDRF) admit cards will be available on jkssb.nic.in from 17 December 2026. The OMR exam is on 20 December 2026. How to download, and what to do if you can't.",
+    body: `
+<p>JKSSB has issued a notice on admit cards for the OMR-based written exam for <strong>Constable (Armed/IRP/SDRF), Home Department</strong> (Advertisement Notification 14 of 2025, Items 323–324).</p>
+<h2>Key dates</h2>
+<ul>
+  <li><strong>Admit card available from:</strong> 17.12.2026</li>
+  <li><strong>Exam date:</strong> 20.12.2026</li>
+</ul>
+<h2>How to download</h2>
+<ul>
+  <li>On jkssb.nic.in, open the link to download the e-admit card from the homepage.</li>
+  <li>Log in with your username and password, then enter the OTP sent to your registered email ID and mobile number.</li>
+  <li>Download and print the admit card. Bring a clear printed copy to the exam.</li>
+</ul>
+<h2>On exam day</h2>
+<ul>
+  <li>Reach your centre at least <strong>two hours</strong> before the exam time for biometric/facial checks.</li>
+  <li>After the exam, hand the admit card back to the invigilator, signed by you and the invigilator.</li>
+</ul>
+<h2>Can't download it?</h2>
+<p>Email <strong>ssbjk-grievance@jk.gov.in</strong> with your name, father's name, mother's name, date of birth, application number, post name and advertisement number, or visit the Board two days before the exam with proof that you applied and paid the fee. The same applies if the photo on the admit card is wrong. No claims are taken on exam day.</p>
+<p><a href="${PDF}/ADMIT_CARD_NOTICE_15122026.pdf">Official notice (PDF)</a></p>
+<p>Notice No. JKSSB-COE0EXAM (UT)/6/2026-03 (7990247), dated 15.12.2026.</p>`,
+    source_url: `${PDF}/ADMIT_CARD_NOTICE_15122026.pdf`,
+    exam: { slug: "constable-armed-irp-sdrf", title: "JK Police Constable (Armed/IRP & SDRF)" },
+  },
+  {
     slug: "jkp-constable-executive-provisional-answer-key-2026",
     title: "JKP Constable (Executive) answer key 2026 released: objections from 14 December",
     category: "answer_key",
@@ -395,6 +427,7 @@ export const contentNotifications: ContentNotification[] = [
     title: "JKSSB Machineman, Binder, Head Weaver, Lab Assistant and more: 130 posts, apply from 16 December",
     category: "notification",
     published_at: "2026-11-25T15:49:00+05:30",
+    updated_at: "2026-12-15T22:45:00+05:30",
     summary:
       "JKSSB has announced fresh dates for the 130 posts of Advertisement 04 of 2026, including Machineman, Binder, Head Weaver, Laboratory Assistant and Library Assistant: apply online from 16 December 2026 to 14 January 2027.",
     body: `
@@ -422,7 +455,18 @@ export const contentNotifications: ContentNotification[] = [
   <li><strong>Fee:</strong> ₹600; ₹500 for SC, ST-1, ST-2, EWS and PwBD.</li>
   <li><strong>Selection:</strong> merit in the written (OMR) exam only.</li>
 </ul>
-<p><a href="${PDF}/Notice_04OF2026_19112026.pdf">Notice with the new dates (PDF)</a> · <a href="${PDF}/Advt_04OF2026_25052026.pdf">Full advertisement (PDF)</a></p>
+<h2>How to apply</h2>
+<p>JKSSB issued the application instructions on 15 December 2026.</p>
+<ul>
+  <li>Apply online only, on jkssb.nic.in: register through "Log-in (Apply on Various Posts)", complete the One-Time Registration (OTR) form, then open "Active Advertisement" and click "Apply".</li>
+  <li><strong>Live face capture</strong> with your phone or laptop camera is required. Uploaded photos or screenshots are not accepted. Sit in good, even light, face the camera, and don't wear a mask, cap or dark glasses.</li>
+  <li><strong>Signature:</strong> 10 KB to 20 KB (1.5 × 3.5 cm). <strong>Category and qualification certificates:</strong> PDF, up to 200 KB each, valid on the cut-off date.</li>
+  <li>The form cannot be edited after final submission. It is incomplete until the fee is paid (net banking, debit card, UPI or credit card); check that the fee shows as "Submitted" on your dashboard.</li>
+  <li>Linked posts: give your preferences for Items 47 and 50; 48 and 49; 51, 52 and 55; 53, 66 and 68; 54, 57–62, 64, 80–83, 89 and 90; 65 and 86; 69 and 74; 70 and 75; 71 and 72; 73 and 87; 77 and 78; 79 and 84.</li>
+  <li>In-service candidates send a printout of the form with the signed certificate through proper channel.</li>
+  <li>Help: ssbjk-grievance@jk.gov.in, 0191-2461335 (Jammu), 0194-2435089 (Srinagar), NIC 9107706766.</li>
+</ul>
+<p><a href="${PDF}/Instructions_Notice_04OF2026_15122026.pdf">Application instructions (PDF)</a> · <a href="${PDF}/Notice_04OF2026_19112026.pdf">Notice with the new dates (PDF)</a> · <a href="${PDF}/Advt_04OF2026_25052026.pdf">Full advertisement (PDF)</a></p>
 <p>Notice No. JKSSB-PLAN/17/2025-06 (E-7817791), dated 19.11.2026.</p>`,
     source_url: `${PDF}/Notice_04OF2026_19112026.pdf`,
   },

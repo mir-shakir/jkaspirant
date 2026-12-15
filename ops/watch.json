@@ -13,6 +13,16 @@
    "link": "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx",
    "postedAt": "2026-12-09 19:50",
    "note": "Handled by hand on 9 Dec (first use of this flow)."
+  },
+  {
+   "id": "admit-constable-armed-irp-sdrf-2026",
+   "kind": "admit_card",
+   "exam": "constable-armed-irp-sdrf",
+   "name": "JKP Constable (Armed/IRP & SDRF)",
+   "from": "2026-12-17",
+   "match": ["14 of 2025", "Armed"],
+   "update": "jkp-constable-armed-irp-sdrf-admit-card-2026",
+   "status": "open"
   }
  ]
 }

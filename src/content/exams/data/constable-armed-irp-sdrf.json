@@ -100,6 +100,10 @@
    "2 Mar 2026 (extended; see notice 27.02.2026)"
   ],
   [
+   "Admit card",
+   "From 17 Dec 2026"
+  ],
+  [
    "Exam date",
    "20 Dec 2026"
   ]
@@ -292,8 +296,12 @@
   {
    "label": "Exam schedule notice (PDF)",
    "url": "https://jkssb.nic.in/Pdf/notice_01082026.pdf"
+  },
+  {
+   "label": "Admit card notice (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/ADMIT_CARD_NOTICE_15122026.pdf"
   }
  ],
  "notes": [],
- "checked": "2026-11-16"
+ "checked": "2026-12-15"
 }
