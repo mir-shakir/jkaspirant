@@ -9,6 +9,7 @@ import { getCutoffs, getExamBySlug, getExamSlugs, getExamSections } from "@/lib/
 import { getNotificationsForExam } from "@/lib/queries/notifications";
 import { examOgImage, examStage, getToolsForExamSlug, toolHref } from "@/config/rank-predictor";
 import { nextEventForExam, relativeDay, upcomingEvents } from "@/content/calendar";
+import { getResultForExam, resultName, resultState } from "@/content/results";
 import { getExamFacts } from "@/content/exams";
 import { fmtDuration, papers as practicePapers } from "@/practice/papers";
 import { examFaqJsonLd, examSeoDescription, examSeoTitle } from "@/content/exams/seo";
@@ -65,6 +66,7 @@ export default async function ExamOverviewPage({ params }: PageProps) {
   const rankTools = getToolsForExamSlug(exam.slug);
   const rankTool = rankTools[0] ?? null;
   const stage = examStage(exam.slug);
+  const result = getResultForExam(exam.slug);
   // Several open or upcoming merit lists share the expected cut-off page (toolHref points there).
   const oneListPage = rankTools.length > 1 && rankTools.every((t) => !t.closedOn && toolHref(t).startsWith(`/exams/${exam.slug}/expected-cut-off`));
   // Practice papers for this exam, or for any of its parts (the Constable page covers four exams).
@@ -118,8 +120,15 @@ export default async function ExamOverviewPage({ params }: PageProps) {
         </Link>
       ))}
 
-      {((rankTool && !rankTool.closedOn) || facts?.pastCutoffs) && (
+      {((rankTool && !rankTool.closedOn) || facts?.pastCutoffs || result) && (
         <GroupList className="mt-3">
+          {result && (
+            <Row
+              href={`/results/${result.slug}`}
+              title={resultState(result) === "out" ? "Result: search by roll number or name" : `${resultName(result)} result ${result.examDate.slice(-4)}`}
+              sub={resultState(result) === "awaited" ? "Not declared yet · where it stands" : resultState(result) === "declared" ? "Declared · official PDF" : "Your marks and rank"}
+            />
+          )}
           {stage === "key" && rankTool?.answerKeyUrl && (
             <Row href={rankTool.answerKeyUrl} external title="Official answer key (PDF)" sub="Check your answers, then your rank" />
           )}

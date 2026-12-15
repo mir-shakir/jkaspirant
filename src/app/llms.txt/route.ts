@@ -2,7 +2,7 @@ import { siteConfig } from "@/config/site";
 import { liveExams } from "@/config/exams";
 import { examStage, rankExams } from "@/config/rank-predictor";
 import { examFacts } from "@/content/exams";
-import { resultSheets } from "@/content/results";
+import { resultName, resultSheets, resultState } from "@/content/results";
 import { papers } from "@/practice/papers";
 import { getAllPublishedNotifications } from "@/lib/queries/notifications";
 
@@ -56,7 +56,11 @@ export async function GET() {
     "## Tools",
     `- [Exam calendar](${u("/calendar")}): upcoming exam, admit card and deadline dates`,
     `- [Age limit checker](${u("/tools/age-checker")}): which open JKSSB exams you can apply for`,
-    ...resultSheets.map((s) => `- [${s.title} result](${u(`/results/${s.slug}`)}): search by roll number or name`),
+    ...resultSheets.map((s) =>
+      resultState(s) === "out"
+        ? `- [${s.title} result](${u(`/results/${s.slug}`)}): search by roll number or name`
+        : `- [${resultName(s)} result ${s.examDate.slice(-4)}](${u(`/results/${s.slug}`)}): ${resultState(s) === "awaited" ? `not declared yet (exam ${s.examDate}); where it stands, past JKSSB result timings, and search by roll number or name on result day` : "declared; official PDF, search being added"}`,
+    ),
     "",
     "## About",
     `- [About](${u("/about")}) · [Privacy](${u("/privacy")}) · [Contact](${u("/contact")})`,

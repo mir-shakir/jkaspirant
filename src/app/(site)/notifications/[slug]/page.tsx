@@ -7,6 +7,7 @@ import { GroupList, Row, categoryLabels, formatLongDate } from "@/components/ui"
 import { buildMetadata, buildBreadcrumbJsonLd } from "@/lib/seo";
 import { getNotificationBySlug, getNotificationSlugs } from "@/lib/queries/notifications";
 import { examOgImage, examStage, getToolsForExamSlug, toolHref } from "@/config/rank-predictor";
+import { getResultForExam, resultName, resultState } from "@/content/results";
 import { getExamFacts } from "@/content/exams";
 import { upcomingEvents } from "@/content/calendar";
 import { papers as practicePapers } from "@/practice/papers";
@@ -51,6 +52,16 @@ export default async function NotificationDetailPage({ params }: PageProps) {
   const next: { href: string; label: string; external?: boolean; primary?: boolean }[] = [];
   let heldNote: string | null = null;
   for (const slug of covered) {
+    // After the predictor closes, the reader's next move is the result page (same URL before and after).
+    const res = getResultForExam(slug);
+    if (res && !getToolsForExamSlug(slug).some((t) => !t.closedOn)) {
+      const st = resultState(res);
+      next.push({
+        href: `/results/${res.slug}`,
+        label: st === "out" ? "Search your result by roll number or name" : st === "declared" ? "Result declared: open it here" : `${resultName(res)} result ${res.examDate.slice(-4)}: where it stands`,
+      });
+      continue;
+    }
     const stage = examStage(slug);
     if (stage !== "held" && stage !== "key") continue;
     const tools = getToolsForExamSlug(slug).filter((t) => !t.closedOn);
