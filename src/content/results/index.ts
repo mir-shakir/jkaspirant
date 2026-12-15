@@ -6,18 +6,48 @@ import juniorAssistant2026 from "./junior-assistant-2026.json";
 
 export type ResultRow = [number, string, string, number];
 
+/**
+ * A result page has three states on one URL, so it can rank before the result:
+ *  - awaited:  no `pdf` yet. Shows "not declared yet", where the exam stands, past timings.
+ *  - declared: `pdf` set, `rows` still empty (parsing). Shows the official link at the top.
+ *  - out:      `rows` filled. The roll number / name search leads.
+ * See resultState().
+ */
 export interface ResultSheet {
   slug: string;
   title: string;
+  /** The words people search, e.g. "JKSSB FAA" or "JKPSI": titles start with it. */
+  searchName?: string;
   examDate: string;
   /** Left out when the PDF doesn't say (e.g. scanned cover page). */
   declared?: string;
   outOf?: number;
+  /** Official result PDF. Empty until JKSSB publishes it. */
   pdf: string;
   /** Exam page with past cut-offs for context */
   examSlug?: string;
   rows: ResultRow[];
+  /** Before the result: what has happened (step, date) and what comes next, from official notices. */
+  timeline?: { done: [string, string][]; next: string[] };
+  /** Before the result: plain facts for the page and its FAQ (from official notices). */
+  about?: { posts: number; candidates?: string; selection: string };
 }
+
+export type ResultState = "awaited" | "declared" | "out";
+export const resultState = (s: ResultSheet): ResultState => (s.rows.length > 0 ? "out" : s.pdf ? "declared" : "awaited");
+export const resultName = (s: ResultSheet) => s.searchName ?? s.title.replace(/\s+20\d\d$/, "");
+
+/**
+ * Recent JKSSB written-exam results: exam date and the date the result PDF was posted
+ * (from jkssb.nic.in "What's New", file names and titles). Shown on pages awaiting a
+ * result instead of guessing a date. Add new ones as they come.
+ */
+export const pastResultGaps: { post: string; exam: string; result: string; days: number }[] = [
+  { post: "Driver (various departments)", exam: "18 Oct 2026", result: "28 Oct 2026", days: 10 },
+  { post: "Junior Engineer (Civil)", exam: "2 Nov 2025", result: "24 Nov 2025", days: 22 },
+  { post: "Field Assistant (Forest)", exam: "20 May 2026", result: "23 Jun 2026", days: 34 },
+  { post: "JKP Constable (Armed/IRP/SDRF/Executive)", exam: "1 Dec 2024", result: "15 Jan 2025", days: 45 },
+];
 
 export const resultSheets: ResultSheet[] = [
   {
@@ -37,8 +67,51 @@ export const resultSheets: ResultSheet[] = [
     pdf: "https://jkssb.nic.in/Pdf/Result_JuniorAssistant_19042026.pdf",
     rows: juniorAssistant2026 as ResultRow[],
   },
+  {
+    slug: "jkssb-faa-2026",
+    title: "JKSSB Accounts Assistant (Finance) 2026",
+    searchName: "JKSSB FAA",
+    examDate: "15 Nov 2026",
+    outOf: 120,
+    pdf: "",
+    examSlug: "finance-accounts-assistant",
+    rows: [],
+    timeline: {
+      done: [
+        ["Exam held", "15 Nov 2026"],
+        ["Provisional answer key", "15 Nov 2026"],
+        ["Objections", "16 to 18 Nov 2026"],
+      ],
+      next: ["Final answer key", "Result (score sheet)", "Document verification"],
+    },
+    about: { posts: 600, candidates: "1,61,961 registered", selection: "Written exam merit, then document verification. No interview." },
+  },
+  {
+    slug: "jk-police-sub-inspector-2026",
+    title: "JK Police Sub-Inspector 2026",
+    searchName: "JKPSI",
+    examDate: "29 Nov 2026",
+    outOf: 200,
+    pdf: "",
+    examSlug: "sub-inspector",
+    rows: [],
+    timeline: {
+      done: [
+        ["Exam held", "29 Nov 2026"],
+        ["Provisional answer key", "29 Nov 2026"],
+        ["Objections", "30 Nov to 2 Dec 2026"],
+      ],
+      next: ["Final answer key", "Written exam result", "PST/PET for shortlisted candidates", "Document verification and medical"],
+    },
+    about: { posts: 669, selection: "Written exam merit (plus NCC bonus marks). Six times the posts in each category are called for the physical tests (PST/PET), which are qualifying, then document verification and medical." },
+  },
 ];
 
 export function getResultSheet(slug: string) {
   return resultSheets.find((s) => s.slug === slug) ?? null;
+}
+
+/** The result page for an exam, if we have one. */
+export function getResultForExam(examSlug: string) {
+  return resultSheets.find((s) => s.examSlug === examSlug) ?? null;
 }

@@ -9,6 +9,7 @@ import { OpensIn } from "@/components/rank/OpensIn";
 import { ScoreSpread } from "@/components/rank/ResultCharts";
 import { CategoryTable, PaperSection, SpreadSection } from "@/components/rank/CutoffSections";
 import { SavedRank } from "@/components/rank/SavedRank";
+import { getResultForExam, resultName, resultState } from "@/content/results";
 import { getRankSnapshot, type RankSnapshot } from "@/content/rank-snapshots";
 import { predict } from "@/lib/rank";
 import { TelegramNudge } from "@/components/TelegramNudge";
@@ -355,6 +356,7 @@ function Closed({ exam, year, snap }: { exam: NonNullable<ReturnType<typeof getR
     { name: "Tools", path: "/tools" },
     { name: `${exam.name} rank predictor`, path: `/tools/${exam.toolSlug}` },
   ];
+  const result = getResultForExam(exam.examSlug);
   const sorted = [...exam.categories].sort((a, b) => (snap.catCounts[b] ?? 0) - (snap.catCounts[a] ?? 0));
 
   const faqs = [
@@ -371,7 +373,7 @@ function Closed({ exam, year, snap }: { exam: NonNullable<ReturnType<typeof getR
     },
     {
       q: `When will the official ${exam.name} cut-off and result come out?`,
-      a: `JKSSB has not announced a date. The final answer key comes first, then the result and the official cut-offs. We post each one the day JKSSB publishes it.`,
+      a: `JKSSB has not announced a date. The final answer key comes first, then the result and the official cut-offs. We post each one the day JKSSB publishes it${result ? `, and the result page on this site lets you search it by roll number or name` : ""}.`,
     },
     {
       q: "How were these estimates made?",
@@ -514,6 +516,7 @@ function Closed({ exam, year, snap }: { exam: NonNullable<ReturnType<typeof getR
       </section>
 
       <GroupList className="mt-8">
+        {result && <Row href={`/results/${result.slug}`} title={`${resultName(result)} result ${year}`} sub={resultState(result) === "out" ? "Search by roll number or name" : resultState(result) === "declared" ? "Declared · official PDF" : "Not declared yet · where it stands"} />}
         {exam.answerKeyUrl && <Row href={exam.answerKeyUrl} external title="Provisional answer key (PDF)" sub="Series A, B, C and D" />}
         <Row href={`/exams/${exam.examSlug}`} title={`${exam.fullName} exam page`} sub="What's official so far, posts, pattern and notices" />
         {exam.examKey === "jkssb-faa-2026" && <Row href="/notifications/jkssb-faa-exam-integrity-press-note-2026" title="JKSSB press note on the exam" sub="19 November 2026" />}
