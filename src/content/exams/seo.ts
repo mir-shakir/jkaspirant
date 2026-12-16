@@ -82,3 +82,17 @@ export function examFaqJsonLd(f: ExamFacts) {
     mainEntity: qa.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })),
   };
 }
+
+/**
+ * After the exam, once every rank predictor list has closed and the result is still awaited:
+ * the exam page answers "answer key / expected cut-off / what happens next". The result
+ * search itself belongs to /results/<slug> (one URL per intent), so "result" stays out of
+ * this title. searchName is the result page's name, e.g. "JKSSB FAA" or "JKPSI".
+ */
+export function examAwaitingResultSeo(f: ExamFacts, searchName: string) {
+  const held = examDate(f).join(", ");
+  return {
+    title: `${searchName} ${year(f)}: Answer Key, Expected Cut-off & Selection Process`,
+    description: `${name(f)}: exam held ${held}, ${fmt(f.postsTotal)} posts. Answer key, expected cut-off by category and selection steps. Result awaited.`,
+  };
+}
