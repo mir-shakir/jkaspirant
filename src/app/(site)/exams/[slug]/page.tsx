@@ -12,7 +12,7 @@ import { nextEventForExam, relativeDay, upcomingEvents } from "@/content/calenda
 import { getResultForExam, resultName, resultState } from "@/content/results";
 import { getExamFacts } from "@/content/exams";
 import { fmtDuration, papers as practicePapers } from "@/practice/papers";
-import { examFaqJsonLd, examSeoDescription, examSeoTitle } from "@/content/exams/seo";
+import { examFaqJsonLd, examSeoDescription, examAwaitingResultSeo, examSeoTitle } from "@/content/exams/seo";
 import { liveExams } from "@/config/exams";
 import { listLabel } from "@/components/rank/meritListOptions";
 import { AtAGlance, ExamFactsView } from "@/components/exam/ExamFactsView";
@@ -31,9 +31,15 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!exam) return {};
   const facts = getExamFacts(exam.slug);
   const live = liveExams[exam.slug];
+  // Every predictor list closed and the result still awaited: answer key / cut-off / what's next.
+  const res = getResultForExam(exam.slug);
+  const tools = getToolsForExamSlug(exam.slug);
+  const awaiting = facts && res && resultState(res) !== "out" && tools.length > 0 && tools.every((t) => t.closedOn) ? examAwaitingResultSeo(facts, resultName(res)) : null;
   return buildMetadata({
-    title: facts ? examSeoTitle(facts, examStage(exam.slug)) : live?.seoTitle ? live.seoTitle : live?.parts ? `${exam.title} 2026: Exam Dates, Posts, Syllabus & Cut-offs` : `${exam.title}: Latest Updates & Exam Dates`,
-    description: facts
+    title: awaiting ? awaiting.title : facts ? examSeoTitle(facts, examStage(exam.slug)) : live?.seoTitle ? live.seoTitle : live?.parts ? `${exam.title} 2026: Exam Dates, Posts, Syllabus & Cut-offs` : `${exam.title}: Latest Updates & Exam Dates`,
+    description: awaiting
+      ? awaiting.description
+      : facts
       ? examSeoDescription(facts, examStage(exam.slug))
       : live?.parts
         ? `${exam.title}: ${live.status}. Posts, exam pattern, eligibility and past cut-offs for each exam.`
