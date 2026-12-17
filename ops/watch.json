@@ -28,9 +28,14 @@
     "Armed"
    ],
    "update": "jkp-constable-armed-irp-sdrf-admit-card-2026",
-   "status": "live",
+   "status": "done",
    "lastCheck": "2026-12-17 18:04 IST: live",
-   "link": "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx"
+   "link": "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx",
+   "postedAt": "2026-12-17 18:08",
+   "posted": {
+    "@jkaspirant_in": 29,
+    "@JkExamSpark_jkssb": 2104
+   }
   }
  ]
 }
