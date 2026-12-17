@@ -7,7 +7,10 @@
    "exam": "constable-executive",
    "name": "JKP Constable (Executive)",
    "from": "2026-12-09",
-   "match": ["12 of 2025", "Executive"],
+   "match": [
+    "12 of 2025",
+    "Executive"
+   ],
    "update": "jkp-constable-executive-admit-card-2026",
    "status": "done",
    "link": "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx",
@@ -20,9 +23,13 @@
    "exam": "constable-armed-irp-sdrf",
    "name": "JKP Constable (Armed/IRP & SDRF)",
    "from": "2026-12-17",
-   "match": ["14 of 2025", "Armed"],
+   "match": [
+    "14 of 2025",
+    "Armed"
+   ],
    "update": "jkp-constable-armed-irp-sdrf-admit-card-2026",
-   "status": "open"
+   "status": "open",
+   "lastCheck": "2026-12-17 16:03 IST: waiting"
   }
  ]
 }
