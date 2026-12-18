@@ -119,6 +119,21 @@
           "at": "2026-12-15T17:25:05.425Z",
           "sent": true,
           "message_id": 28
+        },
+        "jkp-si-telecom-admit-card-2026": {
+          "at": "2026-12-18T11:41:46.945Z",
+          "sent": true,
+          "message_id": 30
+        },
+        "jkp-constable-telecom-admit-card-2026": {
+          "at": "2026-12-18T11:41:47.594Z",
+          "sent": true,
+          "message_id": 31
+        },
+        "jkp-constable-photographer-admit-card-2026": {
+          "at": "2026-12-18T11:41:48.013Z",
+          "sent": true,
+          "message_id": 32
         }
       }
     },
@@ -232,6 +247,21 @@
           "at": "2026-12-15T17:25:06.051Z",
           "sent": true,
           "message_id": 2083
+        },
+        "jkp-si-telecom-admit-card-2026": {
+          "at": "2026-12-18T11:41:48.439Z",
+          "sent": true,
+          "message_id": 2126
+        },
+        "jkp-constable-telecom-admit-card-2026": {
+          "at": "2026-12-18T11:41:48.870Z",
+          "sent": true,
+          "message_id": 2127
+        },
+        "jkp-constable-photographer-admit-card-2026": {
+          "at": "2026-12-18T11:41:49.302Z",
+          "sent": true,
+          "message_id": 2128
         }
       }
     }
