@@ -36,6 +36,45 @@
     "@jkaspirant_in": 29,
     "@JkExamSpark_jkssb": 2104
    }
+  },
+  {
+   "id": "admit-si-telecom-2026",
+   "kind": "admit_card",
+   "exam": "sub-inspector-telecom",
+   "name": "JKP Sub-Inspector (Telecommunication)",
+   "from": "2026-12-20",
+   "match": [
+    "11 of 2025",
+    "Telecom"
+   ],
+   "update": "jkp-si-telecom-admit-card-2026",
+   "status": "open"
+  },
+  {
+   "id": "admit-constable-telecom-2026",
+   "kind": "admit_card",
+   "exam": "constable-telecom-photographer",
+   "name": "JKP Constable (Telecommunication)",
+   "from": "2026-12-24",
+   "match": [
+    "15 of 2025",
+    "Telecom"
+   ],
+   "update": "jkp-constable-telecom-admit-card-2026",
+   "status": "open"
+  },
+  {
+   "id": "admit-constable-photographer-2026",
+   "kind": "admit_card",
+   "exam": "constable-telecom-photographer",
+   "name": "JKP Constable (Photographer)",
+   "from": "2026-12-27",
+   "match": [
+    "15 of 2025",
+    "Photographer"
+   ],
+   "update": "jkp-constable-photographer-admit-card-2026",
+   "status": "open"
   }
  ]
 }

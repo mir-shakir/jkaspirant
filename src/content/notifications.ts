@@ -34,6 +34,105 @@ const HOME_EXAMS_NOTICE = `${PDF}/notice_01082026.pdf`;
 
 export const contentNotifications: ContentNotification[] = [
   {
+    slug: "jkp-si-telecom-admit-card-2026",
+    title: "JKP SI Telecom Admit Card 2026: Release Date, Download Link",
+    category: "admit_card",
+    published_at: "2026-12-18T17:15:00+05:30",
+    summary:
+      "JKSSB will release admit cards for the JK Police Sub-Inspector (Telecommunication) written exam from 20 December 2026. The OMR-based exam is on 23 December 2026.",
+    body: `
+<p>JKSSB has issued a notice on admit cards for the OMR-based written exam for <strong>Sub-Inspector (Telecommunication), Home Department</strong> (Advertisement Notification 11 of 2025, Item 272).</p>
+<h2>Key dates</h2>
+<ul>
+  <li><strong>Admit card available from:</strong> 20.12.2026</li>
+  <li><strong>Exam date:</strong> 23.12.2026</li>
+</ul>
+<h2>How to download</h2>
+<ul>
+  <li>On jkssb.nic.in, open the Download AdmitCard link on the homepage and choose the Sub-Inspector (Telecommunication) entry once it is listed.</li>
+  <li>Log in with your username and password, then enter the OTP sent to your registered email ID and mobile number.</li>
+  <li>Download and print the admit card. Bring a clear printed copy to the exam.</li>
+</ul>
+<h2>On exam day</h2>
+<ul>
+  <li>Reach your centre at least <strong>two hours</strong> before the exam time for biometric/facial checks.</li>
+  <li>After the exam, hand the admit card back to the invigilator, signed by you and the invigilator.</li>
+</ul>
+<h2>Can't download it?</h2>
+<p>Email <strong>ssbjk-grievance@jk.gov.in</strong> with your name, father's name, mother's name, date of birth, application number, post name and advertisement number, or visit the Board two days before the exam with proof that you applied and paid the fee. The same applies if the photo on the admit card is wrong. No claims are taken on exam day.</p>
+<p>The same notice covers Sub-Inspector (Telecommunication), exam 23.12.2026; Constable (Telecommunication), exam 27.12.2026; and Constable (Photographer), exam 30.12.2026.</p>
+<p><a href="${PDF}/ADMIT_CARD_NOTICE_18122026.pdf">Official notice (PDF)</a></p>
+<p>Notice No. JKSSB-COE0EXAM (UT)/6/2026-03 (7990247), dated 18.12.2026.</p>`,
+    source_url: `${PDF}/ADMIT_CARD_NOTICE_18122026.pdf`,
+    exam: { slug: "sub-inspector-telecom", title: "JK Police Sub-Inspector (Telecommunication)" },
+  },
+  {
+    slug: "jkp-constable-telecom-admit-card-2026",
+    title: "JKP Constable Telecom Admit Card 2026: Release Date, Download Link",
+    category: "admit_card",
+    published_at: "2026-12-18T17:15:00+05:30",
+    summary:
+      "JKSSB will release admit cards for the JK Police Constable (Telecommunication) written exam from 24 December 2026. The OMR-based exam is on 27 December 2026.",
+    body: `
+<p>JKSSB has issued a notice on admit cards for the OMR-based written exam for <strong>Constable (Telecommunication), Home Department</strong> (Advertisement Notification 15 of 2025, Item 325).</p>
+<h2>Key dates</h2>
+<ul>
+  <li><strong>Admit card available from:</strong> 24.12.2026</li>
+  <li><strong>Exam date:</strong> 27.12.2026</li>
+</ul>
+<h2>How to download</h2>
+<ul>
+  <li>On jkssb.nic.in, open the Download AdmitCard link on the homepage and choose the Constable (Telecommunication) entry once it is listed.</li>
+  <li>Log in with your username and password, then enter the OTP sent to your registered email ID and mobile number.</li>
+  <li>Download and print the admit card. Bring a clear printed copy to the exam.</li>
+</ul>
+<h2>On exam day</h2>
+<ul>
+  <li>Reach your centre at least <strong>two hours</strong> before the exam time for biometric/facial checks.</li>
+  <li>After the exam, hand the admit card back to the invigilator, signed by you and the invigilator.</li>
+</ul>
+<h2>Can't download it?</h2>
+<p>Email <strong>ssbjk-grievance@jk.gov.in</strong> with your name, father's name, mother's name, date of birth, application number, post name and advertisement number, or visit the Board two days before the exam with proof that you applied and paid the fee. The same applies if the photo on the admit card is wrong. No claims are taken on exam day.</p>
+<p>The same notice covers Sub-Inspector (Telecommunication), exam 23.12.2026; Constable (Telecommunication), exam 27.12.2026; and Constable (Photographer), exam 30.12.2026.</p>
+<p><a href="${PDF}/ADMIT_CARD_NOTICE_18122026.pdf">Official notice (PDF)</a></p>
+<p>Notice No. JKSSB-COE0EXAM (UT)/6/2026-03 (7990247), dated 18.12.2026.</p>`,
+    source_url: `${PDF}/ADMIT_CARD_NOTICE_18122026.pdf`,
+    exam: { slug: "constable-telecom-photographer", title: "JK Police Constable (Telecom & Photographer)" },
+  },
+  {
+    slug: "jkp-constable-photographer-admit-card-2026",
+    title: "JKP Constable Photographer Admit Card 2026: Release Date, Download Link",
+    category: "admit_card",
+    published_at: "2026-12-18T17:15:00+05:30",
+    summary:
+      "JKSSB will release admit cards for the JK Police Constable (Photographer) written exam from 27 December 2026. The OMR-based exam is on 30 December 2026.",
+    body: `
+<p>JKSSB has issued a notice on admit cards for the OMR-based written exam for <strong>Constable (Photographer), Home Department</strong> (Advertisement Notification 15 of 2025, Item 326).</p>
+<h2>Key dates</h2>
+<ul>
+  <li><strong>Admit card available from:</strong> 27.12.2026</li>
+  <li><strong>Exam date:</strong> 30.12.2026</li>
+</ul>
+<h2>How to download</h2>
+<ul>
+  <li>On jkssb.nic.in, open the Download AdmitCard link on the homepage and choose the Constable (Photographer) entry once it is listed.</li>
+  <li>Log in with your username and password, then enter the OTP sent to your registered email ID and mobile number.</li>
+  <li>Download and print the admit card. Bring a clear printed copy to the exam.</li>
+</ul>
+<h2>On exam day</h2>
+<ul>
+  <li>Reach your centre at least <strong>two hours</strong> before the exam time for biometric/facial checks.</li>
+  <li>After the exam, hand the admit card back to the invigilator, signed by you and the invigilator.</li>
+</ul>
+<h2>Can't download it?</h2>
+<p>Email <strong>ssbjk-grievance@jk.gov.in</strong> with your name, father's name, mother's name, date of birth, application number, post name and advertisement number, or visit the Board two days before the exam with proof that you applied and paid the fee. The same applies if the photo on the admit card is wrong. No claims are taken on exam day.</p>
+<p>The same notice covers Sub-Inspector (Telecommunication), exam 23.12.2026; Constable (Telecommunication), exam 27.12.2026; and Constable (Photographer), exam 30.12.2026.</p>
+<p><a href="${PDF}/ADMIT_CARD_NOTICE_18122026.pdf">Official notice (PDF)</a></p>
+<p>Notice No. JKSSB-COE0EXAM (UT)/6/2026-03 (7990247), dated 18.12.2026.</p>`,
+    source_url: `${PDF}/ADMIT_CARD_NOTICE_18122026.pdf`,
+    exam: { slug: "constable-telecom-photographer", title: "JK Police Constable (Telecom & Photographer)" },
+  },
+  {
     slug: "jkp-constable-armed-irp-sdrf-admit-card-2026",
     title: "JKP Constable Armed/IRP & SDRF Admit Card 2026 Out: Download Link, Exam 20 December",
     category: "admit_card",
