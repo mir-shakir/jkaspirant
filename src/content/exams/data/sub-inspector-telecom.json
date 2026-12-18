@@ -70,6 +70,10 @@
    "13 Jan 2026 (extended; see notice 05.03.2026)"
   ],
   [
+   "Admit card",
+   "From 20 Dec 2026"
+  ],
+  [
    "Exam date",
    "23 Dec 2026"
   ]
@@ -204,10 +208,14 @@
   {
    "label": "Exam schedule notice (PDF)",
    "url": "https://jkssb.nic.in/Pdf/notice_01082026.pdf"
+  },
+  {
+   "label": "Admit card notice (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/ADMIT_CARD_NOTICE_18122026.pdf"
   }
  ],
  "notes": [
   "Part A general (60 marks), Part B technical (140 marks)."
  ],
- "checked": "2026-11-16"
+ "checked": "2026-12-18"
 }

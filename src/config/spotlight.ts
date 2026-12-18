@@ -19,7 +19,7 @@ export interface Spotlight {
 export const spotlight: Spotlight | null = {
   exam: "JK Police Constable 2026",
   headline: "Executive answer key is out. Check your expected rank.",
-  detail: "Objections closed · Armed/IRP & SDRF 20 Dec (admit card out) · Telecom 27 Dec · Photographer 30 Dec",
+  detail: "Objections closed · Armed/IRP & SDRF 20 Dec (admit card out) · Telecom 27 Dec (admit card 24 Dec) · Photographer 30 Dec (admit card 27 Dec)",
   stages: [
     { label: "Applied", status: "done" },
     { label: "Admit card", status: "done" },
