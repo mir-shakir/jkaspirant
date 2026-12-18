@@ -48,7 +48,7 @@ export const liveExams: Record<string, LiveExam> = {
     title: "JK Police Constable (Executive)",
     board: "JKSSB",
     posts: 1815,
-    status: "Answer key out · objections from 14 Dec",
+    status: "Objections closed · final answer key awaited",
   },
   "constable-armed-irp-sdrf": {
     title: "JK Police Constable (Armed/IRP & SDRF)",
