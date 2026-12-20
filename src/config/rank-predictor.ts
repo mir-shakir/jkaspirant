@@ -302,6 +302,8 @@ export const rankExams: RankExamConfig[] = [
     anchorScore: 70,
     uncertainty: 7,
     isOpen: true,
+    answerKeyReleased: true,
+    answerKeyUrl: "https://jkssb.nic.in/Pdf/PROV_ANSKEY_20122026.pdf",
   }),
   constable({
     toolSlug: "jkp-constable-sdrf-rank-predictor",
@@ -330,6 +332,8 @@ export const rankExams: RankExamConfig[] = [
     anchorScore: 73,
     uncertainty: 7,
     isOpen: true,
+    answerKeyReleased: true,
+    answerKeyUrl: "https://jkssb.nic.in/Pdf/PROV_ANSKEY_20122026.pdf",
   }),
 ];
 

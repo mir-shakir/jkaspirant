@@ -34,6 +34,34 @@ const HOME_EXAMS_NOTICE = `${PDF}/notice_01082026.pdf`;
 
 export const contentNotifications: ContentNotification[] = [
   {
+    slug: "jkp-constable-armed-irp-sdrf-provisional-answer-key-2026",
+    title: "JKP Constable Armed/IRP & SDRF answer key 2026 released: objections from 21 December",
+    category: "answer_key",
+    published_at: "2026-12-20T20:50:00+05:30",
+    summary:
+      "JKSSB has released the provisional answer key for the Constable (Armed/IRP/SDRF) exam held on 20 December, for Series A, B, C and D. Objections are accepted in person for three working days from Monday 21 December 2026.",
+    body: `
+<p>JKSSB released the <strong>provisional answer key</strong> for the Constable (Armed/IRP/SDRF), Home Department OMR exam on 20 December 2026, the same day the exam was held (Advertisement Notification No. 14 of 2025, Item Nos. 323 and 324). It covers all four question paper series: A, B, C and D, 100 questions each.</p>
+<p><a href="${PDF}/PROV_ANSKEY_20122026.pdf">Download the answer key (PDF, 5 pages)</a>. It includes the objection form.</p>
+<h2>How to raise an objection</h2>
+<ul>
+  <li><strong>When:</strong> three working days starting Monday 21 December 2026, 11:00 AM to 5:00 PM.</li>
+  <li><strong>Where:</strong> in person only, at the JKSSB office at Muthi, Akhnoor Road, Jammu or Zamzam Building, Rambagh, Srinagar.</li>
+  <li><strong>Fee:</strong> ₹200 per question by demand draft in favour of the Accounts Officer, J&amp;K Services Selection Board. It is refunded if your objection is found correct.</li>
+  <li><strong>What to bring:</strong> the form at Annexure B of the notice, one form per question, with hard copies of your supporting proof.</li>
+</ul>
+<h2>Good to know</h2>
+<ul>
+  <li>If an objection is accepted, the key is revised for all candidates.</li>
+  <li>JKSSB will not tell candidates individually whether their objection was accepted.</li>
+  <li>Objections sent after the window or by any other mode are not considered.</li>
+</ul>
+<p>Worked out your score from the key? <a href="/exams/constable-armed-irp-sdrf/expected-cut-off">Check your expected rank</a> in the Armed/IRP or SDRF list (+1 for each right answer, −0.25 for each wrong one).</p>
+<p>Notice No. JKSSB-COE0EXAM(UT)/06/2026-03 (7990247), dated 20.12.2026.</p>`,
+    source_url: `${PDF}/PROV_ANSKEY_20122026.pdf`,
+    exam: { slug: "constable-armed-irp-sdrf", title: "JK Police Constable (Armed/IRP & SDRF)" },
+  },
+  {
     slug: "jkp-si-telecom-admit-card-2026",
     title: "JKP SI Telecom Admit Card 2026 Out: Download Link, Exam 23 December",
     category: "admit_card",
