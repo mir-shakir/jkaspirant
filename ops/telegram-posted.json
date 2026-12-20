@@ -135,6 +135,12 @@
           "sent": true,
           "message_id": 32
         }
+      },
+      "announced": {
+        "predictor-constable-armed-irp-sdrf-2026": {
+          "at": "2026-12-20T12:33:48.485Z",
+          "message_id": 34
+        }
       }
     },
     "@JkExamSpark_jkssb": {
@@ -262,6 +268,12 @@
           "at": "2026-12-18T11:41:49.302Z",
           "sent": true,
           "message_id": 2128
+        }
+      },
+      "announced": {
+        "predictor-constable-armed-irp-sdrf-2026": {
+          "at": "2026-12-20T12:33:49.104Z",
+          "message_id": 2153
         }
       }
     }
