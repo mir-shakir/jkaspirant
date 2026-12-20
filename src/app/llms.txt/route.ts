@@ -1,6 +1,6 @@
 import { siteConfig } from "@/config/site";
 import { liveExams } from "@/config/exams";
-import { examStage, rankExams } from "@/config/rank-predictor";
+import { examStage, rankExams, cutoffPageExams, cutoffPageLists, toolHref } from "@/config/rank-predictor";
 import { examFacts } from "@/content/exams";
 import { resultName, resultSheets, resultState } from "@/content/results";
 import { papers } from "@/practice/papers";
@@ -31,13 +31,13 @@ export async function GET() {
     }),
     "",
     "## Expected cut-offs and rank predictors",
-    ...rankExams
-      .filter((t, i, all) => !t.closedOn && all.findIndex((x) => x.examSlug === t.examSlug && !x.closedOn) === i)
+    ...cutoffPageExams()
+      .map((slug) => cutoffPageLists(slug)[0])
       .map((t) => {
         const name = examFacts[t.examSlug]?.title ?? liveExams[t.examSlug]?.title ?? t.fullName;
-        return `- [${name} expected cut-off ${t.examDate.slice(0, 4)}](${u(`/exams/${t.examSlug}/expected-cut-off`)}): category-wise expected cut-off from scores aspirants share, and a rank predictor (${t.isOpen ? "open" : `opens ${t.opensOn ?? "after the exam"}`})`;
+        return `- [${name} expected cut-off ${t.examDate.slice(0, 4)}](${u(`/exams/${t.examSlug}/expected-cut-off`)}): ${t.closedOn ? "final category-wise expected cut-offs for each merit list, from scores aspirants shared (rank predictor closed)" : `category-wise expected cut-off from scores aspirants share, and a rank predictor (${t.isOpen ? "open" : `opens ${t.opensOn ?? "after the exam"}`})`}`;
       }),
-    ...rankExams.filter((t) => t.closedOn).map((t) => `- [${t.fullName} ${t.examDate.slice(0, 4)} rank predictor results](${u(`/tools/${t.toolSlug}`)}): closed; final shared scores and expected cut-offs`),
+    ...rankExams.filter((t) => t.closedOn && toolHref(t).startsWith("/tools/")).map((t) => `- [${t.fullName} ${t.examDate.slice(0, 4)} rank predictor results](${u(`/tools/${t.toolSlug}`)}): closed; final shared scores and expected cut-offs`),
     "",
     "## Previous year cut-offs",
     `- [All previous cut-offs](${u("/cut-offs")}): official category-wise cut-offs from JKSSB final selection lists`,

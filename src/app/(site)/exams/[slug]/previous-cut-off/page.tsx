@@ -4,7 +4,7 @@ import { Breadcrumb } from "@/components/Breadcrumb";
 import { CategoryTable } from "@/components/exam/ExamFactsView";
 import { TelegramNudge } from "@/components/TelegramNudge";
 import { GroupList, PageHeader, Row } from "@/components/ui";
-import { rankExams, toolHref } from "@/config/rank-predictor";
+import { cutoffPageLists, rankExams, toolHref } from "@/config/rank-predictor";
 import { CATEGORIES, examFacts, getExamFacts, type ExamFacts } from "@/content/exams";
 import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
 import { papersForExam } from "@/practice/papers";
@@ -58,7 +58,7 @@ export default function PreviousCutoffPage({ params }: { params: { slug: string 
   const pc = f.pastCutoffs;
   const name = searchName(f);
   const year = pastYear(f);
-  const tool = rankExams.find((t) => t.examSlug === f.slug && !t.closedOn);
+  const tool = cutoffPageLists(f.slug)[0];
   const hasWomen = pc.tables.some((t) => t.rows.some((r) => r[2] !== null));
   const om = (t: (typeof pc.tables)[number]) => t.rows.find((r) => r[0] === "OM")?.[1];
 
@@ -142,7 +142,7 @@ export default function PreviousCutoffPage({ params }: { params: { slug: string 
           <Row
             href={`/exams/${f.slug}/expected-cut-off`}
             title={`${name.replace(/^JKSSB /, "")} expected cut-off ${tool.examDate.slice(0, 4)}`}
-            sub={tool.isOpen ? "Category-wise, updated through the day" : `Opens ${tool.opensOn ?? "after the exam"}`}
+            sub={tool.closedOn ? "Final estimates, category-wise" : tool.isOpen ? "Category-wise, updated through the day" : `Opens ${tool.opensOn ?? "after the exam"}`}
           />
         )}
         {tool && toolHref(tool).startsWith("/tools/") && <Row href={toolHref(tool)} title={`${tool.fullName} rank predictor`} sub={tool.isOpen ? "Open now" : `Opens ${tool.opensOn ?? "after the exam"}`} />}

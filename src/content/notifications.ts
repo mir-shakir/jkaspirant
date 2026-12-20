@@ -195,7 +195,7 @@ export const contentNotifications: ContentNotification[] = [
   <li>JKSSB will not tell candidates individually whether their objection was accepted.</li>
   <li>Objections sent after the window or by any other mode are not considered.</li>
 </ul>
-<p>Once you have checked your answers, see where you stand in the Jammu division or Kashmir division list with the <a href="/exams/constable-executive/expected-cut-off">Constable rank predictor</a> (+1 for each right answer, −0.25 for each wrong one).</p>
+<p>See the <a href="/exams/constable-executive/expected-cut-off">final expected cut-offs</a> for the Jammu division and Kashmir division lists (+1 for each right answer, −0.25 for each wrong one).</p>
 <p>Notice No. JKSSB-COE0EXAM(UT)/06/2026-03, dated 13.12.2026.</p>`,
     source_url: `${PDF}/PROV_ANSKEY_13122026.pdf`,
     exam: { slug: "constable-executive", title: "JK Police Constable (Executive)" },

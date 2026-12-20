@@ -1,0 +1,13 @@
+{
+  "_note": "Timed Telegram announcements, sent by scripts/telegram-post.mjs --send (the hourly sync). Add one only after the owner has approved its exact wording and time. On exam days the predictor announcement goes at 18:00 IST.",
+  "items": [
+    {
+      "id": "predictor-constable-armed-irp-sdrf-2026",
+      "at": "2026-12-20T18:00:00+05:30",
+      "title": "JKP Constable Armed/IRP & SDRF exam: check your expected rank",
+      "body": "Enter your right and wrong answers, pick Armed/IRP or SDRF, and see your expected rank and the category-wise cut-off.",
+      "page": "/exams/constable-armed-irp-sdrf/expected-cut-off",
+      "mustShow": "Predict your rank"
+    }
+  ]
+}

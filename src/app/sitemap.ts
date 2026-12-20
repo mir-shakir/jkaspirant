@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { siteConfig } from "@/config/site";
-import { rankExams, toolHref } from "@/config/rank-predictor";
+import { rankExams, toolHref, cutoffPageExams, cutoffPageLists } from "@/config/rank-predictor";
 import { examFacts } from "@/content/exams";
 import { resultSheets } from "@/content/results";
 import { papers as practicePapers, practiceUpdated } from "@/practice/papers";
@@ -51,11 +51,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...rankExams
       .filter((t) => toolHref(t) === `/tools/${t.toolSlug}`)
       .map((t) => ({ url: url(`/tools/${t.toolSlug}`), ...(t.isOpen ? { lastModified: now } : {}), changeFrequency: (t.isOpen ? "hourly" : "weekly") as "hourly" | "weekly", priority: 0.9 })),
-    ...rankExams
-      .filter((t) => !t.closedOn)
-      .filter((t, i, all) => all.findIndex((x) => x.examSlug === t.examSlug && !x.closedOn) === i)
+    ...cutoffPageExams()
+      .map((slug) => cutoffPageLists(slug)[0])
       // Open predictors change every hour; a locked page only changes when it opens.
-      .map((t) => ({ url: url(`/exams/${t.examSlug}/expected-cut-off`), ...(rankExams.some((x) => x.examSlug === t.examSlug && x.isOpen) ? { lastModified: now } : {}), changeFrequency: (t.isOpen ? "hourly" : "daily") as "hourly" | "daily", priority: 0.9 })),
+      .map((t) => ({ url: url(`/exams/${t.examSlug}/expected-cut-off`), ...(rankExams.some((x) => x.examSlug === t.examSlug && x.isOpen) ? { lastModified: now } : {}), changeFrequency: (t.closedOn ? "weekly" : t.isOpen ? "hourly" : "daily") as "hourly" | "daily" | "weekly", priority: 0.9 })),
     ...Object.values(examFacts)
       .filter((f) => f.pastCutoffs)
       .map((f) => ({ url: url(`/exams/${f.slug}/previous-cut-off`), changeFrequency: "monthly" as const, priority: 0.8 })),

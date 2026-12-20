@@ -14,9 +14,9 @@ const nextConfig = {
   async redirects() {
     return [
       // Exams with several merit lists live on one page from before the exam until each list
-      // closes (13 Dec 2026; locked lists too since 14 Dec). The tool page also
+      // closes, and after that too, with the frozen results (since 20 Dec 2026). The tool page also
       // redirects (toolHref in src/config/rank-predictor.ts), but a static page can't send a
-      // Location header, so the open ones are listed here too. Remove when the predictor closes.
+      // Location header, so they are listed here too. Keep them: browsers remember a 308 for good.
       { source: "/tools/jkp-constable-executive-jammu-rank-predictor", destination: "/exams/constable-executive/expected-cut-off?list=jammu", permanent: true },
       { source: "/tools/jkp-constable-executive-kashmir-rank-predictor", destination: "/exams/constable-executive/expected-cut-off?list=kashmir", permanent: true },
       { source: "/tools/jkp-constable-armed-irp-rank-predictor", destination: "/exams/constable-armed-irp-sdrf/expected-cut-off?list=armed-irp", permanent: true },

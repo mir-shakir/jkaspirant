@@ -8,7 +8,11 @@ import { listLabel, meritListOptions } from "@/components/rank/meritListOptions"
 import { CategoryTable, PaperSection, SpreadSection, roundCut } from "@/components/rank/CutoffSections";
 import { TelegramNudge } from "@/components/TelegramNudge";
 import { GroupList, PageHeader, Row } from "@/components/ui";
-import { rankExams, toolHref, type RankExamConfig } from "@/config/rank-predictor";
+import { cutoffPageExams, cutoffPageLists, rankExams, toolHref, type RankExamConfig } from "@/config/rank-predictor";
+import { ClosedResults } from "@/components/rank/ClosedResults";
+import { ListSwitch } from "@/components/rank/ListSwitch";
+import { getRankSnapshot, type RankSnapshot } from "@/content/rank-snapshots";
+import { getResultForExam, resultName, resultState } from "@/content/results";
 import { CATEGORIES, getExamFacts } from "@/content/exams";
 import { CategoryTable as FactsTable } from "@/components/exam/ExamFactsView";
 import { OpensIn } from "@/components/rank/OpensIn";
@@ -26,11 +30,10 @@ import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
 export const revalidate = 900;
 export const dynamicParams = false;
 
-const activeTools = () => rankExams.filter((t) => !t.closedOn);
-const toolsFor = (slug: string) => activeTools().filter((t) => t.examSlug === slug);
+const toolsFor = cutoffPageLists;
 
 export function generateStaticParams() {
-  return Array.from(new Set(activeTools().map((t) => t.examSlug))).map((slug) => ({ slug }));
+  return cutoffPageExams().map((slug) => ({ slug }));
 }
 
 /**
@@ -67,8 +70,10 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   const year = t.examDate.slice(0, 4);
   return buildMetadata({
     title: `${searchName(t)} Expected Cut-off ${year} & Rank Predictor: Category-wise`,
-    ogImage: `/og/rank/${t.examSlug}`,
-    description: t.isOpen
+    ogImage: `/og/${t.closedOn ? "exam" : "rank"}/${t.examSlug}`,
+    description: t.closedOn
+      ? `${t.fullName} ${year} expected cut-off for every category, out of ${t.totalQuestions * t.marksPerCorrect}: final estimates for each merit list from the scores aspirants shared. ${t.posts.toLocaleString("en-IN")} posts.`
+      : t.isOpen
       ? `${t.fullName} ${year} expected cut-off for every category, out of ${t.totalQuestions * t.marksPerCorrect}, from the scores aspirants are sharing${t.answerKeyReleased ? ", with JKSSB's answer key" : ""}. Predict your rank. ${t.posts} posts. Updated through the day.`
       : `${t.fullName} ${year} expected cut-off, category-wise, from ${t.opensOn ?? "the exam day"}. Previous year cut-off, ${t.posts} posts by category and the exam pattern.`,
     canonicalPath: `/exams/${t.examSlug}/expected-cut-off`,
@@ -86,6 +91,7 @@ export default async function ExpectedCutoffPage({ params }: { params: { slug: s
   const exam = toolFor(params.slug);
   if (!exam) notFound();
   const lists = toolsFor(params.slug);
+  if (exam.closedOn) return <ClosedLists exam={exam} lists={lists} />;
   if (!exam.isOpen) return <Locked exam={exam} lists={lists} />;
   if (lists.length > 1) return <OpenLists exam={exam} lists={lists} />;
 
@@ -175,7 +181,7 @@ export default async function ExpectedCutoffPage({ params }: { params: { slug: s
         <PracticeRows slug={exam.examSlug} />
         <Row href={`/exams/${exam.examSlug}`} title={`${exam.fullName} exam page`} sub={exam.answerKeyReleased ? "Answer key, objections and what comes next" : "Answer key awaited. We'll post it the day it's out."} />
         {closed.map((t) => (
-          <Row key={t.toolSlug} href={`/tools/${t.toolSlug}`} title={`${t.fullName} ${t.examDate.slice(0, 4)}: cut-offs and scores`} sub="How the last JKSSB rank predictor ended" />
+          <Row key={t.toolSlug} href={toolHref(t)} title={`${t.fullName} ${t.examDate.slice(0, 4)}: cut-offs and scores`} sub="How the last JKSSB rank predictor ended" />
         ))}
       </GroupList>
 
@@ -346,7 +352,7 @@ async function OpenLists({ exam, lists }: { exam: RankExamConfig; lists: RankExa
   const faqs = [
     {
       q: `What is the expected cut-off for ${searchName(exam)} ${year}?`,
-      a: `Open merit (OM), out of ${max}: ${omByList.map((r) => `${r.label} about ${r.om}`).join(", ")}. Each division has its own merit list. These move as more aspirants share their scores.`,
+      a: `Open merit (OM), out of ${max}: ${omByList.map((r) => `${r.label} about ${r.om}`).join(", ")}. ${lists.every((t) => listLabel(t).endsWith("division")) ? "Each division has its own merit list" : "Each is a separate merit list"}. These move as more aspirants share their scores.`,
     },
     {
       q: "Will the cut-off change after the answer key?",
@@ -391,6 +397,105 @@ async function OpenLists({ exam, lists }: { exam: RankExamConfig; lists: RankExa
       </GroupList>
 
       <TelegramNudge className="mt-4" title="Get the answer key the day it's out" sub="Answer keys, results and cut-offs, on Telegram" />
+
+      <section className="mt-9">
+        <h2 className="text-[21px]">Common questions</h2>
+        <div className="mt-1 divide-y border-b">
+          {faqs.map((f) => (
+            <details key={f.q} className="group">
+              <summary className="flex min-h-[52px] cursor-pointer list-none items-center justify-between gap-3 py-2 text-[15px] font-medium [&::-webkit-details-marker]:hidden">
+                {f.q}
+                <span className="text-xl leading-none text-[hsl(var(--muted))] transition-transform group-open:rotate-45">+</span>
+              </summary>
+              <p className="pb-4 text-[14.5px] leading-6 text-[hsl(var(--muted))]">{f.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+    </div>
+  );
+}
+
+/**
+ * Every list closed: the same URL keeps the final numbers of each list, frozen. Nothing here
+ * reads the database except the visitor's own saved score.
+ */
+function ClosedLists({ exam, lists }: { exam: RankExamConfig; lists: RankExamConfig[] }) {
+  const year = exam.examDate.slice(0, 4);
+  const max = exam.totalQuestions * exam.marksPerCorrect;
+  const d = (iso: string) => new Date(iso).toLocaleDateString("en-IN", { day: "numeric", month: "short", timeZone: "Asia/Kolkata" });
+  const closed = lists
+    .map((t) => ({ t, snap: getRankSnapshot(t.examKey) }))
+    .filter((x): x is { t: RankExamConfig; snap: RankSnapshot } => !!x.snap)
+    .map((x) => ({ ...x, cutoffs: expectedCutoffs(x.t, x.snap, x.snap.catCounts) }));
+  const total = closed.reduce((n, x) => n + x.snap.total, 0);
+  const fakes = closed.reduce((n, x) => n + x.snap.excludedAsFake, 0);
+  const result = getResultForExam(exam.examSlug);
+  const facts = getExamFacts(exam.examSlug);
+  const breadcrumbItems = [
+    { name: "Exams", path: "/exams" },
+    { name: exam.fullName, path: `/exams/${exam.examSlug}` },
+    { name: "Expected cut-off", path: `/exams/${exam.examSlug}/expected-cut-off` },
+  ];
+  const faqs = [
+    {
+      q: `What is the expected cut-off for ${searchName(exam)} ${year}?`,
+      a: `Our final estimates, out of ${max}. ${closed.map(({ t, cutoffs }) => `${listLabel(t)}: ${cutoffs.map((c) => `${c.category} ${c.cutoff}`).join(", ")}`).join(". ")}. From ${total.toLocaleString("en-IN")} scores aspirants shared.`,
+    },
+    {
+      q: `Is the ${shortName(exam)} rank predictor still open?`,
+      a: `No. It ran from ${d(exam.examDate)} to ${d(exam.closedOn!)}. If you saved a score on this phone, you can still see it here.`,
+    },
+    {
+      q: `When will the official ${shortName(exam)} cut-off and result come out?`,
+      a: "JKSSB has not announced a date. The final answer key comes first, then the result and the official cut-offs. We post each one the day JKSSB publishes it.",
+    },
+    {
+      q: "How were these estimates made?",
+      a: `Aspirants entered their right and wrong answers. We combined how the scores in each list spread with its posts by category, allowing for the fact that people who share scores tend to have done well.${fakes > 0 ? ` ${fakes} obviously fake scores were left out.` : ""}`,
+    },
+  ];
+  const jsonLd = [
+    { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      name: `${exam.fullName} ${year}: scores shared by candidates`,
+      description: `${total} self-reported scores for the ${exam.fullName} exam held on ${d(exam.examDate)} ${year}, with expected category-wise cut-offs for each merit list.`,
+      creator: { "@type": "Organization", name: "JK Aspirant" },
+      temporalCoverage: `${exam.examDate}/${exam.closedOn}`,
+      isAccessibleForFree: true,
+    },
+  ];
+
+  return (
+    <div className="page-shell max-w-xl py-4 sm:py-8">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(buildBreadcrumbJsonLd(breadcrumbItems)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <Breadcrumb items={breadcrumbItems} />
+
+      <PageHeader
+        kicker={`${exam.board} · ${exam.fullName}`}
+        title={`${shortName(exam)} expected cut-off ${year}`}
+        lede={`Final estimates, out of ${max}, from ${total.toLocaleString("en-IN")} shared scores. The rank predictor closed on ${d(exam.closedOn!)}.`}
+      />
+
+      <ListSwitch panels={closed.map(({ t, snap }) => ({ key: t.list ?? t.examKey, label: listLabel(t), examKey: t.examKey, content: <ClosedResults exam={t} snap={snap} /> }))} />
+
+      <GroupList className="mt-8">
+        {result && <Row href={`/results/${result.slug}`} title={`${resultName(result)} result ${year}`} sub={resultState(result) === "out" ? "Search by roll number or name" : resultState(result) === "declared" ? "Declared · official PDF" : "Not declared yet · where it stands"} />}
+        {exam.answerKeyUrl && <Row href={exam.answerKeyUrl} external title="Provisional answer key (PDF)" sub="Series A, B, C and D" />}
+        {facts?.pastCutoffs && <Row href={`/exams/${exam.examSlug}/previous-cut-off`} title="Previous year cut-off" sub="Category-wise, from the last final selection list" />}
+        <Row href={`/exams/${exam.examSlug}`} title={`${exam.fullName} exam page`} sub="What's official so far, posts, pattern and notices" />
+        {cutoffPageExams()
+          .filter((s) => s !== exam.examSlug && cutoffPageLists(s).some((t) => !t.closedOn))
+          .map((s) => {
+            const other = toolFor(s)!;
+            return <Row key={s} href={`/exams/${s}/expected-cut-off`} title={`${other.fullName}: predict your rank`} sub={other.isOpen ? "Open now" : `Opens ${other.opensOn ?? "after the exam"}`} />;
+          })}
+      </GroupList>
+
+      <TelegramNudge className="mt-4" title="Get the result the day it's out" sub="Final key, result and cut-offs, on Telegram" />
 
       <section className="mt-9">
         <h2 className="text-[21px]">Common questions</h2>

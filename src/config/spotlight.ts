@@ -28,5 +28,5 @@ export const spotlight: Spotlight | null = {
     { label: "Result", status: "upcoming" },
   ],
   primaryCta: { href: "/exams/constable-armed-irp-sdrf/expected-cut-off", label: "Check your rank" },
-  secondaryCta: { href: "/exams/constable-executive/expected-cut-off", label: "Executive rank predictor" },
+  secondaryCta: { href: "/exams/constable-executive/expected-cut-off", label: "Executive expected cut-off" },
 };
