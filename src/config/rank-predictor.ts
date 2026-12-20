@@ -299,6 +299,7 @@ export const rankExams: RankExamConfig[] = [
     // 2024 OM cut-off 62.75 with 1,689 posts; only 421 now, so expect it well higher.
     anchorScore: 70,
     uncertainty: 7,
+    isOpen: true,
   }),
   constable({
     toolSlug: "jkp-constable-sdrf-rank-predictor",
@@ -326,6 +327,7 @@ export const rankExams: RankExamConfig[] = [
     // 2024 OM cut-off 71 with 100 posts; 66 now.
     anchorScore: 73,
     uncertainty: 7,
+    isOpen: true,
   }),
 ];
 
