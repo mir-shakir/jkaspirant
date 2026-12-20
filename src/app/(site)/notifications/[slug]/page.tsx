@@ -6,7 +6,7 @@ import { TelegramNudge } from "@/components/TelegramNudge";
 import { GroupList, Row, categoryLabels, formatLongDate } from "@/components/ui";
 import { buildMetadata, buildBreadcrumbJsonLd } from "@/lib/seo";
 import { getNotificationBySlug, getNotificationSlugs } from "@/lib/queries/notifications";
-import { examOgImage, examStage, getToolsForExamSlug, toolHref } from "@/config/rank-predictor";
+import { cutoffPageLists, examOgImage, examStage, getToolsForExamSlug, toolHref } from "@/config/rank-predictor";
 import { getResultForExam, resultName, resultState } from "@/content/results";
 import { getExamFacts } from "@/content/exams";
 import { upcomingEvents } from "@/content/calendar";
@@ -50,6 +50,7 @@ export default async function NotificationDetailPage({ params }: PageProps) {
   // The next step for the reader, right under the title, from where the exam stands now
   // (so an old admit card update points to the rank predictor once the exam is held).
   const next: { href: string; label: string; external?: boolean; primary?: boolean }[] = [];
+  const after: typeof next = []; // closed exams come after the ones still open
   let heldNote: string | null = null;
   for (const slug of covered) {
     // After the predictor closes, the reader's next move is the result page (same URL before and after).
@@ -60,6 +61,15 @@ export default async function NotificationDetailPage({ params }: PageProps) {
         href: `/results/${res.slug}`,
         label: st === "out" ? "Search your result by roll number or name" : st === "declared" ? "Result declared: open it here" : `${resultName(res)} result ${res.examDate.slice(-4)}: where it stands`,
       });
+      continue;
+    }
+    // Every list closed and no result page yet: the final expected cut-offs.
+    const lists = cutoffPageLists(slug);
+    if (lists.length > 0 && lists.every((t) => t.closedOn)) {
+      const name = (getExamFacts(slug)?.title ?? lists[0].fullName).replace(/^JK Police /, "");
+      after.push({ href: `/exams/${slug}/expected-cut-off`, label: covered.length > 1 ? `${name} expected cut-off` : "See the expected cut-off" });
+      const key = lists[0].answerKeyUrl;
+      if (key && covered.length === 1 && !notification.action) after.push({ href: key, label: "Answer key (PDF)", external: true });
       continue;
     }
     const stage = examStage(slug);
@@ -76,7 +86,7 @@ export default async function NotificationDetailPage({ params }: PageProps) {
     if (!heldNote && notification.published_at && notification.published_at.slice(0, 10) < tool.examDate)
       heldNote = `The ${covered.length > 1 ? `${name} ` : ""}exam was held on ${formatLongDate(tool.examDate)}.`;
   }
-  const nextSteps = next.slice(0, notification.action ? 1 : 2);
+  const nextSteps = [...next, ...after].slice(0, notification.action ? 1 : 2);
   const leadNext = nextSteps.length > 0 && (!notification.action || !!heldNote);
   // Before the exam, point to its previous paper as a timed test.
   const examAhead = upcomingEvents().some((e) => e.kind === "exam" && e.examSlug && covered.includes(e.examSlug));

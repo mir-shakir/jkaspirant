@@ -85,7 +85,7 @@ export function ScoreSpread({
       </svg>
       <figcaption className="mt-2 text-[12.5px] leading-5 text-[hsl(var(--muted))]">
         Number of scores in each {bucketWidth}-mark band. Red bands reach the expected open-merit cut-off.
-        {below > 0 ? ` ${fmt(below)} scores below ${from} not shown.` : ""}
+        {below > 0 ? ` ${fmt(below)} ${below === 1 ? "score" : "scores"} below ${from} not shown.` : ""}
       </figcaption>
     </figure>
   );

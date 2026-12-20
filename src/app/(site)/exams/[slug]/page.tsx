@@ -34,7 +34,10 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   // Every predictor list closed and the result still awaited: answer key / cut-off / what's next.
   const res = getResultForExam(exam.slug);
   const tools = getToolsForExamSlug(exam.slug);
-  const awaiting = facts && res && resultState(res) !== "out" && tools.length > 0 && tools.every((t) => t.closedOn) ? examAwaitingResultSeo(facts, resultName(res)) : null;
+  const awaiting =
+    facts && (!res || resultState(res) !== "out") && tools.length > 0 && tools.every((t) => t.closedOn)
+      ? examAwaitingResultSeo(facts, res ? resultName(res) : facts.title.replace(/^JK Police /, "JKP "))
+      : null;
   return buildMetadata({
     title: awaiting ? awaiting.title : facts ? examSeoTitle(facts, examStage(exam.slug)) : live?.seoTitle ? live.seoTitle : live?.parts ? `${exam.title} 2026: Exam Dates, Posts, Syllabus & Cut-offs` : `${exam.title}: Latest Updates & Exam Dates`,
     description: awaiting
@@ -74,7 +77,7 @@ export default async function ExamOverviewPage({ params }: PageProps) {
   const stage = examStage(exam.slug);
   const result = getResultForExam(exam.slug);
   // Several open or upcoming merit lists share the expected cut-off page (toolHref points there).
-  const oneListPage = rankTools.length > 1 && rankTools.every((t) => !t.closedOn && toolHref(t).startsWith(`/exams/${exam.slug}/expected-cut-off`));
+  const oneListPage = rankTools.length > 1 && rankTools.every((t) => toolHref(t).startsWith(`/exams/${exam.slug}/expected-cut-off`));
   // Practice papers for this exam, or for any of its parts (the Constable page covers four exams).
   const covered = [exam.slug, ...(liveExams[exam.slug]?.parts ?? [])];
   const practice = practicePapers.filter((pp) => pp.forExams.some((s) => covered.includes(s)));
@@ -101,7 +104,9 @@ export default async function ExamOverviewPage({ params }: PageProps) {
           <span>
             <span className="block text-[16px] font-semibold">
               {oneListPage
-                ? rankTool.isOpen
+                ? rankTool.closedOn
+                  ? "Expected cut-off"
+                  : rankTool.isOpen
                   ? "Predict your rank · expected cut-off"
                   : "Rank predictor and expected cut-off 🔒"
                 : rankTool.closedOn
@@ -112,7 +117,9 @@ export default async function ExamOverviewPage({ params }: PageProps) {
             </span>
             <span className="mt-0.5 block text-[13px] opacity-75">
               {rankTool.closedOn
-                ? "Closed · expected cut-off by category"
+                ? oneListPage
+                  ? `${rankTools.map((t) => listLabel(t)).join(" and ")} · final, by category`
+                  : "Closed · expected cut-off by category"
                 : rankTool.isOpen
                   ? oneListPage
                     ? `${rankTools.map((t) => listLabel(t)).join(" or ")} · category-wise, updated through the day`

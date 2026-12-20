@@ -43,6 +43,7 @@ Add more sources here (JKBOSE, KU, JU, JKP) only after a script exists for them.
 ## Rules
 - Official sources and links only. Every item links to the original notice.
 - Never re-announce an item on Telegram (the script handles this; don't bypass it).
+- `scripts/telegram-post.mjs --send` also sends the owner-approved timed posts in `ops/announcements.json` (rank predictor on exam day, 6 PM IST). Run it every run, commit `ops/telegram-posted.json` afterwards as usual, and report what it says about announcements. Never add, edit or re-time an announcement yourself.
 - Big exams (lakh+ candidates): also update the exam hub page (`exams` / `exam_dates` tables) when dates change.
 - When the exam in focus moves a stage, update `src/config/spotlight.ts` and `src/content/calendar.ts` in the same change (see "Operations" in CLAUDE.md).
 - Only PDFs on jkssb.nic.in count. "Solved" or unofficial answer keys and question papers going round on social media are never a source, even when a post calls them provisional (13 Dec 2026: a solved Constable key circulated within hours of the exam).

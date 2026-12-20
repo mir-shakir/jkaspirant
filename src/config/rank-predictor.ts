@@ -63,7 +63,7 @@ export interface RankExamConfig {
 const JK_CATEGORIES = ["OM", "SC", "ST-1", "ST-2", "OBC", "ALC/IB", "RBA", "EWS"];
 
 /** JK Police Constable 2026 lists: same paper and marking, one entry per merit list. */
-function constable(c: Pick<RankExamConfig, "toolSlug" | "examKey" | "examSlug" | "list" | "name" | "fullName" | "searchName" | "examDate" | "opensOn" | "posts" | "openSeats" | "reserved" | "appeared"> & { anchorScore: number; uncertainty?: number; isOpen?: boolean; answerKeyReleased?: boolean; answerKeyUrl?: string }): RankExamConfig {
+function constable(c: Pick<RankExamConfig, "toolSlug" | "examKey" | "examSlug" | "list" | "name" | "fullName" | "searchName" | "examDate" | "opensOn" | "posts" | "openSeats" | "reserved" | "appeared"> & { anchorScore: number; uncertainty?: number; isOpen?: boolean; answerKeyReleased?: boolean; answerKeyUrl?: string; closedOn?: string }): RankExamConfig {
   const { anchorScore, uncertainty, isOpen, answerKeyReleased, answerKeyUrl, ...rest } = c;
   return {
     ...rest,
@@ -240,7 +240,8 @@ export const rankExams: RankExamConfig[] = [
     appeared: 47000,
     // 2024 OM cut-off 65.25 (Jammu); fewer posts now (934).
     anchorScore: 67,
-    isOpen: true,
+    isOpen: false,
+    closedOn: "2026-12-20",
     answerKeyReleased: true,
     answerKeyUrl: "https://jkssb.nic.in/Pdf/PROV_ANSKEY_13122026.pdf",
   }),
@@ -269,7 +270,8 @@ export const rankExams: RankExamConfig[] = [
     appeared: 68000, // see the Jammu entry
     // 2024 OM cut-off 70.25 (Kashmir); fewer posts now (881).
     anchorScore: 72,
-    isOpen: true,
+    isOpen: false,
+    closedOn: "2026-12-20",
     answerKeyReleased: true,
     answerKeyUrl: "https://jkssb.nic.in/Pdf/PROV_ANSKEY_13122026.pdf",
   }),
@@ -299,6 +301,7 @@ export const rankExams: RankExamConfig[] = [
     // 2024 OM cut-off 62.75 with 1,689 posts; only 421 now, so expect it well higher.
     anchorScore: 70,
     uncertainty: 7,
+    isOpen: true,
   }),
   constable({
     toolSlug: "jkp-constable-sdrf-rank-predictor",
@@ -326,6 +329,7 @@ export const rankExams: RankExamConfig[] = [
     // 2024 OM cut-off 71 with 100 posts; 66 now.
     anchorScore: 73,
     uncertainty: 7,
+    isOpen: true,
   }),
 ];
 
@@ -369,16 +373,30 @@ export const listParam = (list: string) => list.toLowerCase().replace(/[^a-z0-9]
 
 /**
  * Where to send people for a tool. An exam with several merit lists has one page
- * (the expected cut-off page with a list chooser) from before the exam until its
- * lists close, so search engines settle on one URL early; the per-list /tools
- * pages redirect there. A closed list gets its own /tools results page back.
+ * (the expected cut-off page with a list chooser) from before the exam and for good:
+ * once its lists close, the same URL shows the frozen results of every list. The
+ * per-list /tools pages redirect there. Close the lists of an exam together; a list
+ * closed on its own gets its /tools results page until the others close.
  */
 export function toolHref(t: RankExamConfig) {
-  if (t.list && !t.closedOn && getToolsForExamSlug(t.examSlug).filter((x) => !x.closedOn).length > 1) {
-    return `/exams/${t.examSlug}/expected-cut-off?list=${listParam(t.list)}`;
-  }
+  const siblings = getToolsForExamSlug(t.examSlug).filter((x) => !!x.closedOn === !!t.closedOn);
+  if (t.list && siblings.length > 1) return `/exams/${t.examSlug}/expected-cut-off?list=${listParam(t.list)}`;
   return `/tools/${t.toolSlug}`;
 }
+
+/**
+ * The lists shown on an exam's expected cut-off page: the ones not closed, or all of
+ * them once every list of a multi-list exam has closed. Empty when the exam has no such
+ * page (a closed single-list predictor keeps its results at /tools/<toolSlug>).
+ */
+export function cutoffPageLists(examSlug: string) {
+  const tools = getToolsForExamSlug(examSlug);
+  const active = tools.filter((t) => !t.closedOn);
+  return active.length ? active : tools.length > 1 ? tools : [];
+}
+
+/** Exams that have an expected cut-off page. */
+export const cutoffPageExams = () => Array.from(new Set(rankExams.map((t) => t.examSlug))).filter((s) => cutoffPageLists(s).length > 0);
 
 /**
  * Share image for an exam's pages: the rank predictor card once the exam is held

@@ -8,6 +8,11 @@
 //   node --env-file=.env.local scripts/telegram-post.mjs --init --channel @name   # mark everything live as already posted in one channel
 //   ... --only <slug> [--force] [--channel @name]                         # limit to one update / one channel (--force re-posts)
 //
+// It also sends timed announcements the owner has approved, from ops/announcements.json
+// (e.g. "check your expected rank", 6 PM on exam day): once per channel, from `at` for
+// WINDOW_MIN minutes, and only while the live page shows `mustShow`. Sent ones are kept in the
+// same state file. A dry run lists the ones still to come.
+//
 // Channels: ops/telegram-channels.json (falls back to TELEGRAM_CHANNEL_ID). A channel that is
 // new to the state file starts from now: everything already live is marked as posted for it.
 // Env: TELEGRAM_BOT_TOKEN, optional TELEGRAM_STATE_FILE (default ops/telegram-posted.json,
@@ -22,6 +27,8 @@ const site = (process.env.NEXT_PUBLIC_SITE_URL || "https://jkaspirant.in").repla
 const stateFile = process.env.TELEGRAM_STATE_FILE || resolve(repo, "ops", "telegram-posted.json");
 const channelsFile = resolve(repo, "ops", "telegram-channels.json");
 const MAX_PER_RUN = 3;
+const announcementsFile = process.env.TELEGRAM_ANNOUNCEMENTS_FILE || resolve(repo, "ops", "announcements.json");
+const WINDOW_MIN = 90; // two hourly runs: the due one and one retry
 
 const args = process.argv.slice(2);
 const send = args.includes("--send");
@@ -75,11 +82,54 @@ for (const c of channels) {
 }
 if (init) process.exit(0);
 
+// Timed announcements (owner-approved wording). Skipped when limited to one update.
+if (!only) await sendAnnouncements();
+async function sendAnnouncements() {
+  const items = existsSync(announcementsFile) ? JSON.parse(readFileSync(announcementsFile, "utf8")).items : [];
+  for (const a of items) {
+    const waiting = channels.filter((c) => !state.channels[c].announced?.[a.id]);
+    const minutes = (Date.now() - Date.parse(a.at)) / 60000;
+    if (!(minutes <= WINDOW_MIN) || !waiting.length) continue; // missed, badly dated or done
+    const text = (c) => `<b>${escapeHtml(a.title)}</b>\n\n${escapeHtml(a.body)}\n\n<a href="${site}${a.page}?utm_source=telegram&utm_medium=social&utm_campaign=${encodeURIComponent(c.replace(/^@/, "").toLowerCase())}">${escapeHtml(`${site.replace(/^https:\/\//, "")}${a.page}`)}</a>`;
+    if (minutes < 0 || !send) {
+      console.log(`announcement ${a.id}: ${minutes < 0 ? "due" : "due now, was due"} ${a.at}, ${waiting.length} channel(s)${send ? "" : `\n${text(waiting[0])}\n`}`);
+      continue;
+    }
+    const res = await fetch(`${site}${a.page}`);
+    if (res.status !== 200 || !(await res.text()).includes(a.mustShow)) {
+      console.error(`announcement ${a.id}: NOT SENT, ${a.page} is not showing "${a.mustShow}"`);
+      process.exitCode = 1;
+      continue;
+    }
+    if (!process.env.TELEGRAM_BOT_TOKEN) {
+      console.error(`announcement ${a.id}: NOT SENT, TELEGRAM_BOT_TOKEN must be set`);
+      process.exitCode = 1;
+      continue;
+    }
+    for (const c of waiting) {
+      const r = await fetch(`https://api.telegram.org/bot${process.env.TELEGRAM_BOT_TOKEN}/sendMessage`, {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ chat_id: c, text: text(c), parse_mode: "HTML" }),
+      });
+      const body = await r.json();
+      if (!body.ok) {
+        console.error(`${c}: failed announcement ${a.id}: ${body.description}`);
+        process.exitCode = 1;
+        continue;
+      }
+      (state.channels[c].announced ??= {})[a.id] = { at: new Date().toISOString(), message_id: body.result.message_id };
+      saveState();
+      console.log(`${c}: posted announcement ${a.id} (message ${body.result.message_id})`);
+    }
+  }
+}
+
 const freshFor = (c) => slugs.filter((s) => force || !state.channels[c].posted[s]);
 const wanted = [...new Set(channels.flatMap((c) => freshFor(c).slice(0, MAX_PER_RUN)))];
 if (!wanted.length) {
-  console.log("nothing new to post");
-  process.exit(0);
+  console.log("no new updates to post");
+  process.exit();
 }
 
 // Links carry a Telegram tag so Analytics can tell Telegram visits apart from
