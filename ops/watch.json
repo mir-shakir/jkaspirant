@@ -48,9 +48,14 @@
     "Telecom"
    ],
    "update": "jkp-si-telecom-admit-card-2026",
-   "status": "live",
+   "status": "done",
    "lastCheck": "2026-12-20 16:03 IST: live",
-   "link": "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx"
+   "link": "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx",
+   "postedAt": "2026-12-20 16:08",
+   "posted": {
+    "@jkaspirant_in": 33,
+    "@JkExamSpark_jkssb": 2151
+   }
   },
   {
    "id": "admit-constable-telecom-2026",
