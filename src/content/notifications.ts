@@ -35,12 +35,20 @@ const HOME_EXAMS_NOTICE = `${PDF}/notice_01082026.pdf`;
 export const contentNotifications: ContentNotification[] = [
   {
     slug: "jkp-si-telecom-admit-card-2026",
-    title: "JKP SI Telecom Admit Card 2026: Release Date, Download Link",
+    title: "JKP SI Telecom Admit Card 2026 Out: Download Link, Exam 23 December",
     category: "admit_card",
     published_at: "2026-12-18T17:15:00+05:30",
+    updated_at: "2026-12-20T16:05:00+05:30",
     summary:
-      "JKSSB will release admit cards for the JK Police Sub-Inspector (Telecommunication) written exam from 20 December 2026. The OMR-based exam is on 23 December 2026.",
+      "JKP Sub-Inspector (Telecommunication) admit card 2026 is out. Direct link to JKSSB's admit card login, how to download it and exam-day rules. Exam on 23 December 2026.",
+    // Live since 20 Dec: JKSSB's homepage "Download AdmitCard" menu lists Sub-Inspector(Telecommunication)(11 of 2025).
+    action: {
+      href: "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx",
+      label: "Download admit card",
+      note: "JKSSB's login page. Use the username and password from your application.",
+    },
     body: `
+<p><strong>Admit cards are out (20 December).</strong> Use the button above to go straight to JKSSB's admit card login.</p>
 <p>JKSSB has issued a notice on admit cards for the OMR-based written exam for <strong>Sub-Inspector (Telecommunication), Home Department</strong> (Advertisement Notification 11 of 2025, Item 272).</p>
 <h2>Key dates</h2>
 <ul>
@@ -49,7 +57,7 @@ export const contentNotifications: ContentNotification[] = [
 </ul>
 <h2>How to download</h2>
 <ul>
-  <li>On jkssb.nic.in, open the Download AdmitCard link on the homepage and choose the Sub-Inspector (Telecommunication) entry once it is listed.</li>
+  <li>Open JKSSB's admit card login (the button at the top of this page), or on jkssb.nic.in choose Download AdmitCard → Sub-Inspector (Telecommunication) (11 of 2025).</li>
   <li>Log in with your username and password, then enter the OTP sent to your registered email ID and mobile number.</li>
   <li>Download and print the admit card. Bring a clear printed copy to the exam.</li>
 </ul>

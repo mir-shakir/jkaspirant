@@ -48,7 +48,9 @@
     "Telecom"
    ],
    "update": "jkp-si-telecom-admit-card-2026",
-   "status": "open"
+   "status": "live",
+   "lastCheck": "2026-12-20 16:03 IST: live",
+   "link": "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx"
   },
   {
    "id": "admit-constable-telecom-2026",
