@@ -7,11 +7,15 @@
 //
 //   node scripts/seo-check.mjs                         # check https://jkaspirant.in
 //   node scripts/seo-check.mjs --base http://localhost:3007 --sitemap-from https://jkaspirant.in
+//   node scripts/seo-check.mjs --only /calendar,/exams      # just these pages (after a small deploy)
 //   node scripts/seo-check.mjs --out tmp/seo-before.json
 //   node scripts/seo-check.mjs --diff tmp/seo-before.json tmp/seo-after.json
 //
 // Exit code 1 when a page is broken (non-200 without a redirect, missing title,
 // canonical or H1, an "Application error", or a script file that fails to load).
+// Exit code 2 when the site couldn't be read at all. Vercel answers an address that fetches
+// too much with a 403 "Security Checkpoint" for a while: that blocks only this machine, not
+// visitors. Wait, and check from elsewhere (e.g. check-host.net) before worrying.
 
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname } from "node:path";
@@ -31,6 +35,13 @@ const base = opt("--base", "https://jkaspirant.in").replace(/\/$/, "");
 const sitemapFrom = opt("--sitemap-from", base).replace(/\/$/, "");
 const out = opt("--out", null);
 const extra = (opt("--paths", "") || "").split(",").filter(Boolean);
+const only = (opt("--only", "") || "").split(",").filter(Boolean);
+const local = /localhost|127\.0\.0\.1/.test(base);
+const blocked = (r) => r.status === 403 && r.headers.get("x-vercel-mitigated");
+function stopBlocked() {
+  console.log(`${base}: NOT CHECKED. Vercel is challenging this machine (403 Security Checkpoint) after too many requests; try again later.`);
+  process.exit(2);
+}
 
 const unescape = (s) =>
   s
@@ -58,13 +69,23 @@ async function get(url, redirect = "manual") {
 }
 
 async function main() {
-  const sm = await (await get(`${sitemapFrom}/sitemap.xml`, "follow")).text();
-  const paths = [...new Set([...[...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname), ...extra])];
+  let sm = "";
+  if (!only.length) {
+    const r = await get(`${sitemapFrom}/sitemap.xml`, "follow");
+    if (blocked(r)) stopBlocked();
+    sm = await r.text();
+    if (r.status !== 200 || !sm.includes("<loc>")) {
+      console.log(`${sitemapFrom}: NOT CHECKED. sitemap.xml returned HTTP ${r.status} with no pages.`);
+      process.exit(2);
+    }
+  }
+  const paths = only.length ? only : [...new Set([...[...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname), ...extra])];
   const pages = {};
   const scripts = new Set();
   let i = 0;
   const work = paths.map((p) => async () => {
     const res = await get(base + p);
+    if (blocked(res)) stopBlocked();
     const page = { status: res.status };
     if (res.status >= 300 && res.status < 400) {
       page.redirect = new URL(res.headers.get("location"), base).pathname + new URL(res.headers.get("location"), base).search;
@@ -88,9 +109,9 @@ async function main() {
     pages[p] = page;
     if (++i % 20 === 0) process.stderr.write(`${i}/${paths.length}\n`);
   });
-  // Five at a time, gentle on the server.
+  // Two at a time on the live site (more gets this machine challenged), five locally.
   const queue = [...work];
-  await Promise.all(Array.from({ length: 5 }, async () => { while (queue.length) await queue.shift()(); }));
+  await Promise.all(Array.from({ length: local ? 5 : 2 }, async () => { while (queue.length) await queue.shift()(); }));
 
   const badScripts = [];
   for (const s of scripts) {
