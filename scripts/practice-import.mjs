@@ -16,6 +16,25 @@ if (!src || !slug) {
   process.exit(1);
 }
 const L = ["A", "B", "C", "D"];
+// One name per topic across all papers, whatever the transcription called it.
+const TOPIC = {
+  "Idioms and Phrases": "Idioms, Phrases and One-word Substitution",
+  "Grammar and Sentence Correction": "Sentence Correction and Grammar",
+  "Computer Hardware and Memory": "Computer Fundamentals and Hardware",
+  "Computer Fundamentals": "Computer Fundamentals and Hardware",
+  "MS Office and Shortcuts": "Office Software and Shortcuts",
+  "Computer Networks and Internet": "Internet and Networking",
+  "Syllogism and Logical Reasoning": "Logical and Analytical Reasoning",
+  "Ranking and Order": "Logical and Analytical Reasoning",
+  "Logical Reasoning, Syllogism and Analogy": "Logical and Analytical Reasoning",
+  "Grammar, Tenses and Sentence Correction": "Sentence Correction and Grammar",
+  "Synonyms, Antonyms and Idioms": "Synonyms and Antonyms",
+  "Coding-Decoding": "Coding-decoding",
+  "Geography, Rivers and Economy of J&K": "Geography and Economy of J&K",
+  "Operating Systems, Software and MS Office": "Office Software and Shortcuts",
+  "Current Affairs, Awards and Static GK": "Current Affairs, Awards and Sports",
+  "Arithmetic and Financial Mathematics": "Arithmetic and Word Problems",
+};
 const d = JSON.parse(fs.readFileSync(src, "utf8"));
 const pubDir = path.join("public", "practice", slug);
 const figs = figDir && fs.existsSync(figDir) ? fs.readdirSync(figDir).filter((f) => f.endsWith(".png")) : [];
@@ -32,7 +51,7 @@ const questions = d.questions.map((x) => {
   for (const w of underlined) text = text.replace(new RegExp(`(?<![\\w\\]])${w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![\\w\\[])`), `[u]${w}[/u]`);
   // Words the question calls "bold".
   for (const w of (x.flags || []).flatMap((f) => [...String(f).matchAll(/^bold[^"]*"([^"]+)"/g)].map((m) => m[1]))) text = text.replace(w, `[b]${w}[/b]`);
-  const q = { n: x.n, section: x.section, ...(x.topic ? { topic: x.topic } : {}), text, options: L.map((k) => x.options[k]), answer: toIdx(x.answer) };
+  const q = { n: x.n, section: x.section, ...(x.topic ? { topic: TOPIC[x.topic] ?? x.topic } : {}), text, options: L.map((k) => x.options[k]), answer: toIdx(x.answer) };
   if (x.has_figure) {
     const fig = `q${pad(x.n)}.png`;
     if (figs.includes(fig)) q.figure = `/practice/${slug}/${fig}`;

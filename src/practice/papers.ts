@@ -10,6 +10,11 @@ import jeCivil2025 from "./data/jkssb-je-civil-2025.json";
 import jeMech2023 from "./data/jkssb-je-mechanical-2023.json";
 import jeCivil2023 from "./data/jkssb-je-civil-2023.json";
 import mts2025 from "./data/jkssb-mts-2025.json";
+import siFinance2024 from "./data/jkssb-si-finance-2024.json";
+import faa2024 from "./data/jkssb-faa-2024.json";
+import wildlife2026 from "./data/jkssb-wildlife-guard-2026.json";
+import fieldForest2026 from "./data/jkssb-field-assistant-forest-2026.json";
+import driver2026 from "./data/jkssb-driver-2026.json";
 import matric2023 from "./data/jkssb-matric-level-2023.json";
 import matric19May2024 from "./data/jkssb-matric-level-19-may-2024.json";
 import matric23May2024 from "./data/jkssb-matric-level-23-may-2024.json";
@@ -106,6 +111,102 @@ export const papers: Paper[] = [
     note: "16 of them are on employability and workplace skills, which the MTS syllabus doesn't have. JKSSB dropped questions 1 and 3.",
     cutoffs: [],
     questions: matric2023.questions as Question[],
+  },
+  {
+    slug: "jkssb-si-finance-2024",
+    searchName: "JKSSB Sub-Inspector (Finance)",
+    title: "JKSSB Sub-Inspector (Finance) 2024 question paper",
+    post: "Sub-Inspector, Finance Department",
+    year: 2024,
+    heldOn: "2024-03-10",
+    ...constableCommon,
+    sections: sectionsOf(siFinance2024.questions as Question[]),
+    questionPdf: "https://jkssb.nic.in/Pdf/SET-A%20SUB-INSPECTOR%20(FINANCE)%2010-03-2024.pdf",
+    answerKeys: [
+      { label: "Provisional answer key (10.03.2024)", url: "https://jkssb.nic.in/Pdf/Sub_Inspector_provisional_answer_key_10032024.pdf" },
+      { label: "Final answer key (28.03.2024)", url: "https://jkssb.nic.in/Pdf/Final_Answer_Key_28032024.pdf" },
+    ],
+    forExams: [],
+    group: "Finance department",
+    cutoffs: [],
+    questions: siFinance2024.questions as Question[],
+  },
+  {
+    slug: "jkssb-faa-2024",
+    searchName: "JKSSB FAA",
+    title: "JKSSB Accounts Assistant (Finance) 2024 question paper",
+    post: "Accounts Assistant, Finance Department",
+    year: 2024,
+    heldOn: "2024-01-28",
+    ...constableCommon,
+    sections: sectionsOf(faa2024.questions as Question[]),
+    questionPdf: "https://jkssb.nic.in/Pdf/SET-A%20ACCOUNT%20ASSISTANT%20(FINANCE)%2028-01-2024.pdf",
+    answerKeys: [
+      { label: "Provisional answer key (28.01.2024)", url: "https://jkssb.nic.in/Pdf/Provisional_Answer_Key_28012024.pdf" },
+      { label: "Final answer key (09.02.2024)", url: "https://jkssb.nic.in/Pdf/FINAL_ANSWER_KEY_FAA_09022024.pdf" },
+    ],
+    forExams: ["finance-accounts-assistant"],
+    group: "Finance department",
+    note: "JKSSB dropped six of them (19, 57, 64, 77, 86 and 89) after objections.",
+    cutoffs: [],
+    questions: faa2024.questions as Question[],
+  },
+  {
+    slug: "jkssb-wildlife-guard-2026",
+    searchName: "JKSSB Wildlife Guard",
+    title: "JKSSB Wildlife Guard 2026 question paper",
+    post: "Wildlife Guard, Forest, Ecology and Environment Department",
+    year: 2026,
+    heldOn: "2026-03-08",
+    ...constableCommon,
+    sections: sectionsOf(wildlife2026.questions as Question[]),
+    questionPdf: "https://jkssb.nic.in/Pdf/wildlifeGuard.pdf",
+    answerKeys: [
+      { label: "Provisional answer key (08.03.2026)", url: "https://jkssb.nic.in/Pdf/PROV_ANSKEY_08032026.pdf" },
+      { label: "Final answer key (28.04.2026)", url: "https://jkssb.nic.in/Pdf/Final_Answer_Key_Wildlife_Guard_08032026_28042026.pdf" },
+    ],
+    forExams: [],
+    group: "Forest department",
+    cutoffs: [],
+    questions: wildlife2026.questions as Question[],
+  },
+  {
+    slug: "jkssb-field-assistant-forest-2026",
+    searchName: "JKSSB Field Assistant (Forest)",
+    title: "JKSSB Field Assistant (Forest) 2026 question paper",
+    post: "Field Assistant, Forest, Ecology and Environment Department",
+    year: 2026,
+    heldOn: "2026-05-20",
+    ...constableCommon,
+    sections: sectionsOf(fieldForest2026.questions as Question[]),
+    questionPdf: "https://jkssb.nic.in/Pdf/FIELDASSISTANT.pdf",
+    answerKeys: [
+      { label: "Provisional answer key (20.05.2026)", url: "https://jkssb.nic.in/Pdf/Provisional_answerKey_20052026.pdf" },
+      { label: "Final answer key (23.06.2026)", url: "https://jkssb.nic.in/Pdf/Final_Answerkey_FieldAssistant_23062026.pdf" },
+    ],
+    forExams: [],
+    group: "Forest department",
+    cutoffs: [],
+    questions: fieldForest2026.questions as Question[],
+  },
+  {
+    slug: "jkssb-driver-2026",
+    searchName: "JKSSB Driver",
+    title: "JKSSB Driver 2026 question paper",
+    post: "Driver / Driver-II / Driver Grade-II, various departments",
+    year: 2026,
+    heldOn: "2026-10-18",
+    ...constableCommon,
+    sections: sectionsOf(driver2026.questions as Question[]),
+    questionPdf: "https://jkssb.nic.in/Pdf/DRIVER_2026.pdf",
+    answerKeys: [
+      { label: "Provisional answer key (18.10.2026)", url: "https://jkssb.nic.in/Pdf/PROV_ANSKEY_18102026.pdf" },
+      { label: "Final answer key (28.10.2026)", url: "https://jkssb.nic.in/Pdf/Final_answerkey_28102026.pdf" },
+    ],
+    forExams: [],
+    group: "Driver",
+    cutoffs: [],
+    questions: driver2026.questions as Question[],
   },
   {
     slug: "jkp-constable-2024",
@@ -240,7 +341,7 @@ export const getPaper = (slug: string) => papers.find((p) => p.slug === slug) ??
 export const papersForExam = (examSlug: string) => papers.filter((p) => p.forExams.includes(examSlug));
 
 /** Papers for the same exams as this one, closest first in the registry's order. */
-export const relatedPapers = (p: Paper) => papers.filter((x) => x.slug !== p.slug && x.forExams.some((e) => p.forExams.includes(e)));
+export const relatedPapers = (p: Paper) => papers.filter((x) => x.slug !== p.slug && (x.forExams.some((e) => p.forExams.includes(e)) || (!!p.group && x.group === p.group)));
 
 /** The practice list, grouped by what people are preparing for. A new kind of exam needs a line here. */
 const GROUPS: { title: string; exams: string[] }[] = [
@@ -251,6 +352,7 @@ const GROUPS: { title: string; exams: string[] }[] = [
 export function paperGroups() {
   const used = new Set<string>();
   const out = GROUPS.map((g) => ({ title: g.title, papers: papers.filter((p) => !used.has(p.slug) && p.forExams.some((e) => g.exams.includes(e)) && used.add(p.slug)) }));
-  const rest = papers.filter((p) => !used.has(p.slug));
-  return [...out, { title: "Other papers", papers: rest }].filter((g) => g.papers.length > 0);
+  const byGroup = new Map<string, Paper[]>();
+  for (const p of papers) if (!used.has(p.slug)) byGroup.set(p.group ?? "Other papers", [...(byGroup.get(p.group ?? "Other papers") ?? []), p]);
+  return [...out, ...Array.from(byGroup, ([title, list]) => ({ title, papers: list }))].filter((g) => g.papers.length > 0);
 }

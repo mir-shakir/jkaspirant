@@ -203,6 +203,8 @@ export default function PaperPage({ params }: { params: { paper: string } }) {
         ))}
       </GroupList>
 
+      {exams.length + tools.length > 0 && (
+        <>
       <h2 className="mt-10 text-[21px]">For this year&apos;s exam</h2>
       <GroupList className="mt-3">
         {exams.map((e) => (
@@ -215,6 +217,8 @@ export default function PaperPage({ params }: { params: { paper: string } }) {
           <Row key={t.toolSlug} href={toolHref(t)} title={`${t.fullName} rank predictor`} sub={t.isOpen ? "Open now" : `Opens ${t.opensOn ?? "after the exam"}`} />
         ))}
       </GroupList>
+        </>
+      )}
 
       <section className="mt-9">
         <h2 className="text-[21px]">Common questions</h2>

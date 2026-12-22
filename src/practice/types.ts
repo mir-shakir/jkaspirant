@@ -50,6 +50,8 @@ export type Paper = {
   answerKeys: { label: string; url: string }[];
   /** Exam pages this paper prepares for (exam facts slugs). */
   forExams: string[];
+  /** Heading in the practice list when no exam on the site matches, e.g. "Forest department". */
+  group?: string;
   /** One plain line about the paper itself, e.g. pages missing from JKSSB's scan. */
   note?: string;
   cutoffs: CutoffSource[];
