@@ -181,6 +181,27 @@ export function ExamFactsView({ facts }: { facts: ExamFacts }) {
         )}
       </Section>
 
+      {facts.expectedSyllabus && !facts.syllabus && (
+        <Section title="Expected syllabus" id="expected-syllabus">
+          <p className="mb-3 text-[14.5px] leading-6 text-[hsl(var(--muted))]">{facts.expectedSyllabus.intro}</p>
+          <p className="mb-2 text-[15px] font-medium">{facts.expectedSyllabus.paper}</p>
+          <div className="surface-card divide-y">
+            {facts.expectedSyllabus.sections.map((s) => (
+              <div key={s.name} className="px-4 py-3">
+                <p className="flex items-baseline justify-between gap-3">
+                  <span className="text-[15px] font-medium">{s.name}</span>
+                  <span className="shrink-0 font-mono-num text-[13px] text-[hsl(var(--muted))]">{s.marks} marks</span>
+                </p>
+                <p className="mt-1 text-[14px] leading-6 text-[hsl(var(--muted))]">{s.topics.join(", ")}</p>
+              </div>
+            ))}
+          </div>
+          <GroupList className="mt-3">
+            <Row href={facts.expectedSyllabus.pdf} external title="2025 syllabus notice (PDF)" sub={facts.expectedSyllabus.source} />
+          </GroupList>
+        </Section>
+      )}
+
       {facts.syllabus && (
         <Section title="Syllabus" id="syllabus">
           <p className="mb-2 text-[14px] text-[hsl(var(--muted))]">Topics for each section, from the official syllabus notice. Tap a section to open it.</p>

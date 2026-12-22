@@ -61,6 +61,15 @@ export interface ExamFacts {
     sections: { name: string; questions: number; marks: number; topics: [string | null, string][] }[];
     note?: string | null;
   } | null;
+  /** Before the official syllabus: the closest earlier official one, shown as "Expected syllabus". Remove it when `syllabus` / `pattern` are filled. */
+  expectedSyllabus?: {
+    intro: string;
+    source: string;
+    pdf: string;
+    /** e.g. "120 marks · 2 hours" */
+    paper: string;
+    sections: { name: string; marks: number; topics: string[] }[];
+  } | null;
   selection?: string[] | null;
   physical?: Pair[] | null;
   extras: Pair[];

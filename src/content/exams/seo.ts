@@ -47,7 +47,8 @@ export function examSeoDescription(f: ExamFacts, stage?: "before" | "held" | "ke
   const d = examDate(f).filter((x) => !/not announced/i.test(x));
   bits.push(d.length ? `Exam on ${d.join(", ")}.` : "Exam date awaited.");
   if (f.pattern) bits.push(`${f.pattern.total} marks, −${f.pattern.negative} per wrong answer.`);
-  if (f.pastCutoffs) bits.push("Category-wise posts and past cut-offs.");
+  if (f.expectedSyllabus && !f.pattern) bits.push(`Expected syllabus (${f.expectedSyllabus.sections.map((s) => s.name.replace(/^Basic /, "")).join(", ")}), previous papers, posts and eligibility.`);
+  else if (f.pastCutoffs) bits.push("Category-wise posts and past cut-offs.");
   else bits.push("Category-wise posts, eligibility and fee.");
   return bits.join(" ");
 }
@@ -66,6 +67,10 @@ export function examFaqJsonLd(f: ExamFacts) {
       `What is the ${f.title} exam pattern?`,
       `${p.questions ? `${p.questions} objective questions, ` : ""}${p.total} marks${p.durationMin ? `, ${p.durationMin / 60} hours` : ""}, with ${p.negative} marks deducted for each wrong answer. Sections: ${p.sections.map(([s, n]) => `${s} (${n})`).join(", ")}.`,
     ]);
+  }
+  if (f.expectedSyllabus && !f.pattern) {
+    const x = f.expectedSyllabus;
+    qa.push([`What is the syllabus for ${f.title}?`, `JKSSB has not published it yet. ${x.source.split(",")[0].replace("JKSSB notice", "The closest official syllabus, from JKSSB's notice")}, has ${x.paper.replace(" · ", " and ")}: ${x.sections.map((s) => `${s.name} (${s.marks} marks)`).join(", ")}.`]);
   }
   if (f.qualification?.length) qa.push([`What is the qualification for ${f.title}?`, f.qualification.map(([k, v]) => (k ? `${k}: ${v}` : v)).join(" ")]);
   if (f.age?.rows?.length) qa.push([`What is the age limit for ${f.title}?`, `As on ${f.age.asOn}: ${f.age.rows.map(([k, v]) => `maximum ${v} for ${k}`).join("; ")}${f.age.min ? `; minimum ${f.age.min}` : ""}.`]);

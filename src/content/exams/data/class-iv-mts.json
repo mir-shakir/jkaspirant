@@ -122,8 +122,20 @@
  "pastCutoffs": null,
  "papers": [
   {
-   "title": "MTS and other Raj Bhavan posts 2025, Set A (similar level)",
-   "url": "https://jkssb.nic.in/Pdf/SET-A MULTIPE POSTS.pdf"
+   "title": "Multi-Tasking Staff, Gardener, Farash & more 2025, Set A (similar level)",
+   "url": "https://jkssb.nic.in/Pdf/SET-A%20MULTIPE%20POSTS.pdf"
+  },
+  {
+   "title": "Matric Level Exam, 23 May 2024, Set A (similar level)",
+   "url": "https://jkssb.nic.in/Pdf/SET-A%20MATRIC%20LEVEL%20EXAM%2023-05-2024.pdf"
+  },
+  {
+   "title": "Matric Level Exam, 19 May 2024, Set A (similar level)",
+   "url": "https://jkssb.nic.in/Pdf/SET-A%20MATRIC%20LEVEL%20EXAM%2019-05-2024.pdf"
+  },
+  {
+   "title": "Matric Level Exam, 5 Nov 2023, Set A (similar level)",
+   "url": "https://jkssb.nic.in/Pdf/SET-A%20MATRIC%20LEVEL%20EXAM%2005-11-2023.pdf"
   }
  ],
  "docs": [
@@ -145,5 +157,74 @@
   }
  ],
  "notes": [],
- "checked": "2026-11-27"
+ "checked": "2026-12-23",
+ "seoTitle": "JKSSB Class IV (MTS) 2026: Expected Syllabus, Exam Date & Previous Papers",
+ "expectedSyllabus": {
+  "intro": "JKSSB hasn't published the syllabus for this exam yet. This is its official syllabus for the 2025 MTS exam, the closest one so far. We'll replace it the day the new one is out.",
+  "source": "JKSSB notice of 16 May 2025, Annexure J (Gardener, Farash, Traffic Orderly, MTS, Masalchi, Khansama, Dhobi)",
+  "pdf": "https://jkssb.nic.in/Pdf/Advance_Notice_June_July_2025_16052025.pdf",
+  "paper": "120 marks · 2 hours",
+  "sections": [
+   {
+    "name": "Basic Mathematics",
+    "marks": 24,
+    "topics": [
+     "Percentage",
+     "Average",
+     "Time, work and distance",
+     "Ratio and proportion",
+     "Problems on ages",
+     "Probability",
+     "LCM and HCF",
+     "Mensuration"
+    ]
+   },
+   {
+    "name": "Basic Reasoning",
+    "marks": 24,
+    "topics": [
+     "Analogies",
+     "Relationship concepts",
+     "Figure odd one out",
+     "Direction sense",
+     "Figure series completion",
+     "Venn diagrams",
+     "Number series",
+     "Coding and decoding"
+    ]
+   },
+   {
+    "name": "Basic English",
+    "marks": 24,
+    "topics": [
+     "Articles",
+     "Synonyms",
+     "Antonyms",
+     "Prepositions",
+     "Verbs",
+     "Reading comprehension",
+     "Determiners",
+     "Spellings",
+     "Sentences"
+    ]
+   },
+   {
+    "name": "General Awareness and Science",
+    "marks": 48,
+    "topics": [
+     "General current events (national level)",
+     "Sports",
+     "Indian culture",
+     "Indian history",
+     "Indian geography",
+     "Capitals and states",
+     "General science",
+     "Health, hygiene and sanitation",
+     "Geography of Jammu and Kashmir",
+     "Culture of Jammu and Kashmir",
+     "History of Jammu and Kashmir"
+    ]
+   }
+  ]
+ }
 }
