@@ -3,6 +3,7 @@
   {
    "n": 1,
    "section": "General English",
+   "topic": "Articles and Determiners",
    "text": "Fill in the blank using suitable articles. When no article is required, select no article among the given options.\nSarah was excited to visit ____Eiffel Tower during her trip to_____ Paris.",
    "options": [
     "No article, No article",
@@ -15,6 +16,7 @@
   {
    "n": 2,
    "section": "General English",
+   "topic": "Articles and Determiners",
    "text": "Fill in the blank using suitable articles. When no article is required, select no article among the given options.\nEating ____ orange and_____banana together may cause digestive issues because they have different digestion rates.",
    "options": [
     "the, the",
@@ -27,6 +29,7 @@
   {
    "n": 3,
    "section": "General English",
+   "topic": "Sentence Correction and Grammar",
    "text": "Pick out the subordinate clause in the below sentence.\nIf the customer crosses the line and becomes abusive, assertively ask the customer to stop.",
    "options": [
     "If the customer crosses the line",
@@ -39,6 +42,7 @@
   {
    "n": 4,
    "section": "General English",
+   "topic": "Sentence Correction and Grammar",
    "text": "The indefinite pronoun in the below sentence is\nAnyone can join the club as long as they are interested in learning new skills",
    "options": [
     "Anyone",
@@ -51,6 +55,7 @@
   {
    "n": 5,
    "section": "General English",
+   "topic": "Spelling and Vocabulary",
    "text": "Choose the correct homophone to complete the sentence.\nThe _____ predicted a future where a great heat would ____the land, leaving it dry and ___.",
    "options": [
     "sear, seer, sere",
@@ -63,6 +68,7 @@
   {
    "n": 6,
    "section": "General English",
+   "topic": "Spelling and Vocabulary",
    "text": "Choose the correct homophone to complete the sentence:\nDuring the festival, the groups set up a ____ to rest and socialize, while enjoying their favorite _____beer under the stars.",
    "options": [
     "lager, lagar",
@@ -75,6 +81,7 @@
   {
    "n": 7,
    "section": "General English",
+   "topic": "Sentence Correction and Grammar",
    "text": "In this question, the sentence is broken into four parts. Find out the error part in the sentence from the given options and mark your answer.\nThe committee has decided (a) / to implement the new policies (b) / and is expected to bring (c) / significant changes in the system (d).",
    "options": [
     "The committee has decided",
@@ -87,6 +94,7 @@
   {
    "n": 8,
    "section": "General English",
+   "topic": "Sentence Correction and Grammar",
    "text": "Identify the sentence with correct punctuation marks.",
    "options": [
     "\"I will meet you at the park,\" he said. \"Make sure to bring a jacket, as it might be chilly.\"",
@@ -99,6 +107,7 @@
   {
    "n": 9,
    "section": "General English",
+   "topic": "Synonyms and Antonyms",
    "text": "Select the Synonyms of the word\nCajole",
    "options": [
     "Wheedle",
@@ -111,6 +120,7 @@
   {
    "n": 10,
    "section": "General English",
+   "topic": "Synonyms and Antonyms",
    "text": "Select the Antonyms of the word\nAbnegation",
    "options": [
     "Repudiation",
@@ -123,6 +133,7 @@
   {
    "n": 11,
    "section": "General English",
+   "topic": "Analogy and Classification",
    "text": "Select the related word from the given options\nAudacity : Fortitude :: Enviousness : ?",
    "options": [
     "Spite",
@@ -135,6 +146,7 @@
   {
    "n": 12,
    "section": "General English",
+   "topic": "Analogy and Classification",
    "text": "Select the related word from the given options:\nVictory : Triumph :: Fear : ?",
    "options": [
     "Bravery",
@@ -147,6 +159,7 @@
   {
    "n": 13,
    "section": "General English",
+   "topic": "Idioms, Phrases and One-word Substitution",
    "text": "Which sentence expresses the correct meaning of the given idiom:\nA damp squib",
    "options": [
     "Strong and sudden success that surpasses all expectations.",
@@ -159,6 +172,7 @@
   {
    "n": 14,
    "section": "General English",
+   "topic": "Idioms, Phrases and One-word Substitution",
    "text": "Which sentence expresses the correct meaning of the given idiom:\nTake it with a grain of salt",
    "options": [
     "To accept something as true without questioning it.",
@@ -171,6 +185,7 @@
   {
    "n": 15,
    "section": "General English",
+   "topic": "Idioms, Phrases and One-word Substitution",
    "text": "Fill in the blank with a suitable phrasal verb in the sentence below.\nShe was feeling unwell, but after some rest, she managed to_________.",
    "options": [
     "come around",
@@ -183,6 +198,7 @@
   {
    "n": 16,
    "section": "General Knowledge & Current Affairs",
+   "topic": "Static GK and Miscellaneous",
    "text": "Which of the following options correctly matches the inventor with their important invention and discovery\nName of Inventor | Important Invention or Discovery\ni) Karl Landsteiner | 1) Laser\nii) Theodore Maiman | 2) Atom Bomb\niii) Hubert Cecil Booth | 3) Blood Group\niv) Julius Robert Oppenheimer | 4) Vacuum Cleaner\nOptions:",
    "options": [
     "i-1, ii-2, iii-3, iv-4",
@@ -195,6 +211,7 @@
   {
    "n": 17,
    "section": "General Knowledge & Current Affairs",
+   "topic": "Current Affairs, Awards and Sports",
    "text": "Sakshi Malik became the first Indian female wrestler to win an Olympic medal. She won which medal and in which category?",
    "options": [
     "Bronze medal in the 58 kg category",
@@ -207,6 +224,7 @@
   {
    "n": 18,
    "section": "General Knowledge & Current Affairs",
+   "topic": "Static GK and Miscellaneous",
    "text": "Arrange the following Indian Newspaper in the chronological order of their establishment years.\n1. The Indian Express\n2. The Hindu\n3. The Economic Times\n4. Hindustan Times",
    "options": [
     "1, 3, 2, 4",
@@ -219,6 +237,7 @@
   {
    "n": 19,
    "section": "General Knowledge & Current Affairs",
+   "topic": "Static GK and Miscellaneous",
    "text": "Match the following famous books with their authors.\nFamous Books | Authors\ni) Geetanjali | 1) Abul Fazal\nii) Akbar-Nama | 2) Kalidas\niii) Abhigyan Shakuntalam | 3) Pandit Jawaharlal Nehru\niv) Discovery of India | 4) Rabindra Nath Tagore\nChoose the correct answer:",
    "options": [
     "i-4, ii-1, iii-2, iv-3",
@@ -231,6 +250,7 @@
   {
    "n": 20,
    "section": "General Knowledge & Current Affairs",
+   "topic": "Current Affairs, Awards and Sports",
    "text": "Which of the following statements about the Mother Teresa is/are correct?\n1. Mother Teresa, a Catholic nun who founded the Missionaries of Charity to serve the poorest and most neglected individuals in society.\n2. She received more than 120 awards and accolades, some during her lifetime and others posthumously.\n3. She was honored with the Padma Shri and the Ramon Magsaysay Peace Prize in 1962.\n4. In 1989, she was honored with the Nobel Peace Prize, marking her global recognition.\nChoose the correct answer:",
    "options": [
     "3 and 4",
@@ -243,6 +263,7 @@
   {
    "n": 21,
    "section": "General Knowledge & Current Affairs",
+   "topic": "Indian History",
    "text": "Which of the following statements about Ajanta Caves is/are correct?\n1. Ajanta caves are series of rock-cut caves on Waghora River near Aurangabad in Maharashtra\n2. These caves are located in the Sahyadri ranges on Eastern Ghats.\n3. There are a total 32 caves in Ajanta of which 6 were used as prayer halls while 26 were used as residential caves.\n4. Ajanta Caves are crescent shapes in the form of a gigantic horseshoe, with paintings themed around Buddhism.\nChoose the correct answer:",
    "options": [
     "1 and 4",
@@ -255,6 +276,7 @@
   {
    "n": 22,
    "section": "General Knowledge & Current Affairs",
+   "topic": "Indian Polity and Constitution",
    "text": "Which language is primarily used for delivering judgments and legal documentation in the Supreme Court of India?",
    "options": [
     "English",
@@ -267,6 +289,7 @@
   {
    "n": 23,
    "section": "General Knowledge & Current Affairs",
+   "topic": "Static GK and Miscellaneous",
    "text": "Match the International Organizations with their respective Headquarters:\nInternational Organizations | Headquarters\ni) United Nations Organization (UNO) | 1) Kathmandu, Nepal\nii) World Health Organization (WHO) | 2) Geneva, Switzerland\niii) United Nations Education Scientific and Cultural Organization (UNESCO) | 3) New York, US\niv) South Asian Association for Regional Cooperation (SAARC) | 4) Paris, France\nChoose the correct answer:",
    "options": [
     "i-4, ii-1, iii-2, iv-3",
@@ -279,6 +302,7 @@
   {
    "n": 24,
    "section": "General Knowledge & Current Affairs",
+   "topic": "Current Affairs, Awards and Sports",
    "text": "In which year did the first Indian receive a Nobel Prize and in which field was it Awarded?",
    "options": [
     "1901, Medicine",
@@ -291,6 +315,7 @@
   {
    "n": 25,
    "section": "General Knowledge & Current Affairs",
+   "topic": "Current Affairs, Awards and Sports",
    "text": "Match the key Awardees of Rashtriya Vigyan Puraskar with their corresponding Achievements:\nAwardees of Rashtriya Vigyan Puraskar | Achievement\ni) G. Padmanabhan | 1) Formation and evolution of star clusters and galaxies\nii) Chandrayaan-3 Team | 2) Work in the field of biological sciences, particularly on malaria parasites\niii) Annapurni Subramaniam | 3) Determination of carbon capture technologies\niv) Vivek Polshettiwar | 4) Successful landing India's first spacecraft on the Moon in 2023\nChoose the correct answer:",
    "options": [
     "i-4, ii-1, iii-2, iv-3",
@@ -303,6 +328,7 @@
   {
    "n": 26,
    "section": "General Knowledge & Current Affairs",
+   "topic": "Static GK and Miscellaneous",
    "text": "Which of the following statements regarding crops growing season are NOT correct?",
    "options": [
     "Kharif crops are sown with the onset of the southwest monsoon and harvested in the autumn with rice, maize and pulses being common examples.",
@@ -315,6 +341,7 @@
   {
    "n": 27,
    "section": "General Knowledge of J&K",
+   "topic": "Geography and Economy of J&K",
    "text": "Match the hydroelectric power projects in Jammu Kashmir with their corresponding location:\nHydro Electric Power Projects | Location\ni) Baglihar Power Project | 1) Built on the Indus River in Alchi village, 75 kilometers from Leh in the Indian Union Territory of Ladakh.\nii) Ratle Hydroelectric Power Project | 2) Built in the Ramban district in Jammu and Kashmir on the Chenab River.\niii) Uri Hydroelectric Power Project | 3) Built on Chenab River in Kishtwar District of Jammu and Kashmir with installed capacity of 850 MW.\niv) Nimoo Bazgo Hydroelectric Power Project | 4) Built on the Jhelum River in Baramula district of the Jammu and Kashmir with installed capacity of 480 MW.\nChoose the correct answer",
    "options": [
     "i-4, ii-1, iii-2, iv-3",
@@ -327,6 +354,7 @@
   {
    "n": 28,
    "section": "Numerical & Reasoning Ability",
+   "topic": "Percentage",
    "text": "If 60% of the students in a class scored above 80%, and there are 120 students, how many scored below 80%?",
    "options": [
     "70",
@@ -339,6 +367,7 @@
   {
    "n": 29,
    "section": "Numerical & Reasoning Ability",
+   "topic": "Ratio and Average",
    "text": "Alloy X consists of gold and silver in the ratio of 3:5, while Alloy Y consists of gold and silver in the ratio of 5:7. If 2/3 volume of Alloy X and 1/3 volume of Alloy Y are mixed to form a new alloy Z, what will be the ratio of gold to silver in alloy Z?",
    "options": [
     "11:15",
@@ -351,6 +380,7 @@
   {
    "n": 30,
    "section": "Numerical & Reasoning Ability",
+   "topic": "Percentage",
    "text": "A bus travels 3/4 of its usual distance in 2/3 the usual time. What percentage change in speed of bus has occurred?",
    "options": [
     "12.5% decrease",
@@ -363,6 +393,7 @@
   {
    "n": 31,
    "section": "Numerical & Reasoning Ability",
+   "topic": "Algebra and Equations",
    "text": "If x = 2.45 and y = 1.85, then what is the value of x² - 2xy + y² ?",
    "options": [
     "0.36",
@@ -375,6 +406,7 @@
   {
    "n": 32,
    "section": "Numerical & Reasoning Ability",
+   "topic": "Number and Letter Series",
    "text": "What should come in the place of (?) in the given series?\n3, 5, 8, 10, 15, 15, ?, 20",
    "options": [
     "18",
@@ -387,6 +419,7 @@
   {
    "n": 33,
    "section": "Numerical & Reasoning Ability",
+   "topic": "Number and Letter Series",
    "text": "Choose the missing terms in the given alphabetical series.\nOQL, QSN, SUP, ?",
    "options": [
     "LNK",
@@ -399,6 +432,7 @@
   {
    "n": 34,
    "section": "Numerical & Reasoning Ability",
+   "topic": "Logical and Analytical Reasoning",
    "text": "Mr. Kunal who is the founder of Verma Enterprises, is the son of Mr. Ravi Verma and grandson of Mr. Suraj Verma. The current Managing Director of Verma Enterprises is Ms. Ritu, who is the daughter of Sangeeta. Sangeeta is the daughter of Mr. Suraj Verma's wife. What is the relationship between Mr. Kunal and Ms. Ritu?",
    "options": [
     "Cousin",
@@ -411,6 +445,7 @@
   {
    "n": 35,
    "section": "Basic Concepts of Computers",
+   "topic": "Computer Fundamentals and Hardware",
    "text": "Which of the following is the brain of the computer?",
    "options": [
     "Central Processing Unit",
@@ -423,6 +458,7 @@
   {
    "n": 36,
    "section": "Basic Concepts of Computers",
+   "topic": "Internet and Networking",
    "text": "The deleted e-mails can be found in which folder?",
    "options": [
     "inbox",
@@ -435,6 +471,7 @@
   {
    "n": 37,
    "section": "Basic Concepts of Computers",
+   "topic": "Office Software and Shortcuts",
    "text": "Home key is used for",
    "options": [
     "Moving the cursor to the beginning of the document",
@@ -447,6 +484,7 @@
   {
    "n": 38,
    "section": "Basic Concepts of Computers",
+   "topic": "Office Software and Shortcuts",
    "text": "Autocorrect was initially designed to replace",
    "options": [
     "Repeated words",
@@ -459,6 +497,7 @@
   {
    "n": 39,
    "section": "Basic Concepts of Computers",
+   "topic": "Office Software and Shortcuts",
    "text": "In MS-Word, which utility enables to send the same letter to multiple participants?",
    "options": [
     "Macros",
@@ -471,6 +510,7 @@
   {
    "n": 40,
    "section": "Basic Concepts of Computers",
+   "topic": "Computer Fundamentals and Hardware",
    "text": "Which of the following is not an application software?",
    "options": [
     "Photoshop",
@@ -483,6 +523,7 @@
   {
    "n": 41,
    "section": "Basic Concepts of Computers",
+   "topic": "Office Software and Shortcuts",
    "text": "In MS-Word, from which menu option can you access picture, text box and charts?",
    "options": [
     "Insert",
@@ -495,6 +536,7 @@
   {
    "n": 42,
    "section": "Basic Concepts of Computers",
+   "topic": "Internet and Networking",
    "text": "What is the full form of internet?",
    "options": [
     "International Network",
@@ -507,6 +549,7 @@
   {
    "n": 43,
    "section": "Basic Concepts of Computers",
+   "topic": "Computer Fundamentals and Hardware",
    "text": "Select the correct match:\ni) The processing time of this OS is consistent and predictable | 1. Real time OS\nii) This feature of Windows lets you check the performance of your computer | 2. Symbian\niii) This OS provides a GUI to the users | 3. Task manager\niv) This OS is specifically designed for mobile phones | 4. Interactive OS\nChoose the correct answer",
    "options": [
     "i-4, ii-2, iii-1, iv-3",
@@ -519,6 +562,7 @@
   {
    "n": 44,
    "section": "Basic Concepts of Computers",
+   "topic": "Computer Fundamentals and Hardware",
    "text": "Consider four numbers as given below:\ni) 100 measured in binary scale\nii) 100 measured in octal scale\niii) 100 measured in decimal scale\niv) 100 measured in hexadecimal scale\nSelect the correct ascending of above numbers.",
    "options": [
     "i, ii, iii, iv",
@@ -531,6 +575,7 @@
   {
    "n": 45,
    "section": "General Knowledge & Current Affairs",
+   "topic": "Indian History",
    "text": "Who founded the association ‘Naujawan Bharat Sabha’ to help foster revolution against the British Raj by gathering together worker and peasant youth in 1926?",
    "options": [
     "Surya Sen",
@@ -543,6 +588,7 @@
   {
    "n": 46,
    "section": "General Knowledge & Current Affairs",
+   "topic": "Current Affairs, Awards and Sports",
    "text": "Pradhan Mantri Ujjwala Yojna was launched in:",
    "options": [
     "May 2016",
@@ -555,6 +601,7 @@
   {
    "n": 47,
    "section": "General Knowledge & Current Affairs",
+   "topic": "Current Affairs, Awards and Sports",
    "text": "Who is the current Secretary General of the SAARC?",
    "options": [
     "Sheel Kant Sharma",
@@ -567,6 +614,7 @@
   {
    "n": 48,
    "section": "General Knowledge & Current Affairs",
+   "topic": "Indian Polity and Constitution",
    "text": "Who is responsible for establishing and maintain astound and efficient accounting and financial reporting system in India?",
    "options": [
     "The Controller General of Accounts",
@@ -579,6 +627,7 @@
   {
    "n": 49,
    "section": "General Knowledge of J&K",
+   "topic": "History and Culture of J&K",
    "text": "Match the following:\nColumn - I | Column - II\ni) Founder of Dogra Dynasty | 1) 1846\nii) Last ruler of Dev Dynasty | 2) 1632\niii) Chashme Sahi garden was build | 3) Jit Singh\niv) Year of Treaty of Lahore | 4) Gulab Singh\nChoose the correct answer",
    "options": [
     "i-4, ii-3, iii-1, iv-2",
@@ -591,6 +640,7 @@
   {
    "n": 50,
    "section": "General Knowledge of J&K",
+   "topic": "History and Culture of J&K",
    "text": "Consider the following statements:\nAssertion (A): Rajatarangini presents a written account of the history of Jammu.\nReason (R): Historians seek lot of relevant information from Rajatarangini as it is a valuable source of information on the history of Kashmir.",
    "options": [
     "A is true but R is false",
@@ -604,6 +654,7 @@
   {
    "n": 51,
    "section": "General Knowledge of J&K",
+   "topic": "History and Culture of J&K",
    "text": "The city of Jammu got its name from which King?",
    "options": [
     "Jambu Lochan",
@@ -616,6 +667,7 @@
   {
    "n": 52,
    "section": "General Knowledge of J&K",
+   "topic": "History and Culture of J&K",
    "text": "In which year, the first Legislature of Jammu and Kashmir was established:",
    "options": [
     "1819 AD",
@@ -628,6 +680,7 @@
   {
    "n": 53,
    "section": "Numerical & Reasoning Ability",
+   "topic": "Algebra and Equations",
    "text": "Simplify : 1 -[5- {2+(-5+6-2) 2}]",
    "options": [
     "2",
@@ -640,6 +693,7 @@
   {
    "n": 54,
    "section": "Numerical & Reasoning Ability",
+   "topic": "Algebra and Equations",
    "text": "In a hockey championship, there are 153 matches played. Every two-team played one match with each other. The number of teams participating in the championship is:",
    "options": [
     "16",
@@ -652,6 +706,7 @@
   {
    "n": 55,
    "section": "Numerical & Reasoning Ability",
+   "topic": "Algebra and Equations",
    "text": "The sum of four consecutive two-digit odd numbers, when divided by 10, becomes a perfect square. Which of the following can possibly be one of these four numbers?",
    "options": [
     "21",
@@ -664,6 +719,7 @@
   {
    "n": 56,
    "section": "Numerical & Reasoning Ability",
+   "topic": "Number and Letter Series",
    "text": "F2, —, D8, C16, B32 What number should fill the blank?",
    "options": [
     "A16",
@@ -676,6 +732,7 @@
   {
    "n": 57,
    "section": "Numerical & Reasoning Ability",
+   "topic": "Logical and Analytical Reasoning",
    "text": "Given below are two premises (1 and 2). Four conclusions are drawn from them. Select the code that states validly drawn conclusion(s) (taking the premises individually or jointly).\nPremises:\n1) Most of the dancers are physically fit.\n2) Most of the singers are dancers.\nConclusions:\n(I) Most of the singers are physically fit.\n(II) Most of the dancers are singers.\n(III) Most of the physically fit persons are dancers.\n(IV) Most of the physically fit persons are singers.\nCodes:",
    "options": [
     "(I) and (II)",
@@ -688,6 +745,7 @@
   {
    "n": 58,
    "section": "Numerical & Reasoning Ability",
+   "topic": "Logical and Analytical Reasoning",
    "text": "In a certain code language, BOARD is written as EQBNC. How will be the word CLIMB be written in that language?",
    "options": [
     "CLJKD",
@@ -700,6 +758,7 @@
   {
    "n": 59,
    "section": "Numerical & Reasoning Ability",
+   "topic": "Ratio and Average",
    "text": "A family consists of grandparents, parents and three grandchildren. The average age of grandparents is 67 years that of the parents is 35 years and that of the grandchildren is 6 years. What is the average age of the family?",
    "options": [
     "28 4/7 years",
@@ -712,6 +771,7 @@
   {
    "n": 60,
    "section": "Numerical & Reasoning Ability",
+   "topic": "Algebra and Equations",
    "text": "Two railway tickets from city A to B and three tickets from city A to C cost Rs. 177. Three tickets from city A to B and two tickets from city A to C cost Rs. 173. The fare for city B from city A will be Rs.",
    "options": [
     "25",
@@ -724,6 +784,7 @@
   {
    "n": 61,
    "section": "Photography",
+   "topic": "Camera Optics and Lenses",
    "text": "Lenses are usually coated with",
    "options": [
     "Sodium fluoride",
@@ -736,6 +797,7 @@
   {
    "n": 62,
    "section": "Photography",
+   "topic": "Exposure, Aperture and Shutter",
    "text": "Your print needs 8 second at f5.6 (in a diffuser enlarger). You decide to use f11, what is your new exposure?",
    "options": [
     "16 seconds",
@@ -748,6 +810,7 @@
   {
    "n": 63,
    "section": "Photography",
+   "topic": "Camera Optics and Lenses",
    "text": "The inability of a lens to form a white image of a white object is known as_________",
    "options": [
     "Spherical Aberration",
@@ -760,6 +823,7 @@
   {
    "n": 64,
    "section": "Photography",
+   "topic": "Lighting and Colour Theory",
    "text": "Key light in context of photography refers to?",
    "options": [
     "back light",
@@ -772,6 +836,7 @@
   {
    "n": 65,
    "section": "Photography",
+   "topic": "Digital Image Processing",
    "text": "The two main colour image processing categories are?",
    "options": [
     "Pseudo-color and Multi-color processing",
@@ -784,6 +849,7 @@
   {
    "n": 66,
    "section": "Photography",
+   "topic": "Digital Image Processing",
    "text": "The digitization process i.e. the digital image has M rows and N columns, requires decisions about values for M, N, and for the number, L, of gray levels allowed for each pixel.\nThe value M and N have to be:",
    "options": [
     "M and N have to be positive integer",
@@ -796,6 +862,7 @@
   {
    "n": 67,
    "section": "Photography",
+   "topic": "Digital Image Processing",
    "text": "Mechanical digitizers in context of photography are referred to",
    "options": [
     "densitometer",
@@ -808,6 +875,7 @@
   {
    "n": 68,
    "section": "Photography",
+   "topic": "Exposure, Aperture and Shutter",
    "text": "Your negative is very weak with very little shadow detail. Why?",
    "options": [
     "Under exposure and under development",
@@ -820,6 +888,7 @@
   {
    "n": 69,
    "section": "Photography",
+   "topic": "Camera Optics and Lenses",
    "text": "The laws of reflection hold good for",
    "options": [
     "Plane mirror only",
@@ -832,6 +901,7 @@
   {
    "n": 70,
    "section": "Photography",
+   "topic": "Exposure, Aperture and Shutter",
    "text": "Which part of the camera controls how long light is exposed to the digital sensor/film?",
    "options": [
     "The shutter",
@@ -845,6 +915,7 @@
   {
    "n": 71,
    "section": "Photography",
+   "topic": "Camera Optics and Lenses",
    "text": "Parallax is _________",
    "options": [
     "A unit of measurement for photographs",
@@ -857,6 +928,7 @@
   {
    "n": 72,
    "section": "Photography",
+   "topic": "Camera Types and History",
    "text": "Which of the following is NOT TRUE about digital cameras?",
    "options": [
     "Uses film",
@@ -869,6 +941,7 @@
   {
    "n": 73,
    "section": "Photography",
+   "topic": "Digital Image Processing",
    "text": "Which of the following is the first and foremost step in Image Processing?",
    "options": [
     "Segmentation",
@@ -881,6 +954,7 @@
   {
    "n": 74,
    "section": "Photography",
+   "topic": "Composition and Applied Photography",
    "text": "Dividing the frame into 9 equal segments with 2 vertical and 2 horizontal lines suggests which composition rule?",
    "options": [
     "Golden ratio",
@@ -893,6 +967,7 @@
   {
    "n": 75,
    "section": "Photography",
+   "topic": "Lighting and Colour Theory",
    "text": "Which colour mode is used for digital Image?",
    "options": [
     "CMYK",
@@ -905,6 +980,7 @@
   {
    "n": 76,
    "section": "Photography",
+   "topic": "Composition and Applied Photography",
    "text": "A long shot is:",
    "options": [
     "The subject becomes the primary focus within the shot, but only a small portion of the background is visible.",
@@ -917,6 +993,7 @@
   {
    "n": 77,
    "section": "Photography",
+   "topic": "Exposure, Aperture and Shutter",
    "text": "Aperture/f-stop affects what part(s) of a photo?",
    "options": [
     "Exposure",
@@ -929,6 +1006,7 @@
   {
    "n": 78,
    "section": "Photography",
+   "topic": "Digital Image Processing",
    "text": "Digitizing the coordinate values is called",
    "options": [
     "radiance",
@@ -941,6 +1019,7 @@
   {
    "n": 79,
    "section": "Photography",
+   "topic": "Camera Types and History",
    "text": "What does the term Camera Obscura mean?",
    "options": [
     "Projector",
@@ -953,6 +1032,7 @@
   {
    "n": 80,
    "section": "Photography",
+   "topic": "Digital Image Processing",
    "text": "Changing the overall sensitivity of the image is:",
    "options": [
     "illumination",
@@ -965,6 +1045,7 @@
   {
    "n": 81,
    "section": "Photography",
+   "topic": "Digital Image Processing",
    "text": "What is Histogram Matching also called as?",
    "options": [
     "Histogram Equalisation",
@@ -977,6 +1058,7 @@
   {
    "n": 82,
    "section": "Photography",
+   "topic": "Composition and Applied Photography",
    "text": "Which type of the following projections is used in aerial photographs?",
    "options": [
     "Parallel",
@@ -989,6 +1071,7 @@
   {
    "n": 83,
    "section": "Photography",
+   "topic": "Exposure, Aperture and Shutter",
    "text": "What is dodging in photography?",
    "options": [
     "Making the exposure lighter during printing or editing",
@@ -1001,6 +1084,7 @@
   {
    "n": 84,
    "section": "Photography",
+   "topic": "Composition and Applied Photography",
    "text": "What is the aeroplane flying height to obtain the average scale of the photograph equal to 1/7200? (Ground surface elevations vary from 160 m to 430 m and focal length of the camera lens is 153 mm)",
    "options": [
     "1145 m",
@@ -1013,6 +1097,7 @@
   {
    "n": 85,
    "section": "Photography",
+   "topic": "Lighting and Colour Theory",
    "text": "Infrared photography is based on which of the following principle?",
    "options": [
     "Infrareds are more coherent than visible radiation",
@@ -1025,6 +1110,7 @@
   {
    "n": 86,
    "section": "Photography",
+   "topic": "Exposure, Aperture and Shutter",
    "text": "Which shutter speed lets in more light?",
    "options": [
     "1/30",
@@ -1037,6 +1123,7 @@
   {
    "n": 87,
    "section": "Photography",
+   "topic": "Camera Types and History",
    "text": "CCD is a",
    "options": [
     "Sensor",
@@ -1049,6 +1136,7 @@
   {
    "n": 88,
    "section": "Photography",
+   "topic": "Camera Types and History",
    "text": "George Eastman introduced ___________ in August 1888.",
    "options": [
     "Roll film camera",
@@ -1061,6 +1149,7 @@
   {
    "n": 89,
    "section": "Photography",
+   "topic": "Lighting and Colour Theory",
    "text": "Match the following:\nColumn - I | Column - II\ni) An image editing software | 1) A light and shade effect\nii) Fill-in-Light | 2) Photoshop\niii) Chiaroscuro | 3) Transition from one to another frame\niv) IRIS out | 4) Additional light to soften\nChoose the correct answer:",
    "options": [
     "i - 4, ii - 1, iii - 2, iv - 3",
@@ -1073,6 +1162,7 @@
   {
    "n": 90,
    "section": "Photography",
+   "topic": "Camera Optics and Lenses",
    "text": "Which lens is used to correct astigmatism?",
    "options": [
     "Cylindrical lens",
@@ -1085,6 +1175,7 @@
   {
    "n": 91,
    "section": "Photography",
+   "topic": "Exposure, Aperture and Shutter",
    "text": "Which f-stops allows less light?",
    "options": [
     "f 1.2",
@@ -1097,6 +1188,7 @@
   {
    "n": 92,
    "section": "Photography",
+   "topic": "Camera Types and History",
    "text": "SLR in context of photography means?",
    "options": [
     "Semi Lens Reflector",
@@ -1109,6 +1201,7 @@
   {
    "n": 93,
    "section": "Photography",
+   "topic": "Exposure, Aperture and Shutter",
    "text": "The amount of light or darkness on a photograph is known as",
    "options": [
     "Exposure",
@@ -1121,6 +1214,7 @@
   {
    "n": 94,
    "section": "Photography",
+   "topic": "Exposure, Aperture and Shutter",
    "text": "The amount of light passing through a lens is defined by",
    "options": [
     "Shutter speed",
@@ -1133,6 +1227,7 @@
   {
    "n": 95,
    "section": "Photography",
+   "topic": "Lighting and Colour Theory",
    "text": "What is the unit of measurement for light in photography",
    "options": [
     "Candela",
@@ -1145,6 +1240,7 @@
   {
    "n": 96,
    "section": "Photography",
+   "topic": "Digital Image Processing",
    "text": "A Digital Image is made up of thousands of",
    "options": [
     "Bitmap",
@@ -1157,6 +1253,7 @@
   {
    "n": 97,
    "section": "Photography",
+   "topic": "Lighting and Colour Theory",
    "text": "What is Ambient light?",
    "options": [
     "Artificial light",
@@ -1169,6 +1266,7 @@
   {
    "n": 98,
    "section": "Photography",
+   "topic": "Camera Types and History",
    "text": "Who coined the term 'photography'?",
    "options": [
     "Fox Talbot",
@@ -1181,6 +1279,7 @@
   {
    "n": 99,
    "section": "Photography",
+   "topic": "Lighting and Colour Theory",
    "text": "Daylight colour film is balanced for light at",
    "options": [
     "3200 Kelvin",
@@ -1193,6 +1292,7 @@
   {
    "n": 100,
    "section": "Photography",
+   "topic": "Composition and Applied Photography",
    "text": "Making a sensible use of Advertising Photography, Coca-Cola has an easily identified logo (its name written in a flowing script) and is usually packaged in a red can or its famously curvy bottle. What do these elements combine to form?",
    "options": [
     "Brand image",
