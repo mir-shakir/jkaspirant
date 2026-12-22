@@ -96,7 +96,7 @@ export const liveExams: Record<string, LiveExam> = {
     title: "Junior Engineer (Mechanical)",
     board: "JKSSB",
     posts: 127,
-    status: "Apply 23 Nov – 22 Dec",
+    status: "Applications open · last date 1 Jan 2027",
     awaited: true,
   },
 };
