@@ -1,18 +1,26 @@
 import { Metadata } from "next";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { EventRow } from "@/components/EventRow";
-import { EmptyState, GroupList, PageHeader, Section } from "@/components/ui";
+import { EmptyState, GroupList, PageHeader, Row, Section } from "@/components/ui";
+import { TelegramNudge } from "@/components/TelegramNudge";
 import { buildMetadata, buildBreadcrumbJsonLd } from "@/lib/seo";
-import { calendarEvents, todayIST, upcomingEvents } from "@/content/calendar";
+import { annualCalendar, calendarEvents, todayIST, upcomingEvents } from "@/content/calendar";
+import { resultName, resultSheets, resultState } from "@/content/results";
+import { liveExams } from "@/config/exams";
 import { siteConfig } from "@/config/site";
 
 export const revalidate = 1800;
 
+const { year, pdf, published, rows, previous } = annualCalendar;
+const out = !!pdf;
+
 export const metadata: Metadata = buildMetadata({
-  title: "JKSSB Exam Calendar — Upcoming Exam and Admit Card Dates",
-  description: "Upcoming JKSSB exam dates and admit card dates in one list, kept current from official notices.",
+  title: out ? `JKSSB Exam Calendar ${year} Out: PDF, Upcoming Exam Dates & Admit Cards` : `JKSSB Exam Calendar ${year}: Upcoming Exam Dates, Admit Cards & Last Dates`,
+  description: out
+    ? `JKSSB's official ${year} exam calendar, published ${published}: exam-wise schedule and PDF, with confirmed exam dates, admit cards, last dates to apply and results awaited.`
+    : `JKSSB upcoming exams ${year}: confirmed exam dates, admit cards, last dates to apply, exams awaiting a date and results awaited. JKSSB's own ${year} calendar is not out yet.`,
   canonicalPath: "/calendar",
-  keywords: ["JKSSB exam calendar", "JKSSB exam date", "JKSSB SI exam date", "JKSSB constable exam date"],
+  keywords: [`JKSSB exam calendar ${year}`, `JKSSB calendar ${year}`, `JKSSB upcoming exams ${year}`, "JKSSB exam date", "JKSSB next exam date"],
 });
 
 export default function CalendarPage() {
@@ -20,6 +28,9 @@ export default function CalendarPage() {
   const upcoming = upcomingEvents();
   const today = todayIST();
   const past = calendarEvents.filter((e) => e.date < today).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 5);
+  const awaitingDate = Object.entries(liveExams).filter(([, e]) => e.awaited);
+  const awaitingResult = resultSheets.filter((s) => resultState(s) === "awaited");
+  const long = (iso: string) => new Date(iso).toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Kolkata" });
 
   const months = new Map<string, typeof upcoming>();
   for (const event of upcoming) {
@@ -40,12 +51,59 @@ export default function CalendarPage() {
       url: `${siteConfig.url}/calendar`,
     }));
 
+  const nextExams = upcoming.filter((e) => e.kind === "exam");
+  const faqs = [
+    {
+      q: `Is the JKSSB exam calendar ${year} out?`,
+      a: out
+        ? `Yes. JKSSB published its tentative ${year} calendar on ${published}. The schedule and the official PDF are at the top of this page.`
+        : `Not yet. JKSSB published its ${previous.year} calendar on ${previous.published}, so the ${year} one is due around now. It will be on this page as soon as JKSSB publishes it.`,
+    },
+    {
+      q: "Which JKSSB exam is next?",
+      a: nextExams.length
+        ? `${nextExams.slice(0, 3).map((e) => `${e.title.replace(/ exam$/, "")} on ${long(e.date)}`).join(", then ")}.`
+        : "No exam date is announced right now.",
+    },
+    ...(awaitingDate.length
+      ? [{ q: `Which JKSSB exams are expected in ${year}?`, a: `These are advertised and waiting for an exam date: ${awaitingDate.map(([, e]) => `${e.title}${e.posts ? ` (${e.posts.toLocaleString("en-IN")} posts)` : ""}`).join(", ")}.` }]
+      : []),
+    {
+      q: "Do JKSSB exams happen on the calendar dates?",
+      a: `Often later. In the ${previous.year} calendar, ${previous.rows.filter((r) => r.actual).map((r) => `${r.exam} was planned for ${r.planned} and set for ${r.actual}`).join("; ")}. JKSSB announces each exact date in a separate notice.`,
+    },
+  ];
+  const faqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+  };
+
   return (
     <div className="page-shell py-4 sm:py-8">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(buildBreadcrumbJsonLd(breadcrumbItems)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       {eventsJsonLd.length > 0 && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(eventsJsonLd) }} />}
       <Breadcrumb items={breadcrumbItems} />
-      <PageHeader title="Exam calendar" lede="Dates announced in official notices. Boards can reschedule, so check your admit card." />
+      <PageHeader title={`JKSSB exam calendar ${year}`} lede="Every confirmed exam date, admit card and last date, from official notices." />
+
+      <section className="mt-5 rounded-3xl bg-[hsl(var(--focus))] p-5 text-[hsl(var(--focus-fg))]" aria-label={`Official ${year} calendar`}>
+        <p className="text-[19px] font-semibold leading-snug">{out ? `JKSSB's ${year} calendar is out` : `JKSSB's own ${year} calendar isn't out yet`}</p>
+        <p className="mt-1.5 text-[14.5px] leading-6 opacity-85">
+          {out ? `Published ${published}. Months are tentative; exact dates come in separate notices.` : `The ${previous.year} one came out on ${previous.published}, so it's due around now. You'll find it here the day it's published.`}
+        </p>
+        {pdf && (
+          <a href={pdf} target="_blank" rel="noopener noreferrer" className="btn-primary mt-4 w-full" data-event="pdf_open">
+            Official calendar PDF <span className="font-normal opacity-80">· jkssb.nic.in</span>
+          </a>
+        )}
+      </section>
+
+      {out && rows.length > 0 && (
+        <Section title={`JKSSB's ${year} schedule`}>
+          <PlanTable rows={rows} />
+        </Section>
+      )}
 
       {upcoming.length === 0 && (
         <div className="mt-5">
@@ -53,8 +111,8 @@ export default function CalendarPage() {
         </div>
       )}
 
-      {Array.from(months.entries()).map(([month, events], i) => (
-        <Section key={month} title={month} className={i === 0 ? "!mt-6" : ""}>
+      {Array.from(months.entries()).map(([month, events]) => (
+        <Section key={month} title={month}>
           <GroupList>
             {events.map((event) => (
               <EventRow key={`${event.date}-${event.title}`} event={event} />
@@ -62,6 +120,36 @@ export default function CalendarPage() {
           </GroupList>
         </Section>
       ))}
+
+      {awaitingDate.length > 0 && (
+        <Section title="Exam date awaited">
+          <GroupList>
+            {awaitingDate.map(([slug, e]) => (
+              <Row key={slug} href={`/exams/${slug}`} title={e.title} sub={`${e.posts ? `${e.posts.toLocaleString("en-IN")} posts · ` : ""}${e.status}`} />
+            ))}
+          </GroupList>
+        </Section>
+      )}
+
+      {awaitingResult.length > 0 && (
+        <Section title="Results awaited">
+          <GroupList>
+            {awaitingResult.map((s) => (
+              <Row key={s.slug} href={`/results/${s.slug}`} title={`${resultName(s)} result ${s.examDate.slice(-4)}`} sub={`Exam held ${s.examDate} · not declared yet`} />
+            ))}
+          </GroupList>
+        </Section>
+      )}
+
+      <TelegramNudge className="mt-6" title="Get exam dates the day they're announced" sub="JKSSB updates on Telegram" />
+
+      <Section title={`How the ${previous.year} calendar went`}>
+        <p className="mb-3 text-[14.5px] leading-6 text-[hsl(var(--muted))]">What JKSSB planned in its {previous.year} calendar, and the date each exam finally got.</p>
+        <PlanTable rows={previous.rows} />
+        <GroupList className="mt-3">
+          <Row href={previous.pdf} external title={`JKSSB exam calendar ${previous.year} (PDF)`} sub={`Published ${previous.published} · jkssb.nic.in`} />
+        </GroupList>
+      </Section>
 
       {past.length > 0 && (
         <Section title="Recently held">
@@ -72,6 +160,47 @@ export default function CalendarPage() {
           </GroupList>
         </Section>
       )}
+
+      <section className="mt-9">
+        <h2 className="text-[21px]">Common questions</h2>
+        <div className="mt-1 divide-y border-b">
+          {faqs.map((f) => (
+            <details key={f.q} className="group">
+              <summary className="flex min-h-[52px] cursor-pointer list-none items-center justify-between gap-3 py-2 text-[15px] font-medium [&::-webkit-details-marker]:hidden">
+                {f.q}
+                <span className="text-xl leading-none text-[hsl(var(--muted))] transition-transform group-open:rotate-45">+</span>
+              </summary>
+              <p className="pb-4 text-[14.5px] leading-6 text-[hsl(var(--muted))]">{f.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+    </div>
+  );
+}
+
+function PlanTable({ rows }: { rows: { exam: string; planned: string; actual?: string }[] }) {
+  const withActual = rows.some((r) => r.actual);
+  return (
+    <div className="surface-card overflow-x-auto">
+      <table className="w-full text-[14px]">
+        <thead>
+          <tr className="border-b text-left text-[12px] text-[hsl(var(--muted))]">
+            <th className="px-4 py-2 font-medium">Exam</th>
+            <th className="px-4 py-2 font-medium">Planned</th>
+            {withActual && <th className="px-4 py-2 font-medium">Exam date</th>}
+          </tr>
+        </thead>
+        <tbody className="divide-y">
+          {rows.map((r) => (
+            <tr key={r.exam}>
+              <td className="px-4 py-2.5 font-medium">{r.exam}</td>
+              <td className="px-4 py-2.5 text-[hsl(var(--muted))]">{r.planned}</td>
+              {withActual && <td className="px-4 py-2.5">{r.actual ?? "–"}</td>}
+            </tr>
+          ))}
+        </tbody>
+      </table>
     </div>
   );
 }

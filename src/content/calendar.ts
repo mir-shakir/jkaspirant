@@ -65,6 +65,36 @@ export const calendarEvents: CalendarEvent[] = [
   { date: "2027-02-17", title: "X-Ray Technician, Driver, Warder Driver & more: last date to apply", board: "JKSSB", kind: "deadline", note: "Advt 12 of 2026", href: ADVT12_UPDATE },
 ];
 
+/**
+ * JKSSB's own "Tentative Annual Examination Calendar", shown at the top of /calendar.
+ * `current` is the year people search for now. The day JKSSB publishes it, set `pdf`,
+ * `published` and `rows` (exam, when, as printed in the notice's schedule table):
+ * the page, its title and its FAQ switch on their own.
+ */
+export const annualCalendar: {
+  year: number;
+  pdf: string | null;
+  published: string | null;
+  rows: { exam: string; planned: string }[];
+  previous: { year: number; pdf: string; published: string; rows: { exam: string; planned: string; actual?: string }[] };
+} = {
+  year: 2027,
+  pdf: null,
+  published: null,
+  rows: [],
+  previous: {
+    year: 2026,
+    pdf: "https://jkssb.nic.in/Pdf/Annual_calendar_2026_18122025.pdf",
+    published: "18 December 2025",
+    // Planned: Annexure to the notice. Actual: the dates on this site, from later notices.
+    rows: [
+      { exam: "Accounts Assistant (Finance)", planned: "June 2026", actual: "15 Nov 2026" },
+      { exam: "JK Police Sub-Inspector", planned: "June 2026", actual: "29 Nov 2026" },
+      { exam: "Sub-Inspector (Telecommunication)", planned: "June–July 2026", actual: "23 Dec 2026" },
+    ],
+  },
+};
+
 /** Today's date in IST as YYYY-MM-DD. */
 export function todayIST(now: Date = new Date()) {
   return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata" }).format(now);
