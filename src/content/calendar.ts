@@ -22,6 +22,7 @@ const SI_ADMIT_UPDATE = "/notifications/jkssb-sub-inspector-admit-card-2026";
 
 const MTS_UPDATE = "/notifications/jkssb-class-iv-mts-last-date-extended-december-2026";
 const JE_MECH_UPDATE = "/notifications/jkssb-junior-engineer-mechanical-apply-dates-2026";
+const JE_MECH_EXTENDED = "/notifications/jkssb-junior-engineer-mechanical-last-date-extended-2027";
 const ADVT04_UPDATE = "/notifications/jkssb-advt-04-2026-apply-dates";
 const SI_KEY_UPDATE = "/notifications/jk-police-si-provisional-answer-key-2026";
 const JE_CIVIL_APPLY = "/notifications/jkssb-junior-engineer-civil-how-to-apply-2026";
@@ -51,7 +52,6 @@ export const calendarEvents: CalendarEvent[] = [
   { date: "2026-12-20", title: "Sub-Inspector (Telecommunication) admit card", board: "JKSSB", kind: "admit_card", note: "On jkssb.nic.in", examSlug: "sub-inspector-telecom", href: "/notifications/jkp-si-telecom-admit-card-2026" },
   { date: "2026-12-20", title: "Constable (Armed / IRP / SDRF) exam", board: "JKSSB", kind: "exam", examSlug: "constable-armed-irp-sdrf", href: CONSTABLE_UPDATE },
   { date: "2026-12-21", title: "Constable (Armed / IRP / SDRF) answer key objections open", board: "JKSSB", kind: "deadline", note: "Three working days, in person", examSlug: "constable-armed-irp-sdrf", href: ARMED_KEY_UPDATE },
-  { date: "2026-12-22", title: "Junior Engineer (Mechanical): last date to apply", board: "JKSSB", kind: "deadline", note: "11:59 PM", examSlug: "junior-engineer-mechanical", href: JE_MECH_UPDATE },
   { date: "2026-12-23", title: "Constable (Armed / IRP / SDRF) objections: last day", board: "JKSSB", kind: "deadline", note: "Third working day from 21 Dec", examSlug: "constable-armed-irp-sdrf", tentative: true, href: ARMED_KEY_UPDATE },
   { date: "2026-12-23", title: "Sub-Inspector (Telecommunication) exam", board: "JKSSB", kind: "exam", examSlug: "sub-inspector-telecom", href: CONSTABLE_UPDATE },
   { date: "2026-12-24", title: "Constable (Telecommunication) admit card", board: "JKSSB", kind: "admit_card", note: "On jkssb.nic.in", examSlug: "constable-telecom-photographer", href: "/notifications/jkp-constable-telecom-admit-card-2026" },
@@ -59,6 +59,7 @@ export const calendarEvents: CalendarEvent[] = [
   { date: "2026-12-27", title: "Constable (Photographer) admit card", board: "JKSSB", kind: "admit_card", note: "On jkssb.nic.in", examSlug: "constable-telecom-photographer", href: "/notifications/jkp-constable-photographer-admit-card-2026" },
   { date: "2026-12-29", title: "Junior Engineer (Civil): last date to apply", board: "JKSSB", kind: "deadline", note: "11:59 PM", examSlug: "junior-engineer-civil", href: JE_CIVIL_APPLY },
   { date: "2026-12-30", title: "Constable (Photographer) exam", board: "JKSSB", kind: "exam", examSlug: "constable-telecom-photographer", href: CONSTABLE_UPDATE },
+  { date: "2027-01-01", title: "Junior Engineer (Mechanical): last date to apply", board: "JKSSB", kind: "deadline", note: "Extended from 22 Dec", examSlug: "junior-engineer-mechanical", href: JE_MECH_EXTENDED },
   { date: "2027-01-14", title: "Machineman, Binder, Head Weaver & more: last date to apply", board: "JKSSB", kind: "deadline", note: "Advt 04 of 2026 · 11:59 PM", href: ADVT04_UPDATE },
   { date: "2027-01-19", title: "X-Ray Technician, Driver, Warder Driver & more: applications open", board: "JKSSB", kind: "deadline", note: "Advt 12 of 2026 · 178 posts", href: ADVT12_UPDATE },
   { date: "2027-02-17", title: "X-Ray Technician, Driver, Warder Driver & more: last date to apply", board: "JKSSB", kind: "deadline", note: "Advt 12 of 2026", href: ADVT12_UPDATE },

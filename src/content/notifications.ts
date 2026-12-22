@@ -34,6 +34,27 @@ const HOME_EXAMS_NOTICE = `${PDF}/notice_01082026.pdf`;
 
 export const contentNotifications: ContentNotification[] = [
   {
+    slug: "jkssb-junior-engineer-mechanical-last-date-extended-2027",
+    title: "JKSSB Junior Engineer (Mechanical): last date to apply extended to 1 January 2027",
+    category: "notification",
+    published_at: "2026-12-22T20:00:00+05:30",
+    summary:
+      "JKSSB has extended the last date to apply for the 127 Junior Engineer (Mechanical) posts in PWD (R&B) under Advertisement 10 of 2026 to 1 January 2027, instead of 22 December 2026.",
+    body: `
+<p>The last date to apply for the <strong>127 posts of Junior Engineer (Mechanical)</strong> in the Public Works (R&amp;B) Department (Advertisement Notification No. 10 of 2026, dated 21.10.2026, UT cadre) is now <strong>1 January 2027</strong>, instead of 22 December 2026. JKSSB extended it after requests from candidates.</p>
+<h2>At a glance</h2>
+<ul>
+  <li><strong>Posts:</strong> 127, Junior Engineer (Mechanical), PWD (R&amp;B), UT cadre</li>
+  <li><strong>Apply:</strong> online at jkssb.nic.in, until 1 January 2027</li>
+  <li><strong>Exam date:</strong> not announced yet</li>
+</ul>
+<p>Apply well before the last day. JKSSB warns that the site slows down under heavy load in the closing days.</p>
+<p><a href="${PDF}/Extension_Notice_10OF2026_22122026.pdf">Extension notice (PDF)</a> · <a href="${PDF}/Advt_notification_10OF2026_21102026.pdf">Full advertisement (PDF)</a></p>
+<p>Notice No. JKSSB-PLAN/16/2022-03 (E-7047427), dated 22.12.2026.</p>`,
+    source_url: `${PDF}/Extension_Notice_10OF2026_22122026.pdf`,
+    exam: { slug: "junior-engineer-mechanical", title: "Junior Engineer (Mechanical)" },
+  },
+  {
     slug: "jkp-constable-armed-irp-sdrf-provisional-answer-key-2026",
     title: "JKP Constable Armed/IRP & SDRF answer key 2026 released: objections from 21 December",
     category: "answer_key",
@@ -653,6 +674,7 @@ export const contentNotifications: ContentNotification[] = [
     summary:
       "JKSSB has announced fresh dates for the 127 Junior Engineer (Mechanical) posts in PWD (R&B): apply online from 23 November to 22 December 2026. A corrigendum also clarifies which degrees and diplomas count.",
     body: `
+<p><strong>Newer notice:</strong> the last date has since been extended to <strong>1 January 2027</strong>. <a href="/notifications/jkssb-junior-engineer-mechanical-last-date-extended-2027">See the latest update</a>.</p>
 <p>JKSSB has announced fresh application dates for the <strong>127 posts of Junior Engineer (Mechanical)</strong> in the Public Works (R&amp;B) Department (Advertisement Notification No. 10 of 2026, Item No. 265, UT cadre). The earlier dates were postponed on 15 November.</p>
 <h2>Key dates</h2>
 <ul>
