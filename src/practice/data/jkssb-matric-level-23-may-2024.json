@@ -1,0 +1,1576 @@
+{
+ "questions": [
+  {
+   "n": 1,
+   "section": "Basic English",
+   "topic": "Articles and Determiners",
+   "text": "Fill in the blank using suitable articles. When no article is required, select no article among the given options.\nI went to ______ hometown last year and remained there for ____ week.",
+   "options": [
+    "the, a",
+    "No article, a",
+    "The, the",
+    "A, an"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 2,
+   "section": "Basic English",
+   "topic": "Tenses",
+   "text": "Choose the correct option.\nHe____ completed his book yesterday.",
+   "options": [
+    "has",
+    "had",
+    "has been",
+    "No substitution is required"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "note": "JKSSB's final answer key accepts more than one option."
+  },
+  {
+   "n": 3,
+   "section": "Basic English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Fill in the blank using a suitable modal:\nOn hearing the alarm bell, the students _________leave their rooms immediately.",
+   "options": [
+    "ought to",
+    "would",
+    "should",
+    "must"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 4,
+   "section": "Basic English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Pick out the relative clause in the following sentence:\nIf there was scarcity of milk, its prices went up.",
+   "options": [
+    "prices went up",
+    "there was scarcity of milk",
+    "its prices went up",
+    "If there was scarcity of milk"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 5,
+   "section": "Basic English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Do not put off till tomorrow. What you ____________ do today.",
+   "options": [
+    "might",
+    "could",
+    "can",
+    "may"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 6,
+   "section": "Basic English",
+   "topic": "Prepositions and Conjunctions",
+   "text": "Fill in the blanks with appropriate prepositions.\nWhat can you see _______ the picture _____ page 44?",
+   "options": [
+    "in, on",
+    "in, in",
+    "on, at",
+    "on, on"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 7,
+   "section": "Basic English",
+   "topic": "Idioms, Phrases and One-word Substitution",
+   "text": "Pick out the correct meaning of the given idiom/Phrase:\nTo brow beat",
+   "options": [
+    "To gently persuade someone",
+    "To intimidate or bully someone",
+    "To encourage someone with positive reinforcement",
+    "To ignore someone's feelings"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 8,
+   "section": "Basic English",
+   "topic": "Idioms, Phrases and One-word Substitution",
+   "text": "Pick out the correct meaning of the given idiom/Phrase:\nTo play ducks and drakes",
+   "options": [
+    "To manage resources carefully and effectively",
+    "To squander money",
+    "To be very honest with someone",
+    "To have no debts"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 9,
+   "section": "Basic English",
+   "topic": "Synonyms and Antonyms",
+   "text": "Select the Synonyms of the word:\nTyrant",
+   "options": [
+    "Dictator",
+    "Benefactor",
+    "Philanthropist",
+    "Altruist"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 10,
+   "section": "Basic English",
+   "topic": "Synonyms and Antonyms",
+   "text": "Select the antonym of the word:\nLanguid",
+   "options": [
+    "Languorous",
+    "Torpid",
+    "Lackadaisical",
+    "Virile"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 11,
+   "section": "Basic English",
+   "topic": "Spelling and Vocabulary",
+   "text": "Find out the wrongly spelled word.",
+   "options": [
+    "Acquiesce",
+    "Etiquete",
+    "Convalesce",
+    "Acquittance"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 12,
+   "section": "Basic English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Given below are five scattered segments of a sentence. Indicate the correct sequence which correctly assembles the segments and completes the sentence.\nP. and took away a lot of things\nQ. He was sleeping in his room\nR. entered his house\nS. when a thief\nThe correct sequence should be",
+   "options": [
+    "SQRP",
+    "QSRP",
+    "SPRQ",
+    "QRPS"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 13,
+   "section": "Basic English",
+   "topic": "Tenses",
+   "text": "In this question, the sentence is broken into four parts. Find out the error part in the sentence from the given options and mark your answer.\nThe principal (a)/will have started (b)/before I (c)/ could reach there (d).",
+   "options": [
+    "The principal",
+    "will have started",
+    "before I",
+    "could reach there"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 14,
+   "section": "Basic English",
+   "topic": "Spelling and Vocabulary",
+   "text": "Fill in the blanks with appropriate homonyms.\nIndian mythology regards the material world as an _________.",
+   "options": [
+    "illusion",
+    "allusion",
+    "elusion",
+    "delusion"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 15,
+   "section": "Basic English",
+   "topic": "Spelling and Vocabulary",
+   "text": "Fill in the blanks with appropriate homonyms.\nThe gardener placed a ______ next to the delicate seedling to mark its location for watering.",
+   "options": [
+    "caret",
+    "karat",
+    "carat",
+    "carrot"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 16,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "To whom did Indian Prime Minister Shri Narender Modi transferred the G20 presidency?",
+   "options": [
+    "Prime Minister of Brazil",
+    "President of Indonesia",
+    "President of Brazil",
+    "Prime Minister of Saudi Arabia"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 17,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "Konda Reddy tribe, recently seen in the news, is primarily inhabited in which state of India?",
+   "options": [
+    "Andhra Pradesh",
+    "Odisha",
+    "Karnataka",
+    "Kerala"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 18,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "Who won the Major Dhyan Chand Khel Ratna Award in 2023?",
+   "options": [
+    "Sharath Kamal",
+    "Mirabai Chanu",
+    "Satwik Sairaj Rankireddy and Chirag Shetty",
+    "Bajrang Punia"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 19,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "Who will be posthumously awarded Bharat Ratna, India's highest civilian award by the government of India in 2024?",
+   "options": [
+    "L. K. Advani",
+    "Karpoori Thakur",
+    "Parkash Singh Badal",
+    "Pranab Mukherjee"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 20,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "In the Chess World Cup 2023, which Indian player played in the final?",
+   "options": [
+    "Gukesh D",
+    "Rameshbabu Praggnanandhaa",
+    "Vidit Gujarati",
+    "Pantala Harikrishna"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 21,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "Who has become the first Indian woman to be appointed a jury member at the 33rd Summer Olympics to be held in Paris, France, from 26 July -11 August 2024.",
+   "options": [
+    "Rishi Narain",
+    "PV Sindhu",
+    "Bilquis Mir",
+    "Deepti Sharma"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 22,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "Which of the following weightlifters was part of the Indian Olympics 2020 squad?",
+   "options": [
+    "Saikhom MirabaiChanu",
+    "Gyaneshwari Yadav",
+    "Valluri Ajaya Babu",
+    "Ditimoni Sonowal"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 23,
+   "section": "General Awareness and Science",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Consider the following pairs corresponding to the official language of the states of India.\nState | Official Language\na) Arunachal Pradesh | 1) Telugu\nb) Maharashtra | 2) English\nc) Andhra Pradesh | 3) Malayalam\nd) Kerala | 4) Marathi\nWhich of the pairs given above are correctly matched?",
+   "options": [
+    "a-1, b-2, c-3, d-4",
+    "a-4, b-2, c-3, d-1",
+    "a-4, b-3, c-1, d-2",
+    "a-2, b-4, c-1, d-3"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 24,
+   "section": "General Awareness and Science",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Consider the following pairs corresponding to the currency of different countries.\nCountry | Currency\na) Algeria | 1) Somoni\nb) Indonesia | 2) Rupiah\nc) Tajikistan | 3) Kwacha\nd) Zambia | 4) Dinar\nWhich of the pairs given above are correctly matched?",
+   "options": [
+    "a-1, b-2, c-3, d-4",
+    "a-4, b-2, c-1, d-3",
+    "a-4, b-1, c-3, d-2",
+    "a-2, b-4, c-1, d-3"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 25,
+   "section": "General Awareness and Science",
+   "topic": "Geography and Economy of J&K",
+   "text": "Consider the following statements about the Hemis National Park.\n1. It is located in the eastern Ladakh, Leh district, and is the largest national park in India.\n2. It is 4,400 square kilometers in area, this park is renowned for its tough path, high-altitude lakes, and Snow leopard safaris.\n3. The name 'Hemis National Park' stands for \"ten villages\" in memory of the ten villages that were relocated for the formation of this National Park.\nWhich of the above statements is/are correct?",
+   "options": [
+    "1 and 3",
+    "1 and 2",
+    "2 and 3",
+    "1, 2 and 3"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 26,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "Which of the following passes and locations is/are correctly matched?\n1. Banihal Pass - Jammu & Kashmir\n2. Bara Lapcha La and Shipki La - Himachal Pradesh\n3. Bomdi La - Arunachal Pradesh\n4. Nathu La and Jelep La – Sikkim",
+   "options": [
+    "1 and 2 only",
+    "1, 2 and 3 only",
+    "3 and 4 only",
+    "1, 3 and 4 only"
+   ],
+   "answer": null
+  },
+  {
+   "n": 27,
+   "section": "General Awareness and Science",
+   "topic": "Geography and Economy of J&K",
+   "text": "What is the scientific name of Markhor, a large wild goat?",
+   "options": [
+    "Cervus Elaphus Hanglu",
+    "Capra Falconeri",
+    "Plantanus Orientalis",
+    "Amblyomma americanum"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 28,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Consider the following pairs of trees and their scientific names.\n1. Chinar - Plantanus Orientalis\n2. Deodhar - Pinusr oxburghii\n3. Silver Fir - Abies alba\n4. Pine - AbiesWebbiana\nWhich of the following pairs is/are correctly matched?",
+   "options": [
+    "1 and 3 only",
+    "1, 2 and 3 only",
+    "3 and 4 only",
+    "1, 3 and 4 only"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 29,
+   "section": "General Awareness and Science",
+   "topic": "Rivers of J&K",
+   "text": "Consider the following pairs corresponding to the rivers and their ancient names.\nRiver | Ancient name\na) Jhelum | 1) Asikini\nb) Chenab | 2) Bipasa\nc) Ravi | 3) Parushni\nd) Beas | 4) Vitasta\nWhich of the pairs given above are correctly matched?",
+   "options": [
+    "a-1, b-2, c-3, d-4",
+    "a-4, b-2, c-1, d-3",
+    "a-4, b-1, c-3, d-2",
+    "a-2, b-4, c-1, d-3"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 30,
+   "section": "General Awareness and Science",
+   "topic": "Geography and Economy of J&K",
+   "text": "In which district of Jammu and Kashmir, is the famous hill station Doodhpathri, also known as the Valley of Milk, located?",
+   "options": [
+    "Budgam",
+    "Leh",
+    "Kupwara",
+    "Anantnag"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 31,
+   "section": "Basic Reasoning",
+   "topic": "Analogy and Classification",
+   "text": "876 : TSR :: 345 :",
+   "options": [
+    "OPQ",
+    "PQR",
+    "QPO",
+    "RQP"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 32,
+   "section": "Basic Reasoning",
+   "topic": "Analogy and Classification",
+   "text": "Find the odd one out from the given set of numbers.\n126, 385, 462, 567, 821, 791",
+   "options": [
+    "567",
+    "385",
+    "791",
+    "821"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 33,
+   "section": "Basic Reasoning",
+   "topic": "Direction Sense",
+   "text": "Shalini placed the wall clock on the table in such a way that at 3 P.M. hour hand points to the West. In which direction the minute hand will point at 6.45 P.M.?",
+   "options": [
+    "South-East",
+    "East",
+    "North",
+    "West"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 34,
+   "section": "Basic Reasoning",
+   "topic": "Non-verbal Reasoning",
+   "text": "Which figure is different from other figures?",
+   "options": [
+    "Figure 1",
+    "Figure 2",
+    "Figure 3",
+    "Figure 4"
+   ],
+   "answer": 3,
+   "figure": "/practice/jkssb-matric-level-23-may-2024/q34.png",
+   "figureNote": "Four boxes labelled (1) to (4) each containing two shapes: (1) two overlapping semicircles with protruding stalks, (2) two overlapping squares, (3) an oval overlapping a triangle, (4) a star touching a rectangle at a corner (non-overlapping). Cropped as q34.png."
+  },
+  {
+   "n": 35,
+   "section": "Basic Reasoning",
+   "topic": "Mathematical Operations and Venn Diagrams",
+   "text": "In a class of 500 students, 95 students opted for mathematics only, 212 students opted for biology only and 63 students opted for both the subjects, mathematics and biology. How many students in the class have not taken either biology or mathematics?",
+   "options": [
+    "256",
+    "319",
+    "265",
+    "244"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 36,
+   "section": "Basic Reasoning",
+   "topic": "Number and Letter Series",
+   "text": "Find the missing number in the series given below:\n35, 50, 85, 150, ? , 410",
+   "options": [
+    "350",
+    "335",
+    "255",
+    "290"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 37,
+   "section": "Basic Reasoning",
+   "topic": "Coding-decoding",
+   "text": "In certain code 'STRONG' is written as 'OXNSJK'. Then how would 'REWARD' be written in that code?",
+   "options": [
+    "NSINEH",
+    "NISENH",
+    "HNESIN",
+    "EHNSIN"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 38,
+   "section": "Basic Reasoning",
+   "topic": "Analogy and Classification",
+   "text": "Buoyant : Cheerful :: Cynic : ?",
+   "options": [
+    "Pity",
+    "Helpful",
+    "Gloomy",
+    "Miserable"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 39,
+   "section": "Basic Reasoning",
+   "topic": "Analogy and Classification",
+   "text": "Find the odd one out.",
+   "options": [
+    "16 : 79",
+    "9 : 171",
+    "12 : 83",
+    "11: 65"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "note": "JKSSB's final answer key accepts more than one option."
+  },
+  {
+   "n": 40,
+   "section": "Basic Reasoning",
+   "topic": "Direction Sense",
+   "text": "Rihan is facing south. He turns 90° in the anticlockwise direction and walks 8 km in the same direction. From there, he again turns 90° in the anticlockwise direction and continues walking 6 km in the same direction. How far and in which direction Rihan is, from the starting point?",
+   "options": [
+    "7 km, North",
+    "10 km, North East",
+    "7 km, South East",
+    "10 km, West"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 41,
+   "section": "Basic Mathematics",
+   "topic": "LCM and HCF",
+   "text": "Find the greatest number that will divide 964,1238 and 1400 leaving remainders 41, 31 and 51 respectively.",
+   "options": [
+    "61",
+    "71",
+    "73",
+    "81"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 42,
+   "section": "Basic Mathematics",
+   "topic": "Percentage",
+   "text": "The difference between 54% of a number and 26% of the same number is 22526. What is 66% of that number?",
+   "options": [
+    "48372",
+    "49124",
+    "51218",
+    "53097"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 43,
+   "section": "Basic Mathematics",
+   "topic": "Mensuration and Geometry",
+   "text": "The length of a rectangular plot is thrice its breadth. If the area of the rectangular plot is 7803 sq. metres, What is the breadth of the rectangular plot?",
+   "options": [
+    "51 m",
+    "88 m",
+    "104 m",
+    "153 m"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 44,
+   "section": "Basic Mathematics",
+   "topic": "Problems on Ages",
+   "text": "The ages of Sulekha and Arunima are in the ratio of 9 : 8 respectively. After 5 years, the ratio of their ages will be 10 : 9. What is the difference in their ages?",
+   "options": [
+    "4 years",
+    "5 years",
+    "6 years",
+    "7 years"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 45,
+   "section": "Basic Mathematics",
+   "topic": "LCM and HCF",
+   "text": "A number less than 500, when divided by 4, 5, 6, 7 leaves remainder 1 in each case. The number is",
+   "options": [
+    "211",
+    "420",
+    "421",
+    "441"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 46,
+   "section": "Basic Mathematics",
+   "topic": "Probability",
+   "text": "In a single throw of a die, what is the probability of getting a number greater than 4 ?",
+   "options": [
+    "1/2",
+    "1/3",
+    "2/3",
+    "1/4"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 47,
+   "section": "Basic Mathematics",
+   "topic": "Time, Speed and Distance",
+   "text": "With an average speed of 50 km/hr, a train reaches its destination in time. If it goes with an average speed of 40 km/hr, it is late by 24 minutes. The total journey is",
+   "options": [
+    "30 km",
+    "40 km",
+    "70 km",
+    "80 km"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 48,
+   "section": "Basic Mathematics",
+   "topic": "Ratio and Proportion",
+   "text": "If a : (b + c) = 1 : 3 and c : (a + b) = 5 : 7, then b : (a + c) is equal to",
+   "options": [
+    "1:2",
+    "2:3",
+    "1:3",
+    "2:1"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 49,
+   "section": "Basic Mathematics",
+   "topic": "Percentage",
+   "text": "If a number x is 10% less than another number y and y is 10% more than 125, then x is equal to",
+   "options": [
+    "123.75",
+    "140.55",
+    "143",
+    "150"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 50,
+   "section": "Basic Mathematics",
+   "topic": "Algebra and Equations",
+   "text": "If y sin 45° cos 45° = tan² 45° – cos² 30°, then y = ......",
+   "options": [
+    "-1/2",
+    "1/2",
+    "2",
+    "-2"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 51,
+   "section": "Basic Mathematics",
+   "topic": "Ratio and Proportion",
+   "text": "The ratio of income and expenditure of a person is 11 : 10. If he saves Rs. 9000 per annum, his monthly income is",
+   "options": [
+    "Rs. 8000",
+    "Rs. 8250",
+    "Rs. 8500",
+    "Rs. 8800"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 52,
+   "section": "Basic Mathematics",
+   "topic": "Mensuration and Geometry",
+   "text": "From a cube of side 8m, a square hole of 3m side is hollowed from end to end. What is the volume of the remaining solid?",
+   "options": [
+    "440 m³",
+    "480 m³",
+    "508 m³",
+    "520 m³"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 53,
+   "section": "Basic Mathematics",
+   "topic": "Algebra and Equations",
+   "text": "The roots of the equation 7x² + x – 1 = 0 are",
+   "options": [
+    "Real and distinct",
+    "Real and equal",
+    "Not real",
+    "None of these"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 54,
+   "section": "Basic Mathematics",
+   "topic": "Algebra and Equations",
+   "text": "If A and (2A – 45°) are acute angles such that sin A = cos (2A – 45°), then tan A is equal to",
+   "options": [
+    "0",
+    "1/√3",
+    "1",
+    "√3"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 55,
+   "section": "Basic Mathematics",
+   "topic": "Average",
+   "text": "In a family, the average age of a father and a mother is 35 years. The average age of the father, mother and their only son is 27 years. What is the age of the son?",
+   "options": [
+    "10 years",
+    "10.5 years",
+    "11 years",
+    "12 years"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 56,
+   "section": "Basic Mathematics",
+   "topic": "Algebra and Equations",
+   "text": "The equation 2x² + kx + 3 = 0 has two equal roots, then the value of k is",
+   "options": [
+    "±√6",
+    "±4",
+    "±3√2",
+    "±2√6"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 57,
+   "section": "Basic Mathematics",
+   "topic": "Probability",
+   "text": "A committee of 3 members is to be selected out of 3 men and 2 women. What is the probability that the committee has at least 1 woman?",
+   "options": [
+    "1/10",
+    "9/20",
+    "1/20",
+    "9/10"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 58,
+   "section": "Basic Mathematics",
+   "topic": "Problems on Ages",
+   "text": "The ages of A and B are in the ratio 6 : 5 and the sum of their ages is 44 years. What will be the ratio of their ages after 8 years?",
+   "options": [
+    "7:6",
+    "8:7",
+    "9:8",
+    "3:4"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 59,
+   "section": "Basic Mathematics",
+   "topic": "Time and Work",
+   "text": "X, Y and Z complete a work in 6 days. X or Y alone can do the same work in 16 days. In how many days Z alone can finish the same work?",
+   "options": [
+    "12",
+    "16",
+    "24",
+    "36"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 60,
+   "section": "Basic Mathematics",
+   "topic": "Average",
+   "text": "The average of five consecutive odd numbers is 95. What is the fourth number in the descending order?",
+   "options": [
+    "91",
+    "95",
+    "97",
+    "93"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 61,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Vehicles use ____ to see the objects coming from Behind",
+   "options": [
+    "Concave Lens",
+    "Convex Lens",
+    "Concave Mirror",
+    "Convex Mirror"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 62,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "If electric resistance is to be decreased, then the number of resistances should be connected in ________",
+   "options": [
+    "series",
+    "parallel",
+    "mixed arrangement",
+    "None of the above"
+   ],
+   "answer": 1,
+   "note": "Answer changed in JKSSB's final answer key."
+  },
+  {
+   "n": 63,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Which of the following is not a water pollutant?",
+   "options": [
+    "Zinc",
+    "Copper",
+    "Nickel",
+    "Sulphur Dioxide"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 64,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Why is wind energy considered a conventional source of energy?",
+   "options": [
+    "As it can rotate a windmill",
+    "As it can help in lifting water",
+    "As it is readily available and used for a long time",
+    "As it produced due to uneven heating of the Earth"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 65,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Too much consumption of tea or coffee can result in deficiency of–",
+   "options": [
+    "Vitamin-B12",
+    "Calcium",
+    "Vitamin-C",
+    "Albumin"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 66,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Blood pressure is the pressure exerted by blood on the walls of–",
+   "options": [
+    "Arteries",
+    "Capillaries",
+    "Veins",
+    "Heart"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 67,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "It is dangerous to observe solar eclipse with naked eyes because",
+   "options": [
+    "Infrared radiations from sun burn our retina",
+    "Ultraviolet radiations from sun burn our retina",
+    "All radiations from sun initiate chemical reactions in eyes",
+    "Cosmic rays reach eyes more during the eclipse"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 68,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "All of the following are excretory (waste) products of animals, except",
+   "options": [
+    "Uric Acid",
+    "Ammonia",
+    "Carbohydrates",
+    "Urea"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 69,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "The lockjaw is a pathological condition of–",
+   "options": [
+    "Diphtheria",
+    "Polio",
+    "Paralysis",
+    "Tetanus"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 70,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Which one of the following is not a greenhouse gas found naturally in the atmosphere?",
+   "options": [
+    "Nitrogen oxide",
+    "Methane",
+    "Carbon dioxide",
+    "Ozone"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 71,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "The sun is seen little before it rises and for a short while after it sets. This is because of",
+   "options": [
+    "Total internal reflection",
+    "Atmospheric refraction",
+    "Apparent shift in the direction of sun",
+    "Dispersion"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 72,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "A plant being eaten by a herbivorous which in turn is eaten by a carnivorous makes",
+   "options": [
+    "Food chain",
+    "Food web",
+    "Omnivorous",
+    "Interdependent"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 73,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "The property of electric current which is applicable in the fuse wire is",
+   "options": [
+    "Chemical effect of current.",
+    "Optical property of current.",
+    "Heating effect of current.",
+    "Magnetic effect of current."
+   ],
+   "answer": 2
+  },
+  {
+   "n": 74,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "What is the role of positive catalyst in a chemical reaction?",
+   "options": [
+    "It increases the rate of reaction.",
+    "It provides better purity of the products.",
+    "It decreases the rate of reaction.",
+    "It increases the yield of products"
+   ],
+   "answer": 0,
+   "note": "Answer changed in JKSSB's final answer key."
+  },
+  {
+   "n": 75,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Carbon is unique among the elements because it can:",
+   "options": [
+    "Only bond with hydrogen",
+    "Form compounds with metals only",
+    "Exhibit only one valency",
+    "Form long chains and branched structures"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 76,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "An image formed by a plane mirror, that cannot be obtained on a screen is called _______.",
+   "options": [
+    "Virtual image",
+    "Real image",
+    "Inverted image",
+    "Erect image"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 77,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Which one of the following is the chemical formula of gypsum?",
+   "options": [
+    "CaSO₄. 2H₂O",
+    "Ca₂ SiO₄",
+    "2CaSO₄. HO₂",
+    "CaSO₄"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 78,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "When a substance loses oxygen during a reaction, it is called ....",
+   "options": [
+    "Corrosion",
+    "Reduction",
+    "Oxidation",
+    "Both corrosion and oxidation"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 79,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Which one of the following is not used as fertiliser?",
+   "options": [
+    "Ammonium sulphate",
+    "Ammonium phosphate",
+    "Ammonium sulphide",
+    "Ammonium nitrate"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 80,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "When the short circuit condition occurs, the current in the circuit:",
+   "options": [
+    "Becomes zero",
+    "Keeps on changing randomly",
+    "Remains constant",
+    "Increases substantially."
+   ],
+   "answer": 3
+  },
+  {
+   "n": 81,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "The distance between the longitude",
+   "options": [
+    "Decreases towards Poles",
+    "Increases towards Poles",
+    "Decreases towards north poles only",
+    "Decreases towards south poles only"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 82,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "The tropic of cancer and tropic of Capricorn are of",
+   "options": [
+    "Equal Length",
+    "Capricorn is shorter than the cancer",
+    "Capricorn is Bigger than the cancer",
+    "Very big difference between these two"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 83,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "Teak monoculture has damaged the natural forest in ________.",
+   "options": [
+    "North India",
+    "South India",
+    "Central India",
+    "Northeastern India"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 84,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "The tilting of the earth is responsible for",
+   "options": [
+    "Change of days",
+    "Change of the sun's rays",
+    "Change of the season",
+    "None"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 85,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "Consider the following statements:\n1. The Rabi crops are sown around mid-November, after the monsoon rains are over, and\n2. Harvesting begins in April/May.\nWhich of the above statement is/are NOT true?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both",
+    "None"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 86,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "Consider the following pairs.\n1. Largest litchi producing state in India | a. West Bengal\n2. Cocoa producing state in India | b. Madhya Pradesh\n3. Largest wheat-producing states in India | c. Kerala\n4. Largest rice producing state in India | d. Bihar\nWhich of the following pair is correct?",
+   "options": [
+    "1a, 2b, 3c, 4d",
+    "1d, 2b, 3a, 4c",
+    "1d, 2c, 3b, 4a",
+    "1c, 2a, 3d, 4b"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 87,
+   "section": "General Awareness and Science",
+   "topic": "Indian History",
+   "text": "When was the partition of Bengal announced?",
+   "options": [
+    "1905",
+    "1911",
+    "1947",
+    "1971"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 88,
+   "section": "General Awareness and Science",
+   "topic": "Indian History",
+   "text": "Arrange the following freedom struggle movements in chronological order:\n1. Non-Cooperation Movement\n2. Quit India Movement\n3. Swadeshi Movement\n4. Civil Disobedience Movement\nChoose correct order:",
+   "options": [
+    "1-2-3-4",
+    "3-1-4-2",
+    "4-3-2-1",
+    "3-2-4-1"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 89,
+   "section": "General Awareness and Science",
+   "topic": "Indian History",
+   "text": "Which session of the Indian National Congress passed the resolution for the Quit India Movement?",
+   "options": [
+    "Lahore Session (1929)",
+    "Karachi Session (1931)",
+    "Bombay Session (1942)",
+    "Kanpur Session (1925)"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 90,
+   "section": "General Awareness and Science",
+   "topic": "Indian Economy",
+   "text": "Consider the following pairs.\nSector | Activity\n1. Primary | a. Banking\n2. Secondary | b. Car manufacturing\n3. Tertiary | c. Fishing\nWhich of the following pair is correct?",
+   "options": [
+    "1a, 2b, 3c",
+    "1c, 2b, 3a",
+    "1d, 2a, 3b",
+    "1c, 2a, 3b"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 91,
+   "section": "General Awareness and Science",
+   "topic": "Indian Polity and Constitution",
+   "text": "Which of the following is NOT a feature of a democratic government?",
+   "options": [
+    "Rule of law",
+    "Universal adult franchise",
+    "Centralized decision-making",
+    "Respect for minority rights"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 92,
+   "section": "General Awareness and Science",
+   "topic": "Indian Polity and Constitution",
+   "text": "What is the significance of political equality in a democracy?",
+   "options": [
+    "It ensures economic equality among citizens.",
+    "It guarantees the right to freedom of speech.",
+    "It ensures that every citizen has an equal say in decision-making.",
+    "It prevents corruption in the government."
+   ],
+   "answer": 2
+  },
+  {
+   "n": 93,
+   "section": "General Awareness and Science",
+   "topic": "Indian Polity and Constitution",
+   "text": "In the First Past the Post System, that candidate is declared winner who:",
+   "options": [
+    "Secures the largest number of postal ballots.",
+    "Belongs to the party that has highest number of votes in the country.",
+    "Has more votes than any other candidate in the constituency.",
+    "Attains first position by securing more than 50% votes"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 94,
+   "section": "General Awareness and Science",
+   "topic": "Indian Polity and Constitution",
+   "text": "Consider the following statements:\n1. A party that secures at least six per cent of the total votes in an election to the Legislative Assembly of a State and\n2. Wins at least 5 seats is recognised as a state party.\nWhich of the following statements is/are correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "None"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 95,
+   "section": "General Awareness and Science",
+   "topic": "Indian Polity and Constitution",
+   "text": "Which of the following is an example of a multi-party system?",
+   "options": [
+    "India",
+    "New Zealand",
+    "Canada",
+    "All of the above"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 96,
+   "section": "General Awareness and Science",
+   "topic": "Indian Polity and Constitution",
+   "text": "Consider the following statements:\n1. Federalism is a system of government in which the power is divided between a central authority and various constituent units of the country.\n2. In federalism, there is usually more than one level of government for the entire country.\nWhich of the following statements is/are correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "None"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 97,
+   "section": "General Awareness and Science",
+   "topic": "Indian Polity and Constitution",
+   "text": "Which fundamental rights cannot be suspended even during an emergency?",
+   "options": [
+    "Right to Speech",
+    "Right to Religion",
+    "Right to Equality",
+    "Right to Life and Personal Liberty"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 98,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "Which of the following soil is having maximum water retention capacity?",
+   "options": [
+    "Red soil",
+    "Black soil",
+    "Desert soil",
+    "Laterite soil"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 99,
+   "section": "General Awareness and Science",
+   "topic": "Indian Polity and Constitution",
+   "text": "Which of the following committee suggested incorporating Fundamental Duties in the Indian Constitution?",
+   "options": [
+    "Malhotra Committee",
+    "Raghavan Committee",
+    "Swaran Singh Committee",
+    "Narasimhan Committee"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 100,
+   "section": "General Awareness and Science",
+   "topic": "Indian History",
+   "text": "When was the All-India Muslim League established?",
+   "options": [
+    "1857",
+    "1906",
+    "1947",
+    "1940"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 101,
+   "section": "Employability and Workplace Skills",
+   "topic": "Workplace Safety, Standards and Communication",
+   "text": "The first language which we learn or speak as a child ___________",
+   "options": [
+    "Mother Tongue",
+    "Jargon",
+    "Dialect",
+    "Vernacular"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 102,
+   "section": "Employability and Workplace Skills",
+   "topic": "Workplace Safety, Standards and Communication",
+   "text": "______ are a group of words that together act as a grammatical unit.",
+   "options": [
+    "Imperative",
+    "Interrogative",
+    "Phrase",
+    "Exclamatory"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 103,
+   "section": "Employability and Workplace Skills",
+   "topic": "Workplace Safety, Standards and Communication",
+   "text": "The process of interpreting and understanding message by receiver is called",
+   "options": [
+    "Encoding",
+    "Decoding",
+    "Feedback",
+    "Compilation"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 104,
+   "section": "Employability and Workplace Skills",
+   "topic": "Workplace Safety, Standards and Communication",
+   "text": "Consider the following statements.\n1. Text messages are more effective than face to face communication.\n2. Slang, Professional jargon and regional colloquialisms can make communication difficult.\nWhich of the above statements are correct.",
+   "options": [
+    "Both",
+    "None",
+    "A but not B",
+    "B but not A"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 105,
+   "section": "Employability and Workplace Skills",
+   "topic": "Workplace Safety, Standards and Communication",
+   "text": "What does the term \"PPE\" stand for in the context of safety at workplace?",
+   "options": [
+    "Primary Prevention Exercises",
+    "Protective Product Evaluation",
+    "Personal Protective Equipment",
+    "Prevention of Potential Emergencies"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 106,
+   "section": "Employability and Workplace Skills",
+   "topic": "Workplace Safety, Standards and Communication",
+   "text": "What does the acronym \"OSHA\" stand for?",
+   "options": [
+    "Occupational Safety and Health Administration",
+    "Occupational Standard for Hazard Assessment",
+    "Organization for Safety and Hazard Awareness",
+    "Office of Security and Health Administration"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 107,
+   "section": "Employability and Workplace Skills",
+   "topic": "Workplace Safety, Standards and Communication",
+   "text": "Which of the following is an example of a biological hazard in the workplace?",
+   "options": [
+    "Chemical spills",
+    "Slippery floors",
+    "Bloodborne pathogens",
+    "Excessive noise"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 108,
+   "section": "Employability and Workplace Skills",
+   "topic": "Workplace Safety, Standards and Communication",
+   "text": "Consider the following pairs.\nColour of Dustbin | Use\n1. Green | a. General Waste\n2. Blue | b. Paper and Cardboard\n3. Yellow | c. Organic Waste\n4. Red | d. Hazardous Waste\nWhich of the following pair is correct?",
+   "options": [
+    "1a, 2b, 3c, 4d",
+    "1d, 2b, 3a, 4c",
+    "1d, 2c, 3b, 4a",
+    "1c, 2a, 3d, 4b"
+   ],
+   "answer": null
+  },
+  {
+   "n": 109,
+   "section": "Employability and Workplace Skills",
+   "topic": "General Science",
+   "text": "Consider the following pairs.\n1. Meter | a. Length\n2. Litre | b. Mass\n3. Gram | c. Temperature\n4. Celsius | d. Volume\nWhich of the following pair is correct?",
+   "options": [
+    "1a, 2b, 3d, 4c",
+    "1d, 2b, 3a, 4c",
+    "1d, 2c, 3b, 4a",
+    "1a, 2d, 3b, 4c"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 110,
+   "section": "Employability and Workplace Skills",
+   "topic": "General Science",
+   "text": "How many inches are in 45.6 cm?",
+   "options": [
+    "18.0 inches",
+    "9 inches",
+    "17.952 inches",
+    "115.8 inches"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 111,
+   "section": "Employability and Workplace Skills",
+   "topic": "General Science",
+   "text": "What is the standard unit of length in the International System of Units?",
+   "options": [
+    "Meter",
+    "Foot",
+    "Yard",
+    "Inch"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 112,
+   "section": "Employability and Workplace Skills",
+   "topic": "Workplace Safety, Standards and Communication",
+   "text": "How do you recognize the signs of a heart attack?",
+   "options": [
+    "Chest pain or discomfort, shortness of breath, nausea",
+    "Dizziness, rapid heartbeat, sweating",
+    "Pale skin, weakness, confusion",
+    "Severe headache, slurred speech, numbness in one side of the body"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 113,
+   "section": "Employability and Workplace Skills",
+   "topic": "Workplace Safety, Standards and Communication",
+   "text": "What is ISO 9000?",
+   "options": [
+    "A quality management system standard",
+    "An environmental management system standard",
+    "A food safety management system standard",
+    "An occupational health and safety management system standard"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 114,
+   "section": "Employability and Workplace Skills",
+   "topic": "Workplace Safety, Standards and Communication",
+   "text": "What does BIS stand for?",
+   "options": [
+    "Bureau of International Standards",
+    "Bureau of Indian Standards",
+    "Bureau of Industrial Standards",
+    "Bureau of Inspection Services"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 115,
+   "section": "Employability and Workplace Skills",
+   "topic": "General Science",
+   "text": "The process of burning municipal solid wastes under suitable temperature and conditions in a specific furnace is called _______.",
+   "options": [
+    "Landfill",
+    "Incineration",
+    "Recycling",
+    "Vermicomposting"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 116,
+   "section": "Employability and Workplace Skills",
+   "topic": "Workplace Safety, Standards and Communication",
+   "text": "What plays a major role in reaction to stress",
+   "options": [
+    "Emotions",
+    "Confidence",
+    "Personality",
+    "None of these"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 117,
+   "section": "Employability and Workplace Skills",
+   "topic": "Computer Awareness",
+   "text": "Which of the following is NOT an example of word processing software?",
+   "options": [
+    "MS Office",
+    "LibreOffice Writer",
+    "Google Doc",
+    "Microsoft Word"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 118,
+   "section": "Employability and Workplace Skills",
+   "topic": "Workplace Safety, Standards and Communication",
+   "text": "Which of the following acts in India primarily deals with the health, safety, and welfare of workers in factories?",
+   "options": [
+    "Factories Act",
+    "Industrial Disputes Act",
+    "Workmen's Compensation Act",
+    "None of the above"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 119,
+   "section": "Employability and Workplace Skills",
+   "topic": "Workplace Safety, Standards and Communication",
+   "text": "Consider the following pairs.\n1. Payment of Gratuity Act | a. 1923\n2. Employee Deposit linked Insurance Scheme | b. 1976\n3. Workmen's Compensation Act | c. 1961\n4. Apprenticeship Act | d. 1972\nWhich of the following pair is correct?",
+   "options": [
+    "1a, 2b, 3d, 4c",
+    "1d, 2b, 3a, 4c",
+    "1d, 2c, 3b, 4a",
+    "1a, 2d, 3b, 4c"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 120,
+   "section": "Employability and Workplace Skills",
+   "topic": "General Science",
+   "text": "Consider the following pairs.\nPollutants | Source\n1. Carbon monoxide | a. Coal burn\n2. Carbon- dioxide | b. Fossil fuels\n3. Sulphur dioxide | c. Automobiles\nWhich of the following pair is correct?",
+   "options": [
+    "1a, 2b, 3c",
+    "1c, 2a, 3b",
+    "1a, 2c, 3b",
+    "1a, 2b, 3c"
+   ],
+   "answer": 1
+  }
+ ]
+}
