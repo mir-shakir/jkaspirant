@@ -10,6 +10,8 @@ import jeCivil2025 from "./data/jkssb-je-civil-2025.json";
 import jeMech2023 from "./data/jkssb-je-mechanical-2023.json";
 import jeCivil2023 from "./data/jkssb-je-civil-2023.json";
 import mts2025 from "./data/jkssb-mts-2025.json";
+import matric19May2024 from "./data/jkssb-matric-level-19-may-2024.json";
+import matric23May2024 from "./data/jkssb-matric-level-23-may-2024.json";
 
 import type { Paper, Question } from "./types";
 
@@ -47,6 +49,43 @@ export const papers: Paper[] = [
     forExams: ["class-iv-mts"],
     cutoffs: [],
     questions: mts2025.questions as Question[],
+  },
+  {
+    slug: "jkssb-matric-level-19-may-2024",
+    searchName: "JKSSB Matric Level (19 May)",
+    title: "JKSSB Matric Level (19 May) 2024 question paper",
+    post: "Matric Level posts of different departments",
+    year: 2024,
+    heldOn: "2024-05-19",
+    ...constableCommon,
+    sections: sectionsOf(matric19May2024.questions as Question[]),
+    questionPdf: "https://jkssb.nic.in/Pdf/SET-A%20MATRIC%20LEVEL%20EXAM%2019-05-2024.pdf",
+    answerKeys: [
+      { label: "Provisional answer key (19.05.2024)", url: "https://jkssb.nic.in/Pdf/Answer_Key_Notice_19052024.pdf" },
+      { label: "Final answer key (10.06.2024)", url: "https://jkssb.nic.in/Pdf/Final_Answer_Key_19052024_10062024.pdf" },
+    ],
+    forExams: ["class-iv-mts"],
+    cutoffs: [],
+    questions: matric19May2024.questions as Question[],
+  },
+  {
+    slug: "jkssb-matric-level-23-may-2024",
+    searchName: "JKSSB Matric Level (23 May)",
+    title: "JKSSB Matric Level (23 May) 2024 question paper",
+    post: "Matric Level posts of different departments",
+    year: 2024,
+    heldOn: "2024-05-23",
+    ...constableCommon,
+    sections: sectionsOf(matric23May2024.questions as Question[]),
+    questionPdf: "https://jkssb.nic.in/Pdf/SET-A%20MATRIC%20LEVEL%20EXAM%2023-05-2024.pdf",
+    answerKeys: [
+      { label: "Provisional answer key (23.05.2024)", url: "https://jkssb.nic.in/Pdf/Notice_Answer_key_23052024.pdf" },
+      { label: "Final answer key (10.06.2024)", url: "https://jkssb.nic.in/Pdf/Final_Answer_Key_23052024_10062024.pdf" },
+    ],
+    forExams: ["class-iv-mts"],
+    note: "20 of them are on employability and workplace skills, which the MTS syllabus doesn't have.",
+    cutoffs: [],
+    questions: matric23May2024.questions as Question[],
   },
   {
     slug: "jkp-constable-2024",

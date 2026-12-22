@@ -1,0 +1,1568 @@
+{
+ "questions": [
+  {
+   "n": 1,
+   "section": "Basic Mathematics",
+   "topic": "Time, Speed and Distance",
+   "text": "A man walking at the rate of 5 km/hr. crosses a bridge in 15 minutes. The length of the bridge (in metres) is ?",
+   "options": [
+    "600",
+    "750",
+    "1000",
+    "1250"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 2,
+   "section": "Basic Mathematics",
+   "topic": "Time, Speed and Distance",
+   "text": "A man riding his bicycle covers 150 metres in 25 seconds . What is his speed in km per hour ?",
+   "options": [
+    "25",
+    "21.6",
+    "23",
+    "20.44"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 3,
+   "section": "Basic Mathematics",
+   "topic": "Time, Speed and Distance",
+   "text": "The speed of two trains are in the ratio 6 : 7. If the second train runs 364 km in 4 hours, then the speed of first train is ?",
+   "options": [
+    "60 km/h",
+    "72 km/h",
+    "78 km/h",
+    "56 km/h"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 4,
+   "section": "Basic Mathematics",
+   "topic": "Problems on Ages",
+   "text": "The ages of X and Y are in the proportion of 6:5 and total of their ages is 44 years. The proportion of their ages after 8 years will be ?",
+   "options": [
+    "6:3",
+    "3:6",
+    "9:5",
+    "8:7"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 5,
+   "section": "Basic Mathematics",
+   "topic": "Problems on Ages",
+   "text": "If Raj was one-third as old as Rahim 5 years back and Raj is 17 years old now, How old is Rahim now ?",
+   "options": [
+    "36",
+    "48",
+    "40",
+    "41"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 6,
+   "section": "Basic Mathematics",
+   "topic": "Problems on Ages",
+   "text": "Six years ago the ratio of the ages of Preeti and Ruchi was 6: 5. After four years the ratio of their ages will be 11: 10. What is Ruchi's present age ?",
+   "options": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 7,
+   "section": "Basic Mathematics",
+   "topic": "Average",
+   "text": "The mean of 50 observations was 36. It was found later that an observation 48 was wrongly taken as 23. The corrected new mean is ?",
+   "options": [
+    "35",
+    "36.5",
+    "37.2",
+    "48.1"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 8,
+   "section": "Basic Mathematics",
+   "topic": "Average",
+   "text": "The average weight of a class of 24 students is 35 kg. If the weight of the teacher be included, the average rises by 400 g. The weight of the teacher is ?",
+   "options": [
+    "45",
+    "46",
+    "48",
+    "50"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 9,
+   "section": "Basic Mathematics",
+   "topic": "Average",
+   "text": "The average of runs of a cricket player of 10 innings was 32. How many runs must he make in his next innings so as to increase his average of runs by 4 ?",
+   "options": [
+    "76",
+    "79",
+    "85",
+    "87"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 10,
+   "section": "Basic Mathematics",
+   "topic": "Time and Work",
+   "text": "A can do a piece of work in 4 hours; B and C can do it in 3 hours. A and C can do it in 2 hours. How long will B alone take to do it ?",
+   "options": [
+    "10 hours",
+    "12 hours",
+    "8 hours",
+    "24 hours"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 11,
+   "section": "Basic Mathematics",
+   "topic": "Time and Work",
+   "text": "If A and B together can complete a piece of work in 15 days and B alone in 20 days, in how many days can A alone complete the work ?",
+   "options": [
+    "45 days",
+    "40 days",
+    "30 days",
+    "60 days"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 12,
+   "section": "Basic Mathematics",
+   "topic": "Time and Work",
+   "text": "If A and B together can complete a work in 18 days, A and C together in 12 days and B and C together in 9 days, then B alone can do the work in ?",
+   "options": [
+    "18 days",
+    "24 days",
+    "30 days",
+    "40 days"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 13,
+   "section": "Basic Mathematics",
+   "topic": "Ratio and Proportion",
+   "text": "If a:b = 1:2 and b:c = 3:4 find a :b:c ?",
+   "options": [
+    "3:6:8",
+    "1:2:5",
+    "2:4:7",
+    "11:13:15"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 14,
+   "section": "Basic Mathematics",
+   "topic": "Ratio and Proportion",
+   "text": "If the ratio of men to women at a party is 4:7, which of the following could be the number of people at the party ?",
+   "options": [
+    "64",
+    "70",
+    "50",
+    "66"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 15,
+   "section": "Basic Mathematics",
+   "topic": "Ratio and Proportion",
+   "text": "A mixture contains alcohol and water in the ratio 4:3. If 5 litres of water is added to the mixture, the ratio becomes 4:5. Find the quantity of alcohol in the given mixture?",
+   "options": [
+    "18",
+    "10",
+    "15",
+    "12"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 16,
+   "section": "Basic Mathematics",
+   "topic": "LCM and HCF",
+   "text": "The HCF of two numbers 12906 and 14818 is 478 . Their LCM is ?",
+   "options": [
+    "400086",
+    "200043",
+    "600129",
+    "125504"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 17,
+   "section": "Basic Mathematics",
+   "topic": "LCM and HCF",
+   "text": "The least multiple of 13, which on dividing by 4, 5, 6, 7 and 8 leaves remainder 2 in each case is ?",
+   "options": [
+    "2520",
+    "842",
+    "2522",
+    "840"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 18,
+   "section": "Basic Mathematics",
+   "topic": "LCM and HCF",
+   "text": "The smallest square number divisible by 10, 16 and 24 is ?",
+   "options": [
+    "900",
+    "1600",
+    "2500",
+    "3600"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 19,
+   "section": "Basic Mathematics",
+   "topic": "Mensuration and Geometry",
+   "text": "If each edge of a cube is increased by 50%, find the percentage increase in Its surface area ?",
+   "options": [
+    "125%",
+    "150%",
+    "175%",
+    "180%"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 20,
+   "section": "Basic Mathematics",
+   "topic": "Mensuration and Geometry",
+   "text": "Find the length of the longest pole that can be placed in a room 12 m long 8 m broad and 9 m high ?",
+   "options": [
+    "14 m",
+    "15 m",
+    "16 m",
+    "17 m"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 21,
+   "section": "Basic Reasoning",
+   "topic": "Direction Sense",
+   "text": "From his house, Avinash went to Kapil's house situated 500 m towards the north-east of his own house. From there, both of them went to Varun's house situated 400 m towards the south of Kapil's house. What is the shortest distance between Avinash's current location and his location at the beginning ?",
+   "options": [
+    "900 m",
+    "500 m",
+    "300 m",
+    "170 m"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 22,
+   "section": "Basic Reasoning",
+   "topic": "Direction Sense",
+   "text": "Tina is to the 75 m south east of veena. Rina is to the 75 m south west of veena . Tina is to the ____________ of Rina ?",
+   "options": [
+    "East",
+    "South",
+    "West",
+    "North"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 23,
+   "section": "Basic Reasoning",
+   "topic": "Direction Sense",
+   "text": "A man is facing towards the east. He then turns 45° anti-clockwise, again 180° anti-clockwise and then 225° clockwise. In which direction is he facing now ?",
+   "options": [
+    "North",
+    "West",
+    "South",
+    "East"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 24,
+   "section": "Basic Reasoning",
+   "topic": "Direction Sense",
+   "text": "Rishabh starts walking towards the west. After walking 70 m he turns to the left and walks 35 m straight . He turns left again and walks 30 m, again he turns to the left and walks a distance of 35 m. How far is he from the starting point ?",
+   "options": [
+    "60 m",
+    "70 m",
+    "50 m",
+    "40 m"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 25,
+   "section": "Basic Reasoning",
+   "topic": "Blood Relations",
+   "text": "In a family of 8 persons with two couples, P is the son of Q and brother of R. S is the daughter of M, who is married to R. T is the aunt of S and mother of V. R's nephew Who is the son of P and has a sister V. How is V related to M ?",
+   "options": [
+    "Nephew",
+    "Daughter",
+    "Niece",
+    "Sister"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 26,
+   "section": "Basic Reasoning",
+   "topic": "Blood Relations",
+   "text": "Introducing Rukmani, Vijay said , \" She is the mother of the son of only brother of my wife.\" What is the relation of Rukmani's husband with Vijay ?",
+   "options": [
+    "Brother-in-law",
+    "Father",
+    "Father-in-law",
+    "Son"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 27,
+   "section": "Basic Reasoning",
+   "topic": "Blood Relations",
+   "text": "Dev is the brother of Sneha and son of Mayank. Swati is the sister of Sneha . How is Mayank related to Swati ?",
+   "options": [
+    "Son",
+    "Brother",
+    "Father",
+    "Sister"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 28,
+   "section": "Basic Reasoning",
+   "topic": "Analogy and Classification",
+   "text": "Three of the following four number pairs are alike in a certain way and one is different. Find the odd one out ?",
+   "options": [
+    "MNOQ",
+    "QSUW",
+    "BDFH",
+    "EGIK"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 29,
+   "section": "Basic Reasoning",
+   "topic": "Analogy and Classification",
+   "text": "Three of the following four number pairs are alike in a certain way and one is different. Find the odd one out ?",
+   "options": [
+    "Mercury",
+    "Uranus",
+    "Moon",
+    "Saturn"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 30,
+   "section": "Basic Reasoning",
+   "topic": "Analogy and Classification",
+   "text": "Three of the following four number pairs are alike in a certain way and one is different . Find the odd one out ?",
+   "options": [
+    "Carpenter",
+    "Blacksmith",
+    "Gardening",
+    "Painter"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 31,
+   "section": "Basic Reasoning",
+   "topic": "Analogy and Classification",
+   "text": "'Meat' is related to 'Vegetarian' in the same way as 'Alcohol' is related to'_____ '?",
+   "options": [
+    "Teetotaller",
+    "Smoker",
+    "Dietician",
+    "Water"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 32,
+   "section": "Basic Reasoning",
+   "topic": "Analogy and Classification",
+   "text": "Select the option that is related to the third term in the same way as the second term is related to the first term. 6 :18 :: 14 : ______________?",
+   "options": [
+    "64",
+    "98",
+    "108",
+    "114"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 33,
+   "section": "Basic Reasoning",
+   "topic": "Analogy and Classification",
+   "text": "Select the option that is related to the fourth term in the same way as the second term is related to the first term. EGJ:JLO ::____:TVY ?",
+   "options": [
+    "ORT",
+    "NPS",
+    "OQT",
+    "NPR"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 34,
+   "section": "Basic Reasoning",
+   "topic": "Coding-decoding",
+   "text": "If' J' coded as ' 20' and ' BAT' is coded as ' 46' then how will ' CRICKET' be coded ?",
+   "options": [
+    "138",
+    "158",
+    "142",
+    "140"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 35,
+   "section": "Basic Reasoning",
+   "topic": "Coding-decoding",
+   "text": "In a code language, DISTRIBUTION is written as SIDIRTTUBNOI. How will ABBREVIATING be written in that language?",
+   "options": [
+    "BBAVERIATGNI",
+    "VERBBAGNITAI",
+    "BBAVERTAIGNI",
+    "BABRVEAIITGN"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 36,
+   "section": "Basic Reasoning",
+   "topic": "Coding-decoding",
+   "text": "In a code language, CLIMAX is written as 312913124. How will RESIGN be written as in that language?",
+   "options": [
+    "185199714",
+    "185198614",
+    "195209714",
+    "185199713"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 37,
+   "section": "Basic Reasoning",
+   "topic": "Coding-decoding",
+   "text": "If PEAR is coded as 7519 and TOIL is coded as 2693, then how will DOCTOR be coded?",
+   "options": [
+    "463729",
+    "463269",
+    "463296",
+    "463239"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 38,
+   "section": "Basic Reasoning",
+   "topic": "Number and Letter Series",
+   "text": "Identify the number that does NOT belong in the given series. 5, 9, 17, 29, 55, 65 ?",
+   "options": [
+    "55",
+    "29",
+    "9",
+    "5"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 39,
+   "section": "Basic Reasoning",
+   "topic": "Number and Letter Series",
+   "text": "Which number will replace the question mark (?) in the following series, 7, 14, 33, 70, 131,?",
+   "options": [
+    "190",
+    "218",
+    "131",
+    "222"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 40,
+   "section": "Basic Reasoning",
+   "topic": "Number and Letter Series",
+   "text": "Which number will replace the question mark (?) in the following series, 3, 7, 16, 35, ?, 153.",
+   "options": [
+    "84",
+    "74",
+    "78",
+    "63"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 41,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "Which of the following country shares the longest land boundary with India?",
+   "options": [
+    "Pakistan",
+    "Bangladesh",
+    "China",
+    "Afganistan"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 42,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "In the World Happiness Report 2024, what is India's ranking?",
+   "options": [
+    "126",
+    "130",
+    "115",
+    "105"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 43,
+   "section": "General Awareness and Science",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Fire temple is the place of worship of which of the following religion?",
+   "options": [
+    "Taoism",
+    "Judaism",
+    "Zoroastrianism (Parsi Religion)",
+    "Shintoism"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 44,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Ecology deals with",
+   "options": [
+    "Birds",
+    "Cell formation",
+    "Relation between organisms and their environment",
+    "Tissues"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 45,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "Which state is also known as the \"Fruit Bowl\" of India?",
+   "options": [
+    "Himachal Pradesh",
+    "Andhra Pradesh",
+    "Madhya Pradesh",
+    "Arunachal Pradesh"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 46,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "Durand Cup is associated with the game of",
+   "options": [
+    "Cricket",
+    "Football",
+    "Hockey",
+    "Tennis"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 47,
+   "section": "General Awareness and Science",
+   "topic": "Indian History",
+   "text": "The Battle of Plassey was fought in",
+   "options": [
+    "1757",
+    "1782",
+    "1748",
+    "1764"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 48,
+   "section": "General Awareness and Science",
+   "topic": "Indian History",
+   "text": "Tripitakas are sacred books of",
+   "options": [
+    "Hindus",
+    "Jains",
+    "Buddhists",
+    "Sikhs"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 49,
+   "section": "General Awareness and Science",
+   "topic": "Indian History",
+   "text": "The theory of economic drain of India during British imperialism was propounded by",
+   "options": [
+    "Jawaharlal Nehru",
+    "Dadabhai Naoroji",
+    "R .C. Dutt",
+    "Motilal Nehru"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 50,
+   "section": "General Awareness and Science",
+   "topic": "Indian History",
+   "text": "Tulsidas,the author of Ramcharitmanas,was a contemporary of which of the following rulers?",
+   "options": [
+    "Akbar",
+    "Humayun",
+    "Shah Jahan",
+    "Sher Shah Suri"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 51,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "The southernmost point of peninsular India,that is, Kanyakumari, is",
+   "options": [
+    "North of Tropic of Cancer",
+    "South of the Equator",
+    "South of the Capricorn",
+    "North of the Equator"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 52,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "Who among the following is NOT conferred with Bharat Ratna in the year 2024?",
+   "options": [
+    "Lal Krishna Advani",
+    "Manmohan Singh",
+    "Karpoori Thakur",
+    "MS Swaminathan"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 53,
+   "section": "General Awareness and Science",
+   "topic": "Indian History",
+   "text": "The words 'Satyameva Jayate' inscribed below the base plate of the emblem of India are taken from",
+   "options": [
+    "Rigveda",
+    "Satapatha Brahmana",
+    "Mundka Upanishad",
+    "Ramayana"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 54,
+   "section": "General Awareness and Science",
+   "topic": "Static GK and Miscellaneous",
+   "text": "The National Song of India was written and composed by",
+   "options": [
+    "Rabindranath Tagore",
+    "Bankim Chandra Chattarijee",
+    "Iqbal",
+    "Jai Shankar Prasad"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 55,
+   "section": "General Awareness and Science",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Which of the following places is famous for Chikankari work, which is a traditional art of embroidery?",
+   "options": [
+    "Lucknow",
+    "Hyderabad",
+    "Indore",
+    "Jaisalmer"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 56,
+   "section": "General Awareness and Science",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Kathak, a classical dance form, originated from",
+   "options": [
+    "Uttar Pradesh",
+    "Telangana",
+    "Karnataka",
+    "Kerala"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 57,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Which of the following is a non-metal that remains liquid at room temperature?",
+   "options": [
+    "Phosphorus",
+    "Bromine",
+    "Chlorine",
+    "Helium"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 58,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "The hardest substance available on earth is",
+   "options": [
+    "Gold",
+    "Iron",
+    "Diamond",
+    "Platinum"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 59,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "What is the unit for measuring the amplitude of a sound?",
+   "options": [
+    "Decibel",
+    "Coulomb",
+    "Joule",
+    "Ampere"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 60,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Electric current is measured by",
+   "options": [
+    "Commutator",
+    "Anemometer",
+    "Ammeter",
+    "Voltmeter"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 61,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Pollination is best defined as",
+   "options": [
+    "transfer of pollen from anther to stigma",
+    "germination of pollen grains",
+    "growth of pollen tube in ovule",
+    "visiting flowers by insects"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 62,
+   "section": "General Awareness and Science",
+   "topic": "History and Culture of J&K",
+   "text": "Who is known as John Keats of Kashmir?",
+   "options": [
+    "Rusul Mir",
+    "Mehmood Gami",
+    "Sahib Kaul",
+    "Paramananda Gharib"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 63,
+   "section": "General Awareness and Science",
+   "topic": "History and Culture of J&K",
+   "text": "Bhajan Sopori is associated with",
+   "options": [
+    "Sitaar",
+    "Santoor",
+    "Tabla",
+    "Shehnai"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 64,
+   "section": "General Awareness and Science",
+   "topic": "History and Culture of J&K",
+   "text": "Who is known as \"Father of Dogri\"?",
+   "options": [
+    "Dinu Bhai Pant",
+    "Ram Nath Shastri",
+    "Deen Bhandu Sharma",
+    "Padma Sachdeva"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 65,
+   "section": "General Awareness and Science",
+   "topic": "Static GK and Miscellaneous",
+   "text": "What is \"Tweed\"?",
+   "options": [
+    "It is a wool product.",
+    "It is a silk product.",
+    "It is a cotton product.",
+    "None of the above"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 66,
+   "section": "General Awareness and Science",
+   "topic": "History and Culture of J&K",
+   "text": "Kud Dance is performed in honour of",
+   "options": [
+    "Kali mata",
+    "Lok devta",
+    "Lord Krishna",
+    "Lord Sun"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 67,
+   "section": "General Awareness and Science",
+   "topic": "History and Culture of J&K",
+   "text": "On occasion of Eid, and during Ramzan, Kashmiri women perform",
+   "options": [
+    "Bacha Nagma",
+    "Wuegi Nachun",
+    "Bhand Pather",
+    "Rouf"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 68,
+   "section": "General Awareness and Science",
+   "topic": "Rivers of J&K",
+   "text": "Amar Mahal is situated on the banks of",
+   "options": [
+    "Tawi River",
+    "Ravi River",
+    "Beas River",
+    "Indus River"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 69,
+   "section": "General Awareness and Science",
+   "topic": "Rivers of J&K",
+   "text": "Zanskar is a tributary of",
+   "options": [
+    "Indus",
+    "Beas",
+    "Satluj",
+    "Chenab"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 70,
+   "section": "General Awareness and Science",
+   "topic": "Geography and Economy of J&K",
+   "text": "Kishtwar was carved out of which district of Jammu Kashmir?",
+   "options": [
+    "Ramban",
+    "Doda",
+    "Kathua",
+    "Jammu"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 71,
+   "section": "General Awareness and Science",
+   "topic": "Geography and Economy of J&K",
+   "text": "Which of the following activities in Indian agriculture is known as \"Golden Zest\"?",
+   "options": [
+    "Saffron cultivation",
+    "Maize cultivation",
+    "Wheat cultivation",
+    "Cherry cultivation"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 72,
+   "section": "General Awareness and Science",
+   "topic": "Indian Economy",
+   "text": "The largest public sector undertaking in India is",
+   "options": [
+    "Airways",
+    "Roadways",
+    "Iron and Steel Plants",
+    "Railways"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 73,
+   "section": "General Awareness and Science",
+   "topic": "Static GK and Miscellaneous",
+   "text": "The father of Indian missile technology is_______ ?",
+   "options": [
+    "Homi J Bhabha",
+    "R Chidambaram",
+    "APJ Abdul Kalam",
+    "K Sivan"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 74,
+   "section": "General Awareness and Science",
+   "topic": "History and Culture of J&K",
+   "text": "The first female chief minister of Jammu and Kashmir state was",
+   "options": [
+    "Fatima Beebi",
+    "Mehbooba Mufti",
+    "Sakina Itoo",
+    "Kulsoom Andrabi"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 75,
+   "section": "General Awareness and Science",
+   "topic": "History and Culture of J&K",
+   "text": "Who was the first sadr-e-riyasat of Jammu Kashmir?",
+   "options": [
+    "Sheikh Abdullah",
+    "Syed Mir Qasim",
+    "Karan Singh",
+    "Ghulam Mohd Bakshi"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 76,
+   "section": "Basic English",
+   "topic": "Tenses",
+   "text": "In the following question, the sentence given with blank to be filled in with an appropriate word. Select the correct alternative out of the four and indicate it by selecting the appropriate option.\nWhen we got home last night, we found that the guest _______",
+   "options": [
+    "has arriving",
+    "had arrived",
+    "is arriving",
+    "have arrived"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 77,
+   "section": "Basic English",
+   "topic": "Synonyms and Antonyms",
+   "text": "Select the most appropriate synonym of the given word.\nSPONTANEOUS",
+   "options": [
+    "Planned",
+    "Prejudiced",
+    "Intended",
+    "Impulsive"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 78,
+   "section": "Basic English",
+   "topic": "Synonyms and Antonyms",
+   "text": "Select the most appropriate antonym of the given word.\nCOVER",
+   "options": [
+    "Flash",
+    "Hide",
+    "Flaunt",
+    "Conceal"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "note": "JKSSB's final answer key accepts more than one option."
+  },
+  {
+   "n": 79,
+   "section": "Basic English",
+   "topic": "Tenses",
+   "text": "Fill in the blank with the correct form of the verb:\nIf she _____ a minister, she would bring changes.",
+   "options": [
+    "were",
+    "is",
+    "was",
+    "are"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 80,
+   "section": "Basic English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Spot an error in the given sentence\nSister-in-laws (A) / are (B) / a nuisance. (C) / No error (D)",
+   "options": [
+    "Sister-in-laws",
+    "are",
+    "a nuisance",
+    "No error"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 81,
+   "section": "Basic English",
+   "topic": "Prepositions and Conjunctions",
+   "text": "Choose the appropriate prepositions for the given sentence:\nShe draws the sketch __________ a pencil.",
+   "options": [
+    "to",
+    "by",
+    "from",
+    "with"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 82,
+   "section": "Basic English",
+   "topic": "Prepositions and Conjunctions",
+   "text": "Choose the appropriate prepositions for the given sentence:\nShital is always _________ a hurry, she drives _______ a tremendous speed.",
+   "options": [
+    "in, on",
+    "into, over",
+    "off, on",
+    "in, at"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 83,
+   "section": "Basic English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Select the correct sentence",
+   "options": [
+    "It is the duty of a good host to wait the guest.",
+    "It is the duty of a good host to wait on the guest.",
+    "It is the duty of a good host to await the guest.",
+    "It is the duty of a  good host to wait upto the guest."
+   ],
+   "answer": 1
+  },
+  {
+   "n": 84,
+   "section": "Basic English",
+   "topic": "Synonyms and Antonyms",
+   "text": "Choose the one word which best express the meaning of the given word:\nOBSTINATE",
+   "options": [
+    "Intelligent",
+    "Foolish",
+    "Honest",
+    "Stubborn"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 85,
+   "section": "Basic English",
+   "topic": "Spelling and Vocabulary",
+   "text": "Select the misspelt word",
+   "options": [
+    "Equivalent",
+    "Procurement",
+    "Relinqush",
+    "Arithmetic"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 86,
+   "section": "Basic English",
+   "topic": "Articles and Determiners",
+   "text": "Choose the most appropriate article for the given sentence.\nSinging is an art, and______________ art comes through practice",
+   "options": [
+    "a",
+    "the",
+    "an",
+    "some"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 87,
+   "section": "Basic English",
+   "topic": "Tenses",
+   "text": "Fill in the blank with the correct form of the verb:\nEngineers ___ the flyover for several months.",
+   "options": [
+    "have been building",
+    "are building",
+    "will be building",
+    "has been building"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 88,
+   "section": "Basic English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Spot an error in the given sentence.\nThey would have been (A)/ here by now(B)/ if they caught(C)/ the early bus.(D)",
+   "options": [
+    "They would have been",
+    "here by now",
+    "if they caught",
+    "the early bus"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 89,
+   "section": "Basic English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Fill in the blank with the correct form of the verb:\nCorruption  has tremendous ____________ on our political system.",
+   "options": [
+    "affected",
+    "affect",
+    "effect",
+    "effected"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 90,
+   "section": "Basic English",
+   "topic": "Synonyms and Antonyms",
+   "text": "Choose the word which is exact opposite of the given word.\nENORMOUS",
+   "options": [
+    "Soft",
+    "Average",
+    "Weak",
+    "Tiny"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 91,
+   "section": "Basic English",
+   "topic": "Articles and Determiners",
+   "text": "Which article should be used: \"Isha lives alone in _____ one-bedroom apartment.\"",
+   "options": [
+    "an",
+    "a",
+    "the",
+    "No article"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 92,
+   "section": "Basic English",
+   "topic": "Prepositions and Conjunctions",
+   "text": "Choose the right word for the fill in the blank.\nThe manager didn't punish him for coming late. He must be ________ his good books.",
+   "options": [
+    "inside",
+    "onto",
+    "into",
+    "in"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 93,
+   "section": "Basic English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Choose the correct order of the sentence:\nCan make Indian farmers active(A) / growth of industries,(B) / throughout the year(C) / in cities around the villages (D)",
+   "options": [
+    "BDAC",
+    "DCAB",
+    "BADC",
+    "CADB"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 94,
+   "section": "Basic English",
+   "topic": "Prepositions and Conjunctions",
+   "text": "Choose the right word for the fill in the blank.\nI don't approve _____ your language, young lady.",
+   "options": [
+    "on",
+    "in",
+    "of",
+    "from"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 95,
+   "section": "Basic English",
+   "topic": "Spelling and Vocabulary",
+   "text": "Find the correctly spelled word",
+   "options": [
+    "Aduletion",
+    "Adultion",
+    "Adldation",
+    "Adulation"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 96,
+   "section": "Basic English",
+   "topic": "Tenses",
+   "text": "Fill in the blank with correct verb form.\nI wish, I ______ a king.",
+   "options": [
+    "were",
+    "was",
+    "can",
+    "will"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 97,
+   "section": "Basic English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Choose the correct part of speech for the underlined word.\nReshma is wealthy enough [u]to spend[/u] $300 on her skin-care routine.",
+   "options": [
+    "Infinitive verb",
+    "Intransitive verb",
+    "Finite verb",
+    "None of the above"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 98,
+   "section": "Basic English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Find the correct sequence for the given fill-up\nThere was once a queen who had no children,___________ of blood fell on the snow.\nP.  by the window sewing when she pricked her finger,\nQ.  and it grieved her sorely.\nR.  and three drops\nS.  One winter,s afternoon she was sitting",
+   "options": [
+    "PQRS",
+    "QRSP",
+    "RSPQ",
+    "QSPR"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 99,
+   "section": "Basic English",
+   "topic": "Synonyms and Antonyms",
+   "text": "Choose the word which is exact opposite of the given word.\nQUIESCENT",
+   "options": [
+    "Dormant",
+    "Active",
+    "Weak",
+    "Unconcerned"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 100,
+   "section": "Basic English",
+   "topic": "Spelling and Vocabulary",
+   "text": "Choose the word which is correctly spelt:",
+   "options": [
+    "Condiut",
+    "Connduit",
+    "Conduit",
+    "Condeut"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 101,
+   "section": "Basic English",
+   "topic": "Synonyms and Antonyms",
+   "text": "Select the most appropriate antonym of the given word.\nBELLIGRENT",
+   "options": [
+    "Hostile",
+    "Combative",
+    "Friendly",
+    "Threatening"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 102,
+   "section": "Basic English",
+   "topic": "Reading Comprehension",
+   "text": "Read the following passage carefully and answer the questions 102-105 follow below.\nAvinash, a computer science programmer, dedicated his days to a prominent game development company while nurturing a fervent passion for video creation. Amidst his professional commitments, his heart resided in crafting a game that would enrapture global players. Spending his spare hours engrossed in coding and conceptualization, Avinash meticulously developed a fusion of adventure and strategy for his dream project. Sharing his vision with colleagues who shared his enthusiasm, they embarked on a Kickstarter campaign, pooling resources to manifest their collective dream into reality.\n\nSelect best title for the above passage",
+   "options": [
+    "The impact of video games on the society",
+    "Avinash's dream to create his dream video game",
+    "History of the video game development",
+    "Top strategies for successful game design"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 103,
+   "section": "Basic English",
+   "topic": "Reading Comprehension",
+   "text": "Read the following passage carefully and answer the questions 102-105 follow below.\nAvinash, a computer science programmer, dedicated his days to a prominent game development company while nurturing a fervent passion for video creation. Amidst his professional commitments, his heart resided in crafting a game that would enrapture global players. Spending his spare hours engrossed in coding and conceptualization, Avinash meticulously developed a fusion of adventure and strategy for his dream project. Sharing his vision with colleagues who shared his enthusiasm, they embarked on a Kickstarter campaign, pooling resources to manifest their collective dream into reality.\n\nWhat did Avinash 's and his colleagues do to secure funding for their game?",
+   "options": [
+    "Taking out a bank loan",
+    "Selling company shares",
+    "They launched a kickstart campaign",
+    "Government grants"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 104,
+   "section": "Basic English",
+   "topic": "Reading Comprehension",
+   "text": "Read the following passage carefully and answer the questions 102-105 follow below.\nAvinash, a computer science programmer, dedicated his days to a prominent game development company while nurturing a fervent passion for video creation. Amidst his professional commitments, his heart resided in crafting a game that would enrapture global players. Spending his spare hours engrossed in coding and conceptualization, Avinash meticulously developed a fusion of adventure and strategy for his dream project. Sharing his vision with colleagues who shared his enthusiasm, they embarked on a Kickstarter campaign, pooling resources to manifest their collective dream into reality.\n\nHow did Avinash balance his job and game project?",
+   "options": [
+    "Devoted Spare time",
+    "Quit his job",
+    "Worked on project during office hours",
+    "Hired freelancers"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 105,
+   "section": "Basic English",
+   "topic": "Reading Comprehension",
+   "text": "Read the following passage carefully and answer the questions 102-105 follow below.\nAvinash, a computer science programmer, dedicated his days to a prominent game development company while nurturing a fervent passion for video creation. Amidst his professional commitments, his heart resided in crafting a game that would enrapture global players. Spending his spare hours engrossed in coding and conceptualization, Avinash meticulously developed a fusion of adventure and strategy for his dream project. Sharing his vision with colleagues who shared his enthusiasm, they embarked on a Kickstarter campaign, pooling resources to manifest their collective dream into reality.\n\nWhat is the opposite of the word: meticulously",
+   "options": [
+    "Conscientiously",
+    "Scrupulously",
+    "Rigidly",
+    "Sloppily"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 106,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "Which of the following ministry has launched a new initiative \"Women for Water, Water for Women Campaign \", celebrate \"Jal Diwali\"?",
+   "options": [
+    "Ministry of Women and Child Development",
+    "Ministry of Jal Shakti",
+    "Ministry of Housing and Urban Affairs",
+    "Ministry of Tribal Affairs"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 107,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "\"Santosh Trophy\" is associated with which game",
+   "options": [
+    "Kabaddi",
+    "Football",
+    "Cricket",
+    "Volleyball"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 108,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "Who became the first Indian Bowler to claim Seven wickets in a single ODI cricket match?",
+   "options": [
+    "Ravichandran Ashwin",
+    "Jasprit Bumrah",
+    "Mohammed Shami",
+    "Ashish Nehra"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 109,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "Who won gold medal in the women's javelin throw at the Asian Games 2023?",
+   "options": [
+    "Aditi Ashok",
+    "Huihui Lyu",
+    "Dilhani Lekange",
+    "Annu Rani"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 110,
+   "section": "General Awareness and Science",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Which Indian state celebrate Bihu as a folk dance?",
+   "options": [
+    "Manipur",
+    "West-Bengal",
+    "Assam",
+    "Nagaland"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 111,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "Which of the following river is not a west flowing river in India?",
+   "options": [
+    "Bharathappuzha",
+    "Sabarmati",
+    "Periyar",
+    "Rushikulya"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 112,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "The Tropic of Cancer does [b]NOT[/b] pass through which of the following Indian states?",
+   "options": [
+    "Rajasthan",
+    "Tripura",
+    "Madhya Pradesh",
+    "Assam"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 113,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "Which state is the largest coffee-producing in India?",
+   "options": [
+    "Assam",
+    "Kerala",
+    "Karnataka",
+    "Arunachal Pradesh"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 114,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "What is the capital of Mizoram?",
+   "options": [
+    "Aizawl",
+    "Imphal",
+    "Kohima",
+    "Shilong"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 115,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "The deficiency of _________ leads to Arthritis",
+   "options": [
+    "Vitamin A",
+    "Calcium",
+    "Iodine",
+    "Iron"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 116,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "What is the main mode of transmission of the Zika virus?",
+   "options": [
+    "Sexual contact",
+    "Respiratory droplets",
+    "Contaminated food",
+    "Mosquito bites"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 117,
+   "section": "General Awareness and Science",
+   "topic": "History and Culture of J&K",
+   "text": "BhandPather is a traditional __________ of the region of Kashmir.",
+   "options": [
+    "Painting",
+    "Music",
+    "Sport",
+    "Dance drama"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 118,
+   "section": "General Awareness and Science",
+   "topic": "History and Culture of J&K",
+   "text": "The world famous Basohli Paintings from the UT of Jammu and Kashmir has received the Geographical Indication (GI) Tag belongs to which district of UT",
+   "options": [
+    "Shopian",
+    "Kathua",
+    "Udhampur",
+    "Jammu"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 119,
+   "section": "General Awareness and Science",
+   "topic": "Geography and Economy of J&K",
+   "text": "The Kashmir region receives an additional amount of precipitation during the winter brought by which of the following?",
+   "options": [
+    "Retreating Monsoons",
+    "Temperate Cyclone",
+    "South-west Monsoon",
+    "Western Disturbances"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 120,
+   "section": "General Awareness and Science",
+   "topic": "History and Culture of J&K",
+   "text": "In the 12th century ‘Rajatarangini’ a book that recorded the heritage of Kashmir was written by _________",
+   "options": [
+    "Pravaragupta",
+    "Lalitapida",
+    "Kalhana",
+    "Kashyapa"
+   ],
+   "answer": 2
+  }
+ ]
+}
