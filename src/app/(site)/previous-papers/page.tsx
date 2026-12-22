@@ -4,7 +4,7 @@ import { buildMetadata, buildBreadcrumbJsonLd } from "@/lib/seo";
 import { siteConfig } from "@/config/site";
 import { examFacts } from "@/content/exams";
 import papersData from "@/content/papers.json";
-import { papers as practicePapers } from "@/practice/papers";
+import { papers as practicePapers, paperLabel } from "@/practice/papers";
 
 // Every question paper JKSSB has published on its official "Previous Question Papers" page.
 // We link the official PDFs and never re-host them. Refresh with scripts/sources/jkssb-papers.mjs.
@@ -23,7 +23,7 @@ export const metadata = buildMetadata({
 
 /** Papers we have as a page with answers and a timed test, by the PDF they come from. */
 const key = (u: string) => decodeURIComponent(u).replace(/\s+/g, " ").toLowerCase();
-const practiceByPdf = new Map(practicePapers.map((p) => [key(p.questionPdf), p]));
+const practiceByPdf = new Map(practicePapers.filter((p) => !p.mock).map((p) => [key(p.questionPdf), p]));
 
 export default function PreviousPapersPage() {
   const breadcrumbItems = [{ name: "Previous papers", path: "/previous-papers" }];
@@ -55,7 +55,7 @@ export default function PreviousPapersPage() {
       <Breadcrumb items={breadcrumbItems} />
       <PageHeader
         title="JKSSB previous question papers"
-        lede={`All ${papers.length} papers JKSSB has published, ${first} to ${last}. ${practicePapers.length} of them have answers and a free timed test here; the rest open the official PDF on jkssb.nic.in.`}
+        lede={`All ${papers.length} papers JKSSB has published, ${first} to ${last}. ${practiceByPdf.size} of them have answers and a free timed test here; the rest open the official PDF on jkssb.nic.in.`}
       />
 
       <nav aria-label="Jump to year" className="mt-5 flex flex-wrap gap-2">
@@ -68,8 +68,8 @@ export default function PreviousPapersPage() {
 
       <Section title="Practise with answers">
         <GroupList>
-          {practicePapers.map((pp) => (
-            <Row key={pp.slug} href={`/practice/${pp.slug}`} title={`${pp.searchName} ${pp.year} paper`} sub="All questions with official answers, or take it as a timed test" />
+          {practicePapers.filter((pp) => !pp.mock).map((pp) => (
+            <Row key={pp.slug} href={`/practice/${pp.slug}`} title={`${paperLabel(pp)}`} sub="All questions with official answers, or take it as a timed test" />
           ))}
         </GroupList>
       </Section>

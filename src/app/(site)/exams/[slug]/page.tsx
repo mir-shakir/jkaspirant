@@ -11,7 +11,7 @@ import { examOgImage, examStage, getToolsForExamSlug, toolHref } from "@/config/
 import { nextEventForExam, relativeDay, upcomingEvents } from "@/content/calendar";
 import { getResultForExam, resultName, resultState } from "@/content/results";
 import { getExamFacts } from "@/content/exams";
-import { fmtDuration, papers as practicePapers } from "@/practice/papers";
+import { fmtDuration, papers as practicePapers, paperLabel, paperName } from "@/practice/papers";
 import { examFaqJsonLd, examSeoDescription, examAwaitingResultSeo, examSeoTitle } from "@/content/exams/seo";
 import { liveExams } from "@/config/exams";
 import { listLabel } from "@/components/rank/meritListOptions";
@@ -180,7 +180,7 @@ export default async function ExamOverviewPage({ params }: PageProps) {
               <Row
                 key={pp.slug}
                 href={`/practice/${pp.slug}`}
-                title={`${pp.searchName} ${pp.year} paper`}
+                title={`${paperLabel(pp)}`}
                 sub={`Timed test · ${pp.questions.length} questions · ${fmtDuration(pp.durationMin)} · free`}
               />
             ))}
@@ -221,7 +221,7 @@ export default async function ExamOverviewPage({ params }: PageProps) {
             {sections.dates > 0 && <Row href={`/exams/${exam.slug}/important-dates`} title="Important dates" sub={plural(sections.dates, "date")} />}
             {!examAhead &&
               practice.map((pp) => (
-                <Row key={pp.slug} href={`/practice/${pp.slug}`} title={`Practice test: ${pp.searchName} ${pp.year}`} sub="The official paper as a timed test, with answers" />
+                <Row key={pp.slug} href={`/practice/${pp.slug}`} title={`Practice test: ${paperName(pp)}`} sub="The official paper as a timed test, with answers" />
               ))}
           </GroupList>
         </Section>

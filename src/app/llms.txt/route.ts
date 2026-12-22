@@ -51,7 +51,7 @@ export async function GET() {
     "",
     "## Mock tests: official previous papers with answers",
     `Each page has every question with the answer from JKSSB's final key, and the same paper as a free timed test: negative marking, pause any time, and a detailed report (strong and weak topics, marks lost to wrong answers). No sign-up. [All mock tests](${u("/practice")})`,
-    ...papers.map((p) => `- [${p.title} with answers and mock test](${u(`/practice/${p.slug}`)}): ${p.questions.length} questions, held ${p.heldOn}; practice for ${p.forExams.map((s) => examFacts[s]?.title ?? liveExams[s]?.title ?? s).join(", ")}`),
+    ...papers.map((p) => `- [${p.title}${p.mock ? "" : " with answers and mock test"}](${u(`/practice/${p.slug}`)}): ${p.questions.length} questions, ${p.mock ? "from real JKSSB papers in the latest MTS pattern" : `held ${p.heldOn}`}; practice for ${p.forExams.map((s) => examFacts[s]?.title ?? liveExams[s]?.title ?? s).join(", ")}`),
     `- [All official JKSSB question papers (PDF links)](${u("/previous-papers")})`,
     "",
     "## Tools",

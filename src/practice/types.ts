@@ -19,6 +19,8 @@ export type Question = {
   /** When the options are pictures (public paths, A–D). */
   optionFigures?: string[];
   figureNote?: string;
+  /** Mock tests: the paper the question comes from, e.g. "JKP Constable 2024, question 5". */
+  source?: string;
 };
 
 export const accepted = (q: Question): number[] => (q.answer === null ? [] : Array.isArray(q.answer) ? q.answer : [q.answer]);
@@ -54,9 +56,16 @@ export type Paper = {
   group?: string;
   /** One plain line about the paper itself, e.g. pages missing from JKSSB's scan. */
   note?: string;
+  /** A test put together from questions of other official papers (scripts/practice-mocks.mjs), not a paper itself. */
+  mock?: boolean;
   cutoffs: CutoffSource[];
   questions: Question[];
 };
+
+/** "JKSSB MTS 2025", or a mock test's own name. */
+export const paperName = (p: Pick<Paper, "searchName" | "year" | "mock">) => (p.mock ? p.searchName : `${p.searchName} ${p.year}`);
+/** "JKSSB MTS 2025 paper", for lists. */
+export const paperLabel = (p: Pick<Paper, "searchName" | "year" | "mock">) => (p.mock ? p.searchName : `${paperName(p)} paper`);
 
 export const LETTERS = ["A", "B", "C", "D"];
 
