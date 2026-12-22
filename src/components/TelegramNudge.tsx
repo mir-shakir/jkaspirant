@@ -1,9 +1,9 @@
 import { siteConfig } from "@/config/site";
 
 /**
- * A quiet invitation to the site's Telegram updates channel. One per page at
- * most, placed after the thing the visitor came for, never before it. Plain,
- * factual wording; the channel name isn't shown.
+ * A quiet invitation to our Telegram channel (JKSSB updates only), with the
+ * partner's free-notes channel as a smaller second row. One per page at most,
+ * placed after the thing the visitor came for, never before it.
  */
 export function TelegramNudge({
   className = "",
@@ -16,12 +16,14 @@ export function TelegramNudge({
 }) {
   if (!siteConfig.telegramUrl) return null;
   return (
+    <div className={`overflow-hidden rounded-2xl bg-[hsl(var(--panel-soft))] ${className}`}>
     <a
       href={siteConfig.telegramUrl}
       target="_blank"
       rel="noopener noreferrer"
       data-event="telegram_join_click"
-      className={`flex min-h-[60px] items-center gap-3 rounded-2xl bg-[hsl(var(--panel-soft))] px-4 py-3 transition hover:brightness-[0.98] ${className}`}
+      data-event-label="updates"
+      className="flex min-h-[60px] items-center gap-3 px-4 py-3 transition hover:bg-[hsl(var(--foreground)/0.03)]"
     >
       <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#229ED9] text-white" aria-hidden>
         <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="currentColor">
@@ -34,5 +36,17 @@ export function TelegramNudge({
       </span>
       <span className="shrink-0 text-[13.5px] font-semibold text-[#229ED9]">Join</span>
     </a>
+    <a
+      href={siteConfig.notesChannelUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      data-event="telegram_join_click"
+      data-event-label="notes"
+      className="flex min-h-[44px] items-center justify-between gap-3 border-t border-[hsl(var(--line))] px-4 py-2 pl-16 text-[13.5px] transition hover:bg-[hsl(var(--foreground)/0.03)]"
+    >
+      <span>Free notes and PDFs channel</span>
+      <span className="shrink-0 font-semibold text-[#229ED9]">Open</span>
+    </a>
+    </div>
   );
 }

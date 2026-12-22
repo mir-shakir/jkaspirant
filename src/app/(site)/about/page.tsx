@@ -65,7 +65,8 @@ export default function AboutPage() {
         </p>
         <GroupList>
           <Row href="/contact" title="Contact us" sub="Corrections, questions, suggestions" />
-          {siteConfig.telegramUrl && <Row href={siteConfig.telegramUrl} external title="JKSSB updates on Telegram" sub="Exam dates, answer keys and results" />}
+          {siteConfig.telegramUrl && <Row href={siteConfig.telegramUrl} external title="JKSSB updates on Telegram" sub="Our channel: exam dates, answer keys and results" />}
+          <Row href={siteConfig.notesChannelUrl} external title="Free notes and PDFs on Telegram" sub="JKExamSPARK, our partner channel" />
         </GroupList>
         <p className="mt-6 text-[16px] font-medium leading-[1.75]">Good luck with your preparation.</p>
         <p className="mt-4 text-[13.5px] text-[hsl(var(--muted))]">JK Aspirant is independent and is not affiliated with JKSSB or the Government of Jammu and Kashmir.</p>
