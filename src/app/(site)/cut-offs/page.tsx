@@ -31,7 +31,7 @@ export default function CutoffsPage() {
       <Breadcrumb items={breadcrumbItems} />
       <PageHeader
         title="Previous cut-offs"
-        lede="The lowest marks selected in each category, read from JKSSB's official final selection lists. Women's lists had their own, lower cut-offs."
+        lede="The lowest marks selected in each category, read from JKSSB's official final selection lists. Women have their own lists, shown next to each cut-off, mostly with lower marks."
       />
       <div className="mt-5">
         <CutoffExplorer groups={groups} categories={[...CATEGORIES]} />

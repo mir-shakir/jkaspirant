@@ -73,6 +73,8 @@ export interface ExamFacts {
   selection?: string[] | null;
   physical?: Pair[] | null;
   extras: Pair[];
+  /** Share of posts earmarked for women, from the advertisement (S.O. 288 of 2022 for JK Police), e.g. "15%". */
+  womenQuota?: string | null;
   weightage?: Pair[] | null;
   pastCutoffs?: {
     source: string;

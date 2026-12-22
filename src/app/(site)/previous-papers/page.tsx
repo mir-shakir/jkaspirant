@@ -21,6 +21,10 @@ export const metadata = buildMetadata({
   keywords: ["JKSSB previous year papers", "JKSSB question papers", "JKSSB old papers PDF", "JKSSB previous papers"],
 });
 
+/** Papers we have as a page with answers and a timed test, by the PDF they come from. */
+const key = (u: string) => decodeURIComponent(u).replace(/\s+/g, " ").toLowerCase();
+const practiceByPdf = new Map(practicePapers.map((p) => [key(p.questionPdf), p]));
+
 export default function PreviousPapersPage() {
   const breadcrumbItems = [{ name: "Previous papers", path: "/previous-papers" }];
   // One row per paper, naming every exam on the site it helps with.
@@ -51,7 +55,7 @@ export default function PreviousPapersPage() {
       <Breadcrumb items={breadcrumbItems} />
       <PageHeader
         title="JKSSB previous question papers"
-        lede={`All ${papers.length} papers JKSSB has published, ${first} to ${last}. Each one opens the official PDF on jkssb.nic.in.`}
+        lede={`All ${papers.length} papers JKSSB has published, ${first} to ${last}. ${practicePapers.length} of them have answers and a free timed test here; the rest open the official PDF on jkssb.nic.in.`}
       />
 
       <nav aria-label="Jump to year" className="mt-5 flex flex-wrap gap-2">
@@ -73,7 +77,7 @@ export default function PreviousPapersPage() {
       <Section title="For exams on this site">
         <GroupList>
           {Array.from(forOurExams, ([url, r]) => (
-            <Row key={url} href={url} external title={r.title} sub={`For ${r.exams.join(", ")}`} />
+            <PaperRow key={url} url={url} title={r.title} sub={`For ${r.exams.join(", ")}`} />
           ))}
         </GroupList>
       </Section>
@@ -84,7 +88,7 @@ export default function PreviousPapersPage() {
             {papers
               .filter((p) => p.year === y)
               .map((p) => (
-                <Row key={p.url} href={p.url} external title={p.title} sub={`${y} · jkssb.nic.in`} />
+                <PaperRow key={p.url} url={p.url} title={p.title} sub={`${y} · jkssb.nic.in`} />
               ))}
           </GroupList>
         </Section>
@@ -97,4 +101,10 @@ export default function PreviousPapersPage() {
       </p>
     </div>
   );
+}
+
+/** Our page (questions, answers, timed test, link to the PDF) when we have the paper, else JKSSB's PDF. */
+function PaperRow({ url, title, sub }: { url: string; title: string; sub: string }) {
+  const own = practiceByPdf.get(key(url));
+  return own ? <Row href={`/practice/${own.slug}`} title={title} sub="With answers and a free timed test" /> : <Row href={url} external title={title} sub={sub} />;
 }

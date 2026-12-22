@@ -1,3 +1,4 @@
+import { womenAnswer } from "@/components/exam/WomenCutoffs";
 import type { ExamFacts } from "./index";
 
 // Search titles, descriptions and FAQ answers built only from verified facts.
@@ -81,6 +82,8 @@ export function examFaqJsonLd(f: ExamFacts) {
     if (om !== undefined && om !== null)
       qa.push([`What was the last cut-off for ${f.title}?`, `In the last recruitment (${f.pastCutoffs.source}), the lowest open merit (OM) marks selected${f.pastCutoffs.tables.length > 1 ? ` for ${t.label}` : ""} were ${om} out of ${f.pastCutoffs.outOf}.`]);
   }
+  const women = womenAnswer(f);
+  if (women) qa.push([`Is there a separate cut-off for women in ${f.title}?`, women]);
   return {
     "@context": "https://schema.org",
     "@type": "FAQPage",

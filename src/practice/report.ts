@@ -63,7 +63,7 @@ export function advice({ paper, s, stats, lists, tookMs, timeUp }: { paper: Pape
   if (s.wrong >= 5)
     out.push({
       title: acc < 0.6 ? "Wrong answers are costing you" : "Marks lost to wrong answers",
-      text: `${plural(s.wrong, "wrong answer")} took away ${fmtMarks(lost)} marks. You got ${Math.round(acc * 100)}% of the questions you answered right.${acc < 0.6 ? " Go through them below: the ones you were sure about show what to revise first." : ""}`,
+      text: `${plural(s.wrong, "wrong answer")} took away ${fmtMarks(lost)} marks. ${Math.round(acc * 100)}% of your answers were right.${acc < 0.6 ? " Go through them below: the ones you were sure about show what to revise first." : ""}`,
     });
 
   // Blanks: a pure guess is worth this much; ruling out one option is always better.

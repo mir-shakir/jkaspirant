@@ -15,6 +15,7 @@ import { getRankSnapshot, type RankSnapshot } from "@/content/rank-snapshots";
 import { getResultForExam, resultName, resultState } from "@/content/results";
 import { CATEGORIES, getExamFacts } from "@/content/exams";
 import { CategoryTable as FactsTable } from "@/components/exam/ExamFactsView";
+import { WomenCutoffs, womenAnswer } from "@/components/exam/WomenCutoffs";
 import { OpensIn } from "@/components/rank/OpensIn";
 import { getCutoffStats } from "@/lib/queries/rank";
 import { papersForExam } from "@/practice/papers";
@@ -58,6 +59,13 @@ function PracticeRows({ slug }: { slug: string }) {
       ))}
     </>
   );
+}
+
+/** "What about girls?" is a common follow-up in search: answer it as a question of its own. */
+function addWomenFaq(faqs: { q: string; a: string }[], examSlug: string) {
+  const f = getExamFacts(examSlug);
+  const a = f && womenAnswer(f);
+  if (a) faqs.splice(1, 0, { q: "What is the cut-off for women (girls)?", a });
 }
 
 const searchName = (t: RankExamConfig) => t.searchName ?? `${t.board} ${t.name}`;
@@ -134,6 +142,7 @@ export default async function ExpectedCutoffPage({ params }: { params: { slug: s
       a: "From the scores aspirants enter in our rank predictor, the posts in each category, and how scores have spread in past JKSSB papers. The more people share, the closer it gets.",
     },
   ];
+  addWomenFaq(faqs, exam.examSlug);
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -174,6 +183,8 @@ export default async function ExpectedCutoffPage({ params }: { params: { slug: s
 
       <CategoryTable exam={exam} data={data} cutoffs={cutoffs} headingId="table" />
       <SpreadSection exam={exam} data={data} cutoffs={cutoffs} />
+      <WomenCutoffs facts={getExamFacts(exam.examSlug)} />
+
       <PaperSection exam={exam} />
 
       <GroupList className="mt-8">
@@ -247,6 +258,7 @@ function Locked({ exam, lists }: { exam: RankExamConfig; lists: RankExamConfig[]
         .concat(multi ? ". Each list has its own merit list and cut-offs." : "."),
     },
   ];
+  addWomenFaq(faqs, exam.examSlug);
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -300,6 +312,8 @@ function Locked({ exam, lists }: { exam: RankExamConfig; lists: RankExamConfig[]
         <FactsTable columns={multi ? lists.map(listLabel) : ["Posts"]} values={lists.map(seatsOf)} />
         {multi && <p className="mt-2 text-[13px] text-[hsl(var(--muted))]">Separate merit lists: you compete only within yours.</p>}
       </section>
+
+      <WomenCutoffs facts={getExamFacts(exam.examSlug)} />
 
       <PaperSection exam={exam} />
 
@@ -363,6 +377,7 @@ async function OpenLists({ exam, lists }: { exam: RankExamConfig; lists: RankExa
       a: "From the scores aspirants enter in our rank predictor for their list, the posts in each category, and how scores have spread in past JKSSB papers. The more people share, the closer it gets.",
     },
   ];
+  addWomenFaq(faqs, exam.examSlug);
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -388,6 +403,8 @@ async function OpenLists({ exam, lists }: { exam: RankExamConfig; lists: RankExa
           <Row href={exam.answerKeyUrl} external title="Official answer key (PDF)" sub="Check your answers, then update your score" />
         </GroupList>
       )}
+
+      <WomenCutoffs facts={getExamFacts(exam.examSlug)} />
 
       <PaperSection exam={exam} />
 
@@ -455,6 +472,7 @@ function ClosedLists({ exam, lists }: { exam: RankExamConfig; lists: RankExamCon
       a: `Aspirants entered their right and wrong answers. We combined how the scores in each list spread with its posts by category, allowing for the fact that people who share scores tend to have done well.${fakes > 0 ? ` ${fakes} obviously fake scores were left out.` : ""}`,
     },
   ];
+  addWomenFaq(faqs, exam.examSlug);
   const jsonLd = [
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
     {
@@ -481,6 +499,8 @@ function ClosedLists({ exam, lists }: { exam: RankExamConfig; lists: RankExamCon
       />
 
       <ListSwitch panels={closed.map(({ t, snap }) => ({ key: t.list ?? t.examKey, label: listLabel(t), examKey: t.examKey, content: <ClosedResults exam={t} snap={snap} /> }))} />
+
+      <WomenCutoffs facts={facts} />
 
       <GroupList className="mt-8">
         {result && <Row href={`/results/${result.slug}`} title={`${resultName(result)} result ${year}`} sub={resultState(result) === "out" ? "Search by roll number or name" : resultState(result) === "declared" ? "Declared · official PDF" : "Not declared yet · where it stands"} />}
