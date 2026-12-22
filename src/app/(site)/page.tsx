@@ -10,6 +10,7 @@ import { getLatestNotifications } from "@/lib/queries/notifications";
 import { spotlight } from "@/config/spotlight";
 import { upcomingEvents } from "@/content/calendar";
 import { siteConfig } from "@/config/site";
+import { papersForExam } from "@/practice/papers";
 
 export const revalidate = 1800; // ISR: revalidate every 30 minutes
 
@@ -21,11 +22,19 @@ export const metadata = buildMetadata({
   absoluteTitle: true,
 });
 
-// The homepage answers three questions in order, and nothing else:
-// what is happening now, what is coming, and what just changed.
+// The homepage answers four questions in order, and nothing else:
+// what is happening now, what is coming, what to practise, and what just changed.
 export default async function HomePage() {
   const [exams, notifications] = await Promise.all([getAllExams(), getLatestNotifications(4)]);
   const events = upcomingEvents(4);
+  // The next exam that has a practice paper; an exam with several papers gets the one named after the post.
+  const nextPaper = upcomingEvents()
+    .filter((e) => e.kind === "exam" && e.examSlug)
+    .map((e) => {
+      const list = papersForExam(e.examSlug!);
+      return list.find((p) => e.title.includes(p.searchName.split(" ").pop()!)) ?? list[0];
+    })
+    .find(Boolean);
 
   // Site name and logo for search results.
   const websiteJsonLd = [
@@ -65,6 +74,14 @@ export default async function HomePage() {
           </GroupList>
         </Section>
       )}
+
+      <Section title="Mock tests" action={{ href: "/practice", label: "All papers" }} id="mock-tests">
+        <GroupList>
+          {/* The next exam with a paper of its own, then the biggest exam still waiting for a date. */}
+          {nextPaper && <Row href={`/practice/${nextPaper.slug}`} title={`${nextPaper.searchName} ${nextPaper.year} paper`} sub="For the next exam · detailed report at the end" />}
+          <Row href="/exams/class-iv-mts" title="Class-IV (MTS): syllabus and mock tests" sub={`${liveExams["class-iv-mts"].posts?.toLocaleString("en-IN")} posts · ${papersForExam("class-iv-mts").length} papers of a similar level`} />
+        </GroupList>
+      </Section>
 
       <Section title="Latest updates" action={{ href: "/notifications", label: "See all" }} id="latest-updates">
         {notifications.length > 0 ? (

@@ -49,7 +49,10 @@ export function Analysing({ questions, cutoffs, onDone }: { questions: number; c
   );
 }
 
-export function Report({ paper, run, lists, onRestart }: { paper: Paper; run: Run; lists: CutoffList[]; onRestart: () => void }) {
+/** Another paper for the same exam. */
+export type MorePaper = { slug: string; title: string; sub: string };
+
+export function Report({ paper, run, lists, more, onRestart }: { paper: Paper; run: Run; lists: CutoffList[]; more: MorePaper[]; onRestart: () => void }) {
   const s = useMemo(() => scorePaper(paper, run.answers), [paper, run.answers]);
   const [list, setList] = useState(0);
   const [filter, setFilter] = useState<"wrong" | "skipped" | "all">("wrong");
@@ -284,6 +287,25 @@ export function Report({ paper, run, lists, onRestart }: { paper: Paper; run: Ru
           {shown.length === 0 && <li className="text-[14.5px] text-[hsl(var(--muted))]">Nothing here.</li>}
         </ol>
       </section>
+
+      {more.length > 0 && (
+        <section className="mt-9" aria-labelledby="next-paper">
+          <h2 id="next-paper" className="text-[21px]">
+            Try the next paper
+          </h2>
+          <div className="group-list mt-3">
+            {more.map((m) => (
+              <Link key={m.slug} href={`/practice/${m.slug}/attempt`} className="row" data-event="practice_next_paper" data-event-label={m.slug}>
+                <span className="min-w-0 flex-1">
+                  <span className="block text-[15px] font-medium leading-snug">{m.title}</span>
+                  <span className="mt-0.5 block text-[13px] text-[hsl(var(--muted))]">{m.sub}</span>
+                </span>
+                <span aria-hidden className="text-[hsl(var(--muted))]">›</span>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
 
       <button type="button" className="btn-secondary mt-8 w-full" onClick={onRestart}>
         Take the test again

@@ -10,6 +10,7 @@ import jeCivil2025 from "./data/jkssb-je-civil-2025.json";
 import jeMech2023 from "./data/jkssb-je-mechanical-2023.json";
 import jeCivil2023 from "./data/jkssb-je-civil-2023.json";
 import mts2025 from "./data/jkssb-mts-2025.json";
+import matric2023 from "./data/jkssb-matric-level-2023.json";
 import matric19May2024 from "./data/jkssb-matric-level-19-may-2024.json";
 import matric23May2024 from "./data/jkssb-matric-level-23-may-2024.json";
 
@@ -86,6 +87,25 @@ export const papers: Paper[] = [
     note: "20 of them are on employability and workplace skills, which the MTS syllabus doesn't have.",
     cutoffs: [],
     questions: matric23May2024.questions as Question[],
+  },
+  {
+    slug: "jkssb-matric-level-2023",
+    searchName: "JKSSB Matric Level",
+    title: "JKSSB Matric Level 2023 question paper",
+    post: "Matric Level posts of different departments",
+    year: 2023,
+    heldOn: "2023-11-05",
+    ...constableCommon,
+    sections: sectionsOf(matric2023.questions as Question[]),
+    questionPdf: "https://jkssb.nic.in/Pdf/SET-A%20MATRIC%20LEVEL%20EXAM%2005-11-2023.pdf",
+    answerKeys: [
+      { label: "Provisional answer key (05.11.2023)", url: "https://jkssb.nic.in/Pdf/Provisional_Answer_Key_Notice_Matric_Level_Posts_05112023.pdf" },
+      { label: "Final answer key (19.11.2023)", url: "https://jkssb.nic.in/Pdf/Final_Answer_Key_Matric_Level_Posts_19112023.pdf" },
+    ],
+    forExams: ["class-iv-mts"],
+    note: "16 of them are on employability and workplace skills, which the MTS syllabus doesn't have. JKSSB dropped questions 1 and 3.",
+    cutoffs: [],
+    questions: matric2023.questions as Question[],
   },
   {
     slug: "jkp-constable-2024",
@@ -219,3 +239,18 @@ export const practiceUpdated = new Date("2026-11-30");
 export const getPaper = (slug: string) => papers.find((p) => p.slug === slug) ?? null;
 export const papersForExam = (examSlug: string) => papers.filter((p) => p.forExams.includes(examSlug));
 
+/** Papers for the same exams as this one, closest first in the registry's order. */
+export const relatedPapers = (p: Paper) => papers.filter((x) => x.slug !== p.slug && x.forExams.some((e) => p.forExams.includes(e)));
+
+/** The practice list, grouped by what people are preparing for. A new kind of exam needs a line here. */
+const GROUPS: { title: string; exams: string[] }[] = [
+  { title: "Class-IV (MTS)", exams: ["class-iv-mts"] },
+  { title: "JK Police", exams: ["constable-executive", "constable-armed-irp-sdrf", "constable-telecom-photographer", "sub-inspector", "sub-inspector-telecom"] },
+  { title: "Junior Engineer", exams: ["junior-engineer-civil", "junior-engineer-mechanical"] },
+];
+export function paperGroups() {
+  const used = new Set<string>();
+  const out = GROUPS.map((g) => ({ title: g.title, papers: papers.filter((p) => !used.has(p.slug) && p.forExams.some((e) => g.exams.includes(e)) && used.add(p.slug)) }));
+  const rest = papers.filter((p) => !used.has(p.slug));
+  return [...out, { title: "Other papers", papers: rest }].filter((g) => g.papers.length > 0);
+}

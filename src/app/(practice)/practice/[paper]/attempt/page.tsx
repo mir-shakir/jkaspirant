@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
 import { Attempt } from "@/practice/components/Attempt";
-import { fmtDuration, getPaper, papers } from "@/practice/papers";
+import { fmtDuration, getPaper, papers, relatedPapers } from "@/practice/papers";
 import { cutoffLists } from "@/practice/cutoffs";
 
 export const dynamicParams = false;
@@ -26,5 +26,5 @@ export function generateMetadata({ params }: { params: { paper: string } }): Met
 export default function AttemptPage({ params }: { params: { paper: string } }) {
   const p = getPaper(params.paper);
   if (!p) notFound();
-  return <Attempt paper={p} lists={cutoffLists(p)} />;
+  return <Attempt paper={p} lists={cutoffLists(p)} more={relatedPapers(p).slice(0, 3).map((x) => ({ slug: x.slug, title: `${x.searchName} ${x.year} paper`, sub: `${x.questions.length} questions · ${fmtDuration(x.durationMin)}` }))} />;
 }

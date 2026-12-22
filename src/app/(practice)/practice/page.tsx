@@ -1,13 +1,13 @@
-import { GroupList, PageHeader, Row } from "@/components/ui";
+import { GroupList, PageHeader, Row, Section } from "@/components/ui";
 import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
 import { siteConfig } from "@/config/site";
-import { fmtDuration, papers } from "@/practice/papers";
+import { fmtDuration, paperGroups, papers } from "@/practice/papers";
 
 export const metadata = buildMetadata({
-  title: "JKSSB Previous Year Papers: Free Practice Tests with Answers",
+  title: "JKSSB Mock Tests: Free Previous Year Papers with Answers",
   description: "Attempt official JKSSB previous year papers as timed tests, with answers checked against JKSSB's keys, negative marking and a detailed report of your strong and weak areas. Pause any time. Free, no sign-up.",
   canonicalPath: "/practice",
-  keywords: ["JKSSB practice test", "JKSSB mock test free", "JKP Constable previous year paper", "JKSSB previous year paper with answers"],
+  keywords: ["JKSSB mock test", "JKSSB MTS mock test", "JKSSB practice test", "JKSSB mock test free", "JKP Constable previous year paper", "JKSSB previous year paper with answers"],
 });
 
 export default function PracticeHome() {
@@ -31,16 +31,20 @@ export default function PracticeHome() {
         title="Practise with real JKSSB papers"
         lede="Official previous-year papers as timed tests. Pause any time, and get a detailed report at the end: strong and weak areas, marks lost to wrong answers, and how you compare with the last cut-offs."
       />
-      <GroupList className="mt-6">
-        {papers.map((p) => (
-          <Row
-            key={p.slug}
-            href={`/practice/${p.slug}`}
-            title={`${p.searchName} ${p.year} paper`}
-            sub={`${p.questions.length} questions · ${fmtDuration(p.durationMin)} · held ${new Date(p.heldOn).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" })}`}
-          />
-        ))}
-      </GroupList>
+      {paperGroups().map((g) => (
+        <Section key={g.title} title={g.title}>
+          <GroupList>
+            {g.papers.map((p) => (
+              <Row
+                key={p.slug}
+                href={`/practice/${p.slug}`}
+                title={`${p.searchName} ${p.year} paper`}
+                sub={`${p.questions.length} questions · ${fmtDuration(p.durationMin)} · held ${new Date(p.heldOn).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" })}`}
+              />
+            ))}
+          </GroupList>
+        </Section>
+      ))}
       <p className="mt-4 text-[13.5px] leading-6 text-[hsl(var(--muted))]">More papers are on the way. Your attempts stay on this phone; nothing to sign up for.</p>
     </div>
   );
