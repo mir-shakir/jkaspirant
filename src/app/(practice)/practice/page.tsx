@@ -1,7 +1,7 @@
 import { GroupList, PageHeader, Row, Section } from "@/components/ui";
 import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
 import { siteConfig } from "@/config/site";
-import { fmtDuration, paperGroups, papers } from "@/practice/papers";
+import { fmtDuration, paperGroups, papers, paperLabel, paperName } from "@/practice/papers";
 
 export const metadata = buildMetadata({
   title: "JKSSB Mock Tests: Free Previous Year Papers with Answers",
@@ -20,7 +20,7 @@ export default function PracticeHome() {
       url: `${siteConfig.url}/practice`,
       mainEntity: {
         "@type": "ItemList",
-        itemListElement: papers.map((p, i) => ({ "@type": "ListItem", position: i + 1, name: `${p.searchName} ${p.year} question paper with answers`, url: `${siteConfig.url}/practice/${p.slug}` })),
+        itemListElement: papers.map((p, i) => ({ "@type": "ListItem", position: i + 1, name: `${paperName(p)}${p.mock ? "" : " question paper with answers"}`, url: `${siteConfig.url}/practice/${p.slug}` })),
       },
     },
   ];
@@ -43,8 +43,8 @@ export default function PracticeHome() {
               <Row
                 key={p.slug}
                 href={`/practice/${p.slug}`}
-                title={`${p.searchName} ${p.year} paper`}
-                sub={`${p.questions.length} questions · ${fmtDuration(p.durationMin)} · held ${new Date(p.heldOn).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" })}`}
+                title={`${paperLabel(p)}`}
+                sub={`${p.questions.length} questions · ${fmtDuration(p.durationMin)}${p.mock ? " · from real JKSSB papers" : ` · held ${new Date(p.heldOn).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" })}`}`}
               />
             ))}
           </GroupList>

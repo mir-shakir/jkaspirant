@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 import { track } from "@/lib/analytics";
 import { OptionContent, QuestionBody } from "./QuestionText";
-import { LETTERS, fmtDuration, type Paper } from "../types";
+import { LETTERS, fmtDuration, type Paper, paperName } from "../types";
 import { type Answers, type CutoffList, scorePaper } from "../score";
 import { addToHistory } from "../report";
 import { Analysing, Report, type MorePaper } from "./Report";
@@ -147,7 +147,7 @@ export function Attempt({ paper, lists, more }: { paper: Paper; lists: CutoffLis
   if (!run) {
     return (
       <div className="page-shell max-w-xl py-6 sm:py-10">
-        <h1 className="text-[28px] leading-tight">{paper.searchName} {paper.year}: timed test</h1>
+        <h1 className="text-[28px] leading-tight">{paperName(paper)}: timed test</h1>
         <ul className="mt-4 space-y-2 text-[15px] leading-6">
           <li>{paper.questions.length} questions, {fmtDuration(paper.durationMin)}.</li>
           <li>+{paper.marksPerCorrect} for a right answer, −{paper.negative} for a wrong one, 0 if you leave it blank.</li>
@@ -204,7 +204,7 @@ export function Attempt({ paper, lists, more }: { paper: Paper; lists: CutoffLis
     return (
       <div className="page-shell max-w-xl py-6 sm:py-10">
         <p className="text-[13px] text-[hsl(var(--muted))]">
-          {paper.searchName} {paper.year}
+          {paperName(paper)}
         </p>
         <h1 className="mt-1 text-[28px] leading-tight">Test paused</h1>
         <p className="mt-3 text-[15px] leading-6">

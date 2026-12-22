@@ -1,0 +1,1574 @@
+{
+ "questions": [
+  {
+   "n": 1,
+   "section": "General Science",
+   "topic": "Biology, Health and General Science",
+   "text": "Which of the following is [u]NOT[/u] a communicable disease?",
+   "options": [
+    "Tuberculosis",
+    "Influenza",
+    "Diabetes",
+    "Ringworm"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 2,
+   "section": "General Science",
+   "topic": "Biology, Health and General Science",
+   "text": "Consider the following pairs.\nVitamin — Deficiency\nA. Vitamin A — Anaemia\nB. Vitamin C — Skin Diseases\nC. Vitamin D — Rickets\nD. Vitamin B1 — Beri Beri\nWhich of the above pairs are correctly matched?",
+   "options": [
+    "A and B",
+    "B and C",
+    "C and D",
+    "A and D"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 3,
+   "section": "General Science",
+   "topic": "Chemistry",
+   "text": "Food cans are coated with tin instead of zinc due to",
+   "options": [
+    "Zinc is costlier than tin.",
+    "Zinc is more reactive than tin.",
+    "Zinc has a higher melting point than tin.",
+    "Zinc is less reactive than tin."
+   ],
+   "answer": 1
+  },
+  {
+   "n": 4,
+   "section": "General Science",
+   "topic": "Environment and Ecology",
+   "text": "Which of the following constitute a food-chain?",
+   "options": [
+    "Grass, wheat and mango",
+    "Grass, goat and human",
+    "Goat, cow and elephant",
+    "Grass, fish and goat"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 5,
+   "section": "General Science",
+   "topic": "Physics",
+   "text": "Consider the following pairs.\nElectrical Parameter — Measuring Unit\nA. Power — Watts\nB. Current — Volt\nC. Frequency — Hertz\nD. Resistance — Ampere\nWhich of the above pairs are correctly matched?",
+   "options": [
+    "A and B",
+    "A and C",
+    "A, C and D",
+    "A and D"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 6,
+   "section": "General Science",
+   "topic": "Chemistry",
+   "text": "Consider the following pairs:\na. Sodium — 1. S\nb. Carbon — 2. Co\nc. Sulphur — 3. Na\nd. Cobalt — 4. C\nWhich of the following pairs is/are correctly matched?",
+   "options": [
+    "a-3, b-2, c-1, d-4",
+    "a-1, b-2, c-3, d-4",
+    "a-3, b-4, c-1, d-2",
+    "a-1, b-4, c-3, d-2"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 7,
+   "section": "General Science",
+   "topic": "Physics",
+   "text": "Forces that act for a limited period of time are referred to as _____________.",
+   "options": [
+    "Impulsive forces",
+    "Interval force",
+    "Short force",
+    "Interrupting force"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 8,
+   "section": "General Science",
+   "topic": "Environment and Ecology",
+   "text": "Who was the first scientist to use the term SMOG and define its layers?",
+   "options": [
+    "Nikola Tesla",
+    "Stephen Hawking",
+    "Nicolaus Copernicus",
+    "Dr. Henry Antoine"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 9,
+   "section": "General Science",
+   "topic": "Environment and Ecology",
+   "text": "Consider the following statements.\n1. Life on the earth is possible due to the greenhouse effect\n2. Increased emission of greenhouse gases is a natural process\nWhich of the above statements is/are correct:",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 10,
+   "section": "General Science",
+   "topic": "Environment and Ecology",
+   "text": "Consider the following statements.\na. There is infinite storage of fossil fuel inside the earth\nb. Sun can be taken as an inexhaustible source of energy\nc. Waste from a nuclear power plant can be easily disposed off\nWhich of the above statements is/are NOT correct?",
+   "options": [
+    "a and b",
+    "b and c",
+    "a and c",
+    "All of the above"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 11,
+   "section": "General Knowledge with Special Reference to J&K",
+   "topic": "Geography and Economy of J&K",
+   "text": "Which hill is the Vaishno Devi Mandir located on?",
+   "options": [
+    "Katra",
+    "Aru",
+    "Patnitop",
+    "Trikuta"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 12,
+   "section": "General Knowledge with Special Reference to J&K",
+   "topic": "Indian History",
+   "text": "Arrange the following in chronological order:\na. Jallianwala Bagh Massacre\nb. Dandi March\nc. Lucknow Pact\nd. Quit India Movement",
+   "options": [
+    "a, b, c, d",
+    "c, a, b, d",
+    "c, b, d, a",
+    "a, d, b, c"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 13,
+   "section": "General Knowledge with Special Reference to J&K",
+   "topic": "History and Culture of J&K",
+   "text": "The first legislature of the princely state of Jammu and Kashmir was called the",
+   "options": [
+    "Praja Sabha",
+    "Rajya Sabha",
+    "Vidhan Sabha",
+    "Maha Sabha"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 14,
+   "section": "General Knowledge with Special Reference to J&K",
+   "topic": "Geography and Economy of J&K",
+   "text": "Which of the following is [u]NOT[/u] a tributary of Jhelum River?",
+   "options": [
+    "Vishaw",
+    "Sind Nallah",
+    "Verinag",
+    "Roumushi"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 15,
+   "section": "General Knowledge with Special Reference to J&K",
+   "topic": "J&K Polity and Reorganisation",
+   "text": "As per J & K reorganisation Act, 2019, UT created without legislator is:",
+   "options": [
+    "Jammu",
+    "Jammu and Kashmir",
+    "Kargil",
+    "Ladakh"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 16,
+   "section": "General Knowledge with Special Reference to J&K",
+   "topic": "History and Culture of J&K",
+   "text": "Consider the following statements.\n1. Kud dance is performed to honour the gods ‘Lok Devtas’ as a thanks giving ritual.\n2. It is practiced on festive occasions like Eid and Ramzan days are going.\nWhich of the above statements is/are correct:",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 17,
+   "section": "General Knowledge with Special Reference to J&K",
+   "topic": "Geography and Economy of J&K",
+   "text": "Which of the places in known as the \"Gateway to the Kashmir valley\"?",
+   "options": [
+    "Jammu",
+    "Leh",
+    "Ladakh",
+    "None of the above"
+   ],
+   "answer": 3,
+   "note": "Answer changed in JKSSB's final answer key."
+  },
+  {
+   "n": 18,
+   "section": "General Knowledge with Special Reference to J&K",
+   "topic": "Geography and Economy of J&K",
+   "text": "Which pass connects Jammu and Kashmir with Ladakh?",
+   "options": [
+    "Nathu La Pass",
+    "Zoji La Pass",
+    "Rohtang Pass",
+    "Shipki La Pass"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 19,
+   "section": "General Knowledge with Special Reference to J&K",
+   "topic": "J&K Polity and Reorganisation",
+   "text": "What is the official language of Jammu and Kashmir?",
+   "options": [
+    "Hindi",
+    "Kashmiri",
+    "Urdu",
+    "English"
+   ],
+   "answer": null
+  },
+  {
+   "n": 20,
+   "section": "General Knowledge with Special Reference to J&K",
+   "topic": "Indian Geography",
+   "text": "Arrange the following states in an order from north to south:\na. Himachal Pradesh\nb. Tamil Nadu\nc. Telangana\nd. Madhya Pradesh",
+   "options": [
+    "a, b, c, d",
+    "c, a, b, d",
+    "a, d, c, b",
+    "a, d, b, c"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 21,
+   "section": "General Knowledge with Special Reference to J&K",
+   "topic": "Indian Geography",
+   "text": "Consider the following pairs:\na. Kaziranga National Park — 1. Gujarat\nb. Jim Corbett National Park — 2. Rajasthan\nc. Ranthambore National Park — 3. Uttarakhand\nd. Gir National Park — 4. Assam\nWhich of the following pairs is/are correctly matched?",
+   "options": [
+    "a-3, b-2, c-4, d-1",
+    "a-1, b-2, c-3, d-4",
+    "a-4, b-3, c-2, d-1",
+    "a-1, b-4, c-3, d-2"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 22,
+   "section": "General Knowledge with Special Reference to J&K",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "Arrange the following events in chronological order:\na. G20 Summit in India\nb. ICC World Cup Final 2023\nc. Launch of Chandrayaan 3\nd. COP28 climate summit in Dubai",
+   "options": [
+    "c, a, b, d",
+    "a, c, b, d",
+    "a, c, d, b",
+    "c, b, d, a"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 23,
+   "section": "General Knowledge with Special Reference to J&K",
+   "topic": "Indian Geography",
+   "text": "Consider the following statements:\na. Rabi crops are sowed between October and November.\nb. Rabi crops require a lot of water.\nc. Rabi crops need warm weather for growth.\nWhich of the above statements is/are correct?",
+   "options": [
+    "Only a",
+    "a and b",
+    "Only c",
+    "None of the above"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 24,
+   "section": "General Knowledge with Special Reference to J&K",
+   "topic": "Indian Polity and Economy",
+   "text": "The population growth rate means",
+   "options": [
+    "Difference between the growth of male and female",
+    "Difference between the population of urban and rural areas",
+    "No. of births per thousand persons",
+    "Difference between birth rate and death rate"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 25,
+   "section": "General Knowledge with Special Reference to J&K",
+   "topic": "Geography and Economy of J&K",
+   "text": "In which tourist places Kolahoi glacier is located?",
+   "options": [
+    "Gulmarg",
+    "Pahalgam",
+    "Sonamarg",
+    "Mansabal"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 26,
+   "section": "General Knowledge with Special Reference to J&K",
+   "topic": "Indian Geography",
+   "text": "Consider the following pairs:\nLake | State\na. Hussian Sagar | 1. Manipur\nb. Pulicate Lake | 2. Jammu and Kashmir\nc. Dal Lake | 3. Andhra Pradesh\nd. Loktak Lake | 4. Telangana\nWhich of the following pairs is/are correctly matched?",
+   "options": [
+    "a-2, b-1, c-4, d-3",
+    "a-1, b-3, c-2, d-4",
+    "a-3, b-4, c-1, d-2",
+    "a-4, b-3, c-2, d-1"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 27,
+   "section": "General Knowledge with Special Reference to J&K",
+   "topic": "Indian History",
+   "text": "Consider the following statements:\na. Ajanta caves were tagged as the UNESCO World Heritage Sites in 1983.\nb. Currently, these caves are taken care of by the Archaeological Survey of India.\nc. The caves are believed to be made in Gupta period and Vakataka, period.\nWhich of the above statements is/are correct?",
+   "options": [
+    "Only a",
+    "a and b",
+    "a and c",
+    "All of the above"
+   ],
+   "answer": 3,
+   "note": "Answer changed in JKSSB's final answer key."
+  },
+  {
+   "n": 28,
+   "section": "General Knowledge with Special Reference to J&K",
+   "topic": "Indian History",
+   "text": "Who is popularly known as the \"Grand Old Man of India\"?",
+   "options": [
+    "Bal Gangadhar Tilak",
+    "Dadabhai Naoroji",
+    "Gopal Krishna Gokhale",
+    "Mahatma Gandhi"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 29,
+   "section": "General Knowledge with Special Reference to J&K",
+   "topic": "Indian Geography",
+   "text": "Consider the following pairs:\nDam | State\na. Sardar Sarovar Dam | 1. Uttarakhand\nb. Bhavani Sagar Dam | 2. Maharashtra\nc. Koyna Dam | 3. Gujarat\nd. Tehri Dam | 4. Tamil Nadu\nWhich of the following pairs is/are correctly matched?",
+   "options": [
+    "a-2, b-1, c-4, d-3",
+    "a-1, b-2, c-3, d-4",
+    "a-3, b-4, c-2, d-1",
+    "a-4, b-3, c-2, d-1"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 30,
+   "section": "General Knowledge with Special Reference to J&K",
+   "topic": "History and Culture of J&K",
+   "text": "Consider the following pairs:\na. Founder of Dogra Dynasty | 1. Maharaja Ranjit Dev\nb. Dar-Ul-Alam | 2. Rebellion Group Head\nc. Mian Deedo | 3. Gujarat\nd. Treaty of Lahore | 4. Gulab Singh\nWhich of the following pairs is/are correctly matched?",
+   "options": [
+    "a-2, b-4, c-1, d-3",
+    "a-1, b-2, c-3, d-4",
+    "a-3, b-4, c-2, d-1",
+    "a-4, b-1, c-2, d-3"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 31,
+   "section": "Accountancy and Book Keeping",
+   "topic": "Cost, Partnership and Corporate Accounting",
+   "text": "Fixed cost is a cost:",
+   "options": [
+    "Which changes in total in proportion to changes in output",
+    "Which is partly fixed and partly variable in relation to output",
+    "Which do not change in total during a given period despise changes in output",
+    "Which remains same for each unit of output"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 32,
+   "section": "Accountancy and Book Keeping",
+   "topic": "Cost, Partnership and Corporate Accounting",
+   "text": "Calculate the prime cost from the following information:\nDirect material purchased: Rs. 1, 00,000\nDirect material consumed: Rs. 90,000\nDirect labour: Rs. 60,000\nDirect expenses: Rs. 20,000\nManufacturing overheads: Rs. 30,000",
+   "options": [
+    "Rs. 1,80,000",
+    "Rs. 2,00,000",
+    "Rs. 1,70,000",
+    "Rs. 2,10,000"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 33,
+   "section": "Accountancy and Book Keeping",
+   "topic": "Accounting Principles and Financial Statements",
+   "text": "Suppliers personal a/c are seen in the",
+   "options": [
+    "Sales Ledger",
+    "Nominal ledger",
+    "Purchases Ledger",
+    "General Ledger"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 34,
+   "section": "Accountancy and Book Keeping",
+   "topic": "Accounting Principles and Financial Statements",
+   "text": "Book Keeping is regarded as the step of accounting.",
+   "options": [
+    "Fourth",
+    "Secondary",
+    "Third",
+    "First"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 35,
+   "section": "Accountancy and Book Keeping",
+   "topic": "Accounting Principles and Financial Statements",
+   "text": "Which of the following is correct?",
+   "options": [
+    "equity = asset + liability",
+    "liability = asset + equity",
+    "asset = liability + equity",
+    "equity = liability"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 36,
+   "section": "Accountancy and Book Keeping",
+   "topic": "Accounting Principles and Financial Statements",
+   "text": "Which concept suggests the exclusion of human Resource in balance sheet?",
+   "options": [
+    "Account Concept",
+    "Money Measurement Concept",
+    "Going Concern Concept",
+    "Cost Concept"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 37,
+   "section": "Accountancy and Book Keeping",
+   "topic": "Accounting Principles and Financial Statements",
+   "text": "Which of the following procedures should an accountant follow while preparing a voucher?",
+   "options": [
+    "Verify the date, amount, signature and transaction details on the supporting documents",
+    "Confirm if an authorised signatory has approved the supporting documents",
+    "Select the type of voucher that will be used for the transaction",
+    "All of the above"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 38,
+   "section": "Accountancy and Book Keeping",
+   "topic": "Accounting Principles and Financial Statements",
+   "text": "Which of the following business documents is a proof of payment for a business transaction?",
+   "options": [
+    "Receipt",
+    "Invoice",
+    "Debit note",
+    "None of the above"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 39,
+   "section": "Accountancy and Book Keeping",
+   "topic": "Accounting Principles and Financial Statements",
+   "text": "In bank statement, cash deposited is shown as ______.",
+   "options": [
+    "debit",
+    "credit",
+    "expense",
+    "profit"
+   ],
+   "answer": 1,
+   "note": "Answer changed in JKSSB's final answer key."
+  },
+  {
+   "n": 40,
+   "section": "Accountancy and Book Keeping",
+   "topic": "Accounting Principles and Financial Statements",
+   "text": "What is “Deposit in transit” in bank reconciliation?",
+   "options": [
+    "Added to Bank Balance",
+    "Subtracted From Bank Balance",
+    "Subtracted From the Cash Book Balance",
+    "Added to Cashbook Balance"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 41,
+   "section": "Accountancy and Book Keeping",
+   "topic": "Accounting Principles and Financial Statements",
+   "text": "What type of cheques is that which is issued by a firm but not yet presented to the bank?",
+   "options": [
+    "Uncredited cheques",
+    "Outstanding cheques",
+    "Uncollected cheques",
+    "Bounced cheques"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 42,
+   "section": "Accountancy and Book Keeping",
+   "topic": "Cost, Partnership and Corporate Accounting",
+   "text": "The Public Financial Management System (PFMS) Was earlier known as",
+   "options": [
+    "Central Plan Schemes Monitoring System (CPSMS)",
+    "Controller General of Accounts (CGA)",
+    "Central Sector Scheme of Planning Commission",
+    "Core Banking System (CBS)"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 43,
+   "section": "Accountancy and Book Keeping",
+   "topic": "Accounting Principles and Financial Statements",
+   "text": "Statement of financial position produced from incomplete accounting record is commonly known as",
+   "options": [
+    "Balance sheet",
+    "Statement of affairs",
+    "Statement of financial operations",
+    "Cash flow statement"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 44,
+   "section": "Accountancy and Book Keeping",
+   "topic": "Cost, Partnership and Corporate Accounting",
+   "text": "What happens when interest on drawings is charged to partner?",
+   "options": [
+    "Credited to partner's current a/c",
+    "Not shown in current account",
+    "Debited to partner's capital a/c",
+    "None of the above"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 45,
+   "section": "Accountancy and Book Keeping",
+   "topic": "Cost, Partnership and Corporate Accounting",
+   "text": "M and N are two partners sharing profit and losses in 3:2 ratio. They admit P as a new partner with 1/5th share. What will be the new profit-sharing ratio?",
+   "options": [
+    "12:4:7",
+    "12:8:5",
+    "12:5:8",
+    "8:5:12"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 46,
+   "section": "Accountancy and Book Keeping",
+   "topic": "Accounting Principles and Financial Statements",
+   "text": "The method of transferring items from a journal into their respective ledger accounts or journals is known as.",
+   "options": [
+    "Balancing",
+    "Arithmetic",
+    "Entry",
+    "Posting"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 47,
+   "section": "Accountancy and Book Keeping",
+   "topic": "Cost, Partnership and Corporate Accounting",
+   "text": "When audit is undertaken to check the financial controls and irregularities in the organization, it is which type of audit?",
+   "options": [
+    "System audit",
+    "Compliance audit",
+    "Internal audit",
+    "Statutory audit"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 48,
+   "section": "Accountancy and Book Keeping",
+   "topic": "Accounting Principles and Financial Statements",
+   "text": "Current Ratio = ______.",
+   "options": [
+    "Current assets / Current liabilities",
+    "Fixed assets / Current liabilities",
+    "Debt / Current assets",
+    "Debt / Equity"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 49,
+   "section": "Accountancy and Book Keeping",
+   "topic": "Accounting Principles and Financial Statements",
+   "text": "A bank pass book is a copy of",
+   "options": [
+    "The cash column of a customer's cash book",
+    "The bank column of a customer's cash book",
+    "The customer account in the bank's ledger",
+    "The debtor's account in the bank's ledger"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 50,
+   "section": "Accountancy and Book Keeping",
+   "topic": "Accounting Principles and Financial Statements",
+   "text": "Trial balance helps to check the accuracy of the:",
+   "options": [
+    "Balance sheet",
+    "Ledger",
+    "Journals",
+    "Cash flow statement"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 51,
+   "section": "Accountancy and Book Keeping",
+   "topic": "Accounting Principles and Financial Statements",
+   "text": "Which of the following entities generally prepare their books of accounts under single entry system?",
+   "options": [
+    "Joint stock companies",
+    "Sole traders",
+    "Government organisations",
+    "Not-for-profit organisations"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 52,
+   "section": "Accountancy and Book Keeping",
+   "topic": "Taxation and GST",
+   "text": "GST is a consumption of goods and service tax based on.",
+   "options": [
+    "Development",
+    "Dividend",
+    "Duration",
+    "Destination"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 53,
+   "section": "Accountancy and Book Keeping",
+   "topic": "Cost, Partnership and Corporate Accounting",
+   "text": "What does financial leverage measure?",
+   "options": [
+    "No change with EBIT and EPS",
+    "The sensibility of EBIT with % change with respect to output",
+    "The sensibility of EPS w.r.t % change in the EBIT level",
+    "% variation in the level of production"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 54,
+   "section": "Accountancy and Book Keeping",
+   "topic": "Taxation and GST",
+   "text": "Finance Bill becomes the Finance Act when it is passed by.",
+   "options": [
+    "Lok Sabha",
+    "Both Lok Sabha and Rajya Sabha",
+    "Both House of Parliament and signed by President.",
+    "Both House of Parliament and signed by Prime Minister."
+   ],
+   "answer": 2,
+   "note": "Answer changed in JKSSB's final answer key."
+  },
+  {
+   "n": 55,
+   "section": "Accountancy and Book Keeping",
+   "topic": "Taxation and GST",
+   "text": "Income which accrue or arise outside India & also received outside India is taxable in case of .",
+   "options": [
+    "Resident and Ordinary Resident",
+    "Resident but not Ordinary Resident",
+    "Non Resident",
+    "Resident and Ordinary Resident and Resident but not Ordinary Resident"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 56,
+   "section": "Accountancy and Book Keeping",
+   "topic": "Taxation and GST",
+   "text": "Which of the following is/are included in definition of \"Goods\" as defined under section 2(52) of the CGST Act, 2017-",
+   "options": [
+    "Money",
+    "Actionable claim",
+    "Securities",
+    "Bonds"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 57,
+   "section": "Accountancy and Book Keeping",
+   "topic": "Taxation and GST",
+   "text": "Amount payable at the time of closure or opting out of National Pension Scheme referred to in section 80CCD shall be exempt to the extent of total amount payable.",
+   "options": [
+    "30%",
+    "100%",
+    "40%",
+    "25%"
+   ],
+   "answer": null
+  },
+  {
+   "n": 58,
+   "section": "Accountancy and Book Keeping",
+   "topic": "Cost, Partnership and Corporate Accounting",
+   "text": "Goodwill of a firm of X and Y is valued at Rs. 30,000. It is appearing in the books at Rs. 12,000. Z is admitted for 1/4 share. What amount he is supposed to bring for goodwill?",
+   "options": [
+    "3,000",
+    "4,500",
+    "7,500",
+    "10,500"
+   ],
+   "answer": 2,
+   "note": "Answer changed in JKSSB's final answer key."
+  },
+  {
+   "n": 59,
+   "section": "Accountancy and Book Keeping",
+   "topic": "Taxation and GST",
+   "text": "Assertion (A): If the interest is payable outside India, tax must be deducted at source.\nReason (R): If tax has not been deducted at source, the amount paid as interest will not be allowed as a deduction in computing business income.\nSelect the correct answer from the code given below:",
+   "options": [
+    "Both (A) and (R) are correct and (R) is the correct explanation of (A).",
+    "(A) and (R) both are correct but (R) is not the correct explanation of (A).",
+    "(A) is correct but (R) is wrong.",
+    "(A) is wrong but (R) is correct."
+   ],
+   "answer": 0
+  },
+  {
+   "n": 60,
+   "section": "Accountancy and Book Keeping",
+   "topic": "Cost, Partnership and Corporate Accounting",
+   "text": "From the following information, find out the number of units that must be sold by the firm to earn profit of Rs. 1, 80,000 per year.\nSales price: Rs. 25 per unit\nVariable manufacturing costs - Rs. 12 per unit\nVariable selling costs - Rs. 3 per unit\nFixed factory overheads - Rs. 5, 00,000\nFixed selling costs - Rs. 3, 00,000",
+   "options": [
+    "60,000 units",
+    "88,000 units",
+    "98,000 units",
+    "1,00,000 units"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 61,
+   "section": "General English",
+   "topic": "Synonyms and Antonyms",
+   "text": "A snake in the grass",
+   "options": [
+    "Secret of hidden enemy",
+    "Unforgotten happening",
+    "Unrecognizable danger",
+    "Unreliable person"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 62,
+   "section": "General English",
+   "topic": "Synonyms and Antonyms",
+   "text": "Synonym of ADMONISH",
+   "options": [
+    "Threaten",
+    "Praise",
+    "Shallow",
+    "Appeal"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 63,
+   "section": "General English",
+   "topic": "Synonyms and Antonyms",
+   "text": "Antonym of AGONY",
+   "options": [
+    "Pleasure",
+    "Bliss",
+    "Ecstasy",
+    "Fear"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "note": "JKSSB's final answer key accepts more than one option."
+  },
+  {
+   "n": 64,
+   "section": "General English",
+   "topic": "Sentence Rearrangement",
+   "text": "Rearrange the jumbled phrases in meaningful references.\n1. Are tree from\n2. Grow abundantly\n3. Low plants\n4. Tundra region\n5. During the short summer\n6. Like mosses and clinches\n7. And\n8. Ice",
+   "options": [
+    "3, 6, 2, 5, 7, 4, 1, 8",
+    "4, 1, 8, 5, 7, 3, 6, 2",
+    "5, 3, 6, 2, 7, 4, 1, 8",
+    "5, 4, 1, 8, 7, 2, 3, 6"
+   ],
+   "answer": null
+  },
+  {
+   "n": 65,
+   "section": "General English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Insert proper preposition in the sentence.\nHe hinted ______ some loss of treasure.",
+   "options": [
+    "Of",
+    "for",
+    "with",
+    "at"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 66,
+   "section": "General English",
+   "topic": "Active and Passive Voice",
+   "text": "Choose the correct option\nThe boys were playing cricket.",
+   "options": [
+    "Cricket had been played by the boys.",
+    "Cricket has been played by the boys.",
+    "Cricket was played by the boys.",
+    "Cricket was being played by the boys."
+   ],
+   "answer": 3
+  },
+  {
+   "n": 67,
+   "section": "General English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Fill in the blanks with the suitable article.\n“The Sun rises in the east and sets in _____ west”.",
+   "options": [
+    "a",
+    "an",
+    "the",
+    "Are"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 68,
+   "section": "General English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Choose the correct option.\n“If had left early like every time else did, I _____ sitting here, now listening to all this rubbish”.",
+   "options": [
+    "May not be",
+    "may be",
+    "wouldn't be",
+    "was"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 69,
+   "section": "General English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Pick out the clause in the following sentence.\n“Neha Played when Evening came”",
+   "options": [
+    "Neha Played",
+    "When Evening Came",
+    "Played when evening",
+    "Evening came"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 70,
+   "section": "General English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "He said to us, “why are you all sitting about there doing nothing”?",
+   "options": [
+    "He asked us why are all we sitting about there doing nothing.",
+    "He asked us why are we all sitting about there doing nothing.",
+    "He asked us why we were all sitting about there doing nothing.",
+    "He asked us why were we all sitting about there doing nothing."
+   ],
+   "answer": 2
+  },
+  {
+   "n": 71,
+   "section": "Statistics",
+   "topic": "Statistics, Probability and Demography",
+   "text": "Secondary data is primarily sourced from:",
+   "options": [
+    "Original research studies",
+    "Publicly available databases",
+    "Personal interviews",
+    "Laboratory experiments"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 72,
+   "section": "Statistics",
+   "topic": "Statistics, Probability and Demography",
+   "text": "What is an example of primary data collection method?",
+   "options": [
+    "Surveying existing research papers",
+    "Reviewing census data",
+    "Analyzing historical records",
+    "Conducting interviews and surveys"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 73,
+   "section": "Statistics",
+   "topic": "Statistics, Probability and Demography",
+   "text": "Consider the following statements regarding questionnaire preparation:\na. Questionnaires collect data by asking people to respond to different set of questions.\nb. The validity and reliability of the data you collect and the response rate you achieve depend largely on the design of your questions.\nc. Collect the data without a pilot test of all questionnaires.\nd. When designing your questionnaire you should consider the wording of individual questions prior to the order in which they appear.\nWhich of the following statement is correct?",
+   "options": [
+    "a and b",
+    "b and c",
+    "a and d",
+    "b and d"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 74,
+   "section": "Statistics",
+   "topic": "Statistics, Probability and Demography",
+   "text": "Which of the following statement regarding tabulation is FALSE?",
+   "options": [
+    "Tabulation allows for the presentation of complicated data.",
+    "Tabulation is a prerequisite for diagrammatic representation of data.",
+    "Statistical analysis of data necessarily involves tabulation.",
+    "Tabulation facilitates comparison between rows and not columns"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 75,
+   "section": "Statistics",
+   "topic": "Statistics, Probability and Demography",
+   "text": "Eight randomly selected college students were asked to state the number of hours they slept the previous night. The resulting data values are 4,8,7,5,3,7,7,3.\nArrange the following values in decreasing order:\na. Mean of sleeping hours of the students\nb. Median of sleeping hours of the students\nc. Mode of sleeping hours of the students\nd. Number of random Sample",
+   "options": [
+    "a, b, c, d",
+    "a, d, b, c",
+    "d, c, b, a",
+    "c, b, d, a"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 76,
+   "section": "Statistics",
+   "topic": "Statistics, Probability and Demography",
+   "text": "Consider the following statements regarding probabilities:\nP: Probabilities can never add up to more than one.\nQ: Probabilities of mutually exclusive events always add up to one.\nR: Probabilities can never be zero\nS: Probabilities are always positive\nWhich of the following statement is correct?",
+   "options": [
+    "P and S",
+    "S only",
+    "P, R, and S",
+    "P, Q, R and S"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 77,
+   "section": "Statistics",
+   "topic": "Statistics, Probability and Demography",
+   "text": "In a class of 100 students, every student must pick exactly one sport to play. 28 students pick Football, 27 students pick Kho-Kho, 33 students pick volleyball and 12 students pick cricket. 23 boys play cricket, and 13 boys play volleyball. Meanwhile out of a total 40 girls, 13 girls play Kho-Kho.\na. Boys who play Kho-Kho | 1. 2\nb. Girls who play cricket | 2. 10\nc. Boys who play cricket | 3. 14\nd. Total number of boys | 4. 40\n| 5. 60\nWhich of the pairs given above is/are correctly matched?",
+   "options": [
+    "a-1 , b-2 , c-3 , d-5",
+    "a-3 , b-1 , c-2 , d-4",
+    "a-3 , b-1 , c-4 , d-5",
+    "a-3 , b-1 , c-2, d-5"
+   ],
+   "answer": null
+  },
+  {
+   "n": 78,
+   "section": "Statistics",
+   "topic": "Statistics, Probability and Demography",
+   "text": "An economist estimated that a commodity Y had a price index of 10, calculated for 1993 with a base year of 1990, and a quantity index of 0.5 when calculated for 1990 with a base year of 1993. What is the Fisher Ideal Value Index for 1993 with the base year taken to be 1990?",
+   "options": [
+    "5",
+    "10.5",
+    "20",
+    "15"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 79,
+   "section": "Statistics",
+   "topic": "Statistics, Probability and Demography",
+   "text": "One of the features of the census is:",
+   "options": [
+    "Defining boundaries",
+    "Simultaneity",
+    "Employment of census-workers",
+    "Homogeneity"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 80,
+   "section": "Statistics",
+   "topic": "Statistics, Probability and Demography",
+   "text": "Consider the following statements regarding Measures of Mortality:\na. Gross Reproduction Rate | 1. Reduces the reproduction rates\nb. Age-Specific Fertility Rate | 2. Affected by mortality rates\nc. Net Reproduction Rate | 3. Has modal value between 20 and 25\nd. Maternal Mortality Rate | 4. Is measured per 1000 live births.\n| 5. Measures the number of daughters over a lifetime.\nWhich of the pairs given above is/are correctly matched?",
+   "options": [
+    "a-5, b-3, c-2, d-1",
+    "a-5, b-3, c-4, d-2",
+    "a-5, b-3, c-2, d-4",
+    "a-3, b-5, c-2, d-1"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 81,
+   "section": "Mathematics",
+   "topic": "Arithmetic and Word Problems",
+   "text": "The interest on Rs.54,000 loan for nine months at 8% interest per year is",
+   "options": [
+    "1340",
+    "2430",
+    "3240",
+    "4230"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 82,
+   "section": "Mathematics",
+   "topic": "Algebra, Calculus and Linear Algebra",
+   "text": "Tom and Jerry went to a restaurant for dinner. Tom ordered 2 hamburgers and 1 soft drinks, totalling Rs.70. Jerry ordered 1 hamburgers and 2 soft drinks, totalling Rs.50. Then the cost of one hamburger and one soft drink are",
+   "options": [
+    "Hamburger – Rs.10, Soft Drink – Rs.30",
+    "Hamburger – Rs.30, Soft Drink – Rs.10",
+    "Hamburger – Rs.15, Soft Drink – Rs.25",
+    "Hamburger – Rs.25, Soft Drink – Rs.15"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 83,
+   "section": "Mathematics",
+   "topic": "Algebra, Calculus and Linear Algebra",
+   "text": "Consider the following statements:\na. The number of ways to arrange the letters of the word “PEPPER” is 60\nb. In a group of 20 people, the number of ways to select a committee of 3 members where the order doesn't matter is . C(20, 3).\nc. The expansion of (2+x)³ using binomial theorem is 8+6x+12x²+x³.\nd. The number of ways 3 boys and 3 girls are sit in a row is 360.\nWhich of the following statement is correct?",
+   "options": [
+    "c and d",
+    "b and c",
+    "a and b",
+    "d and a"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 84,
+   "section": "Mathematics",
+   "topic": "Algebra, Calculus and Linear Algebra",
+   "text": "Consider the following statements:\na. The limit of (x² − 1)/(x − 1) as x approaches 1 is 0.\nb. If f(x) = 1/x, then the derivative of f(x) with respect to x is 1/x².\nc. The limit of (eˣ − 1)/x as x approaches 0 is 1.\nd. The limit definition of a derivative for a function f(x) is lim(h→0) (f(x+h) − f(x))/h.\nWhich of the following statement is correct?",
+   "options": [
+    "b and c",
+    "a and b",
+    "d and a",
+    "c and d"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 85,
+   "section": "Mathematics",
+   "topic": "Algebra, Calculus and Linear Algebra",
+   "text": "Let A = {x : x ∈ ℝ, |x| < 1}, B = {x : x ∈ ℝ, |x − 1| ≥ 1} and A ∪ B = ℝ \\ D, then the set D is",
+   "options": [
+    "{x ∈ ℝ : 1 ≤ x < 2}",
+    "{x ∈ ℝ : 1 < x ≤ 2}",
+    "{x ∈ ℝ : 0 ≤ x ≤ 2}",
+    "{x ∈ ℝ : 1 ≤ x ≤ 2}"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 86,
+   "section": "Mathematics",
+   "topic": "Algebra, Calculus and Linear Algebra",
+   "text": "Consider the following pairs:\na. F = {(x, y) ∈ ℝ × ℝ : x² + y = 2} | 1. F ∘ F = {(x, z) ∈ ℝ × ℝ : z = 4x + 3}\nb. F = {(x, y) ∈ ℝ × ℝ : x² + y² = 25} | 2. F increasing on (0, ∞), but not on ℝ\nc. F = {(x, y) ∈ ℝ × ℝ : y = 2x + 1} | 3. F is one-one but not onto\nd. F = {(x, y) ∈ ℝ × ℝ : y = x²} | 4. Range of F = [−2, ∞)\n| 5. F is not a function\nWhich of the pairs given above is/are correctly matched?",
+   "options": [
+    "a - 1, b - 2, c - 3, d - 5",
+    "a - 2, b - 1, c - 5, d - 4",
+    "a - 3, b - 4, c - 1, d - 2",
+    "a - 4, b - 5, c - 1, d - 2"
+   ],
+   "answer": null
+  },
+  {
+   "n": 87,
+   "section": "Mathematics",
+   "topic": "Algebra, Calculus and Linear Algebra",
+   "text": "Consider the following pairs:\na. Square matrix has two identical rows | 1. Determinant = 1\nb. 3×3 Identity matrix | 2. Determinant = 4\nc. 3×3 diagonal matrix with diagonal entries 1, 2 and 3 | 3. Determinant = 0\nd. P and Q are two 3×3 matrices with det(P) = 2 and det (Q) = 4. Then the determinant of PQᵀ is | 4. Determinant = 6\n| 5. Determinant = 8\nWhich of the pairs given above is/are correctly matched?",
+   "options": [
+    "a - 3, b - 1, c - 4, d - 5",
+    "a - 3, b - 2, c - 5, d - 1",
+    "a - 4, b - 1, c - 2, d - 5",
+    "a - 1, b - 2, c - 3, d - 4"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 88,
+   "section": "Mathematics",
+   "topic": "Statistics, Probability and Demography",
+   "text": "Arrange the following events in increasing order of probability:\na. Picking a diamond from a well-shuffled deck of 52 playing cards.\nb. Drawing a King from a standard deck of 52 cards.\nc. Rolling a number between 1 and 6 on a fair six-sided die.\nd. Getting heads on a fair coin toss.",
+   "options": [
+    "a, b, d, c",
+    "c, a, d, b",
+    "b, a, d, c",
+    "d, a, c, b"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 89,
+   "section": "Mathematics",
+   "topic": "Algebra, Calculus and Linear Algebra",
+   "text": "The area of the triangle determined by the three points A(1, 2, 3), B(3, 2, 1), and C(2, 4, 5) is",
+   "options": [
+    "√20",
+    "√23",
+    "√26",
+    "√29"
+   ],
+   "answer": null
+  },
+  {
+   "n": 90,
+   "section": "Mathematics",
+   "topic": "Algebra, Calculus and Linear Algebra",
+   "text": "The unit vector having the opposite direction of the vector (1, −1) is",
+   "options": [
+    "(1/√2)(1, −1)",
+    "(−1/√2)(1, −1)",
+    "(−1, 1)",
+    "(1, −1)"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 91,
+   "section": "General Economics",
+   "topic": "Economics and Monetary Policy",
+   "text": "Which of the below statement is correct?",
+   "options": [
+    "Microeconomics is primarily concerned with the overall economy.",
+    "Individual markets are the focus of macroeconomics.",
+    "Governments do not have any control over market prices.",
+    "When economists study a market's price, their main goal is to figure out why the price is what it is and how it might change."
+   ],
+   "answer": 3
+  },
+  {
+   "n": 92,
+   "section": "General Economics",
+   "topic": "Economics and Monetary Policy",
+   "text": "What is the meaning of a ‘Mixed Economy’?",
+   "options": [
+    "Traditional and modern industries",
+    "Both the public and private sectors are involved",
+    "Involvement of both foreign and domestic investors",
+    "Subsistence and commercial farming"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 93,
+   "section": "General Economics",
+   "topic": "Economics and Monetary Policy",
+   "text": "Which of the following is the relation that the law of demand defines?",
+   "options": [
+    "Income and price of a commodity",
+    "Price and quantity of a commodity",
+    "Income and quantity demanded",
+    "Quantity demanded and quantity supplied"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 94,
+   "section": "General Economics",
+   "topic": "Economics and Monetary Policy",
+   "text": "What is Gross Domestic Product?",
+   "options": [
+    "The total value of goods and services manufactured in the country.",
+    "The total value of all the transactions in the country.",
+    "The reduction in the total value of goods and services produced in the country.",
+    "The monetary value of all finished goods and services made within a country during a specific period."
+   ],
+   "answer": 3
+  },
+  {
+   "n": 95,
+   "section": "General Economics",
+   "topic": "Indian Polity and Economy",
+   "text": "‘Agreement on Technical Barriers to Trade (TBT)’ is related with which institution?",
+   "options": [
+    "World Bank",
+    "NITI Aayog",
+    "World Trade Organization",
+    "World Economic Forum"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 96,
+   "section": "General Economics",
+   "topic": "Economics and Monetary Policy",
+   "text": "Commercial Paper (CP) is an unsecured money market instrument issued in the form of a _____?",
+   "options": [
+    "Cheque",
+    "Bill of Exchange",
+    "Demand Draft",
+    "Promissory Note"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 97,
+   "section": "General Economics",
+   "topic": "Economics and Monetary Policy",
+   "text": "Bank rate is the rate at which the RBI extends credit to the",
+   "options": [
+    "Government of India",
+    "Foreign countries",
+    "Commercial Banks",
+    "State Governments"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 98,
+   "section": "General Economics",
+   "topic": "Indian Polity and Economy",
+   "text": "Which five year plan of India was based on Mahalanobis model?",
+   "options": [
+    "First",
+    "Second",
+    "Third",
+    "Fourth"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 99,
+   "section": "General Economics",
+   "topic": "Economics and Monetary Policy",
+   "text": "Which is not one of the four main factors of production?",
+   "options": [
+    "Land",
+    "Labour",
+    "Manufacturing",
+    "Capital"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 100,
+   "section": "General Economics",
+   "topic": "Economics and Monetary Policy",
+   "text": "What does the Lorenz curve represent?",
+   "options": [
+    "Taxable income elasticity",
+    "Relationship between the price of a certain commodity and its demand",
+    "Income distribution",
+    "Rate of employment"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 101,
+   "section": "General Science",
+   "topic": "Physics",
+   "text": "The thrust on the rocket is:",
+   "options": [
+    "In the same direction of the rocket",
+    "In the opposite direction of the rocket",
+    "At 90° to the direction of the rocket",
+    "None of the above"
+   ],
+   "answer": 0,
+   "note": "Answer changed in JKSSB's final answer key."
+  },
+  {
+   "n": 102,
+   "section": "General Science",
+   "topic": "Physics",
+   "text": "What causes the twinkling of stars?",
+   "options": [
+    "Atmospheric refraction of starlight",
+    "Dispersion of starlight",
+    "Scattering of starlight",
+    "Prism effect"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 103,
+   "section": "General Science",
+   "topic": "Physics",
+   "text": "Who invented the Light Bulb?",
+   "options": [
+    "Thomas Edison",
+    "Eli Whitley",
+    "Alister Hardy",
+    "Michael Faraday"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 104,
+   "section": "General Science",
+   "topic": "Biology, Health and General Science",
+   "text": "The Bacille Calmette-Guerin vaccine (popularly called BCG vaccine) is a vaccine to prevent which of these diseases?",
+   "options": [
+    "Tuberculosis",
+    "Polio",
+    "Thyroid",
+    "Jaundice"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 105,
+   "section": "General Science",
+   "topic": "Biology, Health and General Science",
+   "text": "Name the hardest material present in the body?",
+   "options": [
+    "Dentin",
+    "Bone-marrow",
+    "Enamel",
+    "Femur"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 106,
+   "section": "General Science",
+   "topic": "Chemistry",
+   "text": "Which is the most malleable metal?",
+   "options": [
+    "Gold",
+    "Copper",
+    "Silver",
+    "Aluminum"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 107,
+   "section": "General Science",
+   "topic": "Chemistry",
+   "text": "What is dry ice?",
+   "options": [
+    "Liquid Nitrogen",
+    "Water ice",
+    "Solid Carbon dioxide",
+    "Frozen ethanol"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 108,
+   "section": "General Science",
+   "topic": "Chemistry",
+   "text": "What is the common name of Calcium Hypochlorite?",
+   "options": [
+    "Heavy water",
+    "Bleaching powder",
+    "Baking soda",
+    "Baking powder"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 109,
+   "section": "General Science",
+   "topic": "Physics",
+   "text": "The washing machine works on the principle of which of the following?",
+   "options": [
+    "Dialysis",
+    "Diffusion",
+    "Reverse Osmosis",
+    "Centrifugation"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 110,
+   "section": "General Science",
+   "topic": "Physics",
+   "text": "‘Short-sight’ in human eye can be corrected by using proper",
+   "options": [
+    "Convex Lens",
+    "Concave Lens",
+    "Cylindrical Lens",
+    "Bifocal Lens"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 111,
+   "section": "Knowledge of Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Which of the following memory is used for storing software that does not need updates?",
+   "options": [
+    "Flash memory",
+    "ROM",
+    "SRAM",
+    "DRAM"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 112,
+   "section": "Knowledge of Computers",
+   "topic": "Internet and Networking",
+   "text": "Which of the following is an antivirus?",
+   "options": [
+    "Trojan Horse",
+    "Worms",
+    "Macro Virus",
+    "Norton"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 113,
+   "section": "Knowledge of Computers",
+   "topic": "Office Software and Shortcuts",
+   "text": "The term FLOSS is associated with",
+   "options": [
+    "Non-Open Source software",
+    "Proprietary software",
+    "Open source software",
+    "None of the above"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 114,
+   "section": "Knowledge of Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Daisy wheel printer is what type of printer?",
+   "options": [
+    "Non impact",
+    "Impact",
+    "Laser",
+    "Line Printer"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 115,
+   "section": "Knowledge of Computers",
+   "topic": "Internet and Networking",
+   "text": "Which of the following cloud storage service owned by Microsoft?",
+   "options": [
+    "I cloud",
+    "One drive",
+    "Floppy drive",
+    "Google drive"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 116,
+   "section": "Knowledge of Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Storage of firmware is ______.",
+   "options": [
+    "Cache Memory",
+    "RAM",
+    "External",
+    "ROM"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 117,
+   "section": "Knowledge of Computers",
+   "topic": "Internet and Networking",
+   "text": "In IT Act 2000, which section deals with the punishment for cyber terrorism?",
+   "options": [
+    "66 (A)",
+    "66(B)",
+    "66 (F)",
+    "45(F)"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 118,
+   "section": "Knowledge of Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Digital signature service that has been launched on Aadhar platform is called ______.",
+   "options": [
+    "DigiSign Desk",
+    "eSign Desk",
+    "Online Sign Desk",
+    "Google Sign Desk"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 119,
+   "section": "Knowledge of Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "What does “Smart Governance” involve?",
+   "options": [
+    "Making governance processes complicated",
+    "Integrating IT to improve service delivery and decision-making",
+    "Avoiding technological advancements",
+    "Reducing transparency in government activities"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 120,
+   "section": "Knowledge of Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "The “UMANG” app allows citizens to access:",
+   "options": [
+    "Virtual reality games",
+    "Streaming movies",
+    "Government services and information",
+    "Online fitness classes"
+   ],
+   "answer": 2
+  }
+ ]
+}

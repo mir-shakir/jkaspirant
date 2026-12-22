@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
 import { Attempt } from "@/practice/components/Attempt";
-import { fmtDuration, getPaper, papers, relatedPapers } from "@/practice/papers";
+import { fmtDuration, getPaper, papers, relatedPapers, paperLabel, paperName } from "@/practice/papers";
 import { cutoffLists } from "@/practice/cutoffs";
 
 export const dynamicParams = false;
@@ -16,8 +16,8 @@ export function generateMetadata({ params }: { params: { paper: string } }): Met
   const p = getPaper(params.paper);
   if (!p) return {};
   return buildMetadata({
-    title: `${p.searchName} ${p.year} timed test`,
-    description: `Attempt the ${p.searchName} ${p.year} paper in ${fmtDuration(p.durationMin)} with negative marking.`,
+    title: `${paperName(p)} timed test`,
+    description: `Attempt the ${paperLabel(p)} in ${fmtDuration(p.durationMin)} with negative marking.`,
     canonicalPath: `/practice/${p.slug}/attempt`,
     noIndex: true,
   });
@@ -26,5 +26,5 @@ export function generateMetadata({ params }: { params: { paper: string } }): Met
 export default function AttemptPage({ params }: { params: { paper: string } }) {
   const p = getPaper(params.paper);
   if (!p) notFound();
-  return <Attempt paper={p} lists={cutoffLists(p)} more={relatedPapers(p).slice(0, 3).map((x) => ({ slug: x.slug, title: `${x.searchName} ${x.year} paper`, sub: `${x.questions.length} questions · ${fmtDuration(x.durationMin)}` }))} />;
+  return <Attempt paper={p} lists={cutoffLists(p)} more={relatedPapers(p).slice(0, 3).map((x) => ({ slug: x.slug, title: `${paperLabel(x)}`, sub: `${x.questions.length} questions · ${fmtDuration(x.durationMin)}` }))} />;
 }

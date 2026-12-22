@@ -18,7 +18,7 @@ import { CategoryTable as FactsTable } from "@/components/exam/ExamFactsView";
 import { WomenCutoffs, womenAnswer } from "@/components/exam/WomenCutoffs";
 import { OpensIn } from "@/components/rank/OpensIn";
 import { getCutoffStats } from "@/lib/queries/rank";
-import { papersForExam } from "@/practice/papers";
+import { papersForExam, paperLabel } from "@/practice/papers";
 import { expectedCutoffs } from "@/lib/rank";
 import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
 
@@ -55,7 +55,7 @@ function PracticeRows({ slug }: { slug: string }) {
   return (
     <>
       {papersForExam(slug).map((pp) => (
-        <Row key={pp.slug} href={`/practice/${pp.slug}`} title={`Practise the ${pp.searchName} ${pp.year} paper`} sub={`Timed test, answers and your score against the ${pp.year} cut-off`} />
+        <Row key={pp.slug} href={`/practice/${pp.slug}`} title={`${pp.mock ? paperLabel(pp) : `Practise the ${paperLabel(pp)}`}`} sub={`Timed test, answers and your score against the ${pp.year} cut-off`} />
       ))}
     </>
   );
