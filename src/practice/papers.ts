@@ -9,6 +9,7 @@ import photographer2024 from "./data/jkp-constable-photographer-2024.json";
 import jeCivil2025 from "./data/jkssb-je-civil-2025.json";
 import jeMech2023 from "./data/jkssb-je-mechanical-2023.json";
 import jeCivil2023 from "./data/jkssb-je-civil-2023.json";
+import mts2025 from "./data/jkssb-mts-2025.json";
 
 import type { Paper, Question } from "./types";
 
@@ -29,6 +30,24 @@ function sectionsOf(questions: Question[]): [string, number][] {
 const constableCommon = { series: "A", durationMin: 120, marksPerCorrect: 1, negative: 0.25 };
 
 export const papers: Paper[] = [
+  {
+    slug: "jkssb-mts-2025",
+    searchName: "JKSSB MTS",
+    title: "JKSSB MTS 2025 question paper",
+    post: "Multi-Tasking Staff (MTS), Gardener, Farash, Traffic Orderly, Masalchi and Khansama-III",
+    year: 2025,
+    heldOn: "2025-06-29",
+    ...constableCommon,
+    sections: sectionsOf(mts2025.questions as Question[]),
+    questionPdf: "https://jkssb.nic.in/Pdf/SET-A%20MULTIPE%20POSTS.pdf",
+    answerKeys: [
+      { label: "Provisional answer key (29.06.2025)", url: "https://jkssb.nic.in/Pdf/PROV_ANS_KEY_29.06.2025.pdf" },
+      { label: "Final answer key (04.08.2025)", url: "https://jkssb.nic.in/Pdf/Final_answerkey_29062025_05082025.pdf" },
+    ],
+    forExams: ["class-iv-mts"],
+    cutoffs: [],
+    questions: mts2025.questions as Question[],
+  },
   {
     slug: "jkp-constable-2024",
     searchName: "JKP Constable",

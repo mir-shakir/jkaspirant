@@ -30,7 +30,9 @@ const questions = d.questions.map((x) => {
   const underlined = (x.flags || []).flatMap((f) => [...String(f).matchAll(/underlined[^"]*"([^"]+)"/g)].map((m) => m[1]));
   let text = x.text;
   for (const w of underlined) text = text.replace(new RegExp(`(?<![\\w\\]])${w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![\\w\\[])`), `[u]${w}[/u]`);
-  const q = { n: x.n, section: x.section, text, options: L.map((k) => x.options[k]), answer: toIdx(x.answer) };
+  // Words the question calls "bold".
+  for (const w of (x.flags || []).flatMap((f) => [...String(f).matchAll(/^bold[^"]*"([^"]+)"/g)].map((m) => m[1]))) text = text.replace(w, `[b]${w}[/b]`);
+  const q = { n: x.n, section: x.section, ...(x.topic ? { topic: x.topic } : {}), text, options: L.map((k) => x.options[k]), answer: toIdx(x.answer) };
   if (x.has_figure) {
     const fig = `q${pad(x.n)}.png`;
     if (figs.includes(fig)) q.figure = `/practice/${slug}/${fig}`;

@@ -1,12 +1,12 @@
 import Image from "next/image";
 import type { Question } from "../papers";
 
-// Renders question text as printed: line breaks kept, [u]..[/u] underlined.
+// Renders question text as printed: line breaks kept, [u]..[/u] underlined, [b]..[/b] bold.
 export function QuestionText({ text, className = "" }: { text: string; className?: string }) {
-  const parts = text.split(/\[u\](.*?)\[\/u\]/g);
+  const parts = text.split(/(\[u\].*?\[\/u\]|\[b\].*?\[\/b\])/g);
   return (
     <p className={`whitespace-pre-line ${className}`}>
-      {parts.map((p, i) => (i % 2 ? <u key={i}>{p}</u> : p))}
+      {parts.map((p, i) => (i % 2 ? p.startsWith("[u]") ? <u key={i}>{p.slice(3, -4)}</u> : <strong key={i}>{p.slice(3, -4)}</strong> : p))}
     </p>
   );
 }

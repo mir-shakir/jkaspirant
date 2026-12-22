@@ -5,7 +5,7 @@ import { fmtDuration, papers } from "@/practice/papers";
 
 export const metadata = buildMetadata({
   title: "JKSSB Previous Year Papers: Free Practice Tests with Answers",
-  description: "Attempt official JKSSB previous year papers as timed tests, with answers checked against JKSSB's keys, negative marking and a score card against the last cut-offs. Free, no sign-up.",
+  description: "Attempt official JKSSB previous year papers as timed tests, with answers checked against JKSSB's keys, negative marking and a detailed report of your strong and weak areas. Pause any time. Free, no sign-up.",
   canonicalPath: "/practice",
   keywords: ["JKSSB practice test", "JKSSB mock test free", "JKP Constable previous year paper", "JKSSB previous year paper with answers"],
 });
@@ -29,7 +29,7 @@ export default function PracticeHome() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <PageHeader
         title="Practise with real JKSSB papers"
-        lede="Official previous-year papers as timed tests. Answers checked against JKSSB's final answer key, negative marking, and a score card against the last cut-offs."
+        lede="Official previous-year papers as timed tests. Pause any time, and get a detailed report at the end: strong and weak areas, marks lost to wrong answers, and how you compare with the last cut-offs."
       />
       <GroupList className="mt-6">
         {papers.map((p) => (

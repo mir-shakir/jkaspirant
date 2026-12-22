@@ -1,17 +1,41 @@
 "use client";
 
 import Link from "next/link";
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { track } from "@/lib/analytics";
 import { OptionContent, QuestionBody } from "./QuestionText";
-import { LETTERS, accepted, fmtDuration, type Paper } from "../types";
-import { type Answers, type CutoffList, fmtMarks, scorePaper } from "../score";
+import { LETTERS, fmtDuration, type Paper } from "../types";
+import { type Answers, type CutoffList, scorePaper } from "../score";
+import { addToHistory } from "../report";
+import { Analysing, Report } from "./Report";
 
 // A timed attempt of one paper. Everything stays on this phone (localStorage):
 // an attempt in progress survives a reload, and the last result stays until
 // the person starts again. Nothing is sent anywhere.
 
-type Run = { startedAt: number; answers: Answers; review: number[]; submittedAt?: number };
+export type Run = {
+  startedAt: number;
+  answers: Answers;
+  review: number[];
+  submittedAt?: number;
+  /** "exam" (or missing): the clock runs from start to end, whatever happens. "practice": it can be paused. */
+  mode?: "exam" | "practice";
+  /** Practice mode: time used before the current stretch. */
+  usedMs?: number;
+  /** Practice mode: start of the current stretch; null while paused. */
+  since?: number | null;
+  /** Practice mode: last moment the page was seen running, in case the phone kills it. */
+  seen?: number;
+  finishedBy?: "submit" | "time_up";
+};
+
+/** Time used so far, or in all once submitted. */
+export function elapsed(run: Run, now: number) {
+  if (run.mode !== "practice") return (run.submittedAt ?? now) - run.startedAt;
+  return (run.usedMs ?? 0) + (run.since ? Math.max(0, (run.submittedAt ?? now) - run.since) : 0);
+}
+
+const pause = (run: Run, at: number): Run => ({ ...run, usedMs: elapsed(run, at), since: null });
 
 const storeKey = (slug: string) => `practice:v1:${slug}`;
 
@@ -33,7 +57,7 @@ function save(slug: string, run: Run | null) {
   }
 }
 
-const clock = (ms: number) => {
+export const clock = (ms: number) => {
   const s = Math.max(0, Math.ceil(ms / 1000));
   const h = Math.floor(s / 3600);
   const m = Math.floor((s % 3600) / 60);
@@ -47,10 +71,15 @@ export function Attempt({ paper, lists }: { paper: Paper; lists: CutoffList[] })
   const [now, setNow] = useState(() => Date.now());
   const [i, setI] = useState(0);
   const [confirming, setConfirming] = useState(false);
+  const [mode, setMode] = useState<"practice" | "exam">("practice");
+  const [analysing, setAnalysing] = useState(false);
   const limit = paper.durationMin * 60_000;
 
   useEffect(() => {
-    setRun(load(paper.slug));
+    let saved = load(paper.slug);
+    // A paused-mode test the phone closed mid-way: count only the time the page was open.
+    if (saved?.mode === "practice" && saved.since && !saved.submittedAt) saved = pause(saved, Math.max(saved.since, saved.seen ?? saved.since));
+    setRun(saved);
     setReady(true);
   }, [paper.slug]);
 
@@ -64,7 +93,12 @@ export function Attempt({ paper, lists }: { paper: Paper; lists: CutoffList[] })
 
   const submit = useCallback(
     (r: Run, at: number, finishedBy: "submit" | "time_up") => {
-      update({ ...r, submittedAt: at });
+      const used = elapsed(r, at);
+      const done: Run = { ...(r.mode === "practice" ? pause(r, at) : r), submittedAt: at, finishedBy };
+      update(done);
+      const score = scorePaper(paper, r.answers);
+      if (score.correct + score.wrong > 0) addToHistory(paper.slug, { at, total: score.total, max: score.max });
+      setAnalysing(true);
       setConfirming(false);
       // How the test went, for Analytics: no score and nothing about the person.
       track("practice_submitted", {
@@ -72,17 +106,19 @@ export function Attempt({ paper, lists }: { paper: Paper; lists: CutoffList[] })
         finished_by: finishedBy,
         answered: Object.keys(r.answers).length,
         total_questions: paper.questions.length,
-        minutes_taken: Math.round((at - r.startedAt) / 60_000),
+        minutes_taken: Math.round(used / 60_000),
+        mode: r.mode ?? "exam",
       });
       window.scrollTo({ top: 0 });
     },
-    [paper.slug, paper.questions.length, update],
+    [paper, update],
   );
 
   // Tick while running; hand the paper in when time is up (also on a return visit).
   useEffect(() => {
     if (!run || run.submittedAt) return;
-    const end = run.startedAt + limit;
+    if (run.mode === "practice" && !run.since) return; // paused
+    const end = Date.now() + limit - elapsed(run, Date.now());
     if (Date.now() >= end) {
       submit(run, end, "time_up");
       return;
@@ -91,9 +127,20 @@ export function Attempt({ paper, lists }: { paper: Paper; lists: CutoffList[] })
       const n = Date.now();
       setNow(n);
       if (n >= end) submit(run, end, "time_up");
+      else if (run.mode === "practice" && Math.round(n / 1000) % 5 === 0) save(paper.slug, { ...run, seen: n });
     }, 1000);
     return () => clearInterval(t);
-  }, [run, limit, submit]);
+  }, [run, limit, submit, paper.slug]);
+
+  // Practice mode pauses by itself when the page is left (another app, a call, screen off).
+  useEffect(() => {
+    if (!run || run.submittedAt || run.mode !== "practice" || !run.since) return;
+    const onHide = () => {
+      if (document.visibilityState === "hidden") update(pause(run, Date.now()));
+    };
+    document.addEventListener("visibilitychange", onHide);
+    return () => document.removeEventListener("visibilitychange", onHide);
+  }, [run, update]);
 
   if (!ready) return <div className="page-shell max-w-xl py-10" />;
 
@@ -102,18 +149,42 @@ export function Attempt({ paper, lists }: { paper: Paper; lists: CutoffList[] })
       <div className="page-shell max-w-xl py-6 sm:py-10">
         <h1 className="text-[28px] leading-tight">{paper.searchName} {paper.year}: timed test</h1>
         <ul className="mt-4 space-y-2 text-[15px] leading-6">
-          <li>{paper.questions.length} questions, {fmtDuration(paper.durationMin)}. The timer keeps running if you leave the page.</li>
+          <li>{paper.questions.length} questions, {fmtDuration(paper.durationMin)}.</li>
           <li>+{paper.marksPerCorrect} for a right answer, −{paper.negative} for a wrong one, 0 if you leave it blank.</li>
-          <li>Your answers stay on this phone. At the end you see your score{lists.length ? `, each section, and where it stands against the ${paper.year} cut-offs` : " and each section"}.</li>
+          <li>At the end you get a detailed report: strong and weak areas, marks lost to wrong answers{lists.length ? `, how you compare with the ${paper.year} cut-offs` : ""} and what to work on next.</li>
         </ul>
+        <fieldset className="mt-5">
+          <legend className="text-[15px] font-medium">How do you want to take it?</legend>
+          <div className="mt-2 grid gap-2">
+            {(
+              [
+                ["practice", "Practice mode", "Pause any time and continue later on this phone. Leaving the page pauses it."],
+                ["exam", "Exam mode", `${fmtDuration(paper.durationMin)} in one go, like the real exam. The clock never stops.`],
+              ] as const
+            ).map(([k, title, sub]) => (
+              <button
+                key={k}
+                type="button"
+                role="radio"
+                aria-checked={mode === k}
+                onClick={() => setMode(k)}
+                className={`min-h-[60px] rounded-xl border px-4 py-3 text-left transition-colors ${mode === k ? "border-[hsl(var(--accent))] bg-[hsl(var(--accent)/0.1)] ring-1 ring-[hsl(var(--accent))]" : "bg-[hsl(var(--panel))]"}`}
+              >
+                <span className="block text-[15px] font-semibold">{mode === k ? "✓ " : ""}{title}</span>
+                <span className="mt-0.5 block text-[13px] leading-5 text-[hsl(var(--muted))]">{sub}</span>
+              </button>
+            ))}
+          </div>
+        </fieldset>
         <button
           type="button"
           className="btn-primary mt-6 w-full"
           onClick={() => {
-            update({ startedAt: Date.now(), answers: {}, review: [] });
+            const at = Date.now();
+            update({ startedAt: at, answers: {}, review: [], mode, ...(mode === "practice" ? { usedMs: 0, since: at } : {}) });
             setI(0);
             setNow(Date.now());
-            track("practice_started", { paper: paper.slug });
+            track("practice_started", { paper: paper.slug, mode });
           }}
         >
           Start now
@@ -125,11 +196,42 @@ export function Attempt({ paper, lists }: { paper: Paper; lists: CutoffList[] })
     );
   }
 
-  if (run.submittedAt) return <Result paper={paper} run={run} lists={lists} onRestart={() => update(null)} />;
+  if (run.submittedAt && analysing) return <Analysing questions={paper.questions.length} cutoffs={lists.length > 0} onDone={() => setAnalysing(false)} />;
+  if (run.submittedAt) return <Report paper={paper} run={run} lists={lists} onRestart={() => update(null)} />;
+
+  if (run.mode === "practice" && !run.since) {
+    const done = Object.keys(run.answers).length;
+    return (
+      <div className="page-shell max-w-xl py-6 sm:py-10">
+        <p className="text-[13px] text-[hsl(var(--muted))]">
+          {paper.searchName} {paper.year}
+        </p>
+        <h1 className="mt-1 text-[28px] leading-tight">Test paused</h1>
+        <p className="mt-3 text-[15px] leading-6">
+          <span className="font-mono-num text-[22px] font-semibold">{clock(limit - elapsed(run, now))}</span> left · {done} of {paper.questions.length} answered
+        </p>
+        <p className="mt-2 text-[14px] leading-6 text-[hsl(var(--muted))]">It&apos;s saved on this phone. Come back to this page whenever you&apos;re ready.</p>
+        <button
+          type="button"
+          className="btn-primary mt-6 w-full"
+          onClick={() => {
+            const at = Date.now();
+            setNow(at);
+            update({ ...run, since: at, seen: at });
+          }}
+        >
+          Continue the test
+        </button>
+        <button type="button" className="btn-secondary mt-3 w-full" onClick={() => submit(run, Date.now(), "submit")}>
+          Finish now and see the report
+        </button>
+      </div>
+    );
+  }
 
   const q = paper.questions[i];
   const answered = Object.keys(run.answers).length;
-  const left = run.startedAt + limit - now;
+  const left = limit - elapsed(run, now);
   const choose = (k: number) => {
     const answers = { ...run.answers };
     if (answers[q.n] === k) delete answers[q.n];
@@ -150,9 +252,24 @@ export function Attempt({ paper, lists }: { paper: Paper; lists: CutoffList[] })
             {answered} of {paper.questions.length} answered
           </p>
         </div>
-        <button type="button" className="btn-secondary h-11 px-4" onClick={() => setConfirming(true)}>
-          Submit
-        </button>
+        <div className="flex gap-2">
+          {run.mode === "practice" && (
+            <button
+              type="button"
+              className="btn-secondary h-11 px-4"
+              onClick={() => {
+                update(pause(run, Date.now()));
+                track("practice_paused", { paper: paper.slug });
+                window.scrollTo({ top: 0 });
+              }}
+            >
+              Pause
+            </button>
+          )}
+          <button type="button" className="btn-secondary h-11 px-4" onClick={() => setConfirming(true)}>
+            Submit
+          </button>
+        </div>
       </div>
 
       {confirming && (
@@ -248,167 +365,6 @@ export function Attempt({ paper, lists }: { paper: Paper; lists: CutoffList[] })
           })}
         </div>
       </details>
-    </div>
-  );
-}
-
-function Result({ paper, run, lists, onRestart }: { paper: Paper; run: Run; lists: CutoffList[]; onRestart: () => void }) {
-  const s = useMemo(() => scorePaper(paper, run.answers), [paper, run.answers]);
-  const [list, setList] = useState(0);
-  const [filter, setFilter] = useState<"wrong" | "skipped" | "all">("wrong");
-  const took = Math.min((run.submittedAt ?? run.startedAt) - run.startedAt, paper.durationMin * 60_000);
-  const cl = lists[list];
-  const shown = paper.questions.filter((q) => {
-    const a = run.answers[q.n];
-    const ok = accepted(q);
-    if (filter === "wrong") return a !== undefined && ok.length > 0 && !ok.includes(a);
-    if (filter === "skipped") return a === undefined && ok.length > 0;
-    return true;
-  });
-
-  return (
-    <div className="page-shell max-w-xl py-6 sm:py-10">
-      <p className="text-[13px] text-[hsl(var(--muted))]">
-        {paper.searchName} {paper.year} · your score
-      </p>
-      <p className="mt-1 font-mono-num text-[44px] font-semibold leading-none">
-        {fmtMarks(s.total)}
-        <span className="text-[20px] text-[hsl(var(--muted))]"> / {s.max}</span>
-      </p>
-      <p className="mt-2 text-[14.5px] text-[hsl(var(--muted))]">
-        {s.correct} right · {s.wrong} wrong (−{fmtMarks(s.wrong * paper.negative)}) · {s.skipped} blank · {clock(took).replace(/^0:/, "")} taken
-      </p>
-
-      {cl && (
-        <section className="mt-8" aria-labelledby="vs-cutoff">
-          <h2 id="vs-cutoff" className="text-[21px]">
-            Against the {paper.year} cut-offs
-          </h2>
-          {lists.length > 1 && (
-            <div className="no-scrollbar -mx-4 mt-3 flex gap-2 overflow-x-auto px-4">
-              {lists.map((l, k) => (
-                <button key={l.label} type="button" className="chip" aria-pressed={k === list} onClick={() => setList(k)}>
-                  {l.label}
-                </button>
-              ))}
-            </div>
-          )}
-          <div className="surface-card mt-3 overflow-hidden">
-            <table className="w-full text-[14px]">
-              <thead>
-                <tr className="border-b text-left text-[12px] text-[hsl(var(--muted))]">
-                  <th className="px-3 py-2 font-medium">Category</th>
-                  <th className="px-3 py-2 text-right font-medium">Cut-off</th>
-                  <th className="px-3 py-2 text-right font-medium">You</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y">
-                {cl.rows.map((r) => {
-                  const gap = s.total - r.cutoff;
-                  return (
-                    <tr key={r.category}>
-                      <td className="px-3 py-2 font-medium">{r.category === "OM" ? "OM (open merit)" : r.category}</td>
-                      <td className="px-3 py-2 text-right font-mono-num">{fmtMarks(r.cutoff)}</td>
-                      <td className={`px-3 py-2 text-right font-mono-num font-semibold ${gap >= 0 ? "text-emerald-700 dark:text-emerald-400" : "text-[hsl(var(--muted))]"}`}>
-                        {gap >= 0 ? `+${fmtMarks(gap)}` : `−${fmtMarks(-gap)}`}
-                      </td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
-          </div>
-          <p className="mt-2 text-[12.5px] leading-5 text-[hsl(var(--muted))]">
-            Lowest marks selected in each category ({cl.source}).{cl.note ? ` ${cl.note}` : ""} This year&apos;s cut-off will differ with the number of posts.
-          </p>
-        </section>
-      )}
-
-      <section className="mt-8" aria-labelledby="by-section">
-        <h2 id="by-section" className="text-[21px]">
-          By section
-        </h2>
-        <div className="surface-card mt-3 overflow-hidden">
-          <table className="w-full text-[14px]">
-            <thead>
-              <tr className="border-b text-left text-[12px] text-[hsl(var(--muted))]">
-                <th className="px-3 py-2 font-medium">Section</th>
-                <th className="px-3 py-2 text-right font-medium">Right</th>
-                <th className="px-3 py-2 text-right font-medium">Wrong</th>
-                <th className="px-3 py-2 text-right font-medium">Marks</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y">
-              {s.sections.map((x) => (
-                <tr key={x.name}>
-                  <td className="px-3 py-2">{x.name}</td>
-                  <td className="px-3 py-2 text-right font-mono-num">{x.correct}</td>
-                  <td className="px-3 py-2 text-right font-mono-num">{x.wrong}</td>
-                  <td className="px-3 py-2 text-right font-mono-num font-semibold">
-                    {fmtMarks(x.marks)}/{x.of}
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </section>
-
-      <section className="mt-8" aria-labelledby="review">
-        <h2 id="review" className="text-[21px]">
-          Go through your answers
-        </h2>
-        <div className="mt-3 flex gap-2">
-          {(
-            [
-              ["wrong", `Wrong · ${s.wrong}`],
-              ["skipped", `Blank · ${s.skipped}`],
-              ["all", "All"],
-            ] as const
-          ).map(([k, label]) => (
-            <button key={k} type="button" className="chip" aria-pressed={filter === k} onClick={() => setFilter(k)}>
-              {label}
-            </button>
-          ))}
-        </div>
-        <ol className="mt-3 space-y-3">
-          {shown.map((q) => {
-            const a = run.answers[q.n];
-            return (
-              <li key={q.n} className="surface-card p-4">
-                <div className="flex gap-2 text-[15px] leading-6">
-                  <span className="shrink-0 font-mono-num font-semibold text-[hsl(var(--muted))]">{q.n}.</span>
-                  <QuestionBody q={q} />
-                </div>
-                <ul className="mt-2 space-y-1 pl-7 text-[14.5px] leading-6">
-                  {q.options.map((_, k) => {
-                    const right = accepted(q).includes(k);
-                    return (
-                      <li
-                        key={k}
-                        className={right ? "font-semibold text-emerald-700 dark:text-emerald-400" : k === a ? "text-red-600 line-through dark:text-red-400" : "text-[hsl(var(--muted))]"}
-                      >
-                        {LETTERS[k]}) <OptionContent q={q} k={k} />
-                        {right ? " ✓" : ""}
-                        {k === a ? " (yours)" : ""}
-                      </li>
-                    );
-                  })}
-                </ul>
-                {q.note && <p className="mt-1 pl-7 text-[13px] text-[hsl(var(--muted))]">{q.note}</p>}
-              </li>
-            );
-          })}
-          {shown.length === 0 && <li className="text-[14.5px] text-[hsl(var(--muted))]">Nothing here.</li>}
-        </ol>
-      </section>
-
-      <button type="button" className="btn-secondary mt-8 w-full" onClick={onRestart}>
-        Take the test again
-      </button>
-      <Link href={`/practice/${paper.slug}`} className="btn-secondary mt-3 w-full">
-        Back to the paper
-      </Link>
     </div>
   );
 }
