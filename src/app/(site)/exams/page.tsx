@@ -46,7 +46,7 @@ export default async function ExamsPage() {
       )}
 
       <GroupList className="mt-6">
-        <Row href="/calendar" title="Exam calendar" sub="Upcoming exam and admit card dates" />
+        <Row href="/calendar" title="JKSSB exam calendar 2027" sub="Exam dates, admit cards and last dates" />
         <Row href="/previous-papers" title="Previous question papers" sub="Official JKSSB papers, 2023 to 2026" />
       </GroupList>
     </div>

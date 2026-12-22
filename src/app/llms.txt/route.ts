@@ -54,7 +54,7 @@ export async function GET() {
     `- [All official JKSSB question papers (PDF links)](${u("/previous-papers")})`,
     "",
     "## Tools",
-    `- [Exam calendar](${u("/calendar")}): upcoming exam, admit card and deadline dates`,
+    `- [JKSSB exam calendar 2027](${u("/calendar")}): confirmed exam dates, admit cards, last dates, exams and results awaited; says whether JKSSB has published its own 2027 calendar`,
     `- [Age limit checker](${u("/tools/age-checker")}): which open JKSSB exams you can apply for`,
     ...resultSheets.map((s) =>
       resultState(s) === "out"
