@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { siteConfig } from "@/config/site";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { Breadcrumb } from "@/components/Breadcrumb";
@@ -84,8 +85,23 @@ export default function PaperPage({ params }: { params: { paper: string } }) {
     },
     ...(omLine ? [{ q: `What was the ${p.year} cut-off?`, a: `Open merit: ${omLine}, out of ${p.questions.length}. Your score card compares your marks with every category.` }] : []),
   ];
+  if (exams.length) faqs.splice(1, 0, { q: "Which exam is this paper useful for?", a: `${exams.map((e) => e.title).join(", ")}. ${p.forExams.includes("class-iv-mts") ? "JKSSB hasn't published the Class-IV syllabus yet; this is an official paper of a similar level." : "It is an official JKSSB paper for the same kind of post."}` });
   const jsonLd = [
     buildBreadcrumbJsonLd(breadcrumbItems),
+    {
+      "@context": "https://schema.org",
+      "@type": ["Quiz", "LearningResource"],
+      name: `${p.title} with answers and free mock test`,
+      url: `${siteConfig.url}/practice/${p.slug}`,
+      about: { "@type": "Thing", name: `${p.searchName} written exam` },
+      learningResourceType: "Practice test",
+      educationalUse: "Exam preparation",
+      timeRequired: `PT${p.durationMin}M`,
+      inLanguage: "en",
+      isAccessibleForFree: true,
+      datePublished: p.heldOn,
+      publisher: { "@type": "Organization", name: siteConfig.name },
+    },
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
