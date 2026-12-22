@@ -1,0 +1,52 @@
+import { papers } from "./papers";
+import { isDropped, type Question } from "./types";
+
+// Every question of every official paper, by topic. Server-only: pages pass the
+// client just the questions they show. Feeds the topic pages and the daily quiz.
+
+export type BankQuestion = Question & { topic: string; paper: string; paperTitle: string };
+
+/** General subjects, asked in almost every JKSSB exam. Technical topics stay with their own papers. */
+export const SUBJECTS: { title: string; topics: string[]; daily: number }[] = [
+  { title: "Mathematics", daily: 2, topics: ["Percentage", "Average", "Ratio and Proportion", "LCM and HCF", "Mensuration and Geometry", "Algebra and Equations", "Problems on Ages", "Time and Work", "Time, Speed and Distance", "Probability", "Arithmetic and Word Problems", "Ratio and Average", "Profit, Loss and Discount", "Number System and Simplification"] },
+  { title: "Reasoning", daily: 2, topics: ["Analogy and Classification", "Number and Letter Series", "Coding-decoding", "Direction Sense", "Blood Relations", "Logical and Analytical Reasoning", "Non-verbal Reasoning", "Mathematical Operations and Venn Diagrams", "Seating Arrangement and Puzzles"] },
+  { title: "English", daily: 2, topics: ["Sentence Correction and Grammar", "Synonyms and Antonyms", "Spelling and Vocabulary", "Idioms, Phrases and One-word Substitution", "Articles and Determiners", "Prepositions and Conjunctions", "Tenses", "Active and Passive Voice", "Reading Comprehension"] },
+  { title: "Jammu & Kashmir", daily: 1, topics: ["History and Culture of J&K", "Geography and Economy of J&K", "Rivers of J&K"] },
+  { title: "General knowledge and science", daily: 2, topics: ["General Science", "Indian History", "Indian Geography", "Indian Polity and Constitution", "Static GK and Miscellaneous", "Indian Economy"] },
+  { title: "Computers", daily: 1, topics: ["Computer Fundamentals and Hardware", "Internet and Networking", "Office Software and Shortcuts", "Cyber Security and Software"] },
+];
+
+const all: BankQuestion[] = papers.flatMap((p) =>
+  p.questions.filter((q) => q.topic && !isDropped(q)).map((q) => ({ ...q, topic: q.topic!, paper: p.slug, paperTitle: `${p.searchName} ${p.year}` })),
+);
+
+export const topicSlug = (t: string) => t.toLowerCase().replace("j&k", "jk").replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+/** A topic gets a page of its own once it has this many questions. */
+const MIN_PAGE = 8;
+export interface Topic { slug: string; title: string; subject: string; questions: BankQuestion[] }
+export const topics: Topic[] = SUBJECTS.flatMap((s) =>
+  s.topics.map((t) => ({ slug: topicSlug(t), title: t, subject: s.title, questions: all.filter((q) => q.topic === t) })).filter((t) => t.questions.length >= MIN_PAGE),
+);
+export const getTopic = (slug: string) => topics.find((t) => t.slug === slug) ?? null;
+
+/** Short, self-contained questions only: no passages, pictures or several right answers. */
+const quizzable = (q: BankQuestion) => q.text.length <= 260 && !q.figure && !q.optionFigures && typeof q.answer === "number" && !/passage|refer/i.test(q.text);
+
+/** Fixed shuffle, so the order never changes between builds unless questions are added. */
+function shuffled<T>(list: T[], seed: number): T[] {
+  let s = seed;
+  const rnd = () => (s = (s * 48271) % 2147483647) / 2147483647;
+  return list.map((x) => [rnd(), x] as const).sort((a, b) => a[0] - b[0]).map(([, x]) => x);
+}
+
+const START = Date.UTC(2026, 11, 23);
+const pools = SUBJECTS.map((s, i) => ({ take: s.daily, list: shuffled(all.filter((q) => s.topics.includes(q.topic) && quizzable(q)), 1009 + i) }));
+
+/** The ten questions for a day (IST date). Each subject walks through its list, so nothing repeats until it runs out. */
+export function dailyQuestions(date: string): BankQuestion[] {
+  const day = Math.max(0, Math.round((Date.parse(date) - START) / 86_400_000));
+  return pools.flatMap(({ take, list }) => Array.from({ length: take }, (_, k) => list[(day * take + k) % list.length]));
+}
+export const dailyNumber = (date: string) => Math.max(0, Math.round((Date.parse(date) - START) / 86_400_000)) + 1;
+export const bankSize = all.filter((q) => SUBJECTS.some((s) => s.topics.includes(q.topic))).length;

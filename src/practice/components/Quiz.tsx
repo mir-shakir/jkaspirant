@@ -1,0 +1,169 @@
+"use client";
+
+import Link from "next/link";
+import { useEffect, useMemo, useState } from "react";
+import { track } from "@/lib/analytics";
+import { OptionContent, QuestionBody } from "./QuestionText";
+import { LETTERS, accepted, type Question } from "../types";
+
+export type QuizQuestion = Question & { paper: string; paperTitle: string };
+type Daily = { last: string; streak: number; best: number; score: number };
+const KEY = "practice:daily:v1";
+
+function readDaily(): Daily | null {
+  try {
+    return JSON.parse(localStorage.getItem(KEY) ?? "null");
+  } catch {
+    return null;
+  }
+}
+const dayBefore = (d: string) => new Date(Date.parse(d) - 86_400_000).toISOString().slice(0, 10);
+
+/**
+ * Ten questions, one at a time, with the answer shown as soon as one is picked.
+ * With `date` it is the day's quiz: the score and the run of days are kept on this
+ * phone. Without it, ten are drawn from the list each time.
+ */
+export function Quiz({ questions, date, name, more }: { questions: QuizQuestion[]; date?: string; name: string; more: { href: string; title: string; sub: string }[] }) {
+  const [round, setRound] = useState(0);
+  const [set, setSet] = useState<QuizQuestion[]>(date ? questions : []);
+  const [i, setI] = useState(0);
+  const [picks, setPicks] = useState<number[]>([]);
+  const [daily, setDaily] = useState<Daily | null>(null);
+
+  useEffect(() => {
+    if (date) setDaily(readDaily());
+  }, [date]);
+  useEffect(() => {
+    if (!date) setSet([...questions].sort(() => Math.random() - 0.5).slice(0, 10));
+  }, [date, questions, round]);
+
+  const score = useMemo(() => picks.filter((p, k) => set[k] && accepted(set[k]).includes(p)).length, [picks, set]);
+  const finished = set.length > 0 && i >= set.length;
+  const doneToday = !!date && daily?.last === date && picks.length === 0;
+
+  useEffect(() => {
+    if (!finished) return;
+    track("quiz_finished", { quiz: date ? "daily" : name });
+    if (!date) return;
+    const before = readDaily();
+    if (before?.last === date) return;
+    const streak = before?.last === dayBefore(date) ? before.streak + 1 : 1;
+    const next = { last: date, streak, best: Math.max(streak, before?.best ?? 0), score };
+    setDaily(next);
+    try {
+      localStorage.setItem(KEY, JSON.stringify(next));
+    } catch {
+      /* storage blocked: the quiz works, the run of days isn't kept */
+    }
+  }, [finished, date, name, score]);
+
+  if (set.length === 0) return <div className="min-h-[320px]" />;
+
+  if (finished || doneToday) {
+    const s = doneToday ? daily!.score : score;
+    const share = `I got ${s}/10 in today's JKSSB quiz on JK Aspirant. Try the same questions: https://jkaspirant.in/practice/daily?utm_source=whatsapp&utm_medium=share`;
+    return (
+      <div>
+        <section className="rounded-3xl bg-[hsl(var(--focus))] p-6 text-center text-[hsl(var(--focus-fg))]">
+          <p className="font-mono-num text-[52px] font-semibold leading-none">
+            {s}
+            <span className="text-[24px] opacity-70">/10</span>
+          </p>
+          <p className="mt-3 text-[16px] font-medium">{s >= 8 ? "Excellent." : s >= 5 ? "Good going." : "Keep at it."}</p>
+          {date && daily && (
+            <p className="mt-1 text-[14px] opacity-85">
+              {daily.streak === 1 ? "Day 1. Come back tomorrow for ten new questions." : `${daily.streak} days in a row. Ten new questions tomorrow.`}
+            </p>
+          )}
+        </section>
+        {date ? (
+          <a href={`https://wa.me/?text=${encodeURIComponent(share)}`} target="_blank" rel="noopener noreferrer" className="btn-primary mt-4 w-full" data-event="share" data-event-label="daily_quiz">
+            Challenge a friend on WhatsApp
+          </a>
+        ) : (
+          <button
+            type="button"
+            className="btn-primary mt-4 w-full"
+            onClick={() => {
+              setPicks([]);
+              setI(0);
+              setRound(round + 1);
+            }}
+          >
+            Ten more questions
+          </button>
+        )}
+        <div className="group-list mt-4">
+          {more.map((m) => (
+            <Link key={m.href} href={m.href} className="row">
+              <span className="min-w-0 flex-1">
+                <span className="block text-[15px] font-medium leading-snug">{m.title}</span>
+                <span className="mt-0.5 block text-[13px] text-[hsl(var(--muted))]">{m.sub}</span>
+              </span>
+              <span aria-hidden className="text-[hsl(var(--muted))]">›</span>
+            </Link>
+          ))}
+        </div>
+      </div>
+    );
+  }
+
+  const q = set[i];
+  const pick = picks[i];
+  const answered = pick !== undefined;
+  const right = accepted(q);
+  return (
+    <div>
+      <div className="flex items-center gap-3">
+        <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-[hsl(var(--line))]">
+          <div className="h-full rounded-full bg-[hsl(var(--accent-strong))] transition-[width] duration-300" style={{ width: `${((i + (answered ? 1 : 0)) / set.length) * 100}%` }} />
+        </div>
+        <span className="font-mono-num text-[13px] text-[hsl(var(--muted))]">
+          {i + 1}/{set.length}
+        </span>
+      </div>
+      <div className="mt-5">
+        <QuestionBody q={q} className="text-[17px] leading-7" />
+      </div>
+      <div className="mt-4 space-y-2" role="radiogroup" aria-label="Options">
+        {q.options.map((_, k) => {
+          const good = answered && right.includes(k);
+          const bad = answered && k === pick && !right.includes(k);
+          return (
+            <button
+              key={k}
+              type="button"
+              role="radio"
+              aria-checked={k === pick}
+              disabled={answered}
+              onClick={() => setPicks([...picks, k])}
+              className={`flex min-h-[52px] w-full items-center gap-3 rounded-xl border px-4 py-2.5 text-left text-[15px] leading-6 transition ${
+                good ? "border-emerald-600 bg-emerald-600/10" : bad ? "border-red-500 bg-red-500/10" : "bg-[hsl(var(--panel))]"
+              } ${answered && !good && !bad ? "opacity-60" : ""}`}
+            >
+              <span className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full border font-mono-num text-[13px] font-semibold ${good ? "border-transparent bg-emerald-600 text-white" : bad ? "border-transparent bg-red-500 text-white" : ""}`}>
+                {good ? "✓" : bad ? "✕" : LETTERS[k]}
+              </span>
+              <span>
+                <OptionContent q={q} k={k} />
+              </span>
+            </button>
+          );
+        })}
+      </div>
+      <div className="mt-4 min-h-[92px]" aria-live="polite">
+        {answered && (
+          <>
+            <p className="text-[13px] text-[hsl(var(--muted))]">
+              {right.includes(pick) ? "Correct. " : `The answer is ${LETTERS[right[0]]}. `}Asked in the {q.paperTitle} paper, question {q.n}.
+            </p>
+            <button type="button" className="btn-primary mt-3 w-full" onClick={() => setI(i + 1)}>
+              {i === set.length - 1 ? "See your score" : "Next question"}
+            </button>
+          </>
+        )}
+      </div>
+    </div>
+  );
+}
