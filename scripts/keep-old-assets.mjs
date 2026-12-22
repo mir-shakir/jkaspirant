@@ -41,6 +41,9 @@ async function pool(items, n, fn) {
 }
 
 async function main() {
+  // Only Vercel's builds are deployed. A local build needs none of this, and reading the whole
+  // live site on every local build gets this machine challenged by Vercel's firewall.
+  if (!process.env.VERCEL && !process.argv.includes("--force")) return console.log("keep-old-assets: local build, skipped (--force to run)");
   if (!(await exists(STATIC))) return console.log("keep-old-assets: no .next/static, skipped");
 
   // 1. Files the live site uses now: every page in its sitemap.
