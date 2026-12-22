@@ -16,6 +16,7 @@ import { examFaqJsonLd, examSeoDescription, examAwaitingResultSeo, examSeoTitle 
 import { liveExams } from "@/config/exams";
 import { listLabel } from "@/components/rank/meritListOptions";
 import { AtAGlance, ExamFactsView } from "@/components/exam/ExamFactsView";
+import { WomenCutoffs } from "@/components/exam/WomenCutoffs";
 
 interface PageProps {
   params: { slug: string };
@@ -237,6 +238,7 @@ export default async function ExamOverviewPage({ params }: PageProps) {
       )}
 
       {facts && <ExamFactsView facts={facts} />}
+      <WomenCutoffs facts={facts} />
 
     </div>
   );
