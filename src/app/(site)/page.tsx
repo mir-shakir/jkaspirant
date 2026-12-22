@@ -10,7 +10,7 @@ import { getLatestNotifications } from "@/lib/queries/notifications";
 import { spotlight } from "@/config/spotlight";
 import { upcomingEvents } from "@/content/calendar";
 import { siteConfig } from "@/config/site";
-import { papersForExam } from "@/practice/papers";
+import { papersForExam, paperLabel } from "@/practice/papers";
 
 export const revalidate = 1800; // ISR: revalidate every 30 minutes
 
@@ -78,8 +78,8 @@ export default async function HomePage() {
       <Section title="Mock tests" action={{ href: "/practice", label: "All papers" }} id="mock-tests">
         <GroupList>
           {/* The next exam with a paper of its own, then the biggest exam still waiting for a date. */}
-          {nextPaper && <Row href={`/practice/${nextPaper.slug}`} title={`${nextPaper.searchName} ${nextPaper.year} paper`} sub="For the next exam · detailed report at the end" />}
-          <Row href="/exams/class-iv-mts" title="Class-IV (MTS): syllabus and mock tests" sub={`${liveExams["class-iv-mts"].posts?.toLocaleString("en-IN")} posts · ${papersForExam("class-iv-mts").length} papers of a similar level`} />
+          {nextPaper && <Row href={`/practice/${nextPaper.slug}`} title={`${paperLabel(nextPaper)}`} sub="For the next exam · detailed report at the end" />}
+          <Row href="/exams/class-iv-mts" title="Class-IV (MTS): syllabus and mock tests" sub={`${liveExams["class-iv-mts"].posts?.toLocaleString("en-IN")} posts · ${papersForExam("class-iv-mts").length} tests`} />
         </GroupList>
       </Section>
 

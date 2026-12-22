@@ -10,7 +10,7 @@ import { cutoffPageLists, examOgImage, examStage, getToolsForExamSlug, toolHref 
 import { getResultForExam, resultName, resultState } from "@/content/results";
 import { getExamFacts } from "@/content/exams";
 import { upcomingEvents } from "@/content/calendar";
-import { papers as practicePapers } from "@/practice/papers";
+import { papers as practicePapers, paperLabel } from "@/practice/papers";
 import { siteConfig } from "@/config/site";
 import { liveExams } from "@/config/exams";
 
@@ -179,7 +179,7 @@ export default async function NotificationDetailPage({ params }: PageProps) {
 
       <GroupList className="mt-8">
         {practice.map((pp) => (
-          <Row key={pp.slug} href={`/practice/${pp.slug}`} title={`Practise the ${pp.searchName} ${pp.year} paper`} sub="Before the exam: timed test with answers and your score" />
+          <Row key={pp.slug} href={`/practice/${pp.slug}`} title={`${pp.mock ? paperLabel(pp) : `Practise the ${paperLabel(pp)}`}`} sub="Before the exam: timed test with answers and your score" />
         ))}
         {notification.exam && (
           <Row href={`/exams/${notification.exam.slug}`} title={liveExams[notification.exam.slug]?.title ?? notification.exam.title} sub="All updates and dates for this exam" />

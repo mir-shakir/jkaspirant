@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { OptionContent, QuestionBody } from "./QuestionText";
 import { clock, elapsed, type Run } from "./Attempt";
-import { LETTERS, accepted, type Paper } from "../types";
+import { LETTERS, accepted, type Paper, paperName } from "../types";
 import { type CutoffList, fmtMarks, scorePaper } from "../score";
 import { advice, readHistory, strongAndWeak, topicStats, type PastAttempt } from "../report";
 
@@ -83,7 +83,7 @@ export function Report({ paper, run, lists, more, onRestart }: { paper: Paper; r
   return (
     <div className="page-shell max-w-xl py-6 sm:py-10">
       <p className="text-[13px] text-[hsl(var(--muted))]">
-        {paper.searchName} {paper.year} · your report
+        {paperName(paper)} · your report
       </p>
       <p className="mt-1 font-mono-num text-[44px] font-semibold leading-none">
         {fmtMarks(s.total)}
@@ -280,6 +280,7 @@ export function Report({ paper, run, lists, more, onRestart }: { paper: Paper; r
                     );
                   })}
                 </ul>
+                {q.source && <p className="mt-1 pl-7 text-[12.5px] text-[hsl(var(--muted))]">{q.source}</p>}
                 {q.note && <p className="mt-1 pl-7 text-[13px] text-[hsl(var(--muted))]">{q.note}</p>}
               </li>
             );

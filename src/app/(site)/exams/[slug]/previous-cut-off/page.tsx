@@ -7,7 +7,7 @@ import { GroupList, PageHeader, Row } from "@/components/ui";
 import { cutoffPageLists, rankExams, toolHref } from "@/config/rank-predictor";
 import { CATEGORIES, examFacts, getExamFacts, type ExamFacts } from "@/content/exams";
 import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
-import { papersForExam } from "@/practice/papers";
+import { papersForExam, paperLabel } from "@/practice/papers";
 
 // Previous-year cut-off page for every exam with a past final selection list.
 // People search for it well before the exam ("jkp constable previous year cut
@@ -135,7 +135,7 @@ export default function PreviousCutoffPage({ params }: { params: { slug: string 
 
       <GroupList className="mt-8">
         {papersForExam(f.slug).map((pp) => (
-          <Row key={pp.slug} href={`/practice/${pp.slug}`} title={`Practise the ${pp.searchName} ${pp.year} paper`} sub="Timed test, then see your score against these cut-offs" />
+          <Row key={pp.slug} href={`/practice/${pp.slug}`} title={`${pp.mock ? paperLabel(pp) : `Practise the ${paperLabel(pp)}`}`} sub="Timed test, then see your score against these cut-offs" />
         ))}
         <Row href={pc.pdf} external title="Official final selection list (PDF)" sub={pc.source} />
         {tool && (

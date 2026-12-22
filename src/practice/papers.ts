@@ -15,6 +15,8 @@ import faa2024 from "./data/jkssb-faa-2024.json";
 import wildlife2026 from "./data/jkssb-wildlife-guard-2026.json";
 import fieldForest2026 from "./data/jkssb-field-assistant-forest-2026.json";
 import driver2026 from "./data/jkssb-driver-2026.json";
+import classIvMock1 from "./data/jkssb-class-iv-mock-1.json";
+import classIvMock2 from "./data/jkssb-class-iv-mock-2.json";
 import matric2023 from "./data/jkssb-matric-level-2023.json";
 import matric19May2024 from "./data/jkssb-matric-level-19-may-2024.json";
 import matric23May2024 from "./data/jkssb-matric-level-23-may-2024.json";
@@ -22,7 +24,7 @@ import matric23May2024 from "./data/jkssb-matric-level-23-may-2024.json";
 import type { Paper, Question } from "./types";
 
 export type { CutoffSource, Paper, Question } from "./types";
-export { LETTERS, accepted, fmtDuration, isDropped } from "./types";
+export { LETTERS, accepted, fmtDuration, isDropped, paperLabel, paperName } from "./types";
 
 /** Sections in the order they first appear, with question counts. */
 function sectionsOf(questions: Question[]): [string, number][] {
@@ -55,6 +57,38 @@ export const papers: Paper[] = [
     forExams: ["class-iv-mts"],
     cutoffs: [],
     questions: mts2025.questions as Question[],
+  },
+  {
+    slug: "jkssb-class-iv-mock-test-1",
+    searchName: "JKSSB Class-IV (MTS) Mock Test 1",
+    title: "JKSSB Class-IV (MTS) Mock Test 1",
+    post: "Class-IV (MTS)",
+    year: 2026,
+    heldOn: "2026-12-23",
+    mock: true,
+    ...constableCommon,
+    sections: sectionsOf(classIvMock1.questions as Question[]),
+    questionPdf: "",
+    answerKeys: [],
+    forExams: ["class-iv-mts"],
+    cutoffs: [],
+    questions: classIvMock1.questions as Question[],
+  },
+  {
+    slug: "jkssb-class-iv-mock-test-2",
+    searchName: "JKSSB Class-IV (MTS) Mock Test 2",
+    title: "JKSSB Class-IV (MTS) Mock Test 2",
+    post: "Class-IV (MTS)",
+    year: 2026,
+    heldOn: "2026-12-23",
+    mock: true,
+    ...constableCommon,
+    sections: sectionsOf(classIvMock2.questions as Question[]),
+    questionPdf: "",
+    answerKeys: [],
+    forExams: ["class-iv-mts"],
+    cutoffs: [],
+    questions: classIvMock2.questions as Question[],
   },
   {
     slug: "jkssb-matric-level-19-may-2024",

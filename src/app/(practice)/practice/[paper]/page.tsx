@@ -8,7 +8,7 @@ import { rankExams, toolHref } from "@/config/rank-predictor";
 import { getExamFacts } from "@/content/exams";
 import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
 import { OptionContent, QuestionBody } from "@/practice/components/QuestionText";
-import { LETTERS, accepted, fmtDuration, getPaper, papers } from "@/practice/papers";
+import { LETTERS, accepted, fmtDuration, getPaper, papers, paperName } from "@/practice/papers";
 import { cutoffLists } from "@/practice/cutoffs";
 import { fmtMarks } from "@/practice/score";
 
@@ -39,6 +39,13 @@ const heldLong = (iso: string) => new Date(iso).toLocaleDateString("en-IN", { da
 export function generateMetadata({ params }: { params: { paper: string } }): Metadata {
   const p = getPaper(params.paper);
   if (!p) return {};
+  if (p.mock)
+    return buildMetadata({
+      title: `${p.title}: 120 Questions with Answers, Free`,
+      description: `Free ${p.title.replace(/^JKSSB /, "")} on JKSSB's latest MTS syllabus: ${p.sections.map(([n, c]) => `${n} ${c}`).join(", ")}. Every question was asked in a real JKSSB paper. Pause any time, detailed report at the end.`,
+      canonicalPath: `/practice/${p.slug}`,
+      keywords: ["JKSSB Class IV mock test", "JKSSB MTS mock test", "JKSSB Class 4th mock test free", "Class IV practice paper JKSSB"],
+    });
   return buildMetadata({
     title: `${p.searchName} Previous Year Paper ${p.year} with Answers + Free Mock Test`,
     description: `All ${p.questions.length} questions of the ${p.searchName} written exam held on ${heldLong(p.heldOn)}, with answers checked against JKSSB's final answer key. Attempt it as a ${fmtDuration(p.durationMin)} timed test with negative marking${p.cutoffs.length ? ` and see where you'd stand against the ${p.year} cut-offs` : ""}.`,
@@ -67,13 +74,14 @@ export default function PaperPage({ params }: { params: { paper: string } }) {
 
   const breadcrumbItems = [
     { name: "Practice", path: "/practice" },
-    { name: `${p.searchName} ${p.year}`, path: `/practice/${p.slug}` },
+    { name: `${paperName(p)}`, path: `/practice/${p.slug}` },
   ];
+  const fromPapers = Array.from(new Set(p.questions.map((q) => q.source?.split(", question")[0]).filter(Boolean)));
   const corrected = p.questions.filter((q) => q.officialKey !== undefined).map((q) => q.n);
   const faqs = [
     {
       q: `Where are the answers from?`,
-      a: `From JKSSB's provisional answer key (${heldLong(p.heldOn)}) with the changes made in the final answer key after objections. Both are linked below.${
+      a: p.mock ? `Every question was asked by JKSSB in ${fromPapers.join(", ")}, and the answers follow JKSSB's final keys. The source is shown under each question.` : `From JKSSB's provisional answer key (${heldLong(p.heldOn)}) with the changes made in the final answer key after objections. Both are linked below.${
         corrected.length
           ? ` Where JKSSB's key is plainly wrong we give the correct answer instead (question${corrected.length > 1 ? "s" : ""} ${corrected.join(", ")}), so your score here can differ by a mark or two from the official marking.`
           : ""
@@ -85,13 +93,13 @@ export default function PaperPage({ params }: { params: { paper: string } }) {
     },
     ...(omLine ? [{ q: `What was the ${p.year} cut-off?`, a: `Open merit: ${omLine}, out of ${p.questions.length}. Your score card compares your marks with every category.` }] : []),
   ];
-  if (exams.length) faqs.splice(1, 0, { q: "Which exam is this paper useful for?", a: `${exams.map((e) => e.title).join(", ")}. ${p.forExams.includes("class-iv-mts") ? "JKSSB hasn't published the Class-IV syllabus yet; this is an official paper of a similar level." : "It is an official JKSSB paper for the same kind of post."}` });
+  if (exams.length) faqs.splice(1, 0, { q: "Which exam is this paper useful for?", a: `${exams.map((e) => e.title).join(", ")}. ${p.mock ? "It follows the syllabus JKSSB used for its 2025 MTS exam; the Class-IV syllabus isn't published yet." : p.forExams.includes("class-iv-mts") ? "JKSSB hasn't published the Class-IV syllabus yet; this is an official paper of a similar level." : "It is an official JKSSB paper for the same kind of post."}` });
   const jsonLd = [
     buildBreadcrumbJsonLd(breadcrumbItems),
     {
       "@context": "https://schema.org",
       "@type": ["Quiz", "LearningResource"],
-      name: `${p.title} with answers and free mock test`,
+      name: p.mock ? p.title : `${p.title} with answers and free mock test`,
       url: `${siteConfig.url}/practice/${p.slug}`,
       about: { "@type": "Thing", name: `${p.searchName} written exam` },
       learningResourceType: "Practice test",
@@ -119,9 +127,9 @@ export default function PaperPage({ params }: { params: { paper: string } }) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Breadcrumb items={breadcrumbItems} />
       <PageHeader
-        kicker={`JKSSB · held ${heldLong(p.heldOn)}`}
-        title={`${p.searchName} ${p.year} question paper with answers`}
-        lede={`${p.post}. ${p.note ? `${p.questions.length}` : `All ${p.questions.length}`} questions (Series ${p.series}), answers checked against JKSSB's final answer key.${p.note ? ` ${p.note}` : ""}`}
+        kicker={p.mock ? "JKSSB · mock test" : `JKSSB · held ${heldLong(p.heldOn)}`}
+        title={p.mock ? p.title : `${paperName(p)} question paper with answers`}
+        lede={p.mock ? `${p.questions.length} questions in the pattern of JKSSB's latest MTS syllabus: ${p.sections.map(([n, c]) => `${n} ${c}`).join(", ")}. All of them were asked in real JKSSB papers, none in our other Class-IV tests.` : `${p.post}. ${p.note ? `${p.questions.length}` : `All ${p.questions.length}`} questions (Series ${p.series}), answers checked against JKSSB's final answer key.${p.note ? ` ${p.note}` : ""}`}
       />
 
       <div className="surface-card mt-5 p-4">
@@ -167,6 +175,7 @@ export default function PaperPage({ params }: { params: { paper: string } }) {
                     </li>
                   ))}
                 </ol>
+                {q.source && <p className="mt-2 pl-7 text-[12.5px] text-[hsl(var(--muted))]">{q.source}</p>}
                 <details className="group mt-2 pl-7">
                   <summary className="inline-flex min-h-[40px] cursor-pointer list-none items-center text-[14px] font-medium text-[hsl(var(--accent-strong))] dark:text-[hsl(var(--accent))] [&::-webkit-details-marker]:hidden">
                     <span className="group-open:hidden">Show answer</span>
@@ -195,6 +204,8 @@ export default function PaperPage({ params }: { params: { paper: string } }) {
         Take the test, get a detailed report
       </Link>
 
+      {!p.mock && (
+        <>
       <h2 className="mt-10 text-[21px]">Official sources</h2>
       <GroupList className="mt-3">
         <Row href={p.questionPdf} external title="Question paper (PDF)" sub={`Series ${p.series}, jkssb.nic.in`} />
@@ -202,6 +213,8 @@ export default function PaperPage({ params }: { params: { paper: string } }) {
           <Row key={k.url} href={k.url} external title={k.label} sub="jkssb.nic.in" />
         ))}
       </GroupList>
+        </>
+      )}
 
       {exams.length + tools.length > 0 && (
         <>

@@ -3,7 +3,7 @@
   {
    "n": 1,
    "section": "Basic Mathematics",
-   "topic": "Statistics, Probability and Demography",
+   "topic": "Probability",
    "text": "At a doctor's clinic, 8% of patients with liver disease are alcoholics. 6% of all patients are alcoholics, and 12% have liver disease. What's the probability a patient has liver disease if they are alcoholic?",
    "options": [
     "0.16",
@@ -16,7 +16,7 @@
   {
    "n": 2,
    "section": "Basic Mathematics",
-   "topic": "Statistics, Probability and Demography",
+   "topic": "Probability",
    "text": "Two fair dice are rolled. What is the probability that the sum of the numbers rolled is either 7 or 11?",
    "options": [
     "1/5",
@@ -29,7 +29,7 @@
   {
    "n": 3,
    "section": "Basic Mathematics",
-   "topic": "Arithmetic and Word Problems",
+   "topic": "Ratio and Proportion",
    "text": "The ratio between two numbers is 2 : 11. If the difference between the numbers is 81 find the smaller number.",
    "options": [
     "19",
@@ -42,7 +42,7 @@
   {
    "n": 4,
    "section": "Basic Mathematics",
-   "topic": "Arithmetic and Word Problems",
+   "topic": "Ratio and Proportion",
    "text": "The product of two numbers is 10 more than 5 times the sum times the sum. Find the numbers if the numbers are in a ratio 5 : 6.",
    "options": [
     "10 & 12",
@@ -55,7 +55,7 @@
   {
    "n": 5,
    "section": "Basic Mathematics",
-   "topic": "Arithmetic and Word Problems",
+   "topic": "Percentage",
    "text": "A factory has 400 workers, with men and women in a 5:3 ratio. 87.5% of all workers are regular. If 92% of the male employees are regular, what percentage of the female employees are regular?",
    "options": [
     "72%",
@@ -68,7 +68,7 @@
   {
    "n": 6,
    "section": "Basic Mathematics",
-   "topic": "Arithmetic and Word Problems",
+   "topic": "Problems on Ages",
    "text": "The ages of A and B are in the ratio 5:7. Five years ago, their ages were in the ratio 5:8. The respective present ages (in years) are",
    "options": [
     "22 & 36",
@@ -81,7 +81,7 @@
   {
    "n": 7,
    "section": "Basic Mathematics",
-   "topic": "Arithmetic and Word Problems",
+   "topic": "LCM and HCF",
    "text": "Two numbers are in the ratio 4 : 5. If their HCF is 16, then the sum of these two numbers is",
    "options": [
     "144",
@@ -94,7 +94,7 @@
   {
    "n": 8,
    "section": "Basic Mathematics",
-   "topic": "Arithmetic and Word Problems",
+   "topic": "LCM and HCF",
    "text": "The HCF of two numbers is 74 and their LCM is 12210. If one of the numbers is 1110, what is the sum of the two numbers?",
    "options": [
     "1268",
@@ -107,7 +107,7 @@
   {
    "n": 9,
    "section": "Basic Mathematics",
-   "topic": "Arithmetic and Word Problems",
+   "topic": "Percentage",
    "text": "In an examination, 54% of the candidates passed in science and 42% failed in mathematics. If 32% failed in both subjects, what percentage passed in both subjects?",
    "options": [
     "56%",
@@ -120,7 +120,7 @@
   {
    "n": 10,
    "section": "Basic Mathematics",
-   "topic": "Arithmetic and Word Problems",
+   "topic": "LCM and HCF",
    "text": "The HCF and LCM of two numbers are 33 and 4719 respectively. When the first number is divided by 3, the quotient is 121, find the other number?",
    "options": [
     "424",
@@ -133,7 +133,7 @@
   {
    "n": 11,
    "section": "Basic Mathematics",
-   "topic": "Arithmetic and Word Problems",
+   "topic": "Ratio and Proportion",
    "text": "A's income is to B's income as 5:7. A saves Rs. 4,000, and B saves Rs. 5,000. If A's spending is two-thirds of B's spending, what's the combined income of A and B?",
    "options": [
     "Rs. 22,200/-",
@@ -146,7 +146,7 @@
   {
    "n": 12,
    "section": "Basic Mathematics",
-   "topic": "Arithmetic and Word Problems",
+   "topic": "Time, Speed and Distance",
    "text": "A 900 km trip takes 11 hours. If 2/5 of the distance is covered at 60 km/h, what speed is needed for the rest of the trip?",
    "options": [
     "108",
@@ -159,7 +159,7 @@
   {
    "n": 13,
    "section": "Basic Mathematics",
-   "topic": "Arithmetic and Word Problems",
+   "topic": "Time, Speed and Distance",
    "text": "A person covered 42 kilometers in 5 hours, using both walking and cycling. Walking speed was 6 km/h, and cycling speed was 10 km/h. What distance did they cover by walking?",
    "options": [
     "12 km",
@@ -172,7 +172,7 @@
   {
    "n": 14,
    "section": "Basic Mathematics",
-   "topic": "Arithmetic and Word Problems",
+   "topic": "Time, Speed and Distance",
    "text": "A man completes a certain journey by a car. If he covered 30% of the distance at the speed of 20kmph. 60% of the distance at 40km/h and the remaining of the distance at 10 kmph, his average speed is",
    "options": [
     "25 km/h",
@@ -185,7 +185,7 @@
   {
    "n": 15,
    "section": "Basic Mathematics",
-   "topic": "Arithmetic and Word Problems",
+   "topic": "Time, Speed and Distance",
    "text": "A man covers half of his journey at 6 km/h and the remaining half at 3 km/h. His average speed is",
    "options": [
     "4 km/h",
@@ -198,7 +198,7 @@
   {
    "n": 16,
    "section": "Basic Mathematics",
-   "topic": "Arithmetic and Word Problems",
+   "topic": "Problems on Ages",
    "text": "13 years back my father's age was triple of my brother's age. Five years from now my father will be twice as old as my brother. Find my age now if I am twice of my brother's age.",
    "options": [
     "62",
@@ -211,7 +211,7 @@
   {
    "n": 17,
    "section": "Basic Mathematics",
-   "topic": "Arithmetic and Word Problems",
+   "topic": "Average",
    "text": "The average age of 3 students is 21 years. If the ratio of their ages is x : y : z, find the value with which y is related. It is known that x : y = 1 : 2 and y : z = 1 : 3.",
    "options": [
     "13",
@@ -224,7 +224,7 @@
   {
    "n": 18,
    "section": "Basic Mathematics",
-   "topic": "Arithmetic and Word Problems",
+   "topic": "Time and Work",
    "text": "A and B together can complete a work in 3 days. They start together but after 2 days, B left the work. If the work is completed after two more days, B alone could do the work in",
    "options": [
     "12 days",
@@ -237,7 +237,7 @@
   {
    "n": 19,
    "section": "Basic Mathematics",
-   "topic": "Arithmetic and Word Problems",
+   "topic": "Time and Work",
    "text": "To complete a work, A takes 50% more time than B. If together they take 18 days to complete the work, how much time shall B take to do it?",
    "options": [
     "30 days",
@@ -250,7 +250,7 @@
   {
    "n": 20,
    "section": "Basic Mathematics",
-   "topic": "Statistics, Probability and Demography",
+   "topic": "Probability",
    "text": "Tickets numbered 1 to 20 are mixed up and then a ticket is drawn at random. What is the probability that the ticket drawn has a number which is a multiple of 3 or 5?",
    "options": [
     "1/2",
@@ -263,7 +263,7 @@
   {
    "n": 21,
    "section": "Basic Mathematics",
-   "topic": "Statistics, Probability and Demography",
+   "topic": "Probability",
    "text": "In a lottery, there are 10 prizes and 25 blanks. A lottery is drawn at random. What is the probability of getting a prize?",
    "options": [
     "1/11",
@@ -276,7 +276,7 @@
   {
    "n": 22,
    "section": "Basic Mathematics",
-   "topic": "Arithmetic and Word Problems",
+   "topic": "Average",
    "text": "A class of 40 students took a test, and the average score was calculated to be 45. However, there were errors in recording some scores: 25 was mistakenly recorded as 35 twice, and 38 was mistakenly recorded as 32 once. What is the correct average score of the class?",
    "options": [
     "44.65",
@@ -289,7 +289,7 @@
   {
    "n": 23,
    "section": "Basic Mathematics",
-   "topic": "Arithmetic and Word Problems",
+   "topic": "Average",
    "text": "A cricketer has a batting average of 50 runs over 40 innings. The difference between his highest and lowest scores is 172 runs. If the highest and lowest scores are removed, the average of the remaining 38 innings is 48. What was the cricketer's highest score?",
    "options": [
     "114",
@@ -302,7 +302,7 @@
   {
    "n": 24,
    "section": "Basic Mathematics",
-   "topic": "Arithmetic and Word Problems",
+   "topic": "Average",
    "text": "A shooting team of eight members had a competition. The top scorer got 85 points. If that person had scored 92 points, the team's average score would have been 84. What was the team's total score?",
    "options": [
     "679",
@@ -315,7 +315,7 @@
   {
    "n": 25,
    "section": "Basic Mathematics",
-   "topic": "Arithmetic and Word Problems",
+   "topic": "Mensuration and Geometry",
    "text": "What will be the radius of the circle (in cm) for which the circumference and the area are numerically equal?",
    "options": [
     "2",
