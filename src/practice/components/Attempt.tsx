@@ -7,7 +7,7 @@ import { OptionContent, QuestionBody } from "./QuestionText";
 import { LETTERS, fmtDuration, type Paper } from "../types";
 import { type Answers, type CutoffList, scorePaper } from "../score";
 import { addToHistory } from "../report";
-import { Analysing, Report } from "./Report";
+import { Analysing, Report, type MorePaper } from "./Report";
 
 // A timed attempt of one paper. Everything stays on this phone (localStorage):
 // an attempt in progress survives a reload, and the last result stays until
@@ -65,7 +65,7 @@ export const clock = (ms: number) => {
   return `${h}:${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
 };
 
-export function Attempt({ paper, lists }: { paper: Paper; lists: CutoffList[] }) {
+export function Attempt({ paper, lists, more }: { paper: Paper; lists: CutoffList[]; more: MorePaper[] }) {
   const [run, setRun] = useState<Run | null>(null);
   const [ready, setReady] = useState(false);
   const [now, setNow] = useState(() => Date.now());
@@ -197,7 +197,7 @@ export function Attempt({ paper, lists }: { paper: Paper; lists: CutoffList[] })
   }
 
   if (run.submittedAt && analysing) return <Analysing questions={paper.questions.length} cutoffs={lists.length > 0} onDone={() => setAnalysing(false)} />;
-  if (run.submittedAt) return <Report paper={paper} run={run} lists={lists} onRestart={() => update(null)} />;
+  if (run.submittedAt) return <Report paper={paper} run={run} lists={lists} more={more} onRestart={() => update(null)} />;
 
   if (run.mode === "practice" && !run.since) {
     const done = Object.keys(run.answers).length;

@@ -1,5 +1,6 @@
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { GroupList, PageHeader, Row, Section } from "@/components/ui";
+import { paperGroups } from "@/practice/papers";
 import { buildMetadata, buildBreadcrumbJsonLd } from "@/lib/seo";
 import { rankExams, toolHref } from "@/config/rank-predictor";
 
@@ -35,6 +36,14 @@ export default function ToolsPage() {
                     : `Locked · opens ${e.opensOn ?? "after the exam"}`
               }
             />
+          ))}
+        </GroupList>
+      </Section>
+
+      <Section title="Mock tests" action={{ href: "/practice", label: "All papers" }}>
+        <GroupList>
+          {paperGroups().map((g) => (
+            <Row key={g.title} href={g.papers.length > 1 ? "/practice" : `/practice/${g.papers[0].slug}`} title={`${g.title} mock tests`} sub={`${g.papers.length} official ${g.papers.length === 1 ? "paper" : "papers"} · detailed report after each test`} />
           ))}
         </GroupList>
       </Section>
