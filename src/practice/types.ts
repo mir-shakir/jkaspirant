@@ -4,6 +4,8 @@
 export type Question = {
   n: number;
   section: string;
+  /** What the question tests, e.g. "Percentage". Feeds the report after a test. */
+  topic?: string;
   /** Text as printed. `[u]word[/u]` marks words underlined in the paper. */
   text: string;
   options: string[];

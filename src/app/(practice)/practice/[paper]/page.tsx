@@ -111,10 +111,10 @@ export default function PaperPage({ params }: { params: { paper: string } }) {
       <div className="surface-card mt-5 p-4">
         <p className="text-[15px] font-medium">Attempt it like the real exam</p>
         <p className="mt-1 text-[14px] leading-6 text-[hsl(var(--muted))]">
-          {fmtDuration(p.durationMin)} · +{p.marksPerCorrect} right, −{p.negative} wrong · {p.cutoffs.length ? `score card against the ${p.year} cut-offs` : "score by section"}. Free, no sign-up.
+          {fmtDuration(p.durationMin)} · +{p.marksPerCorrect} right, −{p.negative} wrong · pause any time. You get a detailed report at the end: strong and weak areas, marks lost to wrong answers{p.cutoffs.length ? `, and how you compare with the ${p.year} cut-offs` : ""}. Free, no sign-up.
         </p>
         <Link href={`/practice/${p.slug}/attempt`} className="btn-primary mt-3 w-full" data-event="practice_start_click" data-event-label={p.slug}>
-          Start the timed test
+          Take the test, get a detailed report
         </Link>
       </div>
 
@@ -176,7 +176,7 @@ export default function PaperPage({ params }: { params: { paper: string } }) {
       ))}
 
       <Link href={`/practice/${p.slug}/attempt`} className="btn-secondary mt-8 w-full">
-        Start the timed test
+        Take the test, get a detailed report
       </Link>
 
       <h2 className="mt-10 text-[21px]">Official sources</h2>
