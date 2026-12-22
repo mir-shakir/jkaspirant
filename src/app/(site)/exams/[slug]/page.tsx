@@ -76,13 +76,14 @@ export default async function ExamOverviewPage({ params }: PageProps) {
   const rankTool = rankTools[0] ?? null;
   const stage = examStage(exam.slug);
   const result = getResultForExam(exam.slug);
+  const expectedSyllabus = facts?.syllabus ? null : facts?.expectedSyllabus;
   // Several open or upcoming merit lists share the expected cut-off page (toolHref points there).
   const oneListPage = rankTools.length > 1 && rankTools.every((t) => toolHref(t).startsWith(`/exams/${exam.slug}/expected-cut-off`));
   // Practice papers for this exam, or for any of its parts (the Constable page covers four exams).
   const covered = [exam.slug, ...(liveExams[exam.slug]?.parts ?? [])];
   const practice = practicePapers.filter((pp) => pp.forExams.some((s) => covered.includes(s)));
   // Before the exam the papers sit near the top; once it is over they move to "Prepare".
-  const examAhead = upcomingEvents().some((e) => e.kind === "exam" && e.examSlug && covered.includes(e.examSlug));
+  const examAhead = !!liveExams[exam.slug]?.awaited || upcomingEvents().some((e) => e.kind === "exam" && e.examSlug && covered.includes(e.examSlug));
   const nextEvent = nextEventForExam(exam.slug);
   const latestCutoffYear = cutoffs.length > 0 ? Math.max(...cutoffs.map((c) => c.year)) : null;
   const hasPrepare = sections.syllabus + sections.papers + sections.cutoffs + sections.dates > 0 || (!examAhead && practice.length > 0);
@@ -133,8 +134,9 @@ export default async function ExamOverviewPage({ params }: PageProps) {
         </Link>
       ))}
 
-      {((rankTool && !rankTool.closedOn) || facts?.pastCutoffs || result) && (
+      {((rankTool && !rankTool.closedOn) || facts?.pastCutoffs || result || expectedSyllabus) && (
         <GroupList className="mt-3">
+          {expectedSyllabus && <Row href="#expected-syllabus" title="Expected syllabus" sub={`${expectedSyllabus.paper} · topic by topic`} />}
           {result && (
             <Row
               href={`/results/${result.slug}`}
