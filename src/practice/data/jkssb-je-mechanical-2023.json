@@ -3,6 +3,7 @@
   {
    "n": 1,
    "section": "Theory of Machines & Machine Design",
+   "topic": "Theory of Machines",
    "text": "If a spur gear has 30 teeth and is rotating at 200 rpm with a module of 2 mm, what would be its pitch line velocity in mm/s?",
    "options": [
     "501 mm/s",
@@ -15,6 +16,7 @@
   {
    "n": 2,
    "section": "Theory of Machines & Machine Design",
+   "topic": "Theory of Machines",
    "text": "The rotational speed of an automobile engine fluctuates between 210 rad/sec and 190 rad/sec. During a single cycle, there is an observed change in Kinetic Energy of 400 J. What is the mass inertia of the flywheel about its central axis, represented in kg-m²?",
    "options": [
     "0.15",
@@ -27,6 +29,7 @@
   {
    "n": 3,
    "section": "Theory of Machines & Machine Design",
+   "topic": "Theory of Machines",
    "text": "What is the most employed tooth profile in gear drives for power transmission?",
    "options": [
     "A cycloid",
@@ -39,6 +42,7 @@
   {
    "n": 4,
    "section": "Theory of Machines & Machine Design",
+   "topic": "Theory of Machines",
    "text": "Match List-I with List-II and select the correct answer using the correct answer using the codes given below:\nList - I\na. Spur Gears\nb. Helical Gears\nc. Worm Gears\nd. Bevel Gears\nList - II\n1. Transmit motion between non-parallel and non-intersecting shafts.\n2. Transmit motion between parallel shafts.\n3. Transmit motion between intersecting shafts.\n4. Transmit motion between parallel shafts or non-parallel shafts\nCodes: a b c d",
    "options": [
     "a-3, b-2, c-1, d-4",
@@ -51,6 +55,7 @@
   {
    "n": 5,
    "section": "Production & Manufacturing Engineering",
+   "topic": "Machining and Forming",
    "text": "Match List-I with List-II and select the correct answer using the correct answer using the codes given below:\nList - I\na. Quick return\nb. Apron\nc. Indexing\nd. Regulating\nList - II\n1. Lathe machine\n2. Milling Machine\n3. Shaper mechanism\n4. Center less wheel grinding\nCodes: a b c d",
    "options": [
     "a-3, b-2, c-1, d-4",
@@ -63,6 +68,7 @@
   {
    "n": 6,
    "section": "Production & Manufacturing Engineering",
+   "topic": "Casting and Welding",
    "text": "Misruns and cold shuts in sand casting arise from:",
    "options": [
     "Elevated pouring temperature",
@@ -75,6 +81,7 @@
   {
    "n": 7,
    "section": "Engineering Materials & Metallurgy",
+   "topic": "Engineering Materials",
    "text": "Assertion-Reasoning:\nAssertion (A): Plastic deformation in metals and alloys is a permanent deformation under load. It is useful in strengthening the products obtained via cold rolling process.\nReason (R): Plastic or permanent deformation in metal/alloys causes an increase in dislocation density.",
    "options": [
     "Both A and R are individually true, and R is the correct explanation of A.",
@@ -87,6 +94,7 @@
   {
    "n": 8,
    "section": "Production & Manufacturing Engineering",
+   "topic": "Casting and Welding",
    "text": "The volume of a cube with side 'i' and the volume of a sphere with radius 'r' are equal. Both the cube and sphere are composed of the same material and are being cast. What is the ratio of the solidification time of the cube to that of the sphere?",
    "options": [
     "(4π/6)³ (r/i)⁶",
@@ -99,6 +107,7 @@
   {
    "n": 9,
    "section": "Production & Manufacturing Engineering",
+   "topic": "Machining and Forming",
    "text": "In machining, width of cut becomes equal to depth of cut when the principal cutting edge angle is equal to:",
    "options": [
     "60°",
@@ -111,6 +120,7 @@
   {
    "n": 10,
    "section": "Metrology & Inspection",
+   "topic": "Metrology and Inspection",
    "text": "Of what material are optical flats typically made?",
    "options": [
     "Quartz",
@@ -123,6 +133,7 @@
   {
    "n": 11,
    "section": "Metrology & Inspection",
+   "topic": "Metrology and Inspection",
    "text": "Two pairs of cylindrical pins have been used to measure the taper of a profile gauge. Each pair is having diameter of D₁ = 30 mm and D₂ = 50 mm. The dimensions M₁ = 55 mm and M₂ = 100 mm are measured using a height gauge (as shown in the figure). The value of taper angle θ is close to:",
    "options": [
     "32 degrees",
@@ -137,6 +148,7 @@
   {
    "n": 12,
    "section": "Metrology & Inspection",
+   "topic": "Metrology and Inspection",
    "text": "The least count of a vernier caliper is defined as:",
    "options": [
     "Ratio of a main scale division and a vernier scale division",
@@ -149,6 +161,7 @@
   {
    "n": 13,
    "section": "Thermodynamics, IC Engines & Heat Transfer",
+   "topic": "IC Engines",
    "text": "A 4-stroke 4-cylinder reciprocating engine has a cylinder diameter of 4 cm, stroke length of 7 cm and clearance volume of 2 cm³. The engine capacity in cc is:",
    "options": [
     "110",
@@ -161,6 +174,7 @@
   {
    "n": 14,
    "section": "Engineering Mechanics",
+   "topic": "Engineering Mechanics",
    "text": "Water in a bucket is whirled in a vertical circle with a string attached to it. The water does [u]NOT[/u] fall even when the bucket is inverted at the top of its path. This is due to:",
    "options": [
     "mg = mv²/r",
@@ -173,6 +187,7 @@
   {
    "n": 15,
    "section": "Engineering Mechanics",
+   "topic": "Engineering Mechanics",
    "text": "To stop a car in shortest distance on a horizontal road, one should:",
    "options": [
     "Apply the brakes very hard so that the wheels stop rotating.",
@@ -185,6 +200,7 @@
   {
    "n": 16,
    "section": "Strength of Materials",
+   "topic": "Strength of Materials",
    "text": "How is the modulus of rigidity defined?",
    "options": [
     "The ratio of linear stress to liner strain within elastic limit",
@@ -197,6 +213,7 @@
   {
    "n": 17,
    "section": "Strength of Materials",
+   "topic": "Strength of Materials",
    "text": "Among the following factors, which one does [u]NOT[/u] influence the buckling load:",
    "options": [
     "Modulus of elasticity",
@@ -209,6 +226,7 @@
   {
    "n": 18,
    "section": "Fluid Mechanics & Hydraulic Machines",
+   "topic": "Fluid Mechanics",
    "text": "For the velocity profile, u/U∞ = {y/δ}^(1/5) the momentum boundary layer thickness (in mm) when δ = 1mm, is",
    "options": [
     "42/5",
@@ -221,6 +239,7 @@
   {
    "n": 19,
    "section": "Fluid Mechanics & Hydraulic Machines",
+   "topic": "Fluid Mechanics",
    "text": "The difference in pressure (in N/m²) across an air bubble of diameter 0.002 m immersed in water (surface tension = 0.072N/m) is",
    "options": [
     "288",
@@ -233,6 +252,7 @@
   {
    "n": 20,
    "section": "Fluid Mechanics & Hydraulic Machines",
+   "topic": "Fluid Mechanics",
    "text": "Weber's number is defined as:",
    "options": [
     "Square root of ratio of surface tension force to pressure force",
@@ -245,6 +265,7 @@
   {
    "n": 21,
    "section": "Fluid Mechanics & Hydraulic Machines",
+   "topic": "Fluid Mechanics",
    "text": "Consider a laminar flow over a flat plate of length L=1m. The boundary layer thickness at the end of the plate is δw for water, and δa for air for the same freestream velocity. If the kinematic viscosities of water and air are 1×10⁻⁶m²/s and 1.6×10⁻⁵m²/s, respectively, the ratio of δw/δa is:",
    "options": [
     "1/4",
@@ -257,6 +278,7 @@
   {
    "n": 22,
    "section": "Thermodynamics, IC Engines & Heat Transfer",
+   "topic": "Thermodynamics",
    "text": "The __________ of thermodynamics states that, it is impossible to construct a device which, operating in a cycle, will produce no effect other than the transfer of heat from a cooler to a hotter body.",
    "options": [
     "First law",
@@ -269,6 +291,7 @@
   {
    "n": 23,
    "section": "Thermodynamics, IC Engines & Heat Transfer",
+   "topic": "Thermodynamics",
    "text": "A perfect engine works on the Carnot cycle between 727 °C and 127 °C. The efficiency of the engine is:",
    "options": [
     "40%",
@@ -281,6 +304,7 @@
   {
    "n": 24,
    "section": "Thermodynamics, IC Engines & Heat Transfer",
+   "topic": "IC Engines",
    "text": "The air standard efficiency of the Otto cycle is:",
    "options": [
     "η = 1 − r^(γ−1)",
@@ -293,6 +317,7 @@
   {
    "n": 25,
    "section": "Thermodynamics, IC Engines & Heat Transfer",
+   "topic": "IC Engines",
    "text": "A diesel engine has a compression ratio of 16 and cut-off takes place at 6% of the stroke. What will be the cut-off ratio?",
    "options": [
     "1.6",
@@ -305,6 +330,7 @@
   {
    "n": 26,
    "section": "Thermodynamics, IC Engines & Heat Transfer",
+   "topic": "Thermodynamics",
    "text": "Latent heat of ____________ is the heat energy required to change 1 kg of a liquid to gas at atmospheric pressure at its boiling point.",
    "options": [
     "Vaporization",
@@ -317,6 +343,7 @@
   {
    "n": 27,
    "section": "Industrial Engineering & Management",
+   "topic": "Industrial Engineering",
    "text": "Arrange the following steps in order to eliminate waste and enhance efficiency in lean manufacturing.\na. Seiso\nb. Shitsuke\nc. Seiri\nd. Seiketsu\ne. Seiton",
    "options": [
     "b, c, e, d, a",
@@ -329,6 +356,7 @@
   {
    "n": 28,
    "section": "Industrial Engineering & Management",
+   "topic": "Industrial Engineering",
    "text": "In statistical quality control, the expected process variation (natural tolerance) is commonly taken to be:",
    "options": [
     "μ ± σ",
@@ -341,6 +369,7 @@
   {
    "n": 29,
    "section": "CAD/CAM & Automation",
+   "topic": "CAD CAM and Automation",
    "text": "By which of the following command one can draw a rectangle in AutoCAD?",
    "options": [
     "CO",
@@ -353,6 +382,7 @@
   {
    "n": 30,
    "section": "CAD/CAM & Automation",
+   "topic": "CAD CAM and Automation",
    "text": "In modern CNC machine tools, the backlash has been eliminated by",
    "options": [
     "Preloaded ball screws",
@@ -365,6 +395,7 @@
   {
    "n": 31,
    "section": "Industrial Engineering & Management",
+   "topic": "Industrial Engineering",
    "text": "There are five jobs (namely A, B, C, D and E), each of which must go through machines M1 and M2 in the order M1 - M2. Processing Time (in hours) are given below:\nJobs | Machine 1 (M1) | Machine 2 (M2)\nA | 5 | 2\nB | 1 | 6\nC | 9 | 7\nD | 3 | 8\nE | 10 | 4\nDetermine the sequence of processing the jobs such that the total elapsed time is minimum to process all the jobs through two machines M1 and M2.",
    "options": [
     "B - D - C - E - A",
@@ -377,6 +408,7 @@
   {
    "n": 32,
    "section": "Theory of Machines & Machine Design",
+   "topic": "Theory of Machines",
    "text": "The velocity ratio of the belt drive is defined as",
    "options": [
     "The ratio of the speed of the driven pulley to the speed of the driving pulley",
@@ -393,6 +425,7 @@
   {
    "n": 33,
    "section": "Theory of Machines & Machine Design",
+   "topic": "Theory of Machines",
    "text": "Match the following gear types against its applications\na. Spur gears — 1. For non-parallel and non-intersecting axes shafts\nb. Helical gears — 2. For parallel axes shafts\nc. Spiral gears — 3. For both parallel and non-parallel and non-intersecting axes shafts\nd. Bevel gears — 4. For intersecting axes shafts",
    "options": [
     "a-4, b-3, c-1, d-2",
@@ -405,6 +438,7 @@
   {
    "n": 34,
    "section": "Theory of Machines & Machine Design",
+   "topic": "Machine Design",
    "text": "In case of square key, the compressive stress induced due to transmitted torque is",
    "options": [
     "Is equal to four times the shear stress",
@@ -417,6 +451,7 @@
   {
    "n": 35,
    "section": "Theory of Machines & Machine Design",
+   "topic": "Machine Design",
    "text": "Which of the following is correct",
    "options": [
     "Coupling and clutch are the same",
@@ -429,6 +464,7 @@
   {
    "n": 36,
    "section": "Theory of Machines & Machine Design",
+   "topic": "Theory of Machines",
    "text": "A mass of 1 kg is attached to the end of a spring with a stiffness 0.7 N/mm. The critical damping coefficient of this system will be",
    "options": [
     "1.40 Ns/m",
@@ -441,6 +477,7 @@
   {
    "n": 37,
    "section": "Strength of Materials",
+   "topic": "Strength of Materials",
    "text": "Mohr's circle model is used to compute",
    "options": [
     "State of temperature at any point",
@@ -453,6 +490,7 @@
   {
    "n": 38,
    "section": "Strength of Materials",
+   "topic": "Strength of Materials",
    "text": "Which of the following is correct",
    "options": [
     "Longitudinal strain = Poisson ratio × Lateral strain",
@@ -465,6 +503,7 @@
   {
    "n": 39,
    "section": "Strength of Materials",
+   "topic": "Strength of Materials",
    "text": "The cross-sectional area of a rectangular bar is 10000mm² and it is subjected to an axial load of 20kN. What is the normal stress on a section inclined at an angle of 30° with normal cross-section of the bar?",
    "options": [
     "1.5 N/mm²",
@@ -477,6 +516,7 @@
   {
    "n": 40,
    "section": "Thermodynamics, IC Engines & Heat Transfer",
+   "topic": "Thermodynamics",
    "text": "In an adiabatic process, which of the following in not true?",
    "options": [
     "No heat enters or leaves the gas",
@@ -489,6 +529,7 @@
   {
    "n": 41,
    "section": "Thermodynamics, IC Engines & Heat Transfer",
+   "topic": "Thermodynamics",
    "text": "If the value of n = 0 in the equation pvⁿ = C, then the process is called",
    "options": [
     "Constant volume process",
@@ -501,6 +542,7 @@
   {
    "n": 42,
    "section": "Refrigeration & Air Conditioning",
+   "topic": "Refrigeration and Air Conditioning",
    "text": "A good refrigerant must have ________ specific heat when it is in liquid state and ________ specific heat when it is vaporized",
    "options": [
     "Low, high",
@@ -513,6 +555,7 @@
   {
    "n": 43,
    "section": "Refrigeration & Air Conditioning",
+   "topic": "Refrigeration and Air Conditioning",
    "text": "The mass of water vapour present in the unit volume of dry air is",
    "options": [
     "Specific humidity",
@@ -525,6 +568,7 @@
   {
    "n": 44,
    "section": "Thermodynamics, IC Engines & Heat Transfer",
+   "topic": "Thermodynamics",
    "text": "Helmholtz function is",
    "options": [
     "g = h - Ts",
@@ -537,6 +581,7 @@
   {
    "n": 45,
    "section": "Fluid Mechanics & Hydraulic Machines",
+   "topic": "Fluid Mechanics",
    "text": "For a flow over a flat plate,",
    "options": [
     "The boundary layer thickness (δ) is greater than the length of the flat plate",
@@ -549,6 +594,7 @@
   {
    "n": 46,
    "section": "Fluid Mechanics & Hydraulic Machines",
+   "topic": "Fluid Mechanics",
    "text": "If the flow is irrotation which of the following need to be satisfied.",
    "options": [
     "∇·V⃗ = 0",
@@ -561,6 +607,7 @@
   {
    "n": 47,
    "section": "Fluid Mechanics & Hydraulic Machines",
+   "topic": "Fluid Mechanics",
    "text": "What will be the velocity distribution or profile when a fluid is filled between two parallel plates (top and bottom) in which the top plate is moving with a constant velocity V and the bottom plate is fixed.",
    "options": [
     "There is uniform distribution of the fluid",
@@ -568,12 +615,13 @@
     "Velocity distribution is linear",
     "Velocity distribution is parabolic"
    ],
-   "answer": 3,
-   "note": "Answer changed in JKSSB's final answer key."
+   "answer": 2,
+   "officialKey": 3
   },
   {
    "n": 48,
    "section": "Engineering Materials & Metallurgy",
+   "topic": "Engineering Materials",
    "text": "When a material is able to resist fracture due to high impact load is called",
    "options": [
     "Toughness",
@@ -586,6 +634,7 @@
   {
    "n": 49,
    "section": "Production & Manufacturing Engineering",
+   "topic": "Casting and Welding",
    "text": "In single V-butts welds, the angle between edges is",
    "options": [
     "40° to 50°",
@@ -598,6 +647,7 @@
   {
    "n": 50,
    "section": "Engineering Materials & Metallurgy",
+   "topic": "Engineering Materials",
    "text": "In diamond, the nature of the atomic bond",
    "options": [
     "Metallic",
@@ -610,6 +660,7 @@
   {
    "n": 51,
    "section": "Production & Manufacturing Engineering",
+   "topic": "Casting and Welding",
    "text": "The pattern used in investment casting is",
    "options": [
     "Wood",
@@ -622,6 +673,7 @@
   {
    "n": 52,
    "section": "Production & Manufacturing Engineering",
+   "topic": "Casting and Welding",
    "text": "While using the disposable pattern, the metal should be poured",
    "options": [
     "At any rate",
@@ -634,6 +686,7 @@
   {
    "n": 53,
    "section": "Metrology & Inspection",
+   "topic": "Metrology and Inspection",
    "text": "The dimension of bore 14.67mm in a workpiece is measured using",
    "options": [
     "Micrometer",
@@ -646,6 +699,7 @@
   {
    "n": 54,
    "section": "Metrology & Inspection",
+   "topic": "Metrology and Inspection",
    "text": "Autocollimator is used for",
    "options": [
     "Angular measurement",
@@ -658,6 +712,7 @@
   {
    "n": 55,
    "section": "Thermodynamics, IC Engines & Heat Transfer",
+   "topic": "IC Engines",
    "text": "Which of the following is not correct with respect to two stroke engine",
    "options": [
     "A two stroke engine is easily reversed",
@@ -670,6 +725,7 @@
   {
    "n": 56,
    "section": "Thermodynamics, IC Engines & Heat Transfer",
+   "topic": "IC Engines",
    "text": "The thermal efficiency of petrol engines is",
    "options": [
     "Higher due to higher compression ratio",
@@ -682,6 +738,7 @@
   {
    "n": 57,
    "section": "CAD/CAM & Automation",
+   "topic": "CAD CAM and Automation",
    "text": "The word automation leads to",
    "options": [
     "Increase in production",
@@ -694,6 +751,7 @@
   {
    "n": 58,
    "section": "Industrial Engineering & Management",
+   "topic": "Industrial Engineering",
    "text": "In a static environment, forecasting future is",
    "options": [
     "Short term forecasting",
@@ -706,6 +764,7 @@
   {
    "n": 59,
    "section": "Industrial Engineering & Management",
+   "topic": "Industrial Engineering",
    "text": "Time taken for the job from its arrival to the system until its departure is",
    "options": [
     "Completion time",
@@ -718,6 +777,7 @@
   {
    "n": 60,
    "section": "Industrial Engineering & Management",
+   "topic": "Industrial Engineering",
    "text": "The C items representing the ABC analysis are those which represents",
    "options": [
     "Small percentage of the total annual consumption value",
@@ -730,6 +790,7 @@
   {
    "n": 61,
    "section": "Industrial Engineering & Management",
+   "topic": "Industrial Engineering",
    "text": "When the ordering cost is increased to 4 times, the economic order quantity(EOQ) will be increased to",
    "options": [
     "8 times",
@@ -743,6 +804,7 @@
   {
    "n": 62,
    "section": "Theory of Machines & Machine Design",
+   "topic": "Machine Design",
    "text": "Consider the following statements:\nThe form factor of a spur gear tooth depends upon the\n1. Number of teeth\n2. Pressure angle\n3. Addendum modification coefficient\n4. Circular pitch.\nOf these statements",
    "options": [
     "1 and 3 are correct",
@@ -755,6 +817,7 @@
   {
    "n": 63,
    "section": "Strength of Materials",
+   "topic": "Strength of Materials",
    "text": "A machine element XY, fixed at end X, is subjected to an axial load P, transverse load F, and a twisting moment T at its free end Y. The most critical point from the strength point of view is",
    "options": [
     "A point on the circumference at location Y",
@@ -769,6 +832,7 @@
   {
    "n": 71,
    "section": "Thermodynamics, IC Engines & Heat Transfer",
+   "topic": "Thermodynamics",
    "text": "Heat and work are",
    "options": [
     "Intensive properties",
@@ -781,6 +845,7 @@
   {
    "n": 72,
    "section": "Thermodynamics, IC Engines & Heat Transfer",
+   "topic": "Thermodynamics",
    "text": "In a Rankine cycle, the enthalpies at turbine entry and outlet are 3159kJ/kg and 2187 kJ/kg, respectively. If the specific pump work is 2kJ/kg the specific steam consumption (in kg/kWh) of the cycle based on net output is",
    "options": [
     "3.71",
@@ -793,6 +858,7 @@
   {
    "n": 73,
    "section": "Refrigeration & Air Conditioning",
+   "topic": "Refrigeration and Air Conditioning",
    "text": "Consider the following statement regarding refrigerants:\n1. Refrigerant NH₃ is used in reciprocating compressors\n2. Refrigerant CO₂ is used in reciprocating compressors\n3. Refrigerant R-11 is used in centrifugal compressors\nWhich of this statement is/are correct?",
    "options": [
     "1 and 2",
@@ -805,6 +871,7 @@
   {
    "n": 74,
    "section": "Thermodynamics, IC Engines & Heat Transfer",
+   "topic": "Thermodynamics",
    "text": "Match List -I (Process) with List-II (characteristics) and select the correct answer using the code given below\nList-I\nP. Throttling process\nQ. Isentropic process\nR. Free expansion\nS. Isothermal process\nList-II\nI. No work done\nII. No change in entropy\nIII. Constant internal energy\nIV. Constant enthalpy",
    "options": [
     "P-III, Q-I, R-IV, S-II",
@@ -817,6 +884,7 @@
   {
    "n": 75,
    "section": "Fluid Mechanics & Hydraulic Machines",
+   "topic": "Fluid Mechanics",
    "text": "According to Bernoulli's equation for steady ideal fluid flow",
    "options": [
     "Principle of conservation mass holds",
@@ -829,6 +897,7 @@
   {
    "n": 76,
    "section": "Fluid Mechanics & Hydraulic Machines",
+   "topic": "Fluid Mechanics",
    "text": "The total pressure on a horizontally immersed surface (of surface area A) with its centre of gravity at a depth x̄ from liquid surface in a liquid of specific weight ω is",
    "options": [
     "ωA",
@@ -841,6 +910,7 @@
   {
    "n": 77,
    "section": "Fluid Mechanics & Hydraulic Machines",
+   "topic": "Hydraulic Machines",
    "text": "Match List-I with List-II and select the correct answer using the codes given below\nList-I\nP. Propeller\nQ. Francis turbine\nR. Kaplan turbine\nS. Pelton turbine\nList-II\n1. Inward flow reaction\n2. Tangential flow impulse\n3. Axial flow reaction with fixed vanes\n4. Axial flow reaction with adjustable vanes",
    "options": [
     "P-2, Q-4, R-1, S-3",
@@ -853,6 +923,7 @@
   {
    "n": 78,
    "section": "Fluid Mechanics & Hydraulic Machines",
+   "topic": "Fluid Mechanics",
    "text": "Consider the following assumptions:\n1. The fluid is compressible.\n2. The fluid is inviscid.\n3. The fluid is incompressible and homogeneous.\n4. The fluid is viscous and compressible.\nThe Euler's equation of motion requires assumptions indicated in",
    "options": [
     "1 and 2",
@@ -865,6 +936,7 @@
   {
    "n": 79,
    "section": "Engineering Materials & Metallurgy",
+   "topic": "Engineering Materials",
    "text": "The crystal structure of austenite is",
    "options": [
     "BCC",
@@ -877,6 +949,7 @@
   {
    "n": 80,
    "section": "Production & Manufacturing Engineering",
+   "topic": "Casting and Welding",
    "text": "Match the casting defects (Group A) with the probable causes (Group B)\nGroup A\n1. Cold Shut\n2. Shrinkage\n3. Blow holes\n4. Hot tears\nGroup B\nP. Wide range of solidification temperature\nQ. Low permeability of the sand mould\nR. Volumetric contraction both in liquid and solid stage\nS. Improper fusion of two streams of liquid metal",
    "options": [
     "4-S, 3-Q, 2-R, 1-P",
@@ -889,6 +962,7 @@
   {
    "n": 81,
    "section": "Production & Manufacturing Engineering",
+   "topic": "Machining and Forming",
    "text": "Match the following products with preferred manufacturing processes:\nGroup A (Products)\nI. Rails\nII. Engine crankshaft\nIII. Aluminium channels\nIV. PET water bottles\nGroup B (Manufacturing Processes)\nP. Blow molding\nQ. Extrusion\nR. Forging\nS. Rolling",
    "options": [
     "I-S, II-R, III-Q, IV-P",
@@ -901,6 +975,7 @@
   {
    "n": 82,
    "section": "Production & Manufacturing Engineering",
+   "topic": "Machining and Forming",
    "text": "Consider the following statements.\nP) Electrolyte is used in Electro-chemical machining.\nQ) Electrolyte is used in Electrical discharge machining.\nR) Abrasive-slurry is used in Ultrasonic machining.\nS) Abrasive-slurry is used in Abrasive jet machining. Among the above statements, the correct ones are",
    "options": [
     "P and R only",
@@ -913,6 +988,7 @@
   {
    "n": 83,
    "section": "Production & Manufacturing Engineering",
+   "topic": "Casting and Welding",
    "text": "A gating ratio 1 : 2 : 4 is used to design the gating system for magnesium alloy casting. This gating system refer to the cross-section areas of the various gating elements as given below:\n1. Down sprue\n2. Runner bar\n3. Ingate\nThe correct sequence of the above elements in the ration 1: 2: 4 is",
    "options": [
     "1 , 2 and 3",
@@ -925,6 +1001,7 @@
   {
    "n": 84,
    "section": "Metrology & Inspection",
+   "topic": "Metrology and Inspection",
    "text": "Match the correct pairs between List-I and List-II\nMeasuring Instruments\nP. Talysurf\nQ. Telescopic gauge\nR. Transfer callipers\nS. Autocollimator\nApplications\n1. T-slot\n2. Flatness\n3. Internal diameter\n4. Roughness",
    "options": [
     "P – 2, Q – 3, R – 4, S – 1",
@@ -937,6 +1014,7 @@
   {
    "n": 85,
    "section": "Automobile Engineering",
+   "topic": "Automobile Engineering",
    "text": "The component that is responsible for converting the rotation of the steering wheel into lateral motion is the",
    "options": [
     "Steering wheel",
@@ -949,6 +1027,7 @@
   {
    "n": 86,
    "section": "Thermodynamics, IC Engines & Heat Transfer",
+   "topic": "IC Engines",
    "text": "In a Morse test for a 2-cylinder, 2-stroke, spark ignition engine, the brake power was 9 kW whereas the brake powers of individual cylinders with spark cut off were 4.25 kW and 3.75 kW respectively. The mechanical efficiency of the engine is",
    "options": [
     "90%",
@@ -961,6 +1040,7 @@
   {
    "n": 87,
    "section": "Thermodynamics, IC Engines & Heat Transfer",
+   "topic": "IC Engines",
    "text": "Knocking in a spark ignition engine can be reduced by\n1. Retarding the spark\n2. Supercharging\n3. Increasing the engine speed\n4. Using a fuel of long straight chain structure\nSelect the correct answer using the codes given below",
    "options": [
     "1 and 4",
@@ -973,6 +1053,7 @@
   {
    "n": 88,
    "section": "CAD/CAM & Automation",
+   "topic": "CAD CAM and Automation",
    "text": "NC contouring is an example of following positioning",
    "options": [
     "Continuous path",
@@ -985,6 +1066,7 @@
   {
    "n": 89,
    "section": "CAD/CAM & Automation",
+   "topic": "CAD CAM and Automation",
    "text": "Consider the following statements.\nP. Computer aided process planning (CAPP) takes input from material requirement plan (MRP).\nQ. Production flow analysis helps in work cell formation.\nR. Group technology takes input from choice of machining or cutting parameters.\nAmong the above statements, the correct one(s) is (are)",
    "options": [
     "P only",
@@ -997,6 +1079,7 @@
   {
    "n": 90,
    "section": "Metrology & Inspection",
+   "topic": "Metrology and Inspection",
    "text": "Match the geometric tolerances with their correct symbols:\nP. Perpendicularity\nQ. Flatness\nR. Concentricity\nS. Roundness (Circularity)",
    "options": [
     "P – 2, Q – 3, R – 4, S – 1",
@@ -1012,6 +1095,7 @@
   {
    "n": 91,
    "section": "Industrial Engineering & Management",
+   "topic": "Industrial Engineering",
    "text": "Statistical quality control was developed by",
    "options": [
     "Frederick Tylor",
@@ -1024,6 +1108,7 @@
   {
    "n": 92,
    "section": "Theory of Machines & Machine Design",
+   "topic": "Machine Design",
    "text": "Which of the following elements transfers torque and is only subjected with the bending moment?",
    "options": [
     "Brake",
@@ -1036,6 +1121,7 @@
   {
    "n": 93,
    "section": "Theory of Machines & Machine Design",
+   "topic": "Machine Design",
    "text": "Which is not a possible type of failure in a riveted joint?",
    "options": [
     "Crushing failure of the plate",
@@ -1048,6 +1134,7 @@
   {
    "n": 94,
    "section": "Theory of Machines & Machine Design",
+   "topic": "Machine Design",
    "text": "Which of the following correctly symbolizes a fillet joint?",
    "options": [
     "A right angled triangle",
@@ -1060,6 +1147,7 @@
   {
    "n": 95,
    "section": "Engineering Materials & Metallurgy",
+   "topic": "Engineering Materials",
    "text": "Which of the following is a type of Engineering Materials and is a Metal?",
    "options": [
     "Asbestos",
@@ -1072,6 +1160,7 @@
   {
    "n": 96,
    "section": "Engineering Materials & Metallurgy",
+   "topic": "Engineering Materials",
    "text": "Which of the following is an example of a thermoplastic?",
    "options": [
     "Melamine",
@@ -1084,6 +1173,7 @@
   {
    "n": 97,
    "section": "Engineering Materials & Metallurgy",
+   "topic": "Engineering Materials",
    "text": "On average, what is the maximum use temperature of engineering ceramics?",
    "options": [
     "2860°C",
@@ -1096,6 +1186,7 @@
   {
    "n": 98,
    "section": "Engineering Materials & Metallurgy",
+   "topic": "Engineering Materials",
    "text": "How is the creep strength of ceramics when compared to other materials?",
    "options": [
     "Low",
@@ -1109,6 +1200,7 @@
   {
    "n": 99,
    "section": "Thermodynamics, IC Engines & Heat Transfer",
+   "topic": "Thermodynamics",
    "text": "What is the mathematical expression of the first law of thermodynamics for a closed system?",
    "options": [
     "Q = U + W",
@@ -1121,6 +1213,7 @@
   {
    "n": 100,
    "section": "Thermodynamics, IC Engines & Heat Transfer",
+   "topic": "Thermodynamics",
    "text": "The Brayton cycle is commonly used in:",
    "options": [
     "Steam power plants",
@@ -1133,6 +1226,7 @@
   {
    "n": 101,
    "section": "Refrigeration & Air Conditioning",
+   "topic": "Refrigeration and Air Conditioning",
    "text": "Which statement accurately describes the Carnot refrigeration cycle?",
    "options": [
     "It has a higher COP than other refrigeration cycles",
@@ -1145,6 +1239,7 @@
   {
    "n": 102,
    "section": "Thermodynamics, IC Engines & Heat Transfer",
+   "topic": "Thermodynamics",
    "text": "The Kelvin-Planck statement of the second law of thermodynamics states that:",
    "options": [
     "Energy cannot be created or destroyed",
@@ -1157,6 +1252,7 @@
   {
    "n": 103,
    "section": "Thermodynamics, IC Engines & Heat Transfer",
+   "topic": "Thermodynamics",
    "text": "The purpose of the condenser in a Rankine cycle is to:",
    "options": [
     "Increase the pressure of the working fluid",
@@ -1169,6 +1265,7 @@
   {
    "n": 104,
    "section": "Refrigeration & Air Conditioning",
+   "topic": "Refrigeration and Air Conditioning",
    "text": "The term \"relative humidity\" refers to:",
    "options": [
     "The ratio of the partial pressure of water vapor to the saturation pressure",
@@ -1181,6 +1278,7 @@
   {
    "n": 105,
    "section": "Fluid Mechanics & Hydraulic Machines",
+   "topic": "Fluid Mechanics",
    "text": "A fluid is considered incompressible if its:",
    "options": [
     "Viscosity is high",
@@ -1193,6 +1291,7 @@
   {
    "n": 106,
    "section": "Fluid Mechanics & Hydraulic Machines",
+   "topic": "Fluid Mechanics",
    "text": "The Reynolds number is used to determine the flow regime in a fluid based on the relationship between:",
    "options": [
     "Velocity and pressure",
@@ -1205,6 +1304,7 @@
   {
    "n": 107,
    "section": "Fluid Mechanics & Hydraulic Machines",
+   "topic": "Fluid Mechanics",
    "text": "The Venturi meter is based on the principle of:",
    "options": [
     "Viscosity measurement",
@@ -1217,6 +1317,7 @@
   {
    "n": 108,
    "section": "Fluid Mechanics & Hydraulic Machines",
+   "topic": "Hydraulic Machines",
    "text": "A hydraulic turbine converts:",
    "options": [
     "Pressure energy into kinetic energy",
@@ -1224,11 +1325,13 @@
     "Kinetic energy into mechanical energy",
     "Mechanical energy into potential energy"
    ],
-   "answer": 0
+   "answer": 2,
+   "officialKey": 0
   },
   {
    "n": 109,
    "section": "Fluid Mechanics & Hydraulic Machines",
+   "topic": "Fluid Mechanics",
    "text": "A fluid that has a constant viscosity but changes its density with changes in pressure is classified as:",
    "options": [
     "Newtonian fluid",
@@ -1241,6 +1344,7 @@
   {
    "n": 110,
    "section": "Production & Manufacturing Engineering",
+   "topic": "Casting and Welding",
    "text": "TIG welding stands for:",
    "options": [
     "Torch Ignition Gas",
@@ -1253,6 +1357,7 @@
   {
    "n": 111,
    "section": "Production & Manufacturing Engineering",
+   "topic": "Machining and Forming",
    "text": "The material removed during machining is called:",
    "options": [
     "Swarf",
@@ -1265,6 +1370,7 @@
   {
    "n": 112,
    "section": "Production & Manufacturing Engineering",
+   "topic": "Machining and Forming",
    "text": "Milling involves cutting material using:",
    "options": [
     "A rotating tool with a single edge",
@@ -1278,6 +1384,7 @@
   {
    "n": 113,
    "section": "Engineering Materials & Metallurgy",
+   "topic": "Engineering Materials",
    "text": "The term \"grain boundary\" refers to the boundary between:",
    "options": [
     "Two different types of lattices",
@@ -1290,6 +1397,7 @@
   {
    "n": 114,
    "section": "Production & Manufacturing Engineering",
+   "topic": "Casting and Welding",
    "text": "A common defect in casting caused by improper mold compaction is called:",
    "options": [
     "Shrinkage",
@@ -1302,6 +1410,7 @@
   {
    "n": 115,
    "section": "Production & Manufacturing Engineering",
+   "topic": "Machining and Forming",
    "text": "A milling cutter with teeth on its periphery and face is called a:",
    "options": [
     "End mill",
@@ -1314,6 +1423,7 @@
   {
    "n": 116,
    "section": "Automobile Engineering",
+   "topic": "Automobile Engineering",
    "text": "An automobile designed for transporting goods is classified as a:",
    "options": [
     "Hatchback",
@@ -1326,6 +1436,7 @@
   {
    "n": 117,
    "section": "Thermodynamics, IC Engines & Heat Transfer",
+   "topic": "IC Engines",
    "text": "The term \"compression ratio\" in an engine refers to the ratio of the:",
    "options": [
     "Power output to the engine's weight",
@@ -1338,6 +1449,7 @@
   {
    "n": 118,
    "section": "Metrology & Inspection",
+   "topic": "Metrology and Inspection",
    "text": "A profilometer is a tool used to measure:",
    "options": [
     "Length",
@@ -1350,6 +1462,7 @@
   {
    "n": 119,
    "section": "Automobile Engineering",
+   "topic": "Automobile Engineering",
    "text": "The device that ensures power is evenly distributed to the wheels while turning in an automobile is the:",
    "options": [
     "Transmission",
@@ -1362,6 +1475,7 @@
   {
    "n": 120,
    "section": "CAD/CAM & Automation",
+   "topic": "CAD CAM and Automation",
    "text": "CAM refers to:",
    "options": [
     "Computer-Aided Maintenance",

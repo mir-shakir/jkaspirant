@@ -1206,7 +1206,8 @@
     "three - channel, one - dimensional signal",
     "single - channel, three - dimensional signal"
    ],
-   "answer": 3
+   "answer": 1,
+   "officialKey": 3
   },
   {
    "n": 93,
