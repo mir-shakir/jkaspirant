@@ -155,6 +155,10 @@
         "predictor-constable-armed-irp-sdrf-2026": {
           "at": "2026-12-20T12:33:48.485Z",
           "message_id": 34
+        },
+        "predictor-si-telecom-2026": {
+          "at": "2026-12-23T13:17:18.648Z",
+          "message_id": 38
         }
       }
     },
@@ -304,6 +308,10 @@
         "predictor-constable-armed-irp-sdrf-2026": {
           "at": "2026-12-20T12:33:49.104Z",
           "message_id": 2153
+        },
+        "predictor-si-telecom-2026": {
+          "at": "2026-12-23T13:17:19.147Z",
+          "message_id": 2185
         }
       }
     }
