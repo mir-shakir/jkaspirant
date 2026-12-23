@@ -34,6 +34,34 @@ const HOME_EXAMS_NOTICE = `${PDF}/notice_01082026.pdf`;
 
 export const contentNotifications: ContentNotification[] = [
   {
+    slug: "jkp-si-telecom-provisional-answer-key-2026",
+    title: "JKP SI Telecom answer key 2026 released: objections from 24 December",
+    category: "answer_key",
+    published_at: "2026-12-23T19:05:00+05:30",
+    summary:
+      "JKSSB has released the provisional answer key for the Sub-Inspector (Telecommunication) exam held on 23 December, for Series A, B, C and D. Objections are accepted in person for three working days from Thursday 24 December 2026.",
+    body: `
+<p>JKSSB released the <strong>provisional answer key</strong> for the Sub-Inspector (Telecommunication), Home Department OMR exam on 23 December 2026, the same day the exam was held (Advertisement Notification No. 11 of 2025, Item No. 272). It covers all four question paper series: A, B, C and D, 100 questions each.</p>
+<p><a href="${PDF}/Provisional_Answer_key_23122026.pdf">Download the answer key (PDF, 5 pages)</a>. It includes the objection form.</p>
+<h2>How to raise an objection</h2>
+<ul>
+  <li><strong>When:</strong> three working days starting Thursday 24 December 2026, 11:00 AM to 5:00 PM.</li>
+  <li><strong>Where:</strong> in person only, at the JKSSB office at Muthi, Akhnoor Road, Jammu or Zamzam Building, Rambagh, Srinagar.</li>
+  <li><strong>Fee:</strong> ₹200 per question by demand draft in favour of the Accounts Officer, J&amp;K Services Selection Board. It is refunded if your objection is found correct.</li>
+  <li><strong>What to bring:</strong> the form at Annexure B of the notice, one form per question, with hard copies of your supporting proof.</li>
+</ul>
+<h2>Good to know</h2>
+<ul>
+  <li>If an objection is accepted, the key is revised for all candidates.</li>
+  <li>JKSSB will not tell candidates individually whether their objection was accepted.</li>
+  <li>Objections sent after the window or by any other mode are not considered.</li>
+</ul>
+<p>Worked out your score from the key? <a href="/exams/sub-inspector-telecom/expected-cut-off">Check your expected rank</a> (+2 for each right answer, −0.5 for each wrong one).</p>
+<p>Notice No. JKSSB-COE0EXAM(UT)/06/2026-03 (7990247), dated 23.12.2026.</p>`,
+    source_url: `${PDF}/Provisional_Answer_key_23122026.pdf`,
+    exam: { slug: "sub-inspector-telecom", title: "JK Police Sub-Inspector (Telecommunication)" },
+  },
+  {
     slug: "jkssb-warder-apply-online-2026",
     title: "JKSSB Warder Recruitment 2026: 288 posts, apply online 24 December to 22 January",
     category: "notification",
