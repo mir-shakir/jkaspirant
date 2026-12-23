@@ -16,6 +16,14 @@
       "body": "Enter your right and wrong answers and see your expected rank and the category-wise cut-off for the 104 posts.",
       "page": "/tools/jk-police-si-telecom-rank-predictor",
       "mustShow": "Predict my rank"
+    },
+    {
+      "id": "daily-quiz-launch-2026",
+      "at": "2026-12-24T08:00:00+05:30",
+      "title": "New: daily JKSSB quiz",
+      "body": "Ten questions from real JKSSB papers every day, with answers. Takes 5 minutes, free, no sign-up.",
+      "page": "/daily-quiz",
+      "mustShow": "Start quiz"
     }
   ]
 }
