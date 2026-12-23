@@ -641,14 +641,14 @@ function Details({ exam, prediction: p, stats, mine }: { exam: RankPredictorExam
       <div className="my-5 rounded-xl bg-[hsl(var(--panel-soft)/0.6)] p-4 text-[13.5px] leading-6 text-[hsl(var(--muted))]">
         <p className="font-semibold text-[hsl(var(--foreground))]">How we estimate this</p>
         <p className="mt-1">
-          We start from how scores have been spread in past JKSSB papers and the cut-off range experts expect for this one.
+          We start from how scores have been spread in past JKSSB papers and the cut-off range we expect for this one.
           As aspirants share scores, we check whether this paper ran easier or harder and adjust. The range on top is our
           best guess; the wider range above is how far it could move until the official answer key is out.
         </p>
         <p className="mt-2">
           Seats follow the notification: {fmt(exam.openSeats)} open-merit seats go to the top ranks whatever their category;
           reserved seats are then filled within each category. Category ranks rest on our estimate of how many candidates
-          each category has. Assumes about {lakh(exam.appeared)} candidates appeared ({fmt(exam.registered)} registered). This is an estimate,
+          each category has. Assumes about {lakh(exam.appeared)} candidates appeared{exam.registered > 0 ? ` (${fmt(exam.registered)} registered)` : ""}. This is an estimate,
           not an official result.
         </p>
       </div>

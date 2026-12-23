@@ -205,6 +205,62 @@ export const rankExams: RankExamConfig[] = [
     opensOn: "29 Nov, after the exam",
     closedOn: "2026-12-06",
   },
+  {
+    toolSlug: "jk-police-si-telecom-rank-predictor",
+    examKey: "jkp-si-telecom-2026",
+    examSlug: "sub-inspector-telecom",
+    name: "SI (Telecommunication)",
+    fullName: "JK Police Sub-Inspector (Telecommunication)",
+    searchName: "JKP SI Telecom",
+    board: "JKSSB",
+    examDate: "2026-12-23",
+    // Advertisement 11 of 2025 and the syllabus notice (10.04.2026): 100 questions x 2 marks, 0.5 off per wrong answer.
+    totalQuestions: 100,
+    marksPerCorrect: 2,
+    negativePerWrong: 0.5,
+    posts: 104,
+    registered: 0,
+    // OUR ESTIMATE: JKSSB has published no applicant or attendance figure for this
+    // post. Only engineering graduates (CSE, ECE, IT, EEE and similar) up to 28 can
+    // apply, so far fewer than the ~97,000 who sat the general SI paper. Closest known
+    // turnout: 15,346 across the JE (Civil) and law posts exam of March 2022.
+    appeared: 10000,
+    categories: JK_CATEGORIES,
+    // Addendum of 31.12.2025, Item 272: 42 + 9 + 11 + 10 + 8 + 4 + 10 + 10 = 104.
+    openSeats: 42,
+    // Shares and gaps copied from the Sub-Inspector entry. Estimates to tune.
+    reserved: {
+      SC: { posts: 9, share: 0.07, gap: 15 },
+      "ST-1": { posts: 11, share: 0.08, gap: 13 },
+      "ST-2": { posts: 10, share: 0.07, gap: 7 },
+      OBC: { posts: 8, share: 0.07, gap: 2 },
+      "ALC/IB": { posts: 4, share: 0.04, gap: 10 },
+      RBA: { posts: 10, share: 0.16, gap: 2 },
+      EWS: { posts: 10, share: 0.08, gap: 7 },
+    },
+    // Opening model (23 Dec): no past cut-off for this post. The general SI predictor
+    // settled at 142/200 for open merit. 140 of the 200 marks here are engineering
+    // topics, and Constable (Telecom) 2024 closed at 60.75/100 against 65-70 for
+    // Executive, about 10% lower: 142 x 0.9 = 128. Raised to 132 because only 42 open
+    // seats are on offer and every candidate is an engineer. Wide uncertainty; shared
+    // scores take over from 100 entries.
+    model: {
+      anchorScore: 132,
+      anchorRank: 42,
+      spread: 28,
+      uncertainty: 18,
+      selectionTilt: 2.25,
+      sampleDoubt: 0.6,
+      topBoost: 40,
+      ignoreScoresFrom: 190,
+    },
+    leaderboardMaxScore: 185,
+    // Set both when JKSSB publishes its provisional key.
+    answerKeyReleased: false,
+    patternVerified: true,
+    isOpen: true,
+    opensOn: "23 Dec, after the exam",
+  },
   // JK Police Constable 2026. Each merit list gets its own predictor, because
   // candidates only compete inside their list: Executive is division-wise
   // (Jammu / Kashmir); Armed/IRP and SDRF are separate UT-wide lists.

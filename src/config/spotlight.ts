@@ -17,16 +17,16 @@ export interface Spotlight {
 }
 
 export const spotlight: Spotlight | null = {
-  exam: "JK Police Constable 2026",
-  headline: "Armed/IRP & SDRF answer key out. Check your expected rank.",
-  detail: "Objections from 21 Dec · Executive: final answer key awaited · Telecom 27 Dec (admit card 24 Dec) · Photographer 30 Dec (admit card 27 Dec)",
+  exam: "JKP SI Telecom 2026",
+  headline: "SI Telecom exam done. Check your expected rank.",
+  detail: "Armed/IRP & SDRF: answer key out · Constable Telecom 27 Dec (admit card 24 Dec) · Photographer 30 Dec (admit card 27 Dec)",
   stages: [
     { label: "Applied", status: "done" },
     { label: "Admit card", status: "done" },
     { label: "Exam", status: "done" },
-    { label: "Answer key", status: "done" },
-    { label: "Result", status: "current" },
+    { label: "Answer key", status: "current" },
+    { label: "Result", status: "upcoming" },
   ],
-  primaryCta: { href: "/exams/constable-armed-irp-sdrf/expected-cut-off", label: "Check your rank" },
-  secondaryCta: { href: "/notifications/jkp-constable-armed-irp-sdrf-provisional-answer-key-2026", label: "Answer key & objections" },
+  primaryCta: { href: "/exams/sub-inspector-telecom/expected-cut-off", label: "Check your rank" },
+  secondaryCta: { href: "/exams/constable-armed-irp-sdrf/expected-cut-off", label: "Armed/IRP & SDRF rank predictor" },
 };
