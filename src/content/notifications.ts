@@ -34,6 +34,36 @@ const HOME_EXAMS_NOTICE = `${PDF}/notice_01082026.pdf`;
 
 export const contentNotifications: ContentNotification[] = [
   {
+    slug: "jkssb-warder-apply-online-2026",
+    title: "JKSSB Warder Recruitment 2026: 288 posts, apply online 24 December to 22 January",
+    category: "notification",
+    published_at: "2026-12-23T17:00:00+05:30",
+    summary:
+      "JKSSB has opened online applications for 288 Warder posts in the Home Department (Advertisement 05 of 2026). Apply and pay the fee at jkssb.nic.in from 24 December 2026 to 22 January 2027, 11:59 PM.",
+    body: `
+<p>Online applications for the <strong>288 posts of Warder in the Home Department</strong> (Advertisement Notification No. 05 of 2026, dated 06.07.2026) open on <strong>24 December 2026</strong>. JKSSB set these fresh dates after the Central Administrative Tribunal, Jammu, vacated its interim directions on 11.12.2026 (OA No. 992/2026).</p>
+<h2>Key dates</h2>
+<ul>
+  <li><strong>Apply online:</strong> 24.12.2026 (12:00 AM) to 22.01.2027 (11:59 PM)</li>
+  <li><strong>Pay the fee online:</strong> same window, by 22.01.2027 (11:59 PM)</li>
+  <li><strong>Exam date:</strong> not announced yet</li>
+</ul>
+<h2>How to apply</h2>
+<ul>
+  <li>Online only, at jkssb.nic.in: "Log-in (Apply on Various Posts)", then "New User / Sign Up" with a valid email and mobile number.</li>
+  <li>Complete the One-Time Registration (OTR) form, then "Active Advertisement" and "Apply".</li>
+  <li><strong>Live photo:</strong> taken with your phone or laptop camera during the form, with face verification. Uploaded photos or screenshots are not accepted. Use a well-lit room, face the camera, no cap, mask or dark glasses.</li>
+  <li><strong>Signature:</strong> 10 to 20 KB. Category and qualification certificates: PDF, up to 200 KB each, valid on the cut-off date.</li>
+  <li>Pay by net banking, debit card, UPI or credit card through "Pay Now", and check that the fee shows "Submitted" on your dashboard. A form without the fee is incomplete.</li>
+  <li>The form cannot be edited after final submission. In-service candidates submit a printout with the signed certificate through proper channel.</li>
+</ul>
+<p>Apply well before the last day. JKSSB warns that the site slows down under heavy load in the closing days.</p>
+<p><strong>Help:</strong> ssbjk-grievance@jk.gov.in · JKSSB 0191-2461335 (Jammu), 0194-2435089 (Srinagar) · NIC helpdesk 9107706766</p>
+<p><a href="${PDF}/Online_Applications_Warder_23122026.pdf">Dates notice (PDF)</a> · <a href="${PDF}/Instructions_Notice_Warder_23122026.pdf">Instructions (PDF)</a></p>
+<p>Notice No. JKSSB-PLAN/15/2024-03 (E-7597568), dated 23.12.2026.</p>`,
+    source_url: `${PDF}/Online_Applications_Warder_23122026.pdf`,
+  },
+  {
     slug: "jkssb-junior-engineer-mechanical-last-date-extended-2027",
     title: "JKSSB Junior Engineer (Mechanical): last date to apply extended to 1 January 2027",
     category: "notification",

@@ -30,6 +30,7 @@ const FAA_KEY_UPDATE = "/notifications/jkssb-faa-provisional-answer-key-2026";
 const CONSTABLE_KEY_UPDATE = "/notifications/jkp-constable-executive-provisional-answer-key-2026";
 const ARMED_KEY_UPDATE = "/notifications/jkp-constable-armed-irp-sdrf-provisional-answer-key-2026";
 const ADVT12_UPDATE = "/notifications/jkssb-advt-12-2026-notification";
+const WARDER_APPLY = "/notifications/jkssb-warder-apply-online-2026";
 
 export const calendarEvents: CalendarEvent[] = [
   { date: "2026-11-15", title: "Accounts Assistant (Finance) exam", board: "JKSSB", kind: "exam", examSlug: "finance-accounts-assistant", href: "/notifications/jkssb-faa-exam-held-answer-key-awaited-2026" },
@@ -55,6 +56,7 @@ export const calendarEvents: CalendarEvent[] = [
   { date: "2026-12-23", title: "Constable (Armed / IRP / SDRF) objections: last day", board: "JKSSB", kind: "deadline", note: "Third working day from 21 Dec", examSlug: "constable-armed-irp-sdrf", tentative: true, href: ARMED_KEY_UPDATE },
   { date: "2026-12-23", title: "Sub-Inspector (Telecommunication) exam", board: "JKSSB", kind: "exam", examSlug: "sub-inspector-telecom", href: CONSTABLE_UPDATE },
   { date: "2026-12-24", title: "Constable (Telecommunication) admit card", board: "JKSSB", kind: "admit_card", note: "On jkssb.nic.in", examSlug: "constable-telecom-photographer", href: "/notifications/jkp-constable-telecom-admit-card-2026" },
+  { date: "2026-12-24", title: "Warder (288 posts): applications open", board: "JKSSB", kind: "deadline", note: "Advt 05 of 2026", href: WARDER_APPLY },
   { date: "2026-12-27", title: "Constable (Telecommunication) exam", board: "JKSSB", kind: "exam", examSlug: "constable-telecom-photographer", href: CONSTABLE_UPDATE },
   { date: "2026-12-27", title: "Constable (Photographer) admit card", board: "JKSSB", kind: "admit_card", note: "On jkssb.nic.in", examSlug: "constable-telecom-photographer", href: "/notifications/jkp-constable-photographer-admit-card-2026" },
   { date: "2026-12-29", title: "Junior Engineer (Civil): last date to apply", board: "JKSSB", kind: "deadline", note: "11:59 PM", examSlug: "junior-engineer-civil", href: JE_CIVIL_APPLY },
@@ -62,6 +64,7 @@ export const calendarEvents: CalendarEvent[] = [
   { date: "2027-01-01", title: "Junior Engineer (Mechanical): last date to apply", board: "JKSSB", kind: "deadline", note: "Extended from 22 Dec", examSlug: "junior-engineer-mechanical", href: JE_MECH_EXTENDED },
   { date: "2027-01-14", title: "Machineman, Binder, Head Weaver & more: last date to apply", board: "JKSSB", kind: "deadline", note: "Advt 04 of 2026 · 11:59 PM", href: ADVT04_UPDATE },
   { date: "2027-01-19", title: "X-Ray Technician, Driver, Warder Driver & more: applications open", board: "JKSSB", kind: "deadline", note: "Advt 12 of 2026 · 178 posts", href: ADVT12_UPDATE },
+  { date: "2027-01-22", title: "Warder: last date to apply", board: "JKSSB", kind: "deadline", note: "Advt 05 of 2026 · 11:59 PM", href: WARDER_APPLY },
   { date: "2027-02-17", title: "X-Ray Technician, Driver, Warder Driver & more: last date to apply", board: "JKSSB", kind: "deadline", note: "Advt 12 of 2026", href: ADVT12_UPDATE },
 ];
 
