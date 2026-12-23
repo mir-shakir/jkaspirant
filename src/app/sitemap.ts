@@ -1,3 +1,4 @@
+import { topics } from "@/practice/bank";
 import type { MetadataRoute } from "next";
 import { siteConfig } from "@/config/site";
 import { rankExams, toolHref, cutoffPageExams, cutoffPageLists } from "@/config/rank-predictor";
@@ -46,6 +47,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: url("/contact"), changeFrequency: "yearly", priority: 0.3 },
     { url: url("/tools"), changeFrequency: "weekly", priority: 0.7 },
     { url: url("/practice"), lastModified: practiceUpdated, changeFrequency: "weekly", priority: 0.7 },
+    { url: url("/daily-quiz"), lastModified: now, changeFrequency: "daily" as const, priority: 0.8 },
+    { url: url("/practice/topics"), lastModified: practiceUpdated, changeFrequency: "weekly" as const, priority: 0.7 },
+    ...topics.map((t) => ({ url: url(`/practice/topics/${t.slug}`), lastModified: practiceUpdated, changeFrequency: "monthly" as const, priority: 0.7 })),
     ...practicePapers.map((p) => ({ url: url(`/practice/${p.slug}`), lastModified: practiceUpdated, changeFrequency: "monthly" as const, priority: 0.8 })),
     // Per-list tools that redirect to the one expected cut-off page are left out.
     ...rankExams

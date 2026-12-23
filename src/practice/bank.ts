@@ -1,0 +1,52 @@
+import { papers } from "./papers";
+import { isDropped, paperName, type Question } from "./types";
+
+// Every question of every official paper, by topic. Server-only: pages pass the
+// client just the questions they show. Feeds the topic pages and the daily quiz.
+
+export type BankQuestion = Question & { topic: string; paper: string; paperTitle: string };
+
+/** General subjects, asked in almost every JKSSB exam. Technical topics stay with their own papers. */
+export const SUBJECTS: { title: string; short: string; topics: string[]; daily: number }[] = [
+  { title: "Mathematics", short: "Maths", daily: 2, topics: ["Percentage", "Average", "Ratio and Proportion", "LCM and HCF", "Mensuration and Geometry", "Algebra and Equations", "Problems on Ages", "Time and Work", "Time, Speed and Distance", "Probability", "Arithmetic and Word Problems", "Ratio and Average", "Profit, Loss and Discount", "Number System and Simplification"] },
+  { title: "Reasoning", short: "Reasoning", daily: 2, topics: ["Analogy and Classification", "Number and Letter Series", "Coding-decoding", "Direction Sense", "Blood Relations", "Blood Relations and Direction Sense", "Logical and Analytical Reasoning", "Non-verbal Reasoning", "Mathematical Operations and Venn Diagrams", "Seating Arrangement and Puzzles"] },
+  { title: "English", short: "English", daily: 2, topics: ["Sentence Correction and Grammar", "Synonyms and Antonyms", "Spelling and Vocabulary", "Idioms, Phrases and One-word Substitution", "Articles and Determiners", "Prepositions and Conjunctions", "Tenses", "Active and Passive Voice", "Sentence Rearrangement", "Reading Comprehension"] },
+  { title: "Jammu & Kashmir", short: "J&K", daily: 1, topics: ["History and Culture of J&K", "Geography and Economy of J&K", "Rivers of J&K", "J&K Polity and Reorganisation"] },
+  { title: "General knowledge and science", short: "GK and science", daily: 2, topics: ["General Science", "Physics", "Chemistry", "Biology, Health and General Science", "Environment and Ecology", "Indian History", "Indian Geography", "Indian Polity and Constitution", "Indian Polity and Economy", "Static GK and Miscellaneous", "Indian Economy"] },
+  { title: "Computers", short: "Computers", daily: 1, topics: ["Computer Fundamentals and Hardware", "Internet and Networking", "Office Software and Shortcuts", "Cyber Security and Software"] },
+];
+
+const all: BankQuestion[] = papers.filter((p) => !p.mock).flatMap((p) =>
+  p.questions.filter((q) => q.topic && !isDropped(q)).map((q) => ({ ...q, topic: q.topic!, paper: p.slug, paperTitle: paperName(p) })),
+);
+
+export const topicSlug = (t: string) => t.toLowerCase().replace("j&k", "jk").replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+/** A topic gets a page of its own once it has this many questions. */
+const MIN_PAGE = 8;
+export interface Topic { slug: string; title: string; subject: string; questions: BankQuestion[] }
+export const topics: Topic[] = SUBJECTS.flatMap((s) =>
+  s.topics.map((t) => ({ slug: topicSlug(t), title: t, subject: s.title, questions: all.filter((q) => q.topic === t) })).filter((t) => t.questions.length >= MIN_PAGE),
+);
+export const getTopic = (slug: string) => topics.find((t) => t.slug === slug) ?? null;
+
+/** Short, self-contained questions only: no passages, pictures or several right answers. */
+const quizzable = (q: BankQuestion) => q.text.length <= 260 && !q.figure && !q.optionFigures && typeof q.answer === "number" && !/passage|refer|recent|latest|current(ly)? /i.test(q.text);
+
+/** Fixed shuffle, so the order never changes between builds unless questions are added. */
+function shuffled<T>(list: T[], seed: number): T[] {
+  let s = seed;
+  const rnd = () => (s = (s * 48271) % 2147483647) / 2147483647;
+  return list.map((x) => [rnd(), x] as const).sort((a, b) => a[0] - b[0]).map(([, x]) => x);
+}
+
+const START = Date.UTC(2026, 11, 23);
+const pools = SUBJECTS.map((s, i) => ({ take: s.daily, list: shuffled(all.filter((q) => s.topics.includes(q.topic) && quizzable(q)), 1009 + i) }));
+
+/** The ten questions for a day (IST date). Each subject walks through its list, so nothing repeats until it runs out. */
+export function dailyQuestions(date: string): BankQuestion[] {
+  const day = Math.max(0, Math.round((Date.parse(date) - START) / 86_400_000));
+  return pools.flatMap(({ take, list }) => Array.from({ length: take }, (_, k) => list[(day * take + k) % list.length]));
+}
+export const dailyNumber = (date: string) => Math.max(0, Math.round((Date.parse(date) - START) / 86_400_000)) + 1;
+export const bankSize = all.filter((q) => SUBJECTS.some((s) => s.topics.includes(q.topic))).length;

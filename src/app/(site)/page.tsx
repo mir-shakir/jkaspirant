@@ -8,7 +8,8 @@ import { getAllExams } from "@/lib/queries/exams";
 import { liveExams } from "@/config/exams";
 import { getLatestNotifications } from "@/lib/queries/notifications";
 import { spotlight } from "@/config/spotlight";
-import { upcomingEvents } from "@/content/calendar";
+import { QuizCard } from "@/components/QuizCard";
+import { todayIST, upcomingEvents } from "@/content/calendar";
 import { siteConfig } from "@/config/site";
 import { papersForExam, paperLabel } from "@/practice/papers";
 
@@ -64,6 +65,8 @@ export default async function HomePage() {
       ) : (
         <PageHeader kicker="JKSSB" title="Every exam update, the day it happens." />
       )}
+
+      <QuizCard date={todayIST()} className="mt-4" />
 
       {events.length > 0 && (
         <Section title="Coming up" action={{ href: "/calendar", label: "Calendar" }} id="coming-up">

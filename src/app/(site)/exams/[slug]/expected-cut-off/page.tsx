@@ -55,7 +55,7 @@ function PracticeRows({ slug }: { slug: string }) {
   return (
     <>
       {papersForExam(slug).map((pp) => (
-        <Row key={pp.slug} href={`/practice/${pp.slug}`} title={`${pp.mock ? paperLabel(pp) : `Practise the ${paperLabel(pp)}`}`} sub={`Timed test, answers and your score against the ${pp.year} cut-off`} />
+        <Row key={pp.slug} href={`/practice/${pp.slug}`} title={`${pp.mock ? paperLabel(pp) : `Practise the ${paperLabel(pp)}`}`} sub={pp.cutoffs.length ? `Timed test, answers and your score against the ${pp.year} cut-off` : "Timed test with answers and a detailed report"} />
       ))}
     </>
   );
@@ -83,6 +83,8 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
       ? `${t.fullName} ${year} expected cut-off for every category, out of ${t.totalQuestions * t.marksPerCorrect}: final estimates for each merit list from the scores aspirants shared. ${t.posts.toLocaleString("en-IN")} posts.`
       : t.isOpen
       ? `${t.fullName} ${year} expected cut-off for every category, out of ${t.totalQuestions * t.marksPerCorrect}, from the scores aspirants are sharing${t.answerKeyReleased ? ", with JKSSB's answer key" : ""}. Predict your rank. ${t.posts} posts. Updated through the day.`
+      : t.early
+      ? `${t.fullName} ${year} expected cut-off: ${t.early.low} to ${t.early.high} for open merit, our early estimate. 2024 cut-off by category, women's cut-off, ${t.posts} posts and the exam pattern.`
       : `${t.fullName} ${year} expected cut-off, category-wise, from ${t.opensOn ?? "the exam day"}. Previous year cut-off, ${t.posts} posts by category and the exam pattern.`,
     canonicalPath: `/exams/${t.examSlug}/expected-cut-off`,
     keywords: [
@@ -229,6 +231,8 @@ function Locked({ exam, lists }: { exam: RankExamConfig; lists: RankExamConfig[]
   const opens = new Date(exam.examDate).toLocaleDateString("en-IN", { day: "numeric", month: "long", timeZone: "Asia/Kolkata" });
   const seatsOf = (t: RankExamConfig) => CATEGORIES.map((c) => (c === "OM" ? t.openSeats : t.reserved[c]?.posts ?? null));
   const multi = lists.length > 1;
+  // A second post on the same exam page that has no predictor and no earlier cut-off (Photographer).
+  const others = multi ? [] : (facts?.postTables ?? []).filter((t) => !/^(Total|All posts)$/.test(t.label) && t.counts.reduce((a, b) => a + b, 0) !== exam.posts && !pc?.tables.some((x) => x.label === t.label));
   const breadcrumbItems = [
     { name: "Exams", path: "/exams" },
     { name: exam.fullName, path: `/exams/${exam.examSlug}` },
@@ -242,6 +246,7 @@ function Locked({ exam, lists }: { exam: RankExamConfig; lists: RankExamConfig[]
     .filter(Boolean)
     .join(" and ");
   const faqs = [
+    ...(exam.early ? [{ q: `What will the ${shortName(exam)} cut-off be in ${year}?`, a: `Our early estimate for open merit is ${exam.early.low} to ${exam.early.high} out of ${max}. ${exam.early.why} It will change with how hard the paper is.` }] : []),
     {
       q: `When will the ${shortName(exam)} expected cut-off ${year} be out?`,
       a: `On ${opens}, after the exam. Enter your right and wrong answers in the rank predictor and the expected cut-off for every category appears here, updated through the day.`,
@@ -274,7 +279,19 @@ function Locked({ exam, lists }: { exam: RankExamConfig; lists: RankExamConfig[]
       <PageHeader kicker={`${exam.board} · ${exam.fullName}`} title={`${shortName(exam)} expected cut-off ${year}`} lede={`Category-wise, out of ${max}. ${exam.posts} posts.`} />
 
       <section className="mt-5 rounded-3xl bg-[hsl(var(--focus))] p-5 text-[hsl(var(--focus-fg))]" aria-label="When it opens">
-        <p className="text-[19px] font-semibold leading-snug">Expected cut-off from {opens}, after the exam</p>
+        {exam.early ? (
+          <>
+            <p className="text-[14px] opacity-80">Open merit, our early estimate</p>
+            <p className="mt-0.5 font-mono-num text-[34px] font-semibold leading-tight">
+              {exam.early.low}–{exam.early.high}
+              <span className="text-[17px] opacity-70"> / {max}</span>
+            </p>
+            <p className="mt-1.5 text-[14.5px] leading-6 opacity-85">{exam.early.why}</p>
+          </>
+        ) : null}
+        <p className={exam.early ? "mt-4 border-t border-[hsl(var(--focus-fg)/0.18)] pt-4 text-[15.5px] font-semibold leading-snug" : "text-[19px] font-semibold leading-snug"}>
+          {exam.early ? `Every category from ${opens}, after the exam` : `Expected cut-off from ${opens}, after the exam`}
+        </p>
         <p className="mt-1.5 text-[14px] opacity-80">
           It comes from the scores candidates enter in the rank predictor{multi ? `, with a separate estimate for each list (${lists.map(listLabel).join(", ")})` : ""}.
         </p>
@@ -312,6 +329,18 @@ function Locked({ exam, lists }: { exam: RankExamConfig; lists: RankExamConfig[]
         <FactsTable columns={multi ? lists.map(listLabel) : ["Posts"]} values={lists.map(seatsOf)} />
         {multi && <p className="mt-2 text-[13px] text-[hsl(var(--muted))]">Separate merit lists: you compete only within yours.</p>}
       </section>
+
+      {others.map((t) => (
+        <section key={t.label} className="mt-8" aria-labelledby="other-post">
+          <h2 id="other-post" className="mb-1 text-[21px]">
+            {t.label.replace(/^Constable \((.+)\)$/, "$1")}
+          </h2>
+          <p className="mb-3 text-[14.5px] leading-6 text-[hsl(var(--muted))]">
+            {t.counts.reduce((a, b) => a + b, 0)} posts, with its own exam and merit list. The final selection list from the {pastYear || "last"} recruitment isn&apos;t out for this post, so there is no earlier cut-off to compare with.
+          </p>
+          <FactsTable columns={["Posts"]} values={[t.counts]} />
+        </section>
+      ))}
 
       <WomenCutoffs facts={getExamFacts(exam.examSlug)} />
 
