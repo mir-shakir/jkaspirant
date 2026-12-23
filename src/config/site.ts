@@ -25,5 +25,6 @@ export const mainNav = [
   { href: "/notifications", label: "Updates" },
   { href: "/exams", label: "Exams" },
   { href: "/calendar", label: "Calendar" },
+  { href: "/daily-quiz", label: "Quiz" },
   { href: "/tools", label: "Tools" },
 ] as const;

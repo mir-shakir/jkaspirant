@@ -32,7 +32,7 @@ export default function PracticeHome() {
         lede="Official previous-year papers as timed tests. Pause any time, and get a detailed report at the end: strong and weak areas, marks lost to wrong answers, and how you compare with the last cut-offs."
       />
       <GroupList className="mt-6">
-        <Row href="/practice/daily" title="Daily quiz" sub="Ten new questions every day, about 5 minutes" />
+        <Row href="/daily-quiz" title="Daily quiz" sub="Ten new questions every day, about 5 minutes" />
         <Row href="/practice/topics" title="Practise by topic" sub="Percentage, reasoning, J&K history and more" />
       </GroupList>
 

@@ -308,7 +308,10 @@ export function Report({ paper, run, lists, more, onRestart }: { paper: Paper; r
         </section>
       )}
 
-      <button type="button" className="btn-secondary mt-8 w-full" onClick={onRestart}>
+      <Link href="/daily-quiz" className="btn-secondary mt-8 w-full" data-event="quiz_card_click" data-event-label="report">
+        Try today&apos;s 10-question quiz
+      </Link>
+      <button type="button" className="btn-secondary mt-3 w-full" onClick={onRestart}>
         Take the test again
       </button>
       <Link href={`/practice/${paper.slug}`} className="btn-secondary mt-3 w-full">

@@ -8,7 +8,8 @@ import { getAllExams } from "@/lib/queries/exams";
 import { liveExams } from "@/config/exams";
 import { getLatestNotifications } from "@/lib/queries/notifications";
 import { spotlight } from "@/config/spotlight";
-import { upcomingEvents } from "@/content/calendar";
+import { QuizCard } from "@/components/QuizCard";
+import { todayIST, upcomingEvents } from "@/content/calendar";
 import { siteConfig } from "@/config/site";
 import { papersForExam, paperLabel } from "@/practice/papers";
 
@@ -65,6 +66,8 @@ export default async function HomePage() {
         <PageHeader kicker="JKSSB" title="Every exam update, the day it happens." />
       )}
 
+      <QuizCard date={todayIST()} className="mt-4" />
+
       {events.length > 0 && (
         <Section title="Coming up" action={{ href: "/calendar", label: "Calendar" }} id="coming-up">
           <GroupList>
@@ -77,7 +80,6 @@ export default async function HomePage() {
 
       <Section title="Mock tests" action={{ href: "/practice", label: "All papers" }} id="mock-tests">
         <GroupList>
-          <Row href="/practice/daily" title="Daily quiz" sub="Ten questions from real JKSSB papers, new every day" />
           {/* The next exam with a paper of its own, then the biggest exam still waiting for a date. */}
           {nextPaper && <Row href={`/practice/${nextPaper.slug}`} title={`${paperLabel(nextPaper)}`} sub="For the next exam · detailed report at the end" />}
           <Row href="/exams/class-iv-mts" title="Class-IV (MTS): syllabus and mock tests" sub={`${liveExams["class-iv-mts"].posts?.toLocaleString("en-IN")} posts · ${papersForExam("class-iv-mts").length} tests`} />

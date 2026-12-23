@@ -40,7 +40,7 @@ export default function TopicPage({ params }: { params: { topic: string } }) {
       <Breadcrumb items={crumbs} />
       <PageHeader kicker={t.subject} title={`${t.title}: questions asked in JKSSB exams`} lede={`${t.questions.length} questions from official papers. Start with ten, or scroll down to read them all with answers.`} />
       <div className="surface-card mt-5 p-4">
-        <Quiz questions={forQuiz} name={t.slug} more={[{ href: "/practice/daily", title: "Daily quiz", sub: "Ten mixed questions, new every day" }, ...next.slice(0, 2).map((x) => ({ href: `/practice/topics/${x.slug}`, title: x.title, sub: `${x.questions.length} questions` }))]} />
+        <Quiz questions={forQuiz} name={t.slug} more={[{ href: "/daily-quiz", title: "Daily quiz", sub: "Ten mixed questions, new every day" }, ...next.slice(0, 2).map((x) => ({ href: `/practice/topics/${x.slug}`, title: x.title, sub: `${x.questions.length} questions` }))]} />
       </div>
       <h2 className="mt-9 text-[21px]">All {t.questions.length} questions with answers</h2>
       <ol className="mt-3 space-y-3">

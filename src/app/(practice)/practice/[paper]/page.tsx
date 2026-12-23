@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { siteConfig } from "@/config/site";
+import { TestBar } from "@/practice/components/TestBar";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { Breadcrumb } from "@/components/Breadcrumb";
@@ -132,7 +133,9 @@ export default function PaperPage({ params }: { params: { paper: string } }) {
         lede={p.mock ? `${p.questions.length} questions in the pattern of JKSSB's latest MTS syllabus: ${p.sections.map(([n, c]) => `${n} ${c}`).join(", ")}. All of them were asked in real JKSSB papers, none in our other Class-IV tests.` : `${p.post}. ${p.note ? `${p.questions.length}` : `All ${p.questions.length}`} questions (Series ${p.series}), answers checked against JKSSB's final answer key.${p.note ? ` ${p.note}` : ""}`}
       />
 
-      <div className="surface-card mt-5 p-4">
+      <TestBar slug={p.slug} watch="start-test" />
+
+      <div id="start-test" className="surface-card mt-5 p-4">
         <p className="text-[15px] font-medium">Attempt it like the real exam</p>
         <p className="mt-1 text-[14px] leading-6 text-[hsl(var(--muted))]">
           {fmtDuration(p.durationMin)} · +{p.marksPerCorrect} right, −{p.negative} wrong · pause any time. You get a detailed report at the end: strong and weak areas, marks lost to wrong answers{p.cutoffs.length ? `, and how you compare with the ${p.year} cut-offs` : ""}. Free, no sign-up.

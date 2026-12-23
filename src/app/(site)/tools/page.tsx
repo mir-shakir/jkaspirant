@@ -42,6 +42,7 @@ export default function ToolsPage() {
 
       <Section title="Mock tests" action={{ href: "/practice", label: "All papers" }}>
         <GroupList>
+          <Row href="/daily-quiz" title="Daily quiz" sub="Ten new questions every day, about 5 minutes" />
           {paperGroups().map((g) => (
             <Row key={g.title} href={g.papers.length > 1 ? "/practice" : `/practice/${g.papers[0].slug}`} title={`${g.title} mock tests`} sub={`${g.papers.length} ${g.papers.length === 1 ? "test" : "tests"} from official papers · detailed report after each test`} />
           ))}

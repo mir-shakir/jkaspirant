@@ -7,13 +7,13 @@ import { isDropped, paperName, type Question } from "./types";
 export type BankQuestion = Question & { topic: string; paper: string; paperTitle: string };
 
 /** General subjects, asked in almost every JKSSB exam. Technical topics stay with their own papers. */
-export const SUBJECTS: { title: string; topics: string[]; daily: number }[] = [
-  { title: "Mathematics", daily: 2, topics: ["Percentage", "Average", "Ratio and Proportion", "LCM and HCF", "Mensuration and Geometry", "Algebra and Equations", "Problems on Ages", "Time and Work", "Time, Speed and Distance", "Probability", "Arithmetic and Word Problems", "Ratio and Average", "Profit, Loss and Discount", "Number System and Simplification"] },
-  { title: "Reasoning", daily: 2, topics: ["Analogy and Classification", "Number and Letter Series", "Coding-decoding", "Direction Sense", "Blood Relations", "Blood Relations and Direction Sense", "Logical and Analytical Reasoning", "Non-verbal Reasoning", "Mathematical Operations and Venn Diagrams", "Seating Arrangement and Puzzles"] },
-  { title: "English", daily: 2, topics: ["Sentence Correction and Grammar", "Synonyms and Antonyms", "Spelling and Vocabulary", "Idioms, Phrases and One-word Substitution", "Articles and Determiners", "Prepositions and Conjunctions", "Tenses", "Active and Passive Voice", "Sentence Rearrangement", "Reading Comprehension"] },
-  { title: "Jammu & Kashmir", daily: 1, topics: ["History and Culture of J&K", "Geography and Economy of J&K", "Rivers of J&K", "J&K Polity and Reorganisation"] },
-  { title: "General knowledge and science", daily: 2, topics: ["General Science", "Physics", "Chemistry", "Biology, Health and General Science", "Environment and Ecology", "Indian History", "Indian Geography", "Indian Polity and Constitution", "Indian Polity and Economy", "Static GK and Miscellaneous", "Indian Economy"] },
-  { title: "Computers", daily: 1, topics: ["Computer Fundamentals and Hardware", "Internet and Networking", "Office Software and Shortcuts", "Cyber Security and Software"] },
+export const SUBJECTS: { title: string; short: string; topics: string[]; daily: number }[] = [
+  { title: "Mathematics", short: "Maths", daily: 2, topics: ["Percentage", "Average", "Ratio and Proportion", "LCM and HCF", "Mensuration and Geometry", "Algebra and Equations", "Problems on Ages", "Time and Work", "Time, Speed and Distance", "Probability", "Arithmetic and Word Problems", "Ratio and Average", "Profit, Loss and Discount", "Number System and Simplification"] },
+  { title: "Reasoning", short: "Reasoning", daily: 2, topics: ["Analogy and Classification", "Number and Letter Series", "Coding-decoding", "Direction Sense", "Blood Relations", "Blood Relations and Direction Sense", "Logical and Analytical Reasoning", "Non-verbal Reasoning", "Mathematical Operations and Venn Diagrams", "Seating Arrangement and Puzzles"] },
+  { title: "English", short: "English", daily: 2, topics: ["Sentence Correction and Grammar", "Synonyms and Antonyms", "Spelling and Vocabulary", "Idioms, Phrases and One-word Substitution", "Articles and Determiners", "Prepositions and Conjunctions", "Tenses", "Active and Passive Voice", "Sentence Rearrangement", "Reading Comprehension"] },
+  { title: "Jammu & Kashmir", short: "J&K", daily: 1, topics: ["History and Culture of J&K", "Geography and Economy of J&K", "Rivers of J&K", "J&K Polity and Reorganisation"] },
+  { title: "General knowledge and science", short: "GK and science", daily: 2, topics: ["General Science", "Physics", "Chemistry", "Biology, Health and General Science", "Environment and Ecology", "Indian History", "Indian Geography", "Indian Polity and Constitution", "Indian Polity and Economy", "Static GK and Miscellaneous", "Indian Economy"] },
+  { title: "Computers", short: "Computers", daily: 1, topics: ["Computer Fundamentals and Hardware", "Internet and Networking", "Office Software and Shortcuts", "Cyber Security and Software"] },
 ];
 
 const all: BankQuestion[] = papers.filter((p) => !p.mock).flatMap((p) =>

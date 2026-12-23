@@ -47,6 +47,8 @@ export interface RankExamConfig {
   isOpen: boolean;
   /** Shown while closed, e.g. "29 Nov, after the exam". */
   opensOn?: string;
+  /** Our open-merit range before the exam, shown on the locked expected cut-off page. Remove when the predictor opens. */
+  early?: { low: number; high: number; why: string };
   /**
    * Set when the tool has run its course (ISO date). The page then shows the frozen
    * results from src/content/rank-snapshots instead of the calculator; isOpen must be false.
@@ -63,7 +65,7 @@ export interface RankExamConfig {
 const JK_CATEGORIES = ["OM", "SC", "ST-1", "ST-2", "OBC", "ALC/IB", "RBA", "EWS"];
 
 /** JK Police Constable 2026 lists: same paper and marking, one entry per merit list. */
-function constable(c: Pick<RankExamConfig, "toolSlug" | "examKey" | "examSlug" | "list" | "name" | "fullName" | "searchName" | "examDate" | "opensOn" | "posts" | "openSeats" | "reserved" | "appeared"> & { anchorScore: number; uncertainty?: number; isOpen?: boolean; answerKeyReleased?: boolean; answerKeyUrl?: string; closedOn?: string }): RankExamConfig {
+function constable(c: Pick<RankExamConfig, "toolSlug" | "examKey" | "examSlug" | "list" | "name" | "fullName" | "searchName" | "examDate" | "opensOn" | "posts" | "openSeats" | "reserved" | "appeared" | "early"> & { anchorScore: number; uncertainty?: number; isOpen?: boolean; answerKeyReleased?: boolean; answerKeyUrl?: string; closedOn?: string }): RankExamConfig {
   const { anchorScore, uncertainty, isOpen, answerKeyReleased, answerKeyUrl, ...rest } = c;
   return {
     ...rest,
@@ -390,6 +392,36 @@ export const rankExams: RankExamConfig[] = [
     isOpen: true,
     answerKeyReleased: true,
     answerKeyUrl: "https://jkssb.nic.in/Pdf/PROV_ANSKEY_20122026.pdf",
+  }),
+  constable({
+    toolSlug: "jkp-constable-telecom-rank-predictor",
+    examKey: "jkp-constable-telecom-2026",
+    examSlug: "constable-telecom-photographer",
+    name: "Constable (Telecommunication)",
+    fullName: "JK Police Constable (Telecommunication)",
+    searchName: "JKP Constable Telecom",
+    examDate: "2026-12-27",
+    opensOn: "27 Dec, after the exam",
+    // Advertisement 15 of 2025, Telecommunication: 70 + 13 + 18 + 18 + 14 + 7 + 17 + 17 = 174.
+    // Photographer (8 posts, 30 Dec) has no predictor: too few posts and no earlier final list.
+    posts: 174,
+    openSeats: 70,
+    // LOCKED: shares and gaps are rough (from Armed/IRP). Tune them, `appeared` and the
+    // anchor on exam day before setting isOpen.
+    reserved: {
+      SC: { posts: 13, share: 0.07, gap: 11 },
+      "ST-1": { posts: 18, share: 0.09, gap: 12 },
+      "ST-2": { posts: 18, share: 0.05, gap: 6 },
+      OBC: { posts: 14, share: 0.07, gap: 10 },
+      "ALC/IB": { posts: 7, share: 0.05, gap: 9 },
+      RBA: { posts: 17, share: 0.22, gap: 0 },
+      EWS: { posts: 17, share: 0.05, gap: 15 },
+    },
+    appeared: 20000, // OUR GUESS, no official figure
+    // 2024 OM cut-off 60.75 with 502 posts; 174 now, so higher.
+    anchorScore: 66,
+    uncertainty: 7,
+    early: { low: 63, high: 69, why: "Open merit closed at 60.75 in 2024, when there were 502 posts. There are 174 this time, so the cut-off should be higher." },
   }),
 ];
 

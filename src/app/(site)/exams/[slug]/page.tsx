@@ -100,7 +100,7 @@ export default async function ExamOverviewPage({ params }: PageProps) {
       {(oneListPage ? rankTools.slice(0, 1) : rankTools).map((rankTool, i) => (
         <Link
           key={rankTool.toolSlug}
-          href={oneListPage ? `/exams/${exam.slug}/expected-cut-off` : toolHref(rankTool)}
+          href={oneListPage || rankTool.early ? `/exams/${exam.slug}/expected-cut-off` : toolHref(rankTool)}
           className={`${i === 0 ? "mt-5" : "mt-3"} flex items-center justify-between gap-3 rounded-2xl bg-[hsl(var(--focus))] px-4 py-4 text-[hsl(var(--focus-fg))]`}
         >
           <span>
@@ -115,7 +115,9 @@ export default async function ExamOverviewPage({ params }: PageProps) {
                   ? `${rankTool.name} rank predictor`
                   : rankTool.isOpen
                     ? `Predict your ${rankTool.name} rank`
-                    : `${rankTool.name} rank predictor 🔒`}
+                    : rankTool.early
+                      ? `Expected cut-off: ${rankTool.early.low}–${rankTool.early.high}`
+                      : `${rankTool.name} rank predictor 🔒`}
             </span>
             <span className="mt-0.5 block text-[13px] opacity-75">
               {rankTool.closedOn
@@ -126,7 +128,9 @@ export default async function ExamOverviewPage({ params }: PageProps) {
                   ? oneListPage
                     ? `${rankTools.map((t) => listLabel(t)).join(" or ")} · category-wise, updated through the day`
                     : "Score and expected rank in under a minute"
-                  : `Opens ${rankTool.opensOn ?? "after the exam"}`}
+                  : rankTool.early
+                    ? `${rankTool.name}, open merit · our early estimate`
+                    : `Opens ${rankTool.opensOn ?? "after the exam"}`}
             </span>
           </span>
           <svg viewBox="0 0 20 20" className="h-5 w-5 shrink-0" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
@@ -148,7 +152,7 @@ export default async function ExamOverviewPage({ params }: PageProps) {
           {stage === "key" && rankTool?.answerKeyUrl && (
             <Row href={rankTool.answerKeyUrl} external title="Official answer key (PDF)" sub="Check your answers, then your rank" />
           )}
-          {rankTool && !rankTool.closedOn && !oneListPage && (
+          {rankTool && !rankTool.closedOn && !oneListPage && !(rankTool.early && !rankTool.isOpen) && (
             <Row
               href={`/exams/${rankTool.examSlug}/expected-cut-off`}
               title={`Expected cut-off ${rankTool.examDate.slice(0, 4)}`}

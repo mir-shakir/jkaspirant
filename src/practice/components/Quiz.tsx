@@ -1,38 +1,35 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { track } from "@/lib/analytics";
 import { OptionContent, QuestionBody } from "./QuestionText";
+import { dayBefore, readDaily, saveDaily, type Daily } from "../daily";
 import { LETTERS, accepted, type Question } from "../types";
 
 export type QuizQuestion = Question & { paper: string; paperTitle: string };
-type Daily = { last: string; streak: number; best: number; score: number };
-const KEY = "practice:daily:v1";
-
-function readDaily(): Daily | null {
-  try {
-    return JSON.parse(localStorage.getItem(KEY) ?? "null");
-  } catch {
-    return null;
-  }
-}
-const dayBefore = (d: string) => new Date(Date.parse(d) - 86_400_000).toISOString().slice(0, 10);
-
 /**
  * Ten questions, one at a time, with the answer shown as soon as one is picked.
  * With `date` it is the day's quiz: the score and the run of days are kept on this
  * phone. Without it, ten are drawn from the list each time.
  */
-export function Quiz({ questions, date, name, more }: { questions: QuizQuestion[]; date?: string; name: string; more: { href: string; title: string; sub: string }[] }) {
+export function Quiz({ questions, date, dateLabel, subjects, name, more }: { questions: QuizQuestion[]; date?: string; dateLabel?: string; subjects?: string[]; name: string; more: { href: string; title: string; sub: string }[] }) {
   const [round, setRound] = useState(0);
   const [set, setSet] = useState<QuizQuestion[]>(date ? questions : []);
   const [i, setI] = useState(0);
   const [picks, setPicks] = useState<number[]>([]);
   const [daily, setDaily] = useState<Daily | null>(null);
+  // The day's quiz opens on a start card; a link ending in #start skips it.
+  const [started, setStarted] = useState(false);
+  const top = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    if (date) setDaily(readDaily());
+    if (!date) return;
+    setDaily(readDaily());
+    if (window.location.hash === "#start" && readDaily()?.last !== date) {
+      setStarted(true);
+      track("quiz_started", { quiz: "daily", from: "link" });
+    }
   }, [date]);
   useEffect(() => {
     if (!date) setSet([...questions].sort(() => Math.random() - 0.5).slice(0, 10));
@@ -51,18 +48,14 @@ export function Quiz({ questions, date, name, more }: { questions: QuizQuestion[
     const streak = before?.last === dayBefore(date) ? before.streak + 1 : 1;
     const next = { last: date, streak, best: Math.max(streak, before?.best ?? 0), score };
     setDaily(next);
-    try {
-      localStorage.setItem(KEY, JSON.stringify(next));
-    } catch {
-      /* storage blocked: the quiz works, the run of days isn't kept */
-    }
+    saveDaily(next);
   }, [finished, date, name, score]);
 
   if (set.length === 0) return <div className="min-h-[320px]" />;
 
   if (finished || doneToday) {
     const s = doneToday ? daily!.score : score;
-    const share = `I got ${s}/10 in today's JKSSB quiz on JK Aspirant. Try the same questions: https://jkaspirant.in/practice/daily?utm_source=whatsapp&utm_medium=share`;
+    const share = `I got ${s}/10 in today's JKSSB quiz on JK Aspirant. Try the same questions: https://jkaspirant.in/daily-quiz?utm_source=whatsapp&utm_medium=share`;
     return (
       <div>
         <section className="rounded-3xl bg-[hsl(var(--focus))] p-6 text-center text-[hsl(var(--focus-fg))]">
@@ -94,6 +87,7 @@ export function Quiz({ questions, date, name, more }: { questions: QuizQuestion[
             Ten more questions
           </button>
         )}
+        {more.length > 0 && (
         <div className="group-list mt-4">
           {more.map((m) => (
             <Link key={m.href} href={m.href} className="row">
@@ -105,7 +99,40 @@ export function Quiz({ questions, date, name, more }: { questions: QuizQuestion[
             </Link>
           ))}
         </div>
+        )}
       </div>
+    );
+  }
+
+  if (date && !started) {
+    const live = daily && (daily.last === dayBefore(date)) ? daily.streak : 0;
+    return (
+      <section className="rounded-3xl bg-[hsl(var(--focus))] p-5 text-[hsl(var(--focus-fg))]" aria-label="Today's quiz">
+        <p className="font-mono-num text-[11px] uppercase tracking-[0.16em] opacity-75">{dateLabel}</p>
+        <p className="mt-2 text-[22px] font-semibold leading-snug">10 questions, about 5 minutes</p>
+        <p className="mt-1.5 text-[14.5px] leading-6 opacity-85">You see the right answer after each one, and your score at the end.</p>
+        {subjects && (
+          <ul className="mt-3 flex flex-wrap gap-1.5" aria-label="Subjects">
+            {subjects.map((x) => (
+              <li key={x} className="rounded-full bg-[hsl(var(--focus-fg)/0.12)] px-3 py-1 text-[13px]">
+                {x}
+              </li>
+            ))}
+          </ul>
+        )}
+        <button
+          type="button"
+          className="btn mt-5 w-full bg-[hsl(var(--focus-fg))] text-[hsl(var(--focus))] hover:opacity-90"
+          onClick={() => {
+            setStarted(true);
+            track("quiz_started", { quiz: "daily", from: "page" });
+            requestAnimationFrame(() => top.current?.scrollIntoView({ block: "start" }));
+          }}
+        >
+          Start quiz
+        </button>
+        {live > 0 && <p className="mt-3 text-center text-[13.5px] opacity-85">{live === 1 ? "You finished yesterday's. Make it two in a row." : `${live} days in a row. Keep it going.`}</p>}
+      </section>
     );
   }
 
@@ -114,7 +141,7 @@ export function Quiz({ questions, date, name, more }: { questions: QuizQuestion[
   const answered = pick !== undefined;
   const right = accepted(q);
   return (
-    <div>
+    <div ref={top} className="scroll-mt-20">
       <div className="flex items-center gap-3">
         <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-[hsl(var(--line))]">
           <div className="h-full rounded-full bg-[hsl(var(--accent-strong))] transition-[width] duration-300" style={{ width: `${((i + (answered ? 1 : 0)) / set.length) * 100}%` }} />
