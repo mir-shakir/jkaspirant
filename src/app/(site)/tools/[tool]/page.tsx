@@ -27,9 +27,9 @@ export function generateStaticParams() {
 
 export const dynamicParams = false;
 
-// Rebuilt at most every 15 minutes so the expected cut-offs stay fresh while the
+// Rebuilt at most every 30 minutes so the expected cut-offs stay fresh while the
 // database sees one read per refresh, however many people open the page.
-export const revalidate = 900;
+export const revalidate = 1800;
 
 export function generateMetadata({ params }: PageProps): Metadata {
   const exam = getRankExam(params.tool);

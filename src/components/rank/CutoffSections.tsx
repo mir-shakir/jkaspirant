@@ -24,7 +24,7 @@ export function SpreadSection({ exam, data, cutoffs, headingId = "spread" }: { e
       <h2 id={headingId} className="text-[21px]">
         How the {fmt(data.stats.total)} shared scores spread
       </h2>
-      <p className="mb-3 mt-1 text-[14.5px] text-[hsl(var(--muted))]">Updates every 15 minutes as more aspirants share.</p>
+      <p className="mb-3 mt-1 text-[14.5px] text-[hsl(var(--muted))]">Updates every 30 minutes as more aspirants share.</p>
       <ScoreSpread histogram={data.stats.histogram} cutoff={roundCut(om)} from={from} to={max - 5} />
     </section>
   );

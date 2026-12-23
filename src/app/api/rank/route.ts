@@ -196,7 +196,7 @@ export async function GET(req: NextRequest) {
     const [stats, board, examTotal] = await Promise.all([getStats(supabase, exam.examKey, 0, exam.categories[0]), getLeaderboard(supabase, exam), countAcrossLists(supabase, exam)]);
     return NextResponse.json(
       { total: stats.total, examTotal: examTotal ?? stats.total, histogram: stats.histogram, board, ok: true },
-      { headers: { "cache-control": "public, max-age=10, s-maxage=20, stale-while-revalidate=60" } }
+      { headers: { "cache-control": "public, max-age=10, s-maxage=60, stale-while-revalidate=300" } }
     );
   } catch (e) {
     console.error("rank api GET", e);

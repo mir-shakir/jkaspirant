@@ -49,5 +49,12 @@ export function middleware(req: NextRequest) {
 
 export const config = {
   // Pages only. API calls from tabs still open on the old address keep working.
-  matcher: ["/((?!api|_next|notices|favicon.ico|robots.txt|sitemap.xml|.*\\.[a-z0-9]+$).*)"],
+  // The `has` conditions matter: without them this ran on every page view and link prefetch,
+  // and used 58% of the free plan's Active CPU (Dec 2026) to do nothing. It now runs only on the
+  // old address or when an id is being handed over. Values must be literals (read at build time):
+  // if LEGACY_HOST is ever set to another name, change the host here too.
+  matcher: [
+    { source: "/((?!api|_next|notices|favicon.ico|robots.txt|sitemap.xml|.*\\.[a-z0-9]+$).*)", has: [{ type: "host", value: "jkaspirants.vercel.app" }] },
+    { source: "/((?!api|_next|notices|favicon.ico|robots.txt|sitemap.xml|.*\\.[a-z0-9]+$).*)", has: [{ type: "query", key: "_d" }] },
+  ],
 };

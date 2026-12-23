@@ -8,7 +8,7 @@ import { Quiz } from "@/practice/components/Quiz";
 import { QuestionText } from "@/practice/components/QuestionText";
 import { LETTERS, accepted } from "@/practice/types";
 
-export const revalidate = 600; // a new set soon after midnight IST
+export const revalidate = 1800; // a new set soon after midnight IST
 
 export const metadata = buildMetadata({
   title: "Daily JKSSB Quiz: 10 New Questions Every Day, Free",
