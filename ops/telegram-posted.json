@@ -149,6 +149,11 @@
           "at": "2026-12-23T11:38:18.030Z",
           "sent": true,
           "message_id": 37
+        },
+        "jkp-si-telecom-provisional-answer-key-2026": {
+          "at": "2026-12-23T13:40:44.106Z",
+          "sent": true,
+          "message_id": 39
         }
       },
       "announced": {
@@ -302,6 +307,11 @@
           "at": "2026-12-23T11:38:18.744Z",
           "sent": true,
           "message_id": 2184
+        },
+        "jkp-si-telecom-provisional-answer-key-2026": {
+          "at": "2026-12-23T13:40:45.057Z",
+          "sent": true,
+          "message_id": 2187
         }
       },
       "announced": {
