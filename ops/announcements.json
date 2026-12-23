@@ -8,6 +8,14 @@
       "body": "Enter your right and wrong answers, pick Armed/IRP or SDRF, and see your expected rank and the category-wise cut-off.",
       "page": "/exams/constable-armed-irp-sdrf/expected-cut-off",
       "mustShow": "Predict your rank"
+    },
+    {
+      "id": "predictor-si-telecom-2026",
+      "at": "2026-12-23T18:47:08+05:30",
+      "title": "JKP SI Telecom exam: check your expected rank",
+      "body": "Enter your right and wrong answers and see your expected rank and the category-wise cut-off for the 104 posts.",
+      "page": "/tools/jk-police-si-telecom-rank-predictor",
+      "mustShow": "Predict my rank"
     }
   ]
 }
