@@ -63,6 +63,7 @@ export function generateMetadata({ params }: PageProps): Metadata {
     title: `${exam.fullName} Expected Cut-off ${year} & Rank Predictor`,
     description: `Expected ${exam.name} ${year} cut-off for every category (OM, SC, ST, OBC, RBA, EWS and more), plus your score and expected rank for the ${exam.posts} posts. Free, no sign-up.`,
     canonicalPath: `/tools/${exam.toolSlug}`,
+    ogImage: `/og/rank/${exam.examSlug}`,
     keywords: [
       `${exam.board} ${exam.name} rank predictor`,
       `${exam.board} ${exam.name} score calculator`,
