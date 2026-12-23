@@ -26,9 +26,9 @@ import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
 // about to open (locked before the exam, so search engines find it early). People who
 // search for "expected cut-off" want the numbers first, not a form, so this
 // leads with them and sends people to the predictor for their own rank.
-// Same live data as the predictor, refreshed with the page every 15 minutes.
+// Same live data as the predictor, refreshed with the page every 30 minutes.
 
-export const revalidate = 900;
+export const revalidate = 1800;
 export const dynamicParams = false;
 
 const toolsFor = cutoffPageLists;
