@@ -29,6 +29,7 @@ const JE_CIVIL_APPLY = "/notifications/jkssb-junior-engineer-civil-how-to-apply-
 const FAA_KEY_UPDATE = "/notifications/jkssb-faa-provisional-answer-key-2026";
 const CONSTABLE_KEY_UPDATE = "/notifications/jkp-constable-executive-provisional-answer-key-2026";
 const ARMED_KEY_UPDATE = "/notifications/jkp-constable-armed-irp-sdrf-provisional-answer-key-2026";
+const SI_TELECOM_KEY_UPDATE = "/notifications/jkp-si-telecom-provisional-answer-key-2026";
 const ADVT12_UPDATE = "/notifications/jkssb-advt-12-2026-notification";
 const WARDER_APPLY = "/notifications/jkssb-warder-apply-online-2026";
 
@@ -55,6 +56,7 @@ export const calendarEvents: CalendarEvent[] = [
   { date: "2026-12-21", title: "Constable (Armed / IRP / SDRF) answer key objections open", board: "JKSSB", kind: "deadline", note: "Three working days, in person", examSlug: "constable-armed-irp-sdrf", href: ARMED_KEY_UPDATE },
   { date: "2026-12-23", title: "Constable (Armed / IRP / SDRF) objections: last day", board: "JKSSB", kind: "deadline", note: "Third working day from 21 Dec", examSlug: "constable-armed-irp-sdrf", tentative: true, href: ARMED_KEY_UPDATE },
   { date: "2026-12-23", title: "Sub-Inspector (Telecommunication) exam", board: "JKSSB", kind: "exam", examSlug: "sub-inspector-telecom", href: CONSTABLE_UPDATE },
+  { date: "2026-12-24", title: "Sub-Inspector (Telecommunication) answer key objections open", board: "JKSSB", kind: "deadline", note: "Three working days, in person", examSlug: "sub-inspector-telecom", href: SI_TELECOM_KEY_UPDATE },
   { date: "2026-12-24", title: "Constable (Telecommunication) admit card", board: "JKSSB", kind: "admit_card", note: "On jkssb.nic.in", examSlug: "constable-telecom-photographer", href: "/notifications/jkp-constable-telecom-admit-card-2026" },
   { date: "2026-12-24", title: "Warder (288 posts): applications open", board: "JKSSB", kind: "deadline", note: "Advt 05 of 2026", href: WARDER_APPLY },
   { date: "2026-12-27", title: "Constable (Telecommunication) exam", board: "JKSSB", kind: "exam", examSlug: "constable-telecom-photographer", href: CONSTABLE_UPDATE },
