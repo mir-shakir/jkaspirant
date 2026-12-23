@@ -255,8 +255,9 @@ export const rankExams: RankExamConfig[] = [
       ignoreScoresFrom: 190,
     },
     leaderboardMaxScore: 185,
-    // Set both when JKSSB publishes its provisional key.
-    answerKeyReleased: false,
+    // Provisional key released 23 Dec 2026 (Provisional_Answer_key_23122026.pdf).
+    answerKeyReleased: true,
+    answerKeyUrl: "https://jkssb.nic.in/Pdf/Provisional_Answer_key_23122026.pdf",
     patternVerified: true,
     isOpen: true,
     opensOn: "23 Dec, after the exam",
