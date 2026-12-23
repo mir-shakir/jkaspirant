@@ -24,6 +24,14 @@
       "body": "Ten questions from real JKSSB papers every day, with answers. Takes 5 minutes, free, no sign-up.",
       "page": "/daily-quiz",
       "mustShow": "Start quiz"
+    },
+    {
+      "id": "mts-mock-tests-2026",
+      "at": "2026-12-24T19:00:00+05:30",
+      "title": "JKSSB Class-IV (MTS): 6 free mock tests",
+      "body": "The official MTS 2025 paper, three Matric Level papers and two full mock tests, all with answers. Pause any time and get a detailed report of your strong and weak topics.",
+      "page": "/exams/class-iv-mts",
+      "mustShow": "Mock Test 2"
     }
   ]
 }
