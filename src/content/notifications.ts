@@ -34,6 +34,71 @@ const HOME_EXAMS_NOTICE = `${PDF}/notice_01082026.pdf`;
 
 export const contentNotifications: ContentNotification[] = [
   {
+    slug: "jkssb-exam-calendar-2027",
+    title: "JKSSB Exam Calendar 2027 Out: Month-wise Schedule, PDF",
+    category: "notification",
+    published_at: "2026-12-24T20:20:00+05:30",
+    summary:
+      "JKSSB has published its tentative exam calendar for 2027: police PET/PST in March, health posts in February–March, Class-IV (MTS) and Junior Engineer in May–June, Junior Assistant in November–December 2027.",
+    body: `
+<p>JKSSB published its <strong>Tentative Advance Annual Calendar of Examinations for 2027</strong> on 24 December 2026. It gives a month for each exam, not a date. JKSSB will announce the exact date of each exam in a separate notice.</p>
+<h2>Main months</h2>
+<ul>
+  <li><strong>March 2027 (PET/PST):</strong> Sub-Inspector, Constable (Executive Police), Constable (Armed/IRP), Sub-Inspector (Telecommunication), Constable (Telecommunication), Constable (Photographer), Warder</li>
+  <li><strong>February–March 2027 (written):</strong> Junior Stenographer (Advt 07 of 2025), the Health posts of Advt 01 of 2026 (Staff Nurse G-II, Junior Pharmacist G-II, Technician G-II and more), Junior Pharmacist, Junior Staff Nurse, Lab Technician, MPHW and more (Advt 08 of 2026), Warder written exam</li>
+  <li><strong>April–May 2027:</strong> Stock Assistant, Fisheries, Supervisor, Transport posts (Advt 13 of 2025), Veterinary Pharmacist, Assistant Compiler, Draftsman Civil (Jal Shakti)</li>
+  <li><strong>May–June 2027:</strong> Class-IV (MTS) and Sanitation Worker, Junior Engineer (Civil), Junior Engineer (Mechanical), DMRRR posts, Horticulture Technician Grade-IV</li>
+  <li><strong>July–August 2027:</strong> the posts of Advt 04 of 2026 (Machineman, Binder, Head Weaver, Computer Assistant and more)</li>
+  <li><strong>August–September 2027:</strong> Advt 12 of 2026 (multiple posts)</li>
+  <li><strong>New police advertisements, to be issued:</strong> Sub-Inspector (Home), Sub-Inspector (Telecommunication) and Constable (Armed/IRP/SDRF, Executive, Telecommunication, Photographer): written exam August–September 2027, PET/PST October–November 2027</li>
+  <li><strong>Junior Assistant (Advt 13 of 2026):</strong> written exam November–December 2027, skill test January 2028</li>
+</ul>
+<p>The full table, all 121 lines: <a href="/calendar">JKSSB exam calendar 2027</a>.</p>
+<p><a href="${PDF}/Annual_Calendar_2027_24122026.pdf">Official notice (PDF)</a></p>
+<p>Notice of the Controller of Examinations, JKSSB, dated 24.12.2026.</p>`,
+    source_url: `${PDF}/Annual_Calendar_2027_24122026.pdf`,
+  },
+  {
+    slug: "jkssb-junior-assistant-recruitment-2026",
+    title: "JKSSB Junior Assistant Recruitment 2026: 409 Posts, Apply from 5 January",
+    category: "notification",
+    published_at: "2026-12-24T20:15:00+05:30",
+    summary:
+      "JKSSB has advertised 409 Junior Assistant posts in 11 departments (Advertisement 13 of 2026). Online applications from 5 January to 3 February 2027. Graduation and 35 wpm typing; written exam plus type test.",
+    body: `
+<p>JKSSB has advertised <strong>409 posts of Junior Assistant</strong> (Pay Level-4, 25500–81100) in UT, divisional and district cadres of 11 departments (Advertisement Notification No. 13 of 2026, dated 24.12.2026, Items 320 to 342).</p>
+<h2>Key dates</h2>
+<ul>
+  <li><strong>Apply online:</strong> 05.01.2027 to 03.02.2027</li>
+  <li><strong>Exam:</strong> date to be notified. JKSSB's 2027 calendar puts the written exam in November–December 2027 and the skill test in January 2028.</li>
+</ul>
+<h2>Posts by department</h2>
+<ul>
+  <li>Public Works (R&amp;B): 110 · Finance: 89 · General Administration: 75 · Jal Shakti: 61</li>
+  <li>Health &amp; Medical Education: 25 · Food, Civil Supplies &amp; Consumer Affairs: 17 · Higher Education: 12 · Tourism: 10</li>
+  <li>Transport: 4 · Agriculture Production: 3 · Home: 3</li>
+</ul>
+<p><strong>By category:</strong> OM 168 · SC 31 · ST-1 42 · ST-2 42 · OBC 30 · ALC/IB 19 · RBA 41 · EWS 36.</p>
+<h2>Who can apply</h2>
+<ul>
+  <li><strong>Qualification:</strong> graduation from a recognised university, with typing at not less than 35 words per minute and 90% accuracy or above.</li>
+  <li><strong>Age on 01.01.2026:</strong> up to 40 years for OM, 43 for SC, ST-1, ST-2, RBA, ALC/IB, EWS and OBC, 42 for persons with disability. Born on or before 01.01.2008.</li>
+  <li><strong>Domicile:</strong> a valid J&amp;K domicile certificate by the last date, 03.02.2027.</li>
+  <li><strong>Fee:</strong> ₹700; ₹600 for SC, ST-1, ST-2, EWS and PwBD. Online only.</li>
+</ul>
+<h2>Selection</h2>
+<ul>
+  <li><strong>Stage I:</strong> OMR written exam, 80 marks, objective questions in English, one-fourth mark cut for each wrong answer.</li>
+  <li><strong>Stage II:</strong> skill test (type test), 20 marks.</li>
+  <li>Syllabus and the online application steps will be notified separately.</li>
+  <li>You choose the items you apply for; posts are allotted on merit and your preferences.</li>
+</ul>
+<p>Other exams and their months: <a href="/calendar">JKSSB exam calendar 2027</a>.</p>
+<p><a href="${PDF}/ADVT_13OF2026_24122026.pdf">Official advertisement (PDF, 23 pages)</a></p>
+<p>Notice No. JKSSB-PLAN/9/2026-06 (E-7927546), dated 24.12.2026.</p>`,
+    source_url: `${PDF}/ADVT_13OF2026_24122026.pdf`,
+  },
+  {
     slug: "jkp-constable-telecom-exam-postponed-2026",
     title: "JKP Constable Telecom Exam Date 2026 Postponed to 31 December",
     category: "notification",

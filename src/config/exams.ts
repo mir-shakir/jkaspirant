@@ -69,20 +69,20 @@ export const liveExams: Record<string, LiveExam> = {
     status: "Exams on 13, 20, 30 and 31 Dec",
     parts: ["constable-executive", "constable-armed-irp-sdrf", "constable-telecom-photographer"],
     unlisted: true,
-    seoTitle: "JKP Constable Exam Date 2026: 13, 20, 27 & 30 Dec, Admit Card, Previous Cut-off",
+    seoTitle: "JKP Constable Exam Date 2026: 13, 20, 30 & 31 Dec, Admit Card, Previous Cut-off",
   },
   "class-iv-mts": {
     title: "Class-IV (MTS) & Sanitation Worker",
     board: "JKSSB",
     posts: 2863,
-    status: "Applications closed 4 Dec · exam date awaited",
+    status: "Applications closed 4 Dec · JKSSB calendar: exam May–June 2027",
     awaited: true,
   },
   "advt-08-2026": {
     title: "Junior Pharmacist, Staff Nurse, Lab Assistant & more",
     board: "JKSSB",
     posts: 518,
-    status: "Advt 08 of 2026 · form edit closed 20 Nov · exam date awaited",
+    status: "Advt 08 of 2026 · JKSSB calendar: exam February–March 2027",
     awaited: true,
   },
   "junior-engineer-civil": {
