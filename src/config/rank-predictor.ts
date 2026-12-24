@@ -401,8 +401,8 @@ export const rankExams: RankExamConfig[] = [
     name: "Constable (Telecommunication)",
     fullName: "JK Police Constable (Telecommunication)",
     searchName: "JKP Constable Telecom",
-    examDate: "2026-12-27",
-    opensOn: "27 Dec, after the exam",
+    examDate: "2026-12-31",
+    opensOn: "31 Dec, after the exam",
     // Advertisement 15 of 2025, Telecommunication: 70 + 13 + 18 + 18 + 14 + 7 + 17 + 17 = 174.
     // Photographer (8 posts, 30 Dec) has no predictor: too few posts and no earlier final list.
     posts: 174,
