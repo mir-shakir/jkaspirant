@@ -34,6 +34,27 @@ const HOME_EXAMS_NOTICE = `${PDF}/notice_01082026.pdf`;
 
 export const contentNotifications: ContentNotification[] = [
   {
+    slug: "jkp-constable-telecom-exam-postponed-2026",
+    title: "JKP Constable Telecom Exam Date 2026 Postponed to 31 December",
+    category: "notification",
+    published_at: "2026-12-24T17:30:00+05:30",
+    summary:
+      "JKSSB has postponed the JK Police Constable (Telecommunication) written exam from 27 December to 31 December 2026 (Thursday) after a weather advisory. Admit cards will be on jkssb.nic.in from 28 December 2026.",
+    body: `
+<p>JKSSB has postponed the OMR-based written exam for <strong>Constable (Telecommunication), Home Department</strong> (Advertisement Notification 15 of 2025, Item 325), citing the weather advisory issued by the India Meteorological Department, Srinagar, on 23.12.2026.</p>
+<h2>New dates</h2>
+<ul>
+  <li><strong>Exam:</strong> 31.12.2026 (Thursday), was 27.12.2026</li>
+  <li><strong>Admit card available from:</strong> 28.12.2026, on jkssb.nic.in</li>
+</ul>
+<p>The notice covers only Constable (Telecommunication). Constable (Photographer) is not mentioned in it, so that exam stays on 30.12.2026 with admit cards from 27.12.2026, as notified earlier.</p>
+<p>How to download the admit card and the exam-day rules: <a href="/notifications/jkp-constable-telecom-admit-card-2026">Constable Telecom admit card</a>.</p>
+<p><a href="${PDF}/POSTPONEMENT_NOTICE_CONSTABLE_TELECOM_24122026.pdf">Official notice (PDF)</a></p>
+<p>Notice No. JKSSB-COE0EXAM(UT)/06/2026-03 (7990247), dated 24.12.2026.</p>`,
+    source_url: `${PDF}/POSTPONEMENT_NOTICE_CONSTABLE_TELECOM_24122026.pdf`,
+    exam: { slug: "constable-telecom-photographer", title: "JK Police Constable (Telecom & Photographer)" },
+  },
+  {
     slug: "jkp-si-telecom-provisional-answer-key-2026",
     title: "JKP SI Telecom answer key 2026 released: objections from 24 December",
     category: "answer_key",
@@ -175,7 +196,7 @@ export const contentNotifications: ContentNotification[] = [
 </ul>
 <h2>Can't download it?</h2>
 <p>Email <strong>ssbjk-grievance@jk.gov.in</strong> with your name, father's name, mother's name, date of birth, application number, post name and advertisement number, or visit the Board two days before the exam with proof that you applied and paid the fee. The same applies if the photo on the admit card is wrong. No claims are taken on exam day.</p>
-<p>The same notice covers Sub-Inspector (Telecommunication), exam 23.12.2026; Constable (Telecommunication), exam 27.12.2026; and Constable (Photographer), exam 30.12.2026.</p>
+<p>The same notice covers Sub-Inspector (Telecommunication), exam 23.12.2026; Constable (Telecommunication), exam 27.12.2026 (since postponed to 31.12.2026); and Constable (Photographer), exam 30.12.2026.</p>
 <p><a href="${PDF}/ADMIT_CARD_NOTICE_18122026.pdf">Official notice (PDF)</a></p>
 <p>Notice No. JKSSB-COE0EXAM (UT)/6/2026-03 (7990247), dated 18.12.2026.</p>`,
     source_url: `${PDF}/ADMIT_CARD_NOTICE_18122026.pdf`,
@@ -186,14 +207,16 @@ export const contentNotifications: ContentNotification[] = [
     title: "JKP Constable Telecom Admit Card 2026: Release Date, Download Link",
     category: "admit_card",
     published_at: "2026-12-18T17:15:00+05:30",
+    updated_at: "2026-12-24T17:30:00+05:30",
     summary:
-      "JKSSB will release admit cards for the JK Police Constable (Telecommunication) written exam from 24 December 2026. The OMR-based exam is on 27 December 2026.",
+      "JKSSB will release admit cards for the JK Police Constable (Telecommunication) written exam from 28 December 2026. The OMR-based exam is postponed to 31 December 2026.",
     body: `
+<p><strong>Update, 24 December:</strong> JKSSB has postponed this exam from 27.12.2026 to <strong>31.12.2026 (Thursday)</strong>. Admit cards will now be available from <strong>28.12.2026</strong> (<a href="/notifications/jkp-constable-telecom-exam-postponed-2026">details</a>, <a href="${PDF}/POSTPONEMENT_NOTICE_CONSTABLE_TELECOM_24122026.pdf">official notice</a>).</p>
 <p>JKSSB has issued a notice on admit cards for the OMR-based written exam for <strong>Constable (Telecommunication), Home Department</strong> (Advertisement Notification 15 of 2025, Item 325).</p>
 <h2>Key dates</h2>
 <ul>
-  <li><strong>Admit card available from:</strong> 24.12.2026</li>
-  <li><strong>Exam date:</strong> 27.12.2026</li>
+  <li><strong>Admit card available from:</strong> 28.12.2026 (was 24.12.2026)</li>
+  <li><strong>Exam date:</strong> 31.12.2026 (postponed from 27.12.2026)</li>
 </ul>
 <h2>How to download</h2>
 <ul>
@@ -208,7 +231,7 @@ export const contentNotifications: ContentNotification[] = [
 </ul>
 <h2>Can't download it?</h2>
 <p>Email <strong>ssbjk-grievance@jk.gov.in</strong> with your name, father's name, mother's name, date of birth, application number, post name and advertisement number, or visit the Board two days before the exam with proof that you applied and paid the fee. The same applies if the photo on the admit card is wrong. No claims are taken on exam day.</p>
-<p>The same notice covers Sub-Inspector (Telecommunication), exam 23.12.2026; Constable (Telecommunication), exam 27.12.2026; and Constable (Photographer), exam 30.12.2026.</p>
+<p>The same notice covers Sub-Inspector (Telecommunication), exam 23.12.2026; Constable (Telecommunication), exam 27.12.2026 (since postponed to 31.12.2026); and Constable (Photographer), exam 30.12.2026.</p>
 <p><a href="${PDF}/ADMIT_CARD_NOTICE_18122026.pdf">Official notice (PDF)</a></p>
 <p>Notice No. JKSSB-COE0EXAM (UT)/6/2026-03 (7990247), dated 18.12.2026.</p>`,
     source_url: `${PDF}/ADMIT_CARD_NOTICE_18122026.pdf`,
@@ -241,7 +264,7 @@ export const contentNotifications: ContentNotification[] = [
 </ul>
 <h2>Can't download it?</h2>
 <p>Email <strong>ssbjk-grievance@jk.gov.in</strong> with your name, father's name, mother's name, date of birth, application number, post name and advertisement number, or visit the Board two days before the exam with proof that you applied and paid the fee. The same applies if the photo on the admit card is wrong. No claims are taken on exam day.</p>
-<p>The same notice covers Sub-Inspector (Telecommunication), exam 23.12.2026; Constable (Telecommunication), exam 27.12.2026; and Constable (Photographer), exam 30.12.2026.</p>
+<p>The same notice covers Sub-Inspector (Telecommunication), exam 23.12.2026; Constable (Telecommunication), exam 27.12.2026 (since postponed to 31.12.2026); and Constable (Photographer), exam 30.12.2026.</p>
 <p><a href="${PDF}/ADMIT_CARD_NOTICE_18122026.pdf">Official notice (PDF)</a></p>
 <p>Notice No. JKSSB-COE0EXAM (UT)/6/2026-03 (7990247), dated 18.12.2026.</p>`,
     source_url: `${PDF}/ADMIT_CARD_NOTICE_18122026.pdf`,
@@ -955,11 +978,12 @@ export const contentNotifications: ContentNotification[] = [
   },
   {
     slug: "jkssb-police-constable-exam-dates-2026",
-    title: "JKP Constable Exam Date 2026: 13, 20, 27 and 30 December (full schedule)",
+    title: "JKP Constable Exam Date 2026: 13, 20, 30 and 31 December (full schedule)",
+    updated_at: "2026-12-24T17:30:00+05:30",
     category: "notification",
     published_at: "2026-11-15T16:00:00+05:30",
     summary:
-      "JKSSB has scheduled the JK Police Constable written exams for 13, 20, 27 and 30 December 2026, and Sub-Inspector (Telecommunication) for 23 December.",
+      "JKSSB has scheduled the JK Police Constable written exams for 13, 20, 30 and 31 December 2026 (Telecommunication moved from 27 to 31 December), and Sub-Inspector (Telecommunication) for 23 December.",
     body: `
 <p>JKSSB announced these Home Department exam dates in its advance notice of 1 August 2026. All are OMR-based written exams. Admit cards can be downloaded 3 days before each exam (JKSSB cut this from 7 days in its notice of 25.11.2026). Dates can change, so confirm on the official site before you travel.</p>
 <p>Update, 7 December: Constable (Executive) admit cards are available from <strong>9 December 2026</strong> (<a href="/notifications/jkp-constable-executive-admit-card-2026">details</a>).</p>
@@ -968,8 +992,8 @@ export const contentNotifications: ContentNotification[] = [
   <li><strong>13 December 2026:</strong> Constable (Executive), Notification 12 of 2025, Items 273–274</li>
   <li><strong>20 December 2026:</strong> Constable (Armed / IRP / SDRF), Notification 14 of 2025, Items 323–324</li>
   <li><strong>23 December 2026:</strong> Sub-Inspector (Telecommunication), Notification 11 of 2025, Item 272 (104 posts after the addendum of 31.12.2025)</li>
-  <li><strong>27 December 2026:</strong> Constable (Telecommunication), Notification 15 of 2025, Item 325</li>
   <li><strong>30 December 2026:</strong> Constable (Photographer), Notification 15 of 2025, Item 326</li>
+  <li><strong>31 December 2026:</strong> Constable (Telecommunication), Notification 15 of 2025, Item 325 (postponed from 27 December by notice of 24.12.2026, <a href="/notifications/jkp-constable-telecom-exam-postponed-2026">details</a>)</li>
 </ul>
 <h2>Syllabus</h2>
 <ul>

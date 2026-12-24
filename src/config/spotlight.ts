@@ -19,7 +19,7 @@ export interface Spotlight {
 export const spotlight: Spotlight | null = {
   exam: "JKP SI Telecom 2026",
   headline: "SI Telecom answer key out. Check your expected rank.",
-  detail: "Armed/IRP & SDRF: answer key out · Constable Telecom 27 Dec (admit card 24 Dec) · Photographer 30 Dec (admit card 27 Dec)",
+  detail: "Armed/IRP & SDRF: answer key out · Photographer 30 Dec (admit card 27 Dec) · Constable Telecom moved to 31 Dec (admit card 28 Dec)",
   stages: [
     { label: "Applied", status: "done" },
     { label: "Admit card", status: "done" },
