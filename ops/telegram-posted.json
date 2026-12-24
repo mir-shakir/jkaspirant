@@ -173,6 +173,10 @@
         "daily-quiz-launch-2026": {
           "at": "2026-12-24T02:34:06.114Z",
           "message_id": 40
+        },
+        "mts-mock-tests-2026": {
+          "at": "2026-12-24T13:33:44.662Z",
+          "message_id": 42
         }
       }
     },
@@ -340,6 +344,10 @@
         "daily-quiz-launch-2026": {
           "at": "2026-12-24T02:34:06.677Z",
           "message_id": 2188
+        },
+        "mts-mock-tests-2026": {
+          "at": "2026-12-24T13:33:45.257Z",
+          "message_id": 2193
         }
       }
     }
