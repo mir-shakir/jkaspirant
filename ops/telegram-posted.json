@@ -154,6 +154,11 @@
           "at": "2026-12-23T13:40:44.106Z",
           "sent": true,
           "message_id": 39
+        },
+        "jkp-constable-telecom-exam-postponed-2026": {
+          "at": "2026-12-24T11:40:01.917Z",
+          "sent": true,
+          "message_id": 41
         }
       },
       "announced": {
@@ -316,6 +321,11 @@
           "at": "2026-12-23T13:40:45.057Z",
           "sent": true,
           "message_id": 2187
+        },
+        "jkp-constable-telecom-exam-postponed-2026": {
+          "at": "2026-12-24T11:40:02.545Z",
+          "sent": true,
+          "message_id": 2191
         }
       },
       "announced": {
