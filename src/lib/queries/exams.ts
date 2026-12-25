@@ -7,17 +7,21 @@ import type {
   ExamDate,
 } from "@/lib/types/database";
 import { isLiveExam, liveExams, liveExamSlugs } from "@/config/exams";
+import { examFacts } from "@/content/exams";
 
 /**
  * The exam list comes from src/config/exams.ts. A database row, when one exists,
  * only supplies the id that syllabus / papers / cut-offs hang off. Only confirmed
  * facts from the config are shown.
+ *
+ * An exam with verified facts (src/content/exams) never uses its database row: the
+ * old syllabus and date rows from March 2026 were placeholders with no official source.
  */
 function present(slug: string, row?: Partial<Exam>): Exam {
   const live = liveExams[slug];
   const now = new Date(0).toISOString();
   return {
-    id: row?.id ?? `config:${slug}`,
+    id: examFacts[slug] ? `config:${slug}` : row?.id ?? `config:${slug}`,
     slug,
     title: live.title,
     department: live.board,

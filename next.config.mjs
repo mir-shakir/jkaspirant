@@ -27,7 +27,8 @@ const nextConfig = {
       { source: "/resources", destination: "/exams", permanent: true },
       { source: "/feedback", destination: "/contact", permanent: true },
       // Old exam sub-pages (syllabus and cut-offs now live on the exam page itself).
-      { source: "/exams/:slug/:sub(syllabus|cut-offs)", destination: "/exams/:slug", permanent: true },
+      { source: "/exams/:slug/:sub(syllabus|cut-offs|important-dates)", destination: "/exams/:slug", permanent: true },
+      { source: "/notifications/jkssb-junior-assistant-notification-2025", destination: "/notifications/jkssb-junior-assistant-recruitment-2026", permanent: true },
       // Closed rank predictors: their expected cut-off now lives on the results page.
       { source: "/exams/finance-accounts-assistant/expected-cut-off", destination: "/tools/jkssb-faa-rank-predictor", permanent: true },
       { source: "/exams/sub-inspector/expected-cut-off", destination: "/tools/jk-police-sub-inspector-rank-predictor", permanent: true },
