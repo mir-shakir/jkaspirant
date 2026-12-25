@@ -9,6 +9,7 @@ import photographer2024 from "./data/jkp-constable-photographer-2024.json";
 import jeCivil2025 from "./data/jkssb-je-civil-2025.json";
 import jeMech2023 from "./data/jkssb-je-mechanical-2023.json";
 import jeCivil2023 from "./data/jkssb-je-civil-2023.json";
+import juniorAssistant2026 from "./data/jkssb-junior-assistant-2026.json";
 import mts2025 from "./data/jkssb-mts-2025.json";
 import siFinance2024 from "./data/jkssb-si-finance-2024.json";
 import faa2024 from "./data/jkssb-faa-2024.json";
@@ -145,6 +146,25 @@ export const papers: Paper[] = [
     note: "16 of them are on employability and workplace skills, which the MTS syllabus doesn't have. JKSSB dropped questions 1 and 3.",
     cutoffs: [],
     questions: matric2023.questions as Question[],
+  },
+  {
+    slug: "jkssb-junior-assistant-2026",
+    searchName: "JKSSB Junior Assistant",
+    title: "JKSSB Junior Assistant 2026 question paper",
+    post: "Junior Assistant, various departments (Advt 08 of 2025)",
+    year: 2026,
+    heldOn: "2026-04-19",
+    ...constableCommon,
+    durationMin: 80,
+    sections: sectionsOf(juniorAssistant2026.questions as Question[]),
+    questionPdf: "https://jkssb.nic.in/Pdf/JuniorAssistant.pdf",
+    answerKeys: [
+      { label: "Provisional answer key (19.04.2026)", url: "https://jkssb.nic.in/Pdf/PROV_ANS_KEY_19042026.pdf" },
+      { label: "Final answer key (24.06.2026)", url: "https://jkssb.nic.in/Pdf/FinalAnswerKeyJunior_Assistant_24062026.pdf" },
+    ],
+    forExams: ["junior-assistant"],
+    cutoffs: [],
+    questions: juniorAssistant2026.questions as Question[],
   },
   {
     slug: "jkssb-si-finance-2024",
@@ -369,7 +389,7 @@ export const papers: Paper[] = [
 ];
 
 /** Bump when papers or answers change (sitemap lastModified). */
-export const practiceUpdated = new Date("2026-11-30");
+export const practiceUpdated = new Date("2026-12-25");
 
 export const getPaper = (slug: string) => papers.find((p) => p.slug === slug) ?? null;
 export const papersForExam = (examSlug: string) => papers.filter((p) => p.forExams.includes(examSlug));
@@ -380,6 +400,7 @@ export const relatedPapers = (p: Paper) => papers.filter((x) => x.slug !== p.slu
 /** The practice list, grouped by what people are preparing for. A new kind of exam needs a line here. */
 const GROUPS: { title: string; exams: string[] }[] = [
   { title: "Class-IV (MTS)", exams: ["class-iv-mts"] },
+  { title: "Junior Assistant", exams: ["junior-assistant"] },
   { title: "JK Police", exams: ["constable-executive", "constable-armed-irp-sdrf", "constable-telecom-photographer", "sub-inspector", "sub-inspector-telecom"] },
   { title: "Junior Engineer", exams: ["junior-engineer-civil", "junior-engineer-mechanical"] },
 ];
