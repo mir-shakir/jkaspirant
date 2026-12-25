@@ -36,8 +36,11 @@ function fromContent(item: ContentNotification): NotificationWithExam {
   };
 }
 
+/** Old database updates with no official source. Never shown; next.config.mjs redirects them. */
+const RETIRED = new Set(["jkssb-junior-assistant-notification-2025"]);
+
 /** Updates tied to an exam we don't cover right now are hidden. */
-const visible = (n: NotificationWithExam) => !n.exam || isLiveExam(n.exam.slug);
+const visible = (n: NotificationWithExam) => !RETIRED.has(n.slug) && (!n.exam || isLiveExam(n.exam.slug));
 
 function merge(allRows: NotificationWithExam[]): NotificationWithExam[] {
   const dbRows = allRows.filter(visible);
