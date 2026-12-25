@@ -1,0 +1,893 @@
+{
+ "days": [
+  {
+   "date": "2026-12-28",
+   "theme": "J&K places",
+   "line": "Lakes, hills and roads you know",
+   "questions": [
+    {
+     "subject": "J&K",
+     "text": "Which of these is a lake, not a river?",
+     "options": [
+      "Tawi",
+      "Wular",
+      "Chenab",
+      "Jhelum"
+     ],
+     "answer": 1,
+     "note": "The Jhelum flows right through Wular, one of the largest freshwater lakes in Asia."
+    },
+    {
+     "subject": "J&K",
+     "text": "The Vaishno Devi shrine is in which hills?",
+     "options": [
+      "Zabarwan",
+      "Karakoram",
+      "Trikuta",
+      "Shamsabari"
+     ],
+     "answer": 2,
+     "note": "Trikuta means three peaks. The climb starts from Katra, in Reasi district."
+    },
+    {
+     "subject": "J&K",
+     "text": "Which river flows through Jammu city?",
+     "options": [
+      "Beas",
+      "Tawi",
+      "Sindh",
+      "Ravi"
+     ],
+     "answer": 1,
+     "note": "The Tawi rises in the Bhaderwah hills and later joins the Chenab."
+    },
+    {
+     "subject": "English",
+     "text": "Which word is spelt wrong?",
+     "options": [
+      "Occurence",
+      "Necessary",
+      "Accommodate",
+      "Separate"
+     ],
+     "answer": 0,
+     "note": "It's occurrence: double c and double r."
+    },
+    {
+     "subject": "Science",
+     "text": "Why does food cook faster in a pressure cooker?",
+     "options": [
+      "Steam is colder than water",
+      "The metal is thinner",
+      "Water boils at a higher temperature",
+      "Air is pumped in"
+     ],
+     "answer": 2,
+     "note": "Under pressure, water boils at around 120°C instead of 100°C, so the food gets hotter."
+    },
+    {
+     "subject": "J&K",
+     "text": "Kashmir's saffron is grown mostly around which town?",
+     "options": [
+      "Uri",
+      "Bhaderwah",
+      "Gurez",
+      "Pampore"
+     ],
+     "answer": 3,
+     "note": "Each flower gives only three red threads. It takes well over a lakh flowers to make one kilo."
+    },
+    {
+     "subject": "Computers",
+     "text": "Which shortcut brings back a browser tab you closed by mistake?",
+     "options": [
+      "Ctrl + Z",
+      "Ctrl + Shift + T",
+      "Ctrl + R",
+      "Alt + F4"
+     ],
+     "answer": 1,
+     "note": "Press it again and it brings back the tab you closed before that."
+    },
+    {
+     "subject": "Reasoning",
+     "text": "Odd one out:",
+     "options": [
+      "Pen",
+      "Pencil",
+      "Chalk",
+      "Eraser"
+     ],
+     "answer": 3,
+     "note": "The other three make marks. An eraser removes them."
+    },
+    {
+     "subject": "GK",
+     "text": "The Preamble of our Constitution begins with which words?",
+     "options": [
+      "We, the people of India",
+      "All citizens of India",
+      "In the name of the nation",
+      "India, that is Bharat"
+     ],
+     "answer": 0,
+     "note": "\"India, that is Bharat\" is also in the Constitution: it opens Article 1."
+    },
+    {
+     "subject": "J&K",
+     "text": "The Zoji La pass connects the Kashmir Valley with:",
+     "options": [
+      "Ladakh",
+      "Jammu",
+      "Poonch",
+      "Lahaul"
+     ],
+     "answer": 0,
+     "note": "Just beyond it is Drass, one of the coldest places in India where people live all year."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "theme": "Spot the error",
+   "line": "English you use every day",
+   "questions": [
+    {
+     "subject": "English",
+     "text": "Which sentence is correct?",
+     "options": [
+      "She don't like tea.",
+      "She doesn't likes tea.",
+      "She not like tea.",
+      "She doesn't like tea."
+     ],
+     "answer": 3,
+     "note": "After do, does or did, the verb goes back to its plain form: like, not likes."
+    },
+    {
+     "subject": "English",
+     "text": "She is ___ honest officer.",
+     "options": [
+      "no article",
+      "the",
+      "a",
+      "an"
+     ],
+     "answer": 3,
+     "note": "Go by the sound, not the letter. The h in honest is silent. For the same reason we say \"a university\"."
+    },
+    {
+     "subject": "English",
+     "text": "He is senior ___ me.",
+     "options": [
+      "to",
+      "from",
+      "than",
+      "of"
+     ],
+     "answer": 0,
+     "note": "Senior, junior, superior and inferior take \"to\", never \"than\"."
+    },
+    {
+     "subject": "English",
+     "text": "\"Once in a blue moon\" means:",
+     "options": [
+      "Very rarely",
+      "At midnight",
+      "On a holiday",
+      "Every full moon"
+     ],
+     "answer": 0,
+     "note": "A blue moon is usually the second full moon in one month. It comes about every two and a half years."
+    },
+    {
+     "subject": "Computers",
+     "text": "You put an email address in Bcc. What happens?",
+     "options": [
+      "The email is sent twice",
+      "Others can't see that address",
+      "The email goes to spam",
+      "The email is locked"
+     ],
+     "answer": 1,
+     "note": "Bcc is short for blind carbon copy, from the carbon paper once used to make copies of letters."
+    },
+    {
+     "subject": "English",
+     "text": "Someone who loves books is a:",
+     "options": [
+      "Bibliophile",
+      "Polyglot",
+      "Numismatist",
+      "Philatelist"
+     ],
+     "answer": 0,
+     "note": "A philatelist collects stamps, a numismatist collects coins and a polyglot speaks many languages."
+    },
+    {
+     "subject": "J&K",
+     "text": "Which is Kashmir's traditional folk theatre?",
+     "options": [
+      "Rouf",
+      "Bhand Pather",
+      "Hafiza",
+      "Kud"
+     ],
+     "answer": 1,
+     "note": "The actors, called bhands, mix comedy, music and dance, and often poke fun at the powerful."
+    },
+    {
+     "subject": "GK",
+     "text": "India's national aquatic animal is the:",
+     "options": [
+      "Olive ridley turtle",
+      "Blue whale",
+      "Ganges river dolphin",
+      "Gharial"
+     ],
+     "answer": 2,
+     "note": "It is almost blind. It finds its way, and its food, by sound."
+    },
+    {
+     "subject": "English",
+     "text": "\"Candid\" is closest in meaning to:",
+     "options": [
+      "Secret",
+      "Sweet",
+      "Frank",
+      "Careless"
+     ],
+     "answer": 2,
+     "note": "It comes from the Latin for white. So does candidate: people seeking office in Rome wore white togas."
+    },
+    {
+     "subject": "English",
+     "text": "Neither of the boys ___ done his homework.",
+     "options": [
+      "are",
+      "has",
+      "have",
+      "were"
+     ],
+     "answer": 1,
+     "note": "Neither means \"not one of the two\", so it takes a singular verb."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "theme": "Science around you",
+   "line": "No lab needed",
+   "questions": [
+    {
+     "subject": "Science",
+     "text": "Which gas do plants take in to make their food?",
+     "options": [
+      "Nitrogen",
+      "Carbon dioxide",
+      "Hydrogen",
+      "Oxygen"
+     ],
+     "answer": 1,
+     "note": "With water and sunlight they turn it into sugar, and give out oxygen for us."
+    },
+    {
+     "subject": "Science",
+     "text": "Which vitamin does our skin make in sunlight?",
+     "options": [
+      "Vitamin A",
+      "Vitamin C",
+      "Vitamin D",
+      "Vitamin B12"
+     ],
+     "answer": 2,
+     "note": "That's one reason people can run low on it in long winters spent indoors."
+    },
+    {
+     "subject": "Science",
+     "text": "Why is the sky blue?",
+     "options": [
+      "Air scatters blue light the most",
+      "Ozone is blue",
+      "It reflects the sea",
+      "Space is blue"
+     ],
+     "answer": 0,
+     "note": "At sunset the light crosses more air. The blue is scattered away, and we see red and orange."
+    },
+    {
+     "subject": "Reasoning",
+     "text": "Doctor is to hospital as teacher is to:",
+     "options": [
+      "School",
+      "Student",
+      "Chalk",
+      "Book"
+     ],
+     "answer": 0,
+     "note": "Say the link as a sentence first: \"a doctor works in a hospital\". Then try each option in it."
+    },
+    {
+     "subject": "Science",
+     "text": "Why is salt spread on icy roads?",
+     "options": [
+      "It makes the road rough only",
+      "It lowers the freezing point of water",
+      "It heats the road",
+      "It soaks up snow"
+     ],
+     "answer": 1,
+     "note": "Salty water stays liquid below 0°C, so the ice melts. It stops working well when it gets extremely cold."
+    },
+    {
+     "subject": "J&K",
+     "text": "The hangul, found in Dachigam, is a kind of:",
+     "options": [
+      "Bear",
+      "Goat",
+      "Bird",
+      "Deer"
+     ],
+     "answer": 3,
+     "note": "It is also called the Kashmir stag. The male's antlers can have ten or more points."
+    },
+    {
+     "subject": "Science",
+     "text": "Sound cannot travel through:",
+     "options": [
+      "Air",
+      "Steel",
+      "Water",
+      "A vacuum"
+     ],
+     "answer": 3,
+     "note": "Sound needs something to shake. That's why astronauts on a spacewalk talk by radio."
+    },
+    {
+     "subject": "English",
+     "text": "The opposite of \"transparent\" is:",
+     "options": [
+      "Clear",
+      "Opaque",
+      "Shiny",
+      "Fragile"
+     ],
+     "answer": 1,
+     "note": "In between is translucent, like butter paper: light gets through, but you can't see clearly."
+    },
+    {
+     "subject": "Science",
+     "text": "What is the largest organ of the human body?",
+     "options": [
+      "Heart",
+      "Lungs",
+      "Skin",
+      "Liver"
+     ],
+     "answer": 2,
+     "note": "The liver is the largest organ inside the body. Skin beats it because it covers all of you."
+    },
+    {
+     "subject": "Science",
+     "text": "Whose red blood cells can be given to almost anyone in an emergency?",
+     "options": [
+      "O negative",
+      "AB positive",
+      "A positive",
+      "B negative"
+     ],
+     "answer": 0,
+     "note": "O negative red cells have no A, B or Rh markers for the body to attack. AB positive is the reverse: it can receive from all."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "theme": "Computer tricks",
+   "line": "Shortcuts and small surprises",
+   "questions": [
+    {
+     "subject": "Computers",
+     "text": "What does Ctrl + F do?",
+     "options": [
+      "Makes text bold",
+      "Fills the screen",
+      "Finds a word on the page",
+      "Opens a new file"
+     ],
+     "answer": 2,
+     "note": "It works almost everywhere: browsers, Word, Excel and PDF readers."
+    },
+    {
+     "subject": "Computers",
+     "text": "Every Excel formula starts with:",
+     "options": [
+      "=",
+      "@",
+      "#",
+      "&"
+     ],
+     "answer": 0,
+     "note": "Type + instead and Excel quietly adds the = for you."
+    },
+    {
+     "subject": "Computers",
+     "text": "How many bits make one byte?",
+     "options": [
+      "8",
+      "16",
+      "10",
+      "4"
+     ],
+     "answer": 0,
+     "note": "Half a byte, four bits, has a name too: a nibble."
+    },
+    {
+     "subject": "GK",
+     "text": "The yen is the currency of:",
+     "options": [
+      "Thailand",
+      "South Korea",
+      "China",
+      "Japan"
+     ],
+     "answer": 3,
+     "note": "South Korea uses the won, China the yuan and Thailand the baht."
+    },
+    {
+     "subject": "Computers",
+     "text": "Which of these is not an operating system?",
+     "options": [
+      "Linux",
+      "MS Word",
+      "Android",
+      "Windows"
+     ],
+     "answer": 1,
+     "note": "Android is built on Linux, so most phones in India are running Linux right now."
+    },
+    {
+     "subject": "Computers",
+     "text": "The light goes out. What does your computer lose?",
+     "options": [
+      "Windows itself",
+      "What was in RAM",
+      "Photos on a pen drive",
+      "Files on the hard disk"
+     ],
+     "answer": 1,
+     "note": "RAM needs power to remember. Saving a file copies it from RAM to the disk."
+    },
+    {
+     "subject": "English",
+     "text": "To \"break the ice\" is to:",
+     "options": [
+      "Start a fight",
+      "Feel very cold",
+      "Give up",
+      "Get people talking"
+     ],
+     "answer": 3,
+     "note": "Think of the first ship breaking through a frozen sea, so the others can follow."
+    },
+    {
+     "subject": "J&K",
+     "text": "Srinagar's Indira Gandhi Memorial Garden is famous for its:",
+     "options": [
+      "Tulips",
+      "Saffron",
+      "Roses",
+      "Lotuses"
+     ],
+     "answer": 0,
+     "note": "It lies at the foot of the Zabarwan hills, above Dal Lake, and blooms for only a few weeks each spring."
+    },
+    {
+     "subject": "Computers",
+     "text": "What does the \"s\" in https stand for?",
+     "options": [
+      "Server",
+      "System",
+      "Secure",
+      "Speed"
+     ],
+     "answer": 2,
+     "note": "It means nobody can read the data on the way. It doesn't prove the website itself is honest."
+    },
+    {
+     "subject": "Computers",
+     "text": "In MS Word, Ctrl + H opens:",
+     "options": [
+      "History",
+      "Find and Replace",
+      "Header",
+      "Help"
+     ],
+     "answer": 1,
+     "note": "Try it to replace every double space with a single one. A long document is cleaned in a second."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "theme": "People and firsts",
+   "line": "Names JKSSB likes to ask",
+   "questions": [
+    {
+     "subject": "GK",
+     "text": "Who is known as the Missile Man of India?",
+     "options": [
+      "C.V. Raman",
+      "A.P.J. Abdul Kalam",
+      "Vikram Sarabhai",
+      "Homi Bhabha"
+     ],
+     "answer": 1,
+     "note": "As a boy in Rameswaram he helped deliver newspapers. In 2002 he became President of India."
+    },
+    {
+     "subject": "GK",
+     "text": "Who was the first woman born in India to go to space?",
+     "options": [
+      "Bachendri Pal",
+      "Tessy Thomas",
+      "Kalpana Chawla",
+      "Sunita Williams"
+     ],
+     "answer": 2,
+     "note": "She was born in Karnal, Haryana, and first flew in 1997."
+    },
+    {
+     "subject": "J&K",
+     "text": "Who wrote the Rajatarangini?",
+     "options": [
+      "Abhinavagupta",
+      "Bilhana",
+      "Kalidasa",
+      "Kalhana"
+     ],
+     "answer": 3,
+     "note": "It tells the story of Kashmir's kings in Sanskrit verse. The name means \"river of kings\"."
+    },
+    {
+     "subject": "Science",
+     "text": "Who discovered penicillin?",
+     "options": [
+      "Edward Jenner",
+      "Alexander Fleming",
+      "Louis Pasteur",
+      "Marie Curie"
+     ],
+     "answer": 1,
+     "note": "It was partly luck: in 1928 mould got into a dish of bacteria, and nothing grew around it."
+    },
+    {
+     "subject": "J&K",
+     "text": "Which Mughal emperor laid out Shalimar Bagh in Srinagar?",
+     "options": [
+      "Humayun",
+      "Jahangir",
+      "Babur",
+      "Akbar"
+     ],
+     "answer": 1,
+     "note": "He made it in 1619 for his wife Nur Jahan."
+    },
+    {
+     "subject": "GK",
+     "text": "Who was the first Indian to win a Nobel Prize?",
+     "options": [
+      "Rabindranath Tagore",
+      "Amartya Sen",
+      "Mother Teresa",
+      "C.V. Raman"
+     ],
+     "answer": 0,
+     "note": "He won for literature in 1913, the first person from outside Europe to do so."
+    },
+    {
+     "subject": "English",
+     "text": "A speech given without preparation is:",
+     "options": [
+      "Verbose",
+      "Eloquent",
+      "Rehearsed",
+      "Extempore"
+     ],
+     "answer": 3,
+     "note": "From the Latin ex tempore, \"out of the moment\"."
+    },
+    {
+     "subject": "J&K",
+     "text": "Lal Ded is remembered for her:",
+     "options": [
+      "Poems called vakhs",
+      "Gardens",
+      "Battles",
+      "Paintings"
+     ],
+     "answer": 0,
+     "note": "She lived in the 14th century, and people in Kashmir still quote her lines in daily talk."
+    },
+    {
+     "subject": "J&K",
+     "text": "Who was J&K's first Sadr-i-Riyasat?",
+     "options": [
+      "Sheikh Abdullah",
+      "G.M. Sadiq",
+      "Karan Singh",
+      "Hari Singh"
+     ],
+     "answer": 2,
+     "note": "The post replaced the Maharaja in 1952. He was only 21."
+    },
+    {
+     "subject": "J&K",
+     "text": "Which treaty of 1846 made Gulab Singh the Maharaja of Jammu and Kashmir?",
+     "options": [
+      "Treaty of Amritsar",
+      "Treaty of Salbai",
+      "Treaty of Sugauli",
+      "Treaty of Lahore"
+     ],
+     "answer": 0,
+     "note": "The Treaty of Lahore came just a week before it. Exams love to swap the two."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "theme": "Quick thinking",
+   "line": "Your brain, no paper",
+   "questions": [
+    {
+     "subject": "Reasoning",
+     "text": "Odd one out:",
+     "options": [
+      "Venus",
+      "Mars",
+      "Jupiter",
+      "Moon"
+     ],
+     "answer": 3,
+     "note": "The other three are planets and go round the Sun. The Moon goes round the Earth."
+    },
+    {
+     "subject": "Reasoning",
+     "text": "2, 4, 8, 16, ?",
+     "options": [
+      "30",
+      "18",
+      "32",
+      "24"
+     ],
+     "answer": 2,
+     "note": "Each number doubles. Keep going and you pass 1,000 after only five more steps."
+    },
+    {
+     "subject": "Reasoning",
+     "text": "Which is heavier: 1 kg of cotton or 1 kg of iron?",
+     "options": [
+      "Cotton",
+      "Depends on the season",
+      "Iron",
+      "Both weigh the same"
+     ],
+     "answer": 3,
+     "note": "A kilo is a kilo. Cotton only takes up more space, because it is less dense."
+    },
+    {
+     "subject": "Reasoning",
+     "text": "If yesterday was Sunday, what day is tomorrow?",
+     "options": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Saturday"
+     ],
+     "answer": 1,
+     "note": "Find today first. Yesterday was Sunday, so today is Monday."
+    },
+    {
+     "subject": "English",
+     "text": "Which word reads the same backwards?",
+     "options": [
+      "River",
+      "Level",
+      "Table",
+      "Paper"
+     ],
+     "answer": 1,
+     "note": "Such words are called palindromes. Malayalam is one too."
+    },
+    {
+     "subject": "Reasoning",
+     "text": "How many months have 28 days?",
+     "options": [
+      "All 12",
+      "11",
+      "2",
+      "1"
+     ],
+     "answer": 0,
+     "note": "Every month has at least 28 days. The question never said \"only\"."
+    },
+    {
+     "subject": "J&K",
+     "text": "Which of these is in Jammu division?",
+     "options": [
+      "Patnitop",
+      "Gulmarg",
+      "Yusmarg",
+      "Sonamarg"
+     ],
+     "answer": 0,
+     "note": "Patnitop is in Udhampur district. The other three are meadows in Kashmir."
+    },
+    {
+     "subject": "Reasoning",
+     "text": "If CAT is written as DBU, then DOG is:",
+     "options": [
+      "EPH",
+      "CNF",
+      "FQI",
+      "EPG"
+     ],
+     "answer": 0,
+     "note": "Each letter moves one step ahead: D to E, O to P, G to H."
+    },
+    {
+     "subject": "GK",
+     "text": "How many spokes does the wheel on our national flag have?",
+     "options": [
+      "32",
+      "12",
+      "24",
+      "20"
+     ],
+     "answer": 2,
+     "note": "The Ashoka Chakra comes from the Lion Capital at Sarnath, more than 2,000 years old."
+    },
+    {
+     "subject": "Reasoning",
+     "text": "At 3 o'clock, the angle between the clock's hands is:",
+     "options": [
+      "45°",
+      "90°",
+      "120°",
+      "60°"
+     ],
+     "answer": 1,
+     "note": "Each hour on the clock is 30°. Three hours make 90°."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "theme": "Sunday challenge",
+   "line": "A little of everything, a little harder",
+   "questions": [
+    {
+     "subject": "J&K",
+     "text": "Which place is known as the Valley of Shepherds?",
+     "options": [
+      "Pahalgam",
+      "Gurez",
+      "Gulmarg",
+      "Lolab"
+     ],
+     "answer": 0,
+     "note": "The name comes from Kashmiri: puhel is a shepherd and gam is a village. JKSSB has asked this one."
+    },
+    {
+     "subject": "GK",
+     "text": "What is the minimum age to contest a Lok Sabha election?",
+     "options": [
+      "21",
+      "18",
+      "25",
+      "30"
+     ],
+     "answer": 2,
+     "note": "It is 30 for the Rajya Sabha and 35 to become President."
+    },
+    {
+     "subject": "Science",
+     "text": "Which planet is the hottest?",
+     "options": [
+      "Mars",
+      "Venus",
+      "Mercury",
+      "Jupiter"
+     ],
+     "answer": 1,
+     "note": "Mercury is closer to the Sun, but Venus has thick carbon dioxide air that traps the heat."
+    },
+    {
+     "subject": "English",
+     "text": "To \"let the cat out of the bag\" is to:",
+     "options": [
+      "Lose money",
+      "Free an animal",
+      "Give away a secret",
+      "Make a mess"
+     ],
+     "answer": 2,
+     "note": "If you keep it secret instead, you \"keep it under wraps\"."
+    },
+    {
+     "subject": "Reasoning",
+     "text": "A is B's brother. B is C's mother. A is C's:",
+     "options": [
+      "Cousin",
+      "Father",
+      "Grandfather",
+      "Maternal uncle"
+     ],
+     "answer": 3,
+     "note": "Go one step at a time: C's mother's brother, or mama."
+    },
+    {
+     "subject": "Computers",
+     "text": "A message says your bank account is blocked and asks for your OTP. This is:",
+     "options": [
+      "Spamming",
+      "Phishing",
+      "Formatting",
+      "Caching"
+     ],
+     "answer": 1,
+     "note": "No bank asks for an OTP. If you have shared money details, call the cyber helpline 1930 quickly."
+    },
+    {
+     "subject": "GK",
+     "text": "What is the southernmost point of India?",
+     "options": [
+      "Kanyakumari",
+      "Indira Point",
+      "Rameswaram",
+      "Minicoy"
+     ],
+     "answer": 1,
+     "note": "It is on Great Nicobar island. Kanyakumari is the southern tip of the mainland."
+    },
+    {
+     "subject": "GK",
+     "text": "\"Do or Die\" was the call of which movement?",
+     "options": [
+      "Non-Cooperation Movement",
+      "Salt March",
+      "Swadeshi Movement",
+      "Quit India Movement"
+     ],
+     "answer": 3,
+     "note": "Gandhi gave it in Bombay in August 1942 and was arrested the very next morning."
+    },
+    {
+     "subject": "Science",
+     "text": "Which metal is liquid at room temperature?",
+     "options": [
+      "Mercury",
+      "Lead",
+      "Sodium",
+      "Zinc"
+     ],
+     "answer": 0,
+     "note": "Gallium comes close: it melts at about 30°C, so it turns liquid in your hand."
+    },
+    {
+     "subject": "J&K",
+     "text": "Where does the river Jhelum begin?",
+     "options": [
+      "Verinag",
+      "Sonamarg",
+      "Kokernag",
+      "Wular"
+     ],
+     "answer": 0,
+     "note": "The spring is in Anantnag district. Jahangir had the stone tank around it built."
+    }
+   ]
+  }
+ ]
+}

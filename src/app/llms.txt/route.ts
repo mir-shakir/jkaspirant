@@ -49,7 +49,7 @@ export async function GET() {
     ...updates.map((n) => `- [${n.title}](${u(`/notifications/${n.slug}`)})${n.published_at ? `: ${n.published_at.slice(0, 10)}` : ""}`),
     `- [All updates](${u("/notifications")})`,
     "",
-    `- [Daily JKSSB quiz](${u("/daily-quiz")}): ten new questions every day from official JKSSB papers, with answers; free, no sign-up`,
+    `- [Daily JKSSB quiz](${u("/daily-quiz")}): ten quick questions every day on JKSSB syllabus subjects, each answer with a short explanation; free, no sign-up`,
     `- [JKSSB questions by topic](${u("/practice/topics")}): questions JKSSB has asked, sorted by topic, with answers`,
     "",
     "## Mock tests: official previous papers with answers",

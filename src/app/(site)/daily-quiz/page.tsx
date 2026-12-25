@@ -3,30 +3,30 @@ import { GroupList, PageHeader, Row, Section } from "@/components/ui";
 import { siteConfig } from "@/config/site";
 import { todayIST } from "@/content/calendar";
 import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
-import { SUBJECTS, bankSize, dailyNumber, dailyQuestions, topics } from "@/practice/bank";
+import { dailyNumber, dailyQuiz, topics } from "@/practice/bank";
 import { Quiz } from "@/practice/components/Quiz";
-import { QuestionText } from "@/practice/components/QuestionText";
-import { LETTERS, accepted } from "@/practice/types";
 
 export const revalidate = 1800; // a new set soon after midnight IST
 
 export const metadata = buildMetadata({
   title: "Daily JKSSB Quiz: 10 New Questions Every Day, Free",
-  description: "Ten new questions every day from real JKSSB papers: maths, reasoning, English, J&K, GK, science and computers. See each answer at once and build a daily streak. Free, no sign-up.",
+  description: "Ten quick questions every day for JKSSB aspirants: J&K, GK, science, English and computers. No pen or paper, an interesting fact with every answer, and a daily streak. Free, no sign-up.",
   canonicalPath: "/daily-quiz",
   keywords: ["JKSSB daily quiz", "JKSSB quiz", "JKSSB GK quiz", "J&K GK quiz", "JKSSB MCQ"],
 });
 
 export default function DailyQuizPage() {
-  const date = todayIST();
+  // QUIZ_PREVIEW_DATE shows another day's quiz in a local build, to try a week before it goes out.
+  const date = process.env.QUIZ_PREVIEW_DATE || todayIST();
   const number = dailyNumber(date);
-  const yesterday = new Date(Date.parse(date) - 86_400_000).toISOString().slice(0, 10);
+  const quiz = dailyQuiz(date);
+  const next = dailyQuiz(new Date(Date.parse(date) + 86_400_000).toISOString().slice(0, 10));
   const crumbs = [{ name: "Daily quiz", path: "/daily-quiz" }];
   const faqs = [
-    { q: "When does the new quiz come out?", a: "Every day just after midnight. Yesterday's questions stay on this page with their answers." },
-    { q: "Where are the questions from?", a: `From official JKSSB papers, with JKSSB's own answers. After each question you see which paper it was asked in. There are ${bankSize.toLocaleString("en-IN")} questions in the bank.` },
-    { q: "Which exams does it help with?", a: "Any JKSSB exam with maths, reasoning, English, general knowledge or computers: Class-IV (MTS), Constable, Sub-Inspector, Accounts Assistant, Junior Assistant and more." },
-    { q: "How is the streak counted?", a: "Finish the quiz on days in a row. The count is kept on your phone, so there is nothing to sign up for." },
+    { q: "When does the new quiz come out?", a: "Every day just after midnight, with a new theme." },
+    { q: "What kind of questions are these?", a: "Short ones you can answer in your head, on the subjects in JKSSB's syllabus. Every answer comes with a fact worth remembering. For full-length questions with calculations, take a mock test." },
+    { q: "Which exams does it help with?", a: "Any JKSSB exam with general knowledge, J&K, science, English, reasoning or computers: Class-IV (MTS), Constable, Sub-Inspector, Accounts Assistant, Junior Assistant and more." },
+    { q: "How is the streak counted?", a: "Finish the quiz on days in a row. Missing one day in a week doesn't break it. The count is kept on your phone, so there is nothing to sign up for." },
   ];
   const jsonLd = [
     buildBreadcrumbJsonLd(crumbs),
@@ -37,35 +37,21 @@ export default function DailyQuizPage() {
     <div className="page-shell max-w-xl py-4 sm:py-8">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Breadcrumb items={crumbs} />
-      <PageHeader title="Daily JKSSB quiz" lede="Ten questions from real JKSSB papers, new every day." />
+      <PageHeader title="Daily JKSSB quiz" lede="Ten quick questions, new every day. No pen or paper needed." />
 
       <div className="mt-5">
         <Quiz
           key={date}
           date={date}
           dateLabel={`${new Date(date).toLocaleDateString("en-IN", { day: "numeric", month: "long" })} · Quiz ${number}`}
-          subjects={SUBJECTS.map((s) => s.short)}
+          theme={quiz.theme}
+          line={quiz.line}
+          tomorrow={next.theme}
           name="daily"
-          questions={dailyQuestions(date)}
+          questions={quiz.questions}
           more={[]}
         />
       </div>
-
-      {number > 1 && (
-        <Section title="Yesterday's questions and answers" id="yesterday">
-          <ol className="surface-card divide-y">
-            {dailyQuestions(yesterday).map((q, i) => (
-              <li key={`${q.paper}-${q.n}`} className="px-4 py-3">
-                <div className="flex gap-2 text-[14.5px] leading-6">
-                  <span className="shrink-0 font-mono-num font-semibold text-[hsl(var(--muted))]">{i + 1}.</span>
-                  <QuestionText text={q.text} />
-                </div>
-                <p className="mt-1 pl-7 text-[14px] font-semibold leading-6">{accepted(q).map((k) => `${LETTERS[k]}) ${q.options[k]}`).join(" or ")}</p>
-              </li>
-            ))}
-          </ol>
-        </Section>
-      )}
 
       <Section title="Practise more">
         <GroupList>
