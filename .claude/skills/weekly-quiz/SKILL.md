@@ -36,4 +36,4 @@ Seven days, Monday to Sunday, each with a `theme` (two to four words) and a `lin
 4. Merge it when all checks pass, the PR touches only `src/practice/quiz/`, and every fact has a source (owner, 25 Dec 2026). It shows on the site only from Monday, so the owner has the weekend to read it. Put the readable list where the owner will see it.
 
 ## Telegram
-`scripts/telegram-post.mjs` posts "Today's quiz is live" with the day's theme and line at 9 AM to every channel, so a theme and line must make sense on their own in a message.
+`scripts/telegram-post.mjs` posts "Today's quiz is live: <theme>" and the link at 9 AM to every channel. The preview card (`/og/quiz/<date>`) shows the theme and line, so both must make sense on their own. Look at each card once: theme at most 28 characters, line at most 60.

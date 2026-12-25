@@ -14,8 +14,8 @@
 // same state file. A dry run lists the ones still to come.
 //
 // Every day from 9 AM (IST) it also posts "today's quiz is live" with the day's theme, once per
-// channel, read from the live /daily-quiz page (owner, 25 Dec 2026). No link preview: the
-// message already says it all.
+// channel, read from the live /daily-quiz page (owner, 25 Dec 2026). Only the theme and
+// the link: the preview card carries the rest.
 //
 // Channels: ops/telegram-channels.json (falls back to TELEGRAM_CHANNEL_ID). A channel that is
 // new to the state file starts from now: everything already live is marked as posted for it.
@@ -142,15 +142,16 @@ async function sendQuiz() {
     if (i) await new Promise((r) => setTimeout(r, 8000));
     const html = await (await fetch(`${site}/daily-quiz`)).text();
     const attr = (k) => decode(html.match(new RegExp(`data-quiz-${k}="([^"]*)"`))?.[1] ?? "");
-    if (attr("date") === today && attr("theme")) quiz = { theme: attr("theme"), line: attr("line") };
+    if (attr("date") === today && attr("theme")) quiz = { theme: attr("theme") };
   }
   if (!quiz) {
     console.error(`daily quiz: NOT SENT, /daily-quiz is not showing the quiz for ${today}`);
     process.exitCode = 1;
     return;
   }
-  const link = (c) => `${site}/daily-quiz?utm_source=telegram&utm_medium=social&utm_campaign=${encodeURIComponent(c.replace(/^@/, "").toLowerCase())}&utm_content=daily_quiz`;
-  const text = (c) => `<b>Today's quiz is live: ${escapeHtml(quiz.theme)}</b>\n\n${escapeHtml(quiz.line.replace(/\.$/, ""))}. 10 quick questions, no pen or paper.\n\n<a href="${escapeHtml(link(c))}">Play now</a>`;
+  // A new address every day (utm_content), so Telegram fetches that day's preview card.
+  const link = (c) => `${site}/daily-quiz?utm_source=telegram&utm_medium=social&utm_campaign=${encodeURIComponent(c.replace(/^@/, "").toLowerCase())}&utm_content=quiz-${today}`;
+  const text = (c) => `<b>Today's quiz is live: ${escapeHtml(quiz.theme)}</b>\n\n<a href="${escapeHtml(link(c))}">${escapeHtml(`${site.replace(/^https?:\/\//, "")}/daily-quiz`)}</a>`;
   for (const c of waiting) {
     if (!send) {
       console.log(`--- would post the daily quiz to ${c}\n${text(c)}\n`);
@@ -159,7 +160,7 @@ async function sendQuiz() {
     const r = await fetch(`https://api.telegram.org/bot${process.env.TELEGRAM_BOT_TOKEN}/sendMessage`, {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ chat_id: c, text: text(c), parse_mode: "HTML", link_preview_options: { is_disabled: true } }),
+      body: JSON.stringify({ chat_id: c, text: text(c), parse_mode: "HTML", link_preview_options: { url: link(c), prefer_large_media: true } }),
     });
     const body = await r.json();
     if (!body.ok) {
