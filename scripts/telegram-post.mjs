@@ -13,6 +13,10 @@
 // WINDOW_MIN minutes, and only while the live page shows `mustShow`. Sent ones are kept in the
 // same state file. A dry run lists the ones still to come.
 //
+// Every day from 9 AM (IST) it also posts "today's quiz is live" with the day's theme, once per
+// channel, read from the live /daily-quiz page (owner, 25 Dec 2026). No link preview: the
+// message already says it all.
+//
 // Channels: ops/telegram-channels.json (falls back to TELEGRAM_CHANNEL_ID). A channel that is
 // new to the state file starts from now: everything already live is marked as posted for it.
 // Env: TELEGRAM_BOT_TOKEN, optional TELEGRAM_STATE_FILE (default ops/telegram-posted.json,
@@ -122,6 +126,50 @@ async function sendAnnouncements() {
       saveState();
       console.log(`${c}: posted announcement ${a.id} (message ${body.result.message_id})`);
     }
+  }
+}
+
+const istDate = (t = new Date()) => new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata" }).format(t);
+if (!only) await sendQuiz();
+async function sendQuiz() {
+  const today = istDate();
+  const minutes = (Date.now() - Date.parse(`${today}T09:00:00+05:30`)) / 60000;
+  const waiting = channels.filter((c) => state.channels[c].quiz?.last !== today);
+  if (minutes < 0 || minutes > WINDOW_MIN || !waiting.length) return;
+  // The page rebuilds on the first visit after midnight, so the first read can still be yesterday's.
+  let quiz = null;
+  for (let i = 0; i < 4 && !quiz; i++) {
+    if (i) await new Promise((r) => setTimeout(r, 8000));
+    const html = await (await fetch(`${site}/daily-quiz`)).text();
+    const attr = (k) => decode(html.match(new RegExp(`data-quiz-${k}="([^"]*)"`))?.[1] ?? "");
+    if (attr("date") === today && attr("theme")) quiz = { theme: attr("theme"), line: attr("line") };
+  }
+  if (!quiz) {
+    console.error(`daily quiz: NOT SENT, /daily-quiz is not showing the quiz for ${today}`);
+    process.exitCode = 1;
+    return;
+  }
+  const link = (c) => `${site}/daily-quiz?utm_source=telegram&utm_medium=social&utm_campaign=${encodeURIComponent(c.replace(/^@/, "").toLowerCase())}&utm_content=daily_quiz`;
+  const text = (c) => `<b>Today's quiz is live: ${escapeHtml(quiz.theme)}</b>\n\n${escapeHtml(quiz.line.replace(/\.$/, ""))}. 10 quick questions, no pen or paper.\n\n<a href="${escapeHtml(link(c))}">Play now</a>`;
+  for (const c of waiting) {
+    if (!send) {
+      console.log(`--- would post the daily quiz to ${c}\n${text(c)}\n`);
+      continue;
+    }
+    const r = await fetch(`https://api.telegram.org/bot${process.env.TELEGRAM_BOT_TOKEN}/sendMessage`, {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ chat_id: c, text: text(c), parse_mode: "HTML", link_preview_options: { is_disabled: true } }),
+    });
+    const body = await r.json();
+    if (!body.ok) {
+      console.error(`${c}: failed daily quiz: ${body.description}`);
+      process.exitCode = 1;
+      continue;
+    }
+    state.channels[c].quiz = { last: today, message_id: body.result.message_id };
+    saveState();
+    console.log(`${c}: posted the daily quiz "${quiz.theme}" (message ${body.result.message_id})`);
   }
 }
 

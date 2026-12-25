@@ -8,7 +8,7 @@ description: Write, fact-check and ship next week's daily quiz (seven themed day
 People take the quiz on a phone, on a bus, with five minutes. It should feel like fun and leave them knowing ten new things.
 
 ## Before writing
-1. Run `node scripts/quiz-check.mjs`. The next week is the first Monday with no file in `src/practice/quiz/`. If a file for next Monday exists, stop and say so.
+1. The job runs on Friday and again on Sunday, for the week starting the next Monday. Each week is one file named by its Monday, so the work is never done twice: `git pull`, then if `src/practice/quiz/<next Monday>.json` is on `main`, or an open PR adds it, stop there (finish that PR if it only needs merging).
 2. Read the last four weeks so no question, answer or note repeats.
 3. If Analytics is available, compare `quiz_started` with `quiz_finished` by day: write more of the themes people finish.
 
@@ -33,3 +33,7 @@ Seven days, Monday to Sunday, each with a `theme` (two to four words) and a `lin
 1. Save `src/practice/quiz/<Monday>.json` (same shape as earlier weeks), import it in `src/practice/quiz/index.ts`, spread right answers over A to D.
 2. `node scripts/quiz-check.mjs`, `npm run lint`, `npm run build`. To see a day: `QUIZ_PREVIEW_DATE=<date> npm run build`, then `npm run start`.
 3. Branch `claude/quiz-<Monday>`, open a PR with a table of every question, its answer and its source link.
+4. Merge it when all checks pass, the PR touches only `src/practice/quiz/`, and every fact has a source (owner, 25 Dec 2026). It shows on the site only from Monday, so the owner has the weekend to read it. Put the readable list where the owner will see it.
+
+## Telegram
+`scripts/telegram-post.mjs` posts "Today's quiz is live" with the day's theme and line at 9 AM to every channel, so a theme and line must make sense on their own in a message.

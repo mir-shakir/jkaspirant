@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
+import { TelegramNudge } from "@/components/TelegramNudge";
 import { track } from "@/lib/analytics";
 import { OptionContent, QuestionBody } from "./QuestionText";
 import { afterQuiz, liveStreak, readDaily, saveDaily, type Daily } from "../daily";
@@ -22,15 +23,19 @@ export function Quiz({ questions, date, dateLabel, theme, line, tomorrow, name, 
   // The day's quiz opens on a start card; a link ending in #start skips it.
   const [started, setStarted] = useState(false);
   const top = useRef<HTMLDivElement>(null);
+  const startedAt = useRef(0);
+  // Same names on every quiz event, so Analytics can compare themes, subjects and drop-off.
+  const kind = useMemo(() => ({ quiz: date ? "daily" : name, theme: theme ?? name }), [date, name, theme]);
 
   useEffect(() => {
     if (!date) return;
     setDaily(readDaily());
     if (window.location.hash === "#start" && readDaily()?.last !== date) {
       setStarted(true);
-      track("quiz_started", { quiz: "daily", from: "link" });
+      startedAt.current = Date.now();
+      track("quiz_started", { ...kind, from: "link", streak: liveStreak(readDaily(), date) });
     }
-  }, [date]);
+  }, [date, kind]);
   useEffect(() => {
     if (!date) setSet([...questions].sort(() => Math.random() - 0.5).slice(0, 10));
   }, [date, questions, round]);
@@ -42,14 +47,17 @@ export function Quiz({ questions, date, dateLabel, theme, line, tomorrow, name, 
 
   useEffect(() => {
     if (!finished) return;
-    track("quiz_finished", { quiz: date ? "daily" : name, score });
-    if (!date) return;
-    const before = readDaily();
-    if (before?.last === date) return;
+    const seconds = startedAt.current ? Math.round((Date.now() - startedAt.current) / 1000) : undefined;
+    const before = date ? readDaily() : null;
+    if (!date || before?.last === date) {
+      track("quiz_finished", { ...kind, score, seconds });
+      return;
+    }
     const next = afterQuiz(before, date, marks);
+    track("quiz_finished", { ...kind, score, seconds, streak: next.streak });
     setDaily(next);
     saveDaily(next);
-  }, [finished, date, name, score, marks]);
+  }, [finished, date, kind, score, marks]);
 
   if (set.length === 0) return <div className="min-h-[320px]" />;
 
@@ -100,7 +108,10 @@ export function Quiz({ questions, date, dateLabel, theme, line, tomorrow, name, 
           </button>
         )}
         {date && (
-          <details className="group mt-4 border-y">
+          <TelegramNudge className="mt-4" label="quiz" notes={false} title="Get the daily quiz on Telegram" sub="A message at 9 AM, plus JKSSB updates" />
+        )}
+        {date && (
+          <details className="group mt-4 border-y" onToggle={(e) => e.currentTarget.open && track("quiz_answers_open", kind)}>
             <summary className="flex min-h-[52px] cursor-pointer list-none items-center justify-between text-[15px] font-medium [&::-webkit-details-marker]:hidden">
               See all the answers
               <span className="text-xl leading-none text-[hsl(var(--muted))] transition-transform group-open:rotate-45">+</span>
@@ -146,7 +157,8 @@ export function Quiz({ questions, date, dateLabel, theme, line, tomorrow, name, 
           className="btn mt-5 w-full bg-[hsl(var(--focus-fg))] text-[hsl(var(--focus))] hover:opacity-90"
           onClick={() => {
             setStarted(true);
-            track("quiz_started", { quiz: "daily", from: "page" });
+            startedAt.current = Date.now();
+            track("quiz_started", { ...kind, from: "page", streak: live });
             requestAnimationFrame(() => top.current?.scrollIntoView({ block: "start" }));
           }}
         >
@@ -185,7 +197,10 @@ export function Quiz({ questions, date, dateLabel, theme, line, tomorrow, name, 
               role="radio"
               aria-checked={k === pick}
               disabled={answered}
-              onClick={() => setPicks([...picks, k])}
+              onClick={() => {
+                setPicks([...picks, k]);
+                track("quiz_answer", { ...kind, question_no: String(i + 1), subject: q.section, correct: right.includes(k) ? "yes" : "no" });
+              }}
               className={`flex min-h-[52px] w-full items-center gap-3 rounded-xl border px-4 py-2.5 text-left text-[15px] leading-6 transition ${
                 good ? "border-emerald-600 bg-emerald-600/10" : bad ? "border-red-500 bg-red-500/10" : "bg-[hsl(var(--panel))]"
               } ${answered && !good && !bad ? "opacity-60" : ""}`}

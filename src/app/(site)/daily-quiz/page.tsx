@@ -39,7 +39,8 @@ export default function DailyQuizPage() {
       <Breadcrumb items={crumbs} />
       <PageHeader title="Daily JKSSB quiz" lede="Ten quick questions, new every day. No pen or paper needed." />
 
-      <div className="mt-5">
+      {/* scripts/telegram-post.mjs reads these for the 9 AM post. */}
+      <div className="mt-5" data-quiz-date={date} data-quiz-theme={quiz.theme} data-quiz-line={quiz.line}>
         <Quiz
           key={date}
           date={date}
