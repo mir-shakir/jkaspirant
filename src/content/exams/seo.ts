@@ -15,6 +15,11 @@ function examDate(f: ExamFacts) {
   return f.dates.filter(([k]) => k.startsWith("Exam")).map(([k, v]) => (k === "Exam date" ? v : `${v} (${k.replace(/^Exam \((.+)\)$/, "$1")})`));
 }
 
+/** "May–June 2027 (JKSSB calendar 2027); exact date to be notified" is a planned month, not a date. */
+const PLANNED = / \(JKSSB calendar \d{4}\).*$/;
+const isPlanned = (d: string[]) => d.some((x) => PLANNED.test(x));
+const plannedMonths = (d: string[]) => d.map((x) => x.replace(PLANNED, "")).join(", ");
+
 function year(f: ExamFacts) {
   const d = examDate(f).join(" ").match(/20\d\d/) ?? f.advert.date.match(/20\d\d/);
   return d ? d[0] : "";
@@ -46,7 +51,7 @@ export function examSeoDescription(f: ExamFacts, stage?: "before" | "held" | "ke
     return `${name(f)}: exam held ${held}. Expected cut-off by category and a rank predictor from the scores aspirants share. The answer key is posted here the day JKSSB releases it. ${fmt(f.postsTotal)} posts.`;
   const bits = [`${name(f)}: ${fmt(f.postsTotal)} posts (Advt ${f.advert.no}).`];
   const d = examDate(f).filter((x) => !/not announced/i.test(x));
-  bits.push(d.length ? `Exam on ${d.join(", ")}.` : "Exam date awaited.");
+  bits.push(!d.length ? "Exam date awaited." : isPlanned(d) ? `Exam planned for ${plannedMonths(d)}.` : `Exam on ${d.join(", ")}.`);
   if (f.pattern) bits.push(`${f.pattern.total} marks, −${f.pattern.negative} per wrong answer.`);
   if (f.expectedSyllabus && !f.pattern) bits.push(`Expected syllabus (${f.expectedSyllabus.sections.map((s) => s.name.replace(/^Basic /, "")).join(", ")}), previous papers, posts and eligibility.`);
   else if (f.pastCutoffs) bits.push("Category-wise posts and past cut-offs.");
@@ -57,7 +62,7 @@ export function examSeoDescription(f: ExamFacts, stage?: "before" | "held" | "ke
 export function examFaqJsonLd(f: ExamFacts) {
   const qa: [string, string][] = [];
   const d = examDate(f);
-  qa.push([`When is the ${f.title} exam?`, d.length && !/not announced/i.test(d.join()) ? `JKSSB has scheduled it for ${d.join(", ")}.` : "JKSSB has not announced the exam date yet."]);
+  qa.push([`When is the ${f.title} exam?`, isPlanned(d) ? `JKSSB's calendar plans it for ${plannedMonths(d)}. The exact date will come in a separate notice.` : d.length && !/not announced/i.test(d.join()) ? `JKSSB has scheduled it for ${d.join(", ")}.` : "JKSSB has not announced the exam date yet."]);
   // Open merit seats: the "Total" table if there is one, else the sum of all tables.
   const totalTable = f.postTables.find((t) => t.label === "Total" || t.label === "All posts");
   const om = f.postTables.length ? (totalTable ? totalTable.counts[0] : f.postTables.reduce((s, t) => s + t.counts[0], 0)) : null;

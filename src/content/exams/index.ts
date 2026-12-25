@@ -14,6 +14,7 @@ import faa from "./data/finance-accounts-assistant.json";
 import mts from "./data/class-iv-mts.json";
 import advt08 from "./data/advt-08-2026.json";
 import jeCivil from "./data/junior-engineer-civil.json";
+import juniorAssistant from "./data/junior-assistant.json";
 import jeMech from "./data/junior-engineer-mechanical.json";
 
 /** Category order used in every table. */
@@ -90,7 +91,7 @@ export interface ExamFacts {
   checked: string;
 }
 
-const all = [subInspector, subInspectorTelecom, constableExecutive, constableArmed, constableTelecom, faa, mts, advt08, jeCivil, jeMech] as unknown as ExamFacts[];
+const all = [subInspector, subInspectorTelecom, constableExecutive, constableArmed, constableTelecom, faa, mts, advt08, jeCivil, jeMech, juniorAssistant] as unknown as ExamFacts[];
 
 export const examFacts: Record<string, ExamFacts> = Object.fromEntries(all.map((e) => [e.slug, e]));
 

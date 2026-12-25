@@ -1,0 +1,298 @@
+{
+ "slug": "junior-assistant",
+ "title": "Junior Assistant",
+ "board": "JKSSB",
+ "seoTitle": "JKSSB Junior Assistant 2026-27: Syllabus, Exam Date, Type Test, 409 Posts",
+ "advert": {
+  "no": "13 of 2026",
+  "date": "24 Dec 2026",
+  "items": "320 to 342"
+ },
+ "postsTotal": 409,
+ "postsNote": "In 11 departments. The 75 General Administration posts are called Junior Secretariat Assistant. District posts: one each in Jammu, Udhampur, Doda, Anantnag, Pulwama and Kupwara.",
+ "postTables": [
+  {
+   "label": "Jammu division",
+   "counts": [
+    47,
+    8,
+    13,
+    13,
+    9,
+    6,
+    12,
+    9
+   ]
+  },
+  {
+   "label": "Kashmir division",
+   "counts": [
+    65,
+    12,
+    16,
+    15,
+    12,
+    7,
+    15,
+    16
+   ]
+  },
+  {
+   "label": "UT",
+   "counts": [
+    52,
+    11,
+    13,
+    13,
+    9,
+    6,
+    13,
+    11
+   ]
+  },
+  {
+   "label": "District",
+   "counts": [
+    4,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ]
+  }
+ ],
+ "postList": [
+  [
+   "Public Works (R&B)",
+   110
+  ],
+  [
+   "Finance (Excise & State Tax)",
+   89
+  ],
+  [
+   "General Administration",
+   75
+  ],
+  [
+   "Jal Shakti",
+   61
+  ],
+  [
+   "Health & Medical Education",
+   25
+  ],
+  [
+   "Food, Civil Supplies & Consumer Affairs",
+   17
+  ],
+  [
+   "Higher Education",
+   12
+  ],
+  [
+   "Tourism",
+   10
+  ],
+  [
+   "Transport (State Motor Garages)",
+   4
+  ],
+  [
+   "Agriculture Production",
+   3
+  ],
+  [
+   "Home (Forensic Science Laboratory, Prisons)",
+   3
+  ]
+ ],
+ "mainPosts": null,
+ "pay": "Level-4 (25500-81100)",
+ "cadre": "UT, divisional and district cadres",
+ "qualification": [
+  [
+   "",
+   "Graduation from a recognised university, with typing at 35 words per minute or more and accuracy of 90% or above"
+  ]
+ ],
+ "age": {
+  "asOn": "1 Jan 2026",
+  "rows": [
+   [
+    "OM",
+    "40"
+   ],
+   [
+    "SC/ST-1/ST-2/RBA/ALC-IB/EWS/OBC",
+    "43"
+   ],
+   [
+    "PwBD",
+    "42"
+   ]
+  ],
+  "min": null,
+  "note": "You must be born on or before 1 Jan 2008. Ex-servicemen can deduct their service from their age; the result may be up to 3 years over the limit. You need a valid J&K domicile certificate, and your category certificate, dated by the last date to apply."
+ },
+ "fee": [
+  [
+   "general",
+   "₹700"
+  ],
+  [
+   "SC/ST-1/ST-2/EWS/PwBD",
+   "₹600"
+  ]
+ ],
+ "dates": [
+  [
+   "Applications open",
+   "5 Jan 2027"
+  ],
+  [
+   "Last date to apply",
+   "3 Feb 2027"
+  ],
+  [
+   "Exam date",
+   "November–December 2027 (JKSSB calendar 2027); exact date to be notified"
+  ],
+  [
+   "Type test",
+   "January 2028 (JKSSB calendar 2027); exact dates to be notified"
+  ]
+ ],
+ "status": null,
+ "pattern": null,
+ "negativeText": "One-fourth of the marks of the question for each wrong answer",
+ "syllabusNote": "Written exam: 80 marks, multiple choice questions in English, on an OMR sheet. JKSSB will publish the syllabus and the time allowed separately.",
+ "expectedSyllabus": {
+  "intro": "JKSSB hasn't published the syllabus for this exam yet. This is its official syllabus for the last Junior Assistant exam, held on 19 April 2026, which also had 80 marks. We'll replace it the day the new one is out.",
+  "source": "JKSSB notice of 23 December 2025, Annexure A (Junior Assistant, Advt 08 of 2025)",
+  "pdf": "https://jkssb.nic.in/Pdf/Syllabus_JrAsstt_Steno_23122025.pdf",
+  "paper": "80 marks · 80 minutes",
+  "sections": [
+   {
+    "name": "General English",
+    "marks": 20,
+    "topics": [
+     "Comprehension",
+     "Editing and proof reading",
+     "Rearranging jumbled sentences",
+     "Narration",
+     "Modals",
+     "Articles",
+     "Fill in the blanks in a paragraph (phrases, pronouns, homonyms and homophones)",
+     "Clauses",
+     "Punctuation",
+     "Synonyms and antonyms",
+     "Idioms and phrases",
+     "Uses of prepositions",
+     "Active and passive voice"
+    ]
+   },
+   {
+    "name": "General Awareness with special reference to J&K",
+    "marks": 20,
+    "topics": [
+     "Current events, national and international",
+     "Political and physical divisions of India",
+     "Indian culture, heritage and freedom struggle",
+     "Census: features and functions",
+     "Important rivers and lakes in India",
+     "Weather, climate, crops and transport of India",
+     "J&K: history, economy, geography, heritage and culture, tourist destinations"
+    ]
+   },
+   {
+    "name": "Numerical and Reasoning Ability",
+    "marks": 20,
+    "topics": [
+     "Number system",
+     "Percentage",
+     "Average",
+     "Profit and loss",
+     "Ratio and proportion",
+     "Time and work",
+     "Number series",
+     "Letter series",
+     "Coding and decoding",
+     "Direction sense",
+     "Blood relations",
+     "Mathematical reasoning",
+     "Speed, distance and time",
+     "Statements and conclusions"
+    ]
+   },
+   {
+    "name": "Basic Concepts of Computers",
+    "marks": 20,
+    "topics": [
+     "Fundamentals of computer science",
+     "Hardware and software",
+     "Input and output devices",
+     "Operating system",
+     "MS Word, Excel, Access and PowerPoint",
+     "Email and internet"
+    ]
+   }
+  ]
+ },
+ "selection": [
+  "Written exam (OMR): 80 marks",
+  "Type test: 20 marks; you need at least 35 words per minute with 90% accuracy",
+  "Document verification",
+  "Posts allotted on merit and the order of preference in your form"
+ ],
+ "physical": null,
+ "extras": [
+  [
+   "Type test marks last time",
+   "20 × your net speed ÷ the fastest net speed in the test, which was 93 words per minute. So 35 wpm earned about 7.5 marks, 45 wpm about 9.7 and 60 wpm about 12.9."
+  ],
+  [
+   "Last exam, 19 Apr 2026",
+   "58,423 candidates in the written result, 12,498 called for the type test, 5,555 qualified it. Highest written score: 59.25 out of 80."
+  ]
+ ],
+ "weightage": null,
+ "pastCutoffs": null,
+ "papers": [
+  {
+   "title": "Junior Assistant 2026",
+   "url": "https://jkssb.nic.in/Pdf/JuniorAssistant.pdf"
+  },
+  {
+   "title": "Junior Assistant 2024, Set A",
+   "url": "https://jkssb.nic.in/Pdf/SET-A%20JUNIOR%20ASSISTANT%2025-08-2024.pdf"
+  },
+  {
+   "title": "Junior Assistant cum Computer Operator 2023, Set A",
+   "url": "https://jkssb.nic.in/Pdf/SET-A%20Junior%20Assistant%20%2021-09-2023_0001.pdf"
+  }
+ ],
+ "docs": [
+  {
+   "label": "Advertisement 13 of 2026 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/ADVT_13OF2026_24122026.pdf"
+  },
+  {
+   "label": "Exam calendar 2027 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Annual_Calendar_2027_24122026.pdf"
+  },
+  {
+   "label": "Last exam: final answer key (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/FinalAnswerKeyJunior_Assistant_24062026.pdf"
+  },
+  {
+   "label": "Last exam: written and type test marks (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Final_Result_JA_15102026.pdf"
+  }
+ ],
+ "notes": [],
+ "checked": "2026-12-25"
+}

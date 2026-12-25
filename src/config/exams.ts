@@ -78,6 +78,13 @@ export const liveExams: Record<string, LiveExam> = {
     status: "Applications closed 4 Dec · JKSSB calendar: exam May–June 2027",
     awaited: true,
   },
+  "junior-assistant": {
+    title: "Junior Assistant",
+    board: "JKSSB",
+    posts: 409,
+    status: "Apply 5 Jan to 3 Feb 2027 · exam November–December 2027",
+    awaited: true,
+  },
   "advt-08-2026": {
     title: "Junior Pharmacist, Staff Nurse, Lab Assistant & more",
     board: "JKSSB",

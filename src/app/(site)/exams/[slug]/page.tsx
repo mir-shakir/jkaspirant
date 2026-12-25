@@ -146,7 +146,7 @@ export default async function ExamOverviewPage({ params }: PageProps) {
             <Row
               href={`/results/${result.slug}`}
               title={resultState(result) === "out" ? "Result: search by roll number or name" : `${resultName(result)} result ${result.examDate.slice(-4)}`}
-              sub={resultState(result) === "awaited" ? "Not declared yet · where it stands" : resultState(result) === "declared" ? "Declared · official PDF" : "Your marks and rank"}
+              sub={resultState(result) === "awaited" ? "Not declared yet · where it stands" : resultState(result) === "declared" ? "Declared · official PDF" : `${result.title.replace(/^JKSSB /, "")} exam · your marks and rank`}
             />
           )}
           {stage === "key" && rankTool?.answerKeyUrl && (
