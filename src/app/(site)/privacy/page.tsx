@@ -8,7 +8,7 @@ export const metadata = buildMetadata({
   canonicalPath: "/privacy",
 });
 
-const UPDATED = "30 November 2026";
+const UPDATED = "25 December 2026";
 
 function Item({ title, children }: { title: string; children: React.ReactNode }) {
   return (
@@ -30,8 +30,9 @@ export default function PrivacyPage() {
       <Section title="What we store" className="!mt-6">
         <div className="surface-card divide-y p-4">
           <Item title="Visit counts (Google Analytics)">
-            Which pages are read, roughly where visitors come from and what kind of device they use, so we know what helps. Google Analytics uses cookies for this. We
-            never send names, scores or anything that identifies you to it.
+            Which pages are read, roughly where visitors come from and what kind of device they use, so we know what helps. For the quiz and practice tests, it also counts
+            which quiz questions are answered right or wrong, quiz scores and streaks, how many test questions are answered and how long it takes, so we can make them better. Google Analytics uses cookies for this. We
+            never send your name, your saved rank predictor score or anything that identifies you to it.
           </Item>
           <Item title="Rank predictor">
             If you save a score: your right and wrong answers, score and category, linked to your phone by a cookie so each person counts once and you can see your rank
@@ -45,7 +46,7 @@ export default function PrivacyPage() {
           </Item>
           <Item title="On your phone only">
             Your category on the cut-offs page and your date of birth on the age checker are remembered in your own browser so you don&apos;t retype them. So is a count of your visits, used only to offer &ldquo;Add to home
-            screen&rdquo; from your second visit (and to stop offering it if you say not now). Practice tests keep your answers and last result in your browser too. None of this is sent to us.
+            screen&rdquo; from your second visit (and to stop offering it if you say not now). Practice tests keep your answers and last result in your browser too. We don&apos;t receive any of this.
           </Item>
         </div>
         <p className="mt-3 text-[14px] leading-6 text-[hsl(var(--muted))]">
