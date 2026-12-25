@@ -101,7 +101,7 @@ export const resultSheets: ResultSheet[] = [
         ["Provisional answer key", "29 Nov 2026"],
         ["Objections", "30 Nov to 2 Dec 2026"],
       ],
-      next: ["Final answer key", "Written exam result", "PST/PET for shortlisted candidates", "Document verification and medical"],
+      next: ["Final answer key", "Written exam result", "PST/PET for shortlisted candidates (March 2027 in JKSSB's calendar)", "Document verification and medical"],
     },
     about: { posts: 669, selection: "Written exam merit (plus NCC bonus marks). Six times the posts in each category are called for the physical tests (PST/PET), which are qualifying, then document verification and medical." },
   },

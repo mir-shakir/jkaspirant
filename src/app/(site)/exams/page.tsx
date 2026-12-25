@@ -33,20 +33,20 @@ export default async function ExamsPage() {
     <div className="page-shell py-4 sm:py-8">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(buildBreadcrumbJsonLd(breadcrumbItems)) }} />
       <Breadcrumb items={breadcrumbItems} />
-      <PageHeader title="Exams" lede="Exams with a confirmed date, and advertisements still waiting for one." />
+      <PageHeader title="Exams" lede="Exams with a confirmed date, and those still waiting for an exact one." />
 
       <Section title="Exam dates announced" className="!mt-6">
         <GroupList>{dated.map(row)}</GroupList>
       </Section>
 
       {awaited.length > 0 && (
-        <Section title="Date awaited">
+        <Section title="Exact date awaited">
           <GroupList>{awaited.map(row)}</GroupList>
         </Section>
       )}
 
       <GroupList className="mt-6">
-        <Row href="/calendar" title="JKSSB exam calendar 2027" sub="Exam dates, admit cards and last dates" />
+        <Row href="/calendar" title="JKSSB exam calendar 2027" sub="Month-wise schedule, exam dates and last dates" />
         <Row href="/previous-papers" title="Previous question papers" sub="Official JKSSB papers, 2023 to 2026" />
       </GroupList>
     </div>
