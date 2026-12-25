@@ -287,7 +287,7 @@
      "subject": "Science",
      "text": "Why is the sky blue?",
      "options": [
-      "Air scatters blue light the most",
+      "Air scatters blue light more than red",
       "Ozone is blue",
       "It reflects the sea",
       "Space is blue"
@@ -472,7 +472,7 @@
     },
     {
      "subject": "J&K",
-     "text": "Srinagar's Indira Gandhi Memorial Garden is famous for its:",
+     "text": "Which flowers fill Srinagar's famous spring garden above Dal Lake?",
      "options": [
       "Tulips",
       "Saffron",
@@ -480,7 +480,7 @@
       "Lotuses"
      ],
      "answer": 0,
-     "note": "It lies at the foot of the Zabarwan hills, above Dal Lake, and blooms for only a few weeks each spring."
+     "note": "The Indira Gandhi Memorial Tulip Garden lies under the Zabarwan hills and is in bloom for only a few weeks a year."
     },
     {
      "subject": "Computers",
@@ -777,7 +777,7 @@
       "Lolab"
      ],
      "answer": 0,
-     "note": "The name comes from Kashmiri: puhel is a shepherd and gam is a village. JKSSB has asked this one."
+     "note": "The name is usually explained as pahal, a shepherd, and gam, a village. JKSSB has asked this one."
     },
     {
      "subject": "GK",
