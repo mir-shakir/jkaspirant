@@ -4,14 +4,17 @@ import { EventRow } from "@/components/EventRow";
 import { EmptyState, GroupList, PageHeader, Row, Section } from "@/components/ui";
 import { TelegramNudge } from "@/components/TelegramNudge";
 import { buildMetadata, buildBreadcrumbJsonLd } from "@/lib/seo";
-import { annualCalendar, calendarEvents, todayIST, upcomingEvents } from "@/content/calendar";
+import { PlanMonths } from "@/components/PlanMonths";
+import { PlanSearch } from "@/components/PlanSearch";
+import { annualCalendar, planEntries } from "@/content/annual-calendar";
+import { calendarEvents, todayIST, upcomingEvents } from "@/content/calendar";
 import { resultName, resultSheets, resultState } from "@/content/results";
 import { liveExams } from "@/config/exams";
 import { siteConfig } from "@/config/site";
 
 export const revalidate = 1800;
 
-const { year, pdf, published, rows, previous } = annualCalendar;
+const { year, pdf, published, periods, previous } = annualCalendar;
 const out = !!pdf;
 
 export const metadata: Metadata = buildMetadata({
@@ -22,6 +25,15 @@ export const metadata: Metadata = buildMetadata({
   canonicalPath: "/calendar",
   keywords: [`JKSSB exam calendar ${year}`, `JKSSB calendar ${year}`, `JKSSB upcoming exams ${year}`, "JKSSB exam date", "JKSSB next exam date"],
 });
+
+// Answers from the 2027 notice (24 Dec 2026). Replace with the next calendar's.
+const CALENDAR_2027_FAQS = [
+  { q: "When is the JKSSB Class-IV (MTS) exam?", a: "May–June 2027 in JKSSB's calendar, for the 2,863 posts of Advertisement 09 of 2026. The exact date will come in a separate notice." },
+  { q: "When are the JK Police SI and Constable physical tests (PET/PST)?", a: "March 2027, for the Sub-Inspector and Constable posts whose written exams were set for November and December 2026. JKSSB will announce the exact dates separately." },
+  { q: "Will JKSSB advertise new JK Police SI and Constable posts?", a: "Yes. The calendar says a new advertisement will be issued shortly for Sub-Inspector and Constable posts, with the written exam in August–September 2027 and PET/PST in October–November 2027." },
+  { q: "When is the JKSSB Junior Assistant exam?", a: "The written exam is planned for November–December 2027 and the skill test for January 2028. Applications for the 409 posts (Advertisement 13 of 2026) are open from 5 January to 3 February 2027." },
+  { q: "When are the Junior Engineer (Civil) and (Mechanical) exams?", a: "Both are planned for May–June 2027." },
+];
 
 export default function CalendarPage() {
   const breadcrumbItems = [{ name: "Calendar", path: "/calendar" }];
@@ -65,9 +77,13 @@ export default function CalendarPage() {
         ? `${nextExams.slice(0, 3).map((e) => `${e.title.replace(/ exam$/, "")} on ${long(e.date)}`).join(", then ")}.`
         : "No exam date is announced right now.",
     },
-    ...(awaitingDate.length
-      ? [{ q: `Which JKSSB exams are expected in ${year}?`, a: `These are advertised and waiting for an exam date: ${awaitingDate.map(([, e]) => `${e.title}${e.posts ? ` (${e.posts.toLocaleString("en-IN")} posts)` : ""}`).join(", ")}.` }]
-      : []),
+    ...(out
+      ? year === 2027
+        ? CALENDAR_2027_FAQS
+        : []
+      : awaitingDate.length
+        ? [{ q: `Which JKSSB exams are expected in ${year}?`, a: `These are advertised and waiting for an exam date: ${awaitingDate.map(([, e]) => `${e.title}${e.posts ? ` (${e.posts.toLocaleString("en-IN")} posts)` : ""}`).join(", ")}.` }]
+        : []),
     {
       q: "Do JKSSB exams happen on the calendar dates?",
       a: `Often later. In the ${previous.year} calendar, ${previous.rows.filter((r) => r.actual).map((r) => `${r.exam} was planned for ${r.planned} and set for ${r.actual}`).join("; ")}. JKSSB announces each exact date in a separate notice.`,
@@ -85,7 +101,7 @@ export default function CalendarPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       {eventsJsonLd.length > 0 && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(eventsJsonLd) }} />}
       <Breadcrumb items={breadcrumbItems} />
-      <PageHeader title={`JKSSB exam calendar ${year}`} lede="Every confirmed exam date, admit card and last date, from official notices." />
+      <PageHeader title={`JKSSB exam calendar ${year}`} lede={out ? "When each exam is planned, and every confirmed exam date, admit card and last date." : "Every confirmed exam date, admit card and last date, from official notices."} />
 
       <section className="mt-5 rounded-3xl bg-[hsl(var(--focus))] p-5 text-[hsl(var(--focus-fg))]" aria-label={`Official ${year} calendar`}>
         <p className="text-[19px] font-semibold leading-snug">{out ? `JKSSB's ${year} calendar is out` : `JKSSB's own ${year} calendar isn't out yet`}</p>
@@ -99,9 +115,11 @@ export default function CalendarPage() {
         )}
       </section>
 
-      {out && rows.length > 0 && (
-        <Section title={`JKSSB's ${year} schedule`}>
-          <PlanTable rows={rows} />
+      {out && periods.length > 0 && (
+        <Section title="Month by month" className="!mt-7">
+          <PlanSearch entries={planEntries()}>
+            <PlanMonths periods={periods} />
+          </PlanSearch>
         </Section>
       )}
 
@@ -111,17 +129,22 @@ export default function CalendarPage() {
         </div>
       )}
 
-      {Array.from(months.entries()).map(([month, events]) => (
-        <Section key={month} title={month}>
-          <GroupList>
-            {events.map((event) => (
-              <EventRow key={`${event.date}-${event.title}`} event={event} />
-            ))}
-          </GroupList>
+      {months.size > 0 && (
+        <Section title="Confirmed dates">
+          {Array.from(months.entries()).map(([month, events]) => (
+            <div key={month} className="mt-5 first:mt-0">
+              <h3 className="mb-2 font-sans text-[14px] font-semibold tracking-normal text-[hsl(var(--muted))]">{month}</h3>
+              <GroupList>
+                {events.map((event) => (
+                  <EventRow key={`${event.date}-${event.title}`} event={event} />
+                ))}
+              </GroupList>
+            </div>
+          ))}
         </Section>
-      ))}
+      )}
 
-      {awaitingDate.length > 0 && (
+      {!out && awaitingDate.length > 0 && (
         <Section title="Exam date awaited">
           <GroupList>
             {awaitingDate.map(([slug, e]) => (
