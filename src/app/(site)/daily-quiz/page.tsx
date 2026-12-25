@@ -5,10 +5,15 @@ import { todayIST } from "@/content/calendar";
 import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
 import { dailyNumber, dailyQuiz, topics } from "@/practice/bank";
 import { Quiz } from "@/practice/components/Quiz";
+import { plannedDay } from "@/practice/quiz";
 
 export const revalidate = 1800; // a new set soon after midnight IST
 
-export const metadata = buildMetadata({
+// QUIZ_PREVIEW_DATE shows another day's quiz in a local build, to try a week before it goes out.
+const quizDate = () => process.env.QUIZ_PREVIEW_DATE || todayIST();
+
+export const generateMetadata = () => buildMetadata({
+  ogImage: `/og/quiz/${plannedDay(quizDate()) ? quizDate() : "daily"}`,
   title: "Daily JKSSB Quiz: 10 New Questions Every Day, Free",
   description: "Ten quick questions every day for JKSSB aspirants: J&K, GK, science, English and computers. No pen or paper, an interesting fact with every answer, and a daily streak. Free, no sign-up.",
   canonicalPath: "/daily-quiz",
@@ -16,8 +21,7 @@ export const metadata = buildMetadata({
 });
 
 export default function DailyQuizPage() {
-  // QUIZ_PREVIEW_DATE shows another day's quiz in a local build, to try a week before it goes out.
-  const date = process.env.QUIZ_PREVIEW_DATE || todayIST();
+  const date = quizDate();
   const number = dailyNumber(date);
   const quiz = dailyQuiz(date);
   const next = dailyQuiz(new Date(Date.parse(date) + 86_400_000).toISOString().slice(0, 10));

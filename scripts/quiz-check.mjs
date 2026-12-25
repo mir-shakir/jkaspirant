@@ -18,14 +18,16 @@ const files = readdirSync(dir).filter((f) => f.endsWith(".json")).sort();
 let total = 0;
 for (const f of files) {
   const start = f.replace(".json", "");
-  const { days } = JSON.parse(readFileSync(dir + f, "utf8"));
-  if (new Date(start).getUTCDay() !== 1) problems.push(`${f}: a week starts on a Monday`);
+  // `partial`: a short run such as the opening weekend, not a full Monday-to-Sunday week.
+  const { days, partial } = JSON.parse(readFileSync(dir + f, "utf8"));
+  if (!partial && new Date(start).getUTCDay() !== 1) problems.push(`${f}: a week starts on a Monday`);
   if (!index.includes(`./${f}`)) problems.push(`${f}: not imported in index.ts`);
-  if (days.length !== 7) problems.push(`${f}: ${days.length} days`);
+  if (!partial && days.length !== 7) problems.push(`${f}: ${days.length} days`);
   days.forEach((d, i) => {
     const want = new Date(Date.parse(start) + i * 86_400_000).toISOString().slice(0, 10);
     if (d.date !== want) problems.push(`${f}: day ${i + 1} is ${d.date}, expected ${want}`);
     if (!d.theme || !d.line) problems.push(`${d.date}: theme or line missing`);
+    if (d.theme?.length > 28 || d.line?.length > 60) problems.push(`${d.date}: theme (28) or line (60) too long for the share card`);
     if (d.questions.length !== 10) problems.push(`${d.date}: ${d.questions.length} questions`);
     const spots = [0, 0, 0, 0];
     d.questions.forEach((q, k) => {

@@ -1,0 +1,259 @@
+{
+ "partial": true,
+ "days": [
+  {
+   "date": "2026-12-26",
+   "theme": "Taste and craft of J&K",
+   "line": "From noon chai to pashmina: how well do you know home?",
+   "questions": [
+    {
+     "subject": "J&K",
+     "text": "Which pink, salty tea do Kashmiris start the day with?",
+     "options": [
+      "Noon chai",
+      "Lemon tea",
+      "Masala chai",
+      "Kahwa"
+     ],
+     "answer": 0,
+     "note": "Noon means salt in Kashmiri. The pink comes from cooking green tea leaves with a pinch of baking soda."
+    },
+    {
+     "subject": "J&K",
+     "text": "What is a kangri?",
+     "options": [
+      "A woollen cap",
+      "A copper teapot",
+      "A fire pot carried for warmth",
+      "A small wooden boat"
+     ],
+     "answer": 2,
+     "note": "It is a clay pot of hot coals inside a woven willow basket. People carry it under the pheran."
+    },
+    {
+     "subject": "J&K",
+     "text": "Pashmina comes from the soft undercoat of a:",
+     "options": [
+      "Goat",
+      "Yak",
+      "Sheep",
+      "Camel"
+     ],
+     "answer": 0,
+     "note": "The Changthangi goat grows it to survive Ladakh's winters, on plains more than 4,000 metres high."
+    },
+    {
+     "subject": "Science",
+     "text": "Why does a loose pheran keep you so warm?",
+     "options": [
+      "It blocks all sunlight",
+      "It cools the skin first",
+      "Wool makes its own heat",
+      "The air trapped inside slows heat loss"
+     ],
+     "answer": 3,
+     "note": "Air is a poor conductor of heat. A quilt, and a bird fluffing up its feathers, use the same trick."
+    },
+    {
+     "subject": "J&K",
+     "text": "What is the grand Kashmiri feast of many meat dishes called?",
+     "options": [
+      "Wazwan",
+      "Dham",
+      "Langar",
+      "Thali"
+     ],
+     "answer": 0,
+     "note": "Four guests share one big copper plate, the trami. Dham is the traditional Dogra feast."
+    },
+    {
+     "subject": "English",
+     "text": "\"Spill the beans\" means:",
+     "options": [
+      "Make a promise",
+      "Cook badly",
+      "Waste food",
+      "Tell a secret"
+     ],
+     "answer": 3,
+     "note": "English is full of food like this: \"a piece of cake\" is something very easy."
+    },
+    {
+     "subject": "J&K",
+     "text": "Kaladi, the stretchy cheese fried till golden, is a speciality of:",
+     "options": [
+      "Leh",
+      "Baramulla",
+      "Udhampur",
+      "Pulwama"
+     ],
+     "answer": 2,
+     "note": "It fries in its own fat, crisp outside and soft inside. Try it hot in a kulcha."
+    },
+    {
+     "subject": "GK",
+     "text": "What does the GI in GI tag stand for?",
+     "options": [
+      "General Index",
+      "Geographical Indication",
+      "Genuine Item",
+      "Government of India"
+     ],
+     "answer": 1,
+     "note": "It protects a product tied to a place, like Kashmir saffron. India's first was Darjeeling tea."
+    },
+    {
+     "subject": "J&K",
+     "text": "Kashmir's papier-mache boxes and vases are made from:",
+     "options": [
+      "Clay",
+      "Paper pulp",
+      "Walnut wood",
+      "Copper sheet"
+     ],
+     "answer": 1,
+     "note": "The name is French for \"chewed paper\"."
+    },
+    {
+     "subject": "J&K",
+     "text": "Basohli, famous for its bold miniature paintings, is in which district?",
+     "options": [
+      "Poonch",
+      "Kathua",
+      "Samba",
+      "Doda"
+     ],
+     "answer": 1,
+     "note": "Its artists stuck on bits of shiny green beetle wing to look like emeralds."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "theme": "Most people get these wrong",
+   "line": "Ten things we all think we know",
+   "questions": [
+    {
+     "subject": "GK",
+     "text": "What is the capital of Australia?",
+     "options": [
+      "Canberra",
+      "Sydney",
+      "Perth",
+      "Melbourne"
+     ],
+     "answer": 0,
+     "note": "Sydney and Melbourne both wanted to be the capital, so a new city was built between them."
+    },
+    {
+     "subject": "Science",
+     "text": "To a botanist, a tomato is a:",
+     "options": [
+      "Root",
+      "Vegetable",
+      "Fruit",
+      "Stem"
+     ],
+     "answer": 2,
+     "note": "It grows from a flower and holds the seeds. By that rule brinjal, cucumber and bhindi are fruits too."
+    },
+    {
+     "subject": "Reasoning",
+     "text": "A farmer has 17 sheep. All but 9 run away. How many are left?",
+     "options": [
+      "26",
+      "9",
+      "17",
+      "8"
+     ],
+     "answer": 1,
+     "note": "\"All but 9\" means every sheep except 9. Read the words before the numbers."
+    },
+    {
+     "subject": "English",
+     "text": "One of my friends ___ in Delhi.",
+     "options": [
+      "have lived",
+      "lives",
+      "live",
+      "are living"
+     ],
+     "answer": 1,
+     "note": "The verb goes with \"one\", not with \"friends\". It is one of the most common slips in exams."
+    },
+    {
+     "subject": "GK",
+     "text": "Which national language does our Constitution name?",
+     "options": [
+      "English",
+      "Hindi",
+      "Sanskrit",
+      "It doesn't name one"
+     ],
+     "answer": 3,
+     "note": "Hindi in Devanagari script is the official language of the Union. Official and national are not the same."
+    },
+    {
+     "subject": "Science",
+     "text": "Why do we have summer and winter?",
+     "options": [
+      "The Earth's axis is tilted",
+      "The Moon blocks heat",
+      "The Sun gets hotter",
+      "We move nearer to the Sun"
+     ],
+     "answer": 0,
+     "note": "The Earth is actually closest to the Sun in early January, in the middle of our winter."
+    },
+    {
+     "subject": "Computers",
+     "text": "Which password is hardest to crack?",
+     "options": [
+      "qwerty123",
+      "Four random words together",
+      "Your name and birth year",
+      "P@ss1"
+     ],
+     "answer": 1,
+     "note": "Length beats symbols. Every extra character makes a password many times harder to guess."
+    },
+    {
+     "subject": "J&K",
+     "text": "The Vaishno Devi shrine is in which district?",
+     "options": [
+      "Udhampur",
+      "Kathua",
+      "Jammu",
+      "Reasi"
+     ],
+     "answer": 3,
+     "note": "For decades Katra was in Udhampur district, until Reasi became a district again. Old books still say Udhampur."
+    },
+    {
+     "subject": "Science",
+     "text": "What colour is the blood inside your veins?",
+     "options": [
+      "Dark red",
+      "Purple",
+      "Blue",
+      "Colourless"
+     ],
+     "answer": 0,
+     "note": "Veins only look blue because of how light passes through skin. Blood is never blue in humans."
+    },
+    {
+     "subject": "J&K",
+     "text": "How many official languages does J&K have?",
+     "options": [
+      "Three",
+      "Four",
+      "Five",
+      "Two"
+     ],
+     "answer": 2,
+     "note": "Kashmiri, Dogri, Urdu, Hindi and English. A law passed in 2020 added Kashmiri, Dogri and Hindi to the list."
+    }
+   ]
+  }
+ ]
+}
