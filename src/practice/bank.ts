@@ -33,7 +33,7 @@ export const getTopic = (slug: string) => topics.find((t) => t.slug === slug) ??
 /** Short, self-contained questions only: no passages, pictures or several right answers. */
 const quizzable = (q: BankQuestion) => q.text.length <= 260 && !q.figure && !q.optionFigures && typeof q.answer === "number" && !/passage|refer|recent|latest|current(ly)? /i.test(q.text);
 
-/** Fixed shuffle, so the order never changes between builds unless questions are added. */
+/** Fixed shuffle: the same list and seed always give the same order. */
 function shuffled<T>(list: T[], seed: number): T[] {
   let s = seed;
   const rnd = () => (s = (s * 48271) % 2147483647) / 2147483647;
@@ -41,7 +41,16 @@ function shuffled<T>(list: T[], seed: number): T[] {
 }
 
 const START = Date.UTC(2026, 11, 23);
-const pools = SUBJECTS.map((s, i) => ({ take: s.daily, list: shuffled(all.filter((q) => s.topics.includes(q.topic) && quizzable(q)), 1009 + i) }));
+/**
+ * Papers added after the daily quiz began, oldest first. Their questions join the end of
+ * each subject's list, so the days already played never change and nothing comes round early.
+ * Add every new official paper's slug to the END of this list.
+ */
+const LATER = ["jkssb-junior-assistant-2026"];
+const LAUNCH_PAPERS = 15;
+if (papers.filter((p) => !p.mock && !LATER.includes(p.slug)).length !== LAUNCH_PAPERS) throw new Error("New paper: add its slug to the end of LATER in src/practice/bank.ts, so the daily quiz keeps its order.");
+const batches = [(q: BankQuestion) => !LATER.includes(q.paper), ...LATER.map((slug) => (q: BankQuestion) => q.paper === slug && !/planned|20[2-9]\d/.test(q.text))];
+const pools = SUBJECTS.map((s, i) => ({ take: s.daily, list: batches.flatMap((inBatch) => shuffled(all.filter((q) => inBatch(q) && s.topics.includes(q.topic) && quizzable(q)), 1009 + i)) }));
 
 /** The ten questions for a day (IST date). Each subject walks through its list, so nothing repeats until it runs out. */
 export function dailyQuestions(date: string): BankQuestion[] {
