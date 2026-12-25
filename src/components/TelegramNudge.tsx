@@ -9,10 +9,16 @@ export function TelegramNudge({
   className = "",
   title = "JKSSB updates on Telegram",
   sub = "Exam dates, answer keys and results as soon as they're out",
+  label = "updates",
+  notes = true,
 }: {
   className?: string;
   title?: string;
   sub?: string;
+  /** Where the click came from, for Analytics. */
+  label?: string;
+  /** Show the partner's free-notes channel as a second row. */
+  notes?: boolean;
 }) {
   if (!siteConfig.telegramUrl) return null;
   return (
@@ -22,7 +28,7 @@ export function TelegramNudge({
       target="_blank"
       rel="noopener noreferrer"
       data-event="telegram_join_click"
-      data-event-label="updates"
+      data-event-label={label}
       className="flex min-h-[60px] items-center gap-3 px-4 py-3 transition hover:bg-[hsl(var(--foreground)/0.03)]"
     >
       <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#229ED9] text-white" aria-hidden>
@@ -36,7 +42,7 @@ export function TelegramNudge({
       </span>
       <span className="shrink-0 text-[13.5px] font-semibold text-[#229ED9]">Join</span>
     </a>
-    <a
+    {notes && <a
       href={siteConfig.notesChannelUrl}
       target="_blank"
       rel="noopener noreferrer"
@@ -46,7 +52,7 @@ export function TelegramNudge({
     >
       <span>Free notes and PDFs channel</span>
       <span className="shrink-0 font-semibold text-[#229ED9]">Open</span>
-    </a>
+    </a>}
     </div>
   );
 }

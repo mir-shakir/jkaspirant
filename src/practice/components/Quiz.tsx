@@ -2,18 +2,19 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
+import { TelegramNudge } from "@/components/TelegramNudge";
 import { track } from "@/lib/analytics";
 import { OptionContent, QuestionBody } from "./QuestionText";
-import { dayBefore, readDaily, saveDaily, type Daily } from "../daily";
+import { afterQuiz, liveStreak, readDaily, saveDaily, type Daily } from "../daily";
 import { LETTERS, accepted, type Question } from "../types";
 
-export type QuizQuestion = Question & { paper: string; paperTitle: string };
+export type QuizQuestion = Question & { paperTitle?: string };
 /**
  * Ten questions, one at a time, with the answer shown as soon as one is picked.
  * With `date` it is the day's quiz: the score and the run of days are kept on this
  * phone. Without it, ten are drawn from the list each time.
  */
-export function Quiz({ questions, date, dateLabel, subjects, name, more }: { questions: QuizQuestion[]; date?: string; dateLabel?: string; subjects?: string[]; name: string; more: { href: string; title: string; sub: string }[] }) {
+export function Quiz({ questions, date, dateLabel, theme, line, tomorrow, name, more }: { questions: QuizQuestion[]; date?: string; dateLabel?: string; theme?: string; line?: string; tomorrow?: string; name: string; more: { href: string; title: string; sub: string }[] }) {
   const [round, setRound] = useState(0);
   const [set, setSet] = useState<QuizQuestion[]>(date ? questions : []);
   const [i, setI] = useState(0);
@@ -22,40 +23,49 @@ export function Quiz({ questions, date, dateLabel, subjects, name, more }: { que
   // The day's quiz opens on a start card; a link ending in #start skips it.
   const [started, setStarted] = useState(false);
   const top = useRef<HTMLDivElement>(null);
+  const startedAt = useRef(0);
+  // Same names on every quiz event, so Analytics can compare themes, subjects and drop-off.
+  const kind = useMemo(() => ({ quiz: date ? "daily" : name, theme: theme ?? name }), [date, name, theme]);
 
   useEffect(() => {
     if (!date) return;
     setDaily(readDaily());
     if (window.location.hash === "#start" && readDaily()?.last !== date) {
       setStarted(true);
-      track("quiz_started", { quiz: "daily", from: "link" });
+      startedAt.current = Date.now();
+      track("quiz_started", { ...kind, from: "link", streak: liveStreak(readDaily(), date) });
     }
-  }, [date]);
+  }, [date, kind]);
   useEffect(() => {
     if (!date) setSet([...questions].sort(() => Math.random() - 0.5).slice(0, 10));
   }, [date, questions, round]);
 
   const score = useMemo(() => picks.filter((p, k) => set[k] && accepted(set[k]).includes(p)).length, [picks, set]);
+  const marks = picks.map((p, k) => (set[k] && accepted(set[k]).includes(p) ? "1" : "0")).join("");
   const finished = set.length > 0 && i >= set.length;
   const doneToday = !!date && daily?.last === date && picks.length === 0;
 
   useEffect(() => {
     if (!finished) return;
-    track("quiz_finished", { quiz: date ? "daily" : name });
-    if (!date) return;
-    const before = readDaily();
-    if (before?.last === date) return;
-    const streak = before?.last === dayBefore(date) ? before.streak + 1 : 1;
-    const next = { last: date, streak, best: Math.max(streak, before?.best ?? 0), score };
+    const seconds = startedAt.current ? Math.round((Date.now() - startedAt.current) / 1000) : undefined;
+    const before = date ? readDaily() : null;
+    if (!date || before?.last === date) {
+      track("quiz_finished", { ...kind, score, seconds });
+      return;
+    }
+    const next = afterQuiz(before, date, marks);
+    track("quiz_finished", { ...kind, score, seconds, streak: next.streak });
     setDaily(next);
     saveDaily(next);
-  }, [finished, date, name, score]);
+  }, [finished, date, kind, score, marks]);
 
   if (set.length === 0) return <div className="min-h-[320px]" />;
 
   if (finished || doneToday) {
     const s = doneToday ? daily!.score : score;
-    const share = `I got ${s}/10 in today's JKSSB quiz on JK Aspirant. Try the same questions: https://jkaspirant.in/daily-quiz?utm_source=whatsapp&utm_medium=share`;
+    const shown = doneToday ? daily!.marks ?? "" : marks;
+    const squares = shown.replace(/1/g, "🟩").replace(/0/g, "🟥");
+    const share = `JKSSB quiz, ${dateLabel}: ${s}/10\n${squares}\nCan you beat me? https://jkaspirant.in/daily-quiz?utm_source=whatsapp&utm_medium=share`;
     return (
       <div>
         <section className="rounded-3xl bg-[hsl(var(--focus))] p-6 text-center text-[hsl(var(--focus-fg))]">
@@ -63,10 +73,20 @@ export function Quiz({ questions, date, dateLabel, subjects, name, more }: { que
             {s}
             <span className="text-[24px] opacity-70">/10</span>
           </p>
-          <p className="mt-3 text-[16px] font-medium">{s >= 8 ? "Excellent." : s >= 5 ? "Good going." : "Keep at it."}</p>
+          <p className="mt-3 text-[16px] font-medium">{s === 10 ? "Perfect score!" : s >= 8 ? "Sharp. That's a strong score." : s >= 5 ? "Good going." : "Every question you missed is one you know now."}</p>
+          {squares && (
+            <p className="mt-3 text-[20px] leading-none tracking-[0.12em]" aria-label={`${s} right out of 10`}>
+              {squares}
+            </p>
+          )}
           {date && daily && (
-            <p className="mt-1 text-[14px] opacity-85">
-              {daily.streak === 1 ? "Day 1. Come back tomorrow for ten new questions." : `${daily.streak} days in a row. Ten new questions tomorrow.`}
+            <p className="mt-3 text-[14px] leading-6 opacity-85">
+              {daily.saved === date
+                ? `You missed a day, but your ${daily.streak}-day streak is safe. One miss a week is allowed.`
+                : daily.streak === 1
+                  ? "Day 1 of your streak."
+                  : `${daily.streak} days in a row.`}
+              {tomorrow && ` Tomorrow: ${tomorrow}.`}
             </p>
           )}
         </section>
@@ -87,6 +107,26 @@ export function Quiz({ questions, date, dateLabel, subjects, name, more }: { que
             Ten more questions
           </button>
         )}
+        {date && (
+          <TelegramNudge className="mt-4" label="quiz" notes={false} title="Get the daily quiz on Telegram" sub="A message at 9 AM, plus JKSSB updates" />
+        )}
+        {date && (
+          <details className="group mt-4 border-y" onToggle={(e) => e.currentTarget.open && track("quiz_answers_open", kind)}>
+            <summary className="flex min-h-[52px] cursor-pointer list-none items-center justify-between text-[15px] font-medium [&::-webkit-details-marker]:hidden">
+              See all the answers
+              <span className="text-xl leading-none text-[hsl(var(--muted))] transition-transform group-open:rotate-45">+</span>
+            </summary>
+            <ol className="space-y-4 pb-5">
+              {set.map((x, k) => (
+                <li key={k} className="text-[14.5px] leading-6">
+                  <span aria-label={shown[k] === "1" ? "You got it right" : shown[k] === "0" ? "You got it wrong" : undefined}>{shown[k] === "1" ? "🟩 " : shown[k] === "0" ? "🟥 " : ""}</span>
+                  {x.text} <strong className="font-semibold">{accepted(x).map((o) => x.options[o]).join(" or ")}</strong>
+                  {x.note && <span className="mt-0.5 block text-[hsl(var(--muted))]">{x.note}</span>}
+                </li>
+              ))}
+            </ol>
+          </details>
+        )}
         {more.length > 0 && (
         <div className="group-list mt-4">
           {more.map((m) => (
@@ -105,27 +145,20 @@ export function Quiz({ questions, date, dateLabel, subjects, name, more }: { que
   }
 
   if (date && !started) {
-    const live = daily && (daily.last === dayBefore(date)) ? daily.streak : 0;
+    const live = liveStreak(daily, date);
     return (
       <section className="rounded-3xl bg-[hsl(var(--focus))] p-5 text-[hsl(var(--focus-fg))]" aria-label="Today's quiz">
         <p className="font-mono-num text-[11px] uppercase tracking-[0.16em] opacity-75">{dateLabel}</p>
-        <p className="mt-2 text-[22px] font-semibold leading-snug">10 questions, about 5 minutes</p>
-        <p className="mt-1.5 text-[14.5px] leading-6 opacity-85">You see the right answer after each one, and your score at the end.</p>
-        {subjects && (
-          <ul className="mt-3 flex flex-wrap gap-1.5" aria-label="Subjects">
-            {subjects.map((x) => (
-              <li key={x} className="rounded-full bg-[hsl(var(--focus-fg)/0.12)] px-3 py-1 text-[13px]">
-                {x}
-              </li>
-            ))}
-          </ul>
-        )}
+        <p className="mt-2 text-[24px] font-semibold leading-snug">{theme}</p>
+        <p className="mt-1 text-[15px] leading-6 opacity-85">{line}</p>
+        <p className="mt-3 text-[14px] leading-6 opacity-85">10 quick questions. No pen, no paper.</p>
         <button
           type="button"
           className="btn mt-5 w-full bg-[hsl(var(--focus-fg))] text-[hsl(var(--focus))] hover:opacity-90"
           onClick={() => {
             setStarted(true);
-            track("quiz_started", { quiz: "daily", from: "page" });
+            startedAt.current = Date.now();
+            track("quiz_started", { ...kind, from: "page", streak: live });
             requestAnimationFrame(() => top.current?.scrollIntoView({ block: "start" }));
           }}
         >
@@ -164,7 +197,10 @@ export function Quiz({ questions, date, dateLabel, subjects, name, more }: { que
               role="radio"
               aria-checked={k === pick}
               disabled={answered}
-              onClick={() => setPicks([...picks, k])}
+              onClick={() => {
+                setPicks([...picks, k]);
+                track("quiz_answer", { ...kind, question_no: String(i + 1), subject: q.section, correct: right.includes(k) ? "yes" : "no" });
+              }}
               className={`flex min-h-[52px] w-full items-center gap-3 rounded-xl border px-4 py-2.5 text-left text-[15px] leading-6 transition ${
                 good ? "border-emerald-600 bg-emerald-600/10" : bad ? "border-red-500 bg-red-500/10" : "bg-[hsl(var(--panel))]"
               } ${answered && !good && !bad ? "opacity-60" : ""}`}
@@ -179,12 +215,18 @@ export function Quiz({ questions, date, dateLabel, subjects, name, more }: { que
           );
         })}
       </div>
-      <div className="mt-4 min-h-[92px]" aria-live="polite">
+      <div className="mt-4 min-h-[150px]" aria-live="polite">
         {answered && (
           <>
-            <p className="text-[13px] text-[hsl(var(--muted))]">
-              {right.includes(pick) ? "Correct. " : `The answer is ${LETTERS[right[0]]}. `}Asked in the {q.paperTitle} paper, question {q.n}.
-            </p>
+            <div className={`rounded-2xl border px-4 py-3 ${right.includes(pick) ? "border-emerald-600/40 bg-emerald-600/10" : "bg-[hsl(var(--panel))]"}`}>
+              <p className="text-[15px] font-semibold">{right.includes(pick) ? "Right!" : `It's ${q.options[right[0]].length <= 34 ? q.options[right[0]].replace(/\.$/, "") : LETTERS[right[0]]}.`}</p>
+              {date && q.note && <p className="mt-1 text-[14.5px] leading-6">{q.note}</p>}
+              {q.paperTitle && (
+                <p className="mt-1 text-[13px] text-[hsl(var(--muted))]">
+                  Asked in the {q.paperTitle} paper, question {q.n}.
+                </p>
+              )}
+            </div>
             <button type="button" className="btn-primary mt-3 w-full" onClick={() => setI(i + 1)}>
               {i === set.length - 1 ? "See your score" : "Next question"}
             </button>
