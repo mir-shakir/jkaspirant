@@ -93,10 +93,12 @@ export const contentNotifications: ContentNotification[] = [
   <li>Syllabus and the online application steps will be notified separately.</li>
   <li>You choose the items you apply for; posts are allotted on merit and your preferences.</li>
 </ul>
+<p>Expected syllabus, type test marks and previous papers: <a href="/exams/junior-assistant">JKSSB Junior Assistant</a>.</p>
 <p>Other exams and their months: <a href="/calendar">JKSSB exam calendar 2027</a>.</p>
 <p><a href="${PDF}/ADVT_13OF2026_24122026.pdf">Official advertisement (PDF, 23 pages)</a></p>
 <p>Notice No. JKSSB-PLAN/9/2026-06 (E-7927546), dated 24.12.2026.</p>`,
     source_url: `${PDF}/ADVT_13OF2026_24122026.pdf`,
+    exam: { slug: "junior-assistant", title: "Junior Assistant" },
   },
   {
     slug: "jkp-constable-telecom-exam-postponed-2026",

@@ -51,7 +51,7 @@ const NEW_POLICE: PlanPost[] = [
   { name: "Constable (Photographer)", aka: "jkp police" },
 ];
 
-const JUNIOR_ASSISTANT: PlanPost = { name: "Junior Assistant", aka: "ja jr assistant typist", href: "/notifications/jkssb-junior-assistant-recruitment-2026" };
+const JUNIOR_ASSISTANT: PlanPost = { name: "Junior Assistant", aka: "ja jr assistant typist", href: "/exams/junior-assistant" };
 
 export const annualCalendar: {
   year: number;

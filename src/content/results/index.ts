@@ -65,6 +65,7 @@ export const resultSheets: ResultSheet[] = [
     title: "JKSSB Junior Assistant 2026",
     examDate: "19 Apr 2026",
     pdf: "https://jkssb.nic.in/Pdf/Result_JuniorAssistant_19042026.pdf",
+    examSlug: "junior-assistant",
     rows: juniorAssistant2026 as ResultRow[],
   },
   {
