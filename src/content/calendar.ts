@@ -34,6 +34,7 @@ const ADVT12_UPDATE = "/notifications/jkssb-advt-12-2026-notification";
 const TELECOM_POSTPONED = "/notifications/jkp-constable-telecom-exam-postponed-2026";
 const WARDER_APPLY = "/notifications/jkssb-warder-apply-online-2026";
 const JA_ADVT13 = "/notifications/jkssb-junior-assistant-recruitment-2026";
+const SI_ADVT14 = "/notifications/jkp-si-recruitment-2026";
 
 export const calendarEvents: CalendarEvent[] = [
   { date: "2026-11-15", title: "Accounts Assistant (Finance) exam", board: "JKSSB", kind: "exam", examSlug: "finance-accounts-assistant", href: "/notifications/jkssb-faa-exam-held-answer-key-awaited-2026" },
@@ -69,9 +70,11 @@ export const calendarEvents: CalendarEvent[] = [
   { date: "2027-01-05", title: "Junior Assistant (409 posts): applications open", board: "JKSSB", kind: "deadline", note: "Advt 13 of 2026", examSlug: "junior-assistant", href: JA_ADVT13 },
   { date: "2027-01-14", title: "Machineman, Binder, Head Weaver & more: last date to apply", board: "JKSSB", kind: "deadline", note: "Advt 04 of 2026 · 11:59 PM", href: ADVT04_UPDATE },
   { date: "2027-01-19", title: "X-Ray Technician, Driver, Warder Driver & more: applications open", board: "JKSSB", kind: "deadline", note: "Advt 12 of 2026 · 178 posts", href: ADVT12_UPDATE },
+  { date: "2027-01-22", title: "Sub-Inspector & SI Telecom (274 posts): applications open", board: "JKSSB", kind: "deadline", note: "Advt 14 of 2026", href: SI_ADVT14 },
   { date: "2027-01-22", title: "Warder: last date to apply", board: "JKSSB", kind: "deadline", note: "Advt 05 of 2026 · 11:59 PM", href: WARDER_APPLY },
   { date: "2027-02-03", title: "Junior Assistant: last date to apply", board: "JKSSB", kind: "deadline", note: "Advt 13 of 2026", examSlug: "junior-assistant", href: JA_ADVT13 },
   { date: "2027-02-17", title: "X-Ray Technician, Driver, Warder Driver & more: last date to apply", board: "JKSSB", kind: "deadline", note: "Advt 12 of 2026", href: ADVT12_UPDATE },
+  { date: "2027-02-20", title: "Sub-Inspector & SI Telecom: last date to apply", board: "JKSSB", kind: "deadline", note: "Advt 14 of 2026", href: SI_ADVT14 },
 ];
 
 /** Today's date in IST as YYYY-MM-DD. */
