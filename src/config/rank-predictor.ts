@@ -407,22 +407,25 @@ export const rankExams: RankExamConfig[] = [
     // Photographer (8 posts, 30 Dec) has no predictor: too few posts and no earlier final list.
     posts: 174,
     openSeats: 70,
-    // LOCKED: shares and gaps are rough (from Armed/IRP). Tune them, `appeared` and the
-    // anchor on exam day before setting isOpen.
+    // LOCKED until the exam is over: update `appeared` if JKSSB gives a figure, then set isOpen.
+    // Tuned 26 Dec 2026 from JKSSB's 2024 score sheet (Final_Result_Telecommunications_20012025.pdf)
+    // and document verification list (DV_Notice_Telecommunication_04122025.pdf): this year's seats
+    // filled from the 2024 candidates, after the women/SPO/VHG quotas, close at about OM 65, RBA 61,
+    // ST-2 57.5, OBC 57, ALC/IB 53, SC 52, ST-1 51, EWS 50. `gap`s reproduce that; `share`s are guesses.
     reserved: {
-      SC: { posts: 13, share: 0.07, gap: 11 },
-      "ST-1": { posts: 18, share: 0.09, gap: 12 },
-      "ST-2": { posts: 18, share: 0.05, gap: 6 },
-      OBC: { posts: 14, share: 0.07, gap: 10 },
-      "ALC/IB": { posts: 7, share: 0.05, gap: 9 },
-      RBA: { posts: 17, share: 0.22, gap: 0 },
-      EWS: { posts: 17, share: 0.05, gap: 15 },
+      SC: { posts: 13, share: 0.07, gap: 8 },
+      "ST-1": { posts: 18, share: 0.09, gap: 9 },
+      "ST-2": { posts: 18, share: 0.05, gap: 0 },
+      OBC: { posts: 14, share: 0.07, gap: 3 },
+      "ALC/IB": { posts: 7, share: 0.05, gap: 8 },
+      RBA: { posts: 17, share: 0.22, gap: 1 },
+      EWS: { posts: 17, share: 0.05, gap: 8 },
     },
-    appeared: 20000, // OUR GUESS, no official figure
-    // 2024 OM cut-off 60.75 with 502 posts; 174 now, so higher.
-    anchorScore: 66,
-    uncertainty: 7,
-    early: { low: 63, high: 69, why: "Open merit closed at 60.75 in 2024, when there were 502 posts. There are 174 this time, so the cut-off should be higher." },
+    // OUR GUESS. In 2024, 55,729 of 1,67,609 sat this paper, for 502 posts.
+    appeared: 40000,
+    anchorScore: 65,
+    uncertainty: 6,
+    early: { low: 61, high: 69, why: "Open merit closed at 60.75 in 2024, when there were 502 posts. With this year's 174 posts, it would have closed near 65." },
   }),
 ];
 
