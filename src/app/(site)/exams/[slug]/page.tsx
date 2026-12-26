@@ -141,6 +141,7 @@ export default async function ExamOverviewPage({ params }: PageProps) {
 
       {((rankTool && !rankTool.closedOn) || facts?.pastCutoffs || result || expectedSyllabus) && (
         <GroupList className="mt-3">
+          {facts?.syllabus && examAhead && <Row href="#syllabus" title="Syllabus, topic by topic" sub={facts.syllabus.sections[0].name.startsWith("Technical") ? "With the 40-mark technical part" : "Every section with its marks"} />}
           {expectedSyllabus && <Row href="#expected-syllabus" title="Expected syllabus" sub={`${expectedSyllabus.paper} · topic by topic`} />}
           {result && (
             <Row

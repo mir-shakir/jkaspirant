@@ -148,6 +148,173 @@
  },
  "negativeText": null,
  "syllabusNote": null,
+ "syllabus": {
+  "source": "https://jkssb.nic.in/Pdf/Syllabus_Constable_Telecommunication_photographer_21102026.pdf",
+  "sections": [
+   {
+    "name": "Technical: Telecommunication",
+    "questions": 40,
+    "marks": 40,
+    "topics": [
+     [
+      "Radio communication",
+      "Amplitude and frequency modulation, modulation index, carrier and modulated signals, AM and FM modulators, demodulation, bandwidth, AM and FM applications, superheterodyne AM receiver, FM receiver. Ground, sky and space wave propagation, fading. AF, IF and RF."
+     ],
+     [
+      "Modulation",
+      "Need for modulation, types of modulation and demodulation, AM, FM and PM compared, SSB-SC and DSB-SC, block diagrams of AM and FM transmitters, FM generation and detection."
+     ],
+     [
+      "Digital modulation",
+      "Sampling, quantization and encoding, multiplexing and demultiplexing, PAM, PPM and PWM signals."
+     ],
+     [
+      "Television",
+      "Transmitters, persistence of vision, picture transmission, scanning (progressive and interlaced), composite video signal, video signal and channel bandwidth, SSB, VHF and UHF ranges."
+     ],
+     [
+      "Antennas",
+      "Fundamentals, parameters, types and uses, dipole antenna, transmission lines and feeders, coaxial cables."
+     ],
+     [
+      "Mobile communication",
+      "Cell site, hand off, frequency reuse, block diagram and working of cell phones, GSM and CDMA."
+     ],
+     [
+      "Communication equipment",
+      "AM and FM radio, television and optical fibre equipment: concept and working."
+     ],
+     [
+      "Electrical and electronic gadgets",
+      "UPS, inverter, stabilizer and SMPS."
+     ],
+     [
+      "e-Governance",
+      "Objectives, origins in India, projects, work plan and infrastructure, DBMS, anti-virus."
+     ],
+     [
+      "Electricity",
+      "Units, effects of electric current, conductors and insulators, solder and flux, AC circuits, magnetic terms, units and materials, laws of electromagnetism."
+     ],
+     [
+      "Wiring",
+      "IE rules, switches, fuses, MCB, ELCB, MCCB, RCCB, relays, earthing, megger and earth tester."
+     ],
+     [
+      "Machines",
+      "DC generator: principle, parts, types, EMF equation, voltage build up. Three phase induction motor: principle, parts, slip, speed, rotor frequency, torque, copper loss, applications."
+     ]
+    ]
+   },
+   {
+    "name": "Technical: Photographer",
+    "questions": 40,
+    "marks": 40,
+    "topics": [
+     [
+      "Cameras",
+      "Pinhole, box, view, rangefinder, single and twin lens reflex, Polaroid, panoramic, process, cine, video and digital cameras. Large, medium and small formats."
+     ],
+     [
+      "Optics",
+      "Positive and negative lenses, focal length, resolving power, lens aberrations (spherical, chromatic, coma, astigmatism, distortion, curvature of field). Normal, wide angle, telephoto, zoom, supplementary and digital lenses."
+     ],
+     [
+      "Focusing and exposure",
+      "Rack and pinion, scale and automatic focusing, exposure meters (incident, reflected, built in), depth of field, circle of confusion, depth of focus, hyperfocal distance."
+     ],
+     [
+      "Light",
+      "Principles and properties of light, reflection, refraction, absorption, transmission, dispersion. Direct, indirect and diffused light, shadow. Natural and artificial sources, flood, spot, halogen, electronic flash and digital lights."
+     ],
+     [
+      "Basic phototech",
+      "Key, fill in, bounce, diffused and directional diffused light, exposure calculation and light meters, digital imaging principles."
+     ],
+     [
+      "Digital photography",
+      "Camera components, sensor, LCD display, menu, digital and optical zoom, auto focus, correct exposure, use of the histogram."
+     ],
+     [
+      "Advertising photography",
+      "Evolution of advertising, print media (newspapers, magazines), electronic media (radio, television)."
+     ],
+     [
+      "Applied photography",
+      "Agriculture, sports, table top, commercial, architectural, interiors, jewellery, people and war photography. Ultraviolet, infrared and forensic photography. Medium and large format cameras, tripods, digital backs, industrial photography."
+     ]
+    ]
+   },
+   {
+    "name": "General English",
+    "questions": 15,
+    "marks": 15,
+    "topics": [
+     [
+      null,
+      "Articles, clauses, pronouns, homonyms and homophones, tenses, punctuation, synonyms and antonyms, analogies, idioms and phrases, uses of prepositions."
+     ]
+    ]
+   },
+   {
+    "name": "General Knowledge and Current Affairs (India)",
+    "questions": 15,
+    "marks": 15,
+    "topics": [
+     [
+      "History and polity",
+      "Important dates in Indian history and the freedom struggle. Constitution of India (formation, fundamental rights, directive principles), democratic institutions, forms of government."
+     ],
+     [
+      "Geography and economy",
+      "Political and physical divisions of the world and India, rivers and lakes, climate and crops, famous places, agriculture and industrialization in economic development, centrally sponsored schemes, foreign trade."
+     ],
+     [
+      "World and general",
+      "First in the world and in India (adventure, sports, discoveries), personalities, books and authors, newspapers, languages, capitals and currencies, UN, SAARC and ASEAN, everyday science, world and national awards, sports, current events."
+     ]
+    ]
+   },
+   {
+    "name": "General Knowledge (J&K)",
+    "questions": 5,
+    "marks": 5,
+    "topics": [
+     [
+      null,
+      "Abbreviations, important dates and personalities, weather, climate and crops, transport, power projects, rivers and lakes, tourist destinations, history and historical places, RTI Act, Indus Water Treaty, agriculture and industry, current events."
+     ]
+    ]
+   },
+   {
+    "name": "Numerical and Reasoning Ability",
+    "questions": 15,
+    "marks": 15,
+    "topics": [
+     [
+      "Arithmetic",
+      "Number system, percentage, average, profit and loss, ratio and proportion, speed, distance and time, mathematical reasoning, basic algebra, mensuration, decimal fractions, simple and compound interest, trigonometry, simplification."
+     ],
+     [
+      "Reasoning",
+      "Number and letter series, coding decoding, direction sense, blood relations, statements and conclusions, logical and mental reasoning, sequential output tracing, assertions and reasons, arithmetical operations."
+     ]
+    ]
+   },
+   {
+    "name": "Basic Concepts of Computers",
+    "questions": 10,
+    "marks": 10,
+    "topics": [
+     [
+      null,
+      "Computer terminology, hardware and software, input and output devices, MS Word and MS Excel, storage and operating systems, safety and security, e-mail and internet usage, search engines."
+     ]
+    ]
+   }
+  ],
+  "note": "Each paper has 100 questions: 60 common ones and 40 technical ones on its own post."
+ },
  "selection": [
   "Written test (merit) + NCC bonus marks",
   "PST: 6x vacancies per category called, qualifying",

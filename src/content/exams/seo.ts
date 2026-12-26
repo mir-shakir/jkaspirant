@@ -74,6 +74,8 @@ export function examFaqJsonLd(f: ExamFacts) {
       `${p.questions ? `${p.questions} objective questions, ` : ""}${p.total} marks${p.durationMin ? `, ${p.durationMin / 60} hours` : ""}, with ${p.negative} marks deducted for each wrong answer. Sections: ${p.sections.map(([s, n]) => `${s} (${n})`).join(", ")}.`,
     ]);
   }
+  for (const s of f.syllabus?.sections.filter((x) => x.name.startsWith("Technical: ")) ?? [])
+    qa.push([`What is the technical syllabus for ${s.name.slice(11)} (${s.marks} marks)?`, s.topics.map(([k, v]) => (k ? `${k}: ${v}` : v)).join(" ")]);
   if (f.expectedSyllabus && !f.pattern) {
     const x = f.expectedSyllabus;
     qa.push([`What is the syllabus for ${f.title}?`, `JKSSB has not published it yet. ${x.source.split(",")[0].replace("JKSSB notice", "The closest official syllabus, from JKSSB's notice")}, has ${x.paper.replace(" · ", " and ")}: ${x.sections.map((s) => `${s.name} (${s.marks} marks)`).join(", ")}.`]);
