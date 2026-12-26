@@ -34,6 +34,47 @@ const HOME_EXAMS_NOTICE = `${PDF}/notice_01082026.pdf`;
 
 export const contentNotifications: ContentNotification[] = [
   {
+    slug: "jkp-si-recruitment-2026",
+    title: "JKP SI Recruitment 2026: 274 Sub-Inspector & SI Telecom Posts, Apply from 22 January",
+    category: "notification",
+    published_at: "2026-12-26T21:00:00+05:30",
+    summary:
+      "JKSSB has advertised 274 JK Police posts: 244 Sub-Inspector and 30 Sub-Inspector (Telecommunication) (Advertisement 14 of 2026). Apply online from 22 January to 20 February 2027. Age 18 to 28.",
+    body: `
+<p>JKSSB has advertised <strong>274 UT cadre posts in the Home Department</strong>: <strong>244 Sub-Inspector</strong> and <strong>30 Sub-Inspector (Telecommunication)</strong>, both Pay Level-6C (35700–113100) (Advertisement Notification No. 14 of 2026, dated 26.12.2026, Items 343 and 344).</p>
+<h2>Key dates</h2>
+<ul>
+  <li><strong>Apply online:</strong> 22.01.2027 to 20.02.2027</li>
+  <li><strong>Exam:</strong> date to be notified. JKSSB's 2027 calendar puts the written exam for the new police posts in August–September 2027 and PET/PST in October–November 2027.</li>
+</ul>
+<h2>Posts by category</h2>
+<ul>
+  <li><strong>Sub-Inspector (244):</strong> OM 98 · SC 21 · ST-1 25 · ST-2 25 · OBC 19 · ALC/IB 9 · RBA 24 · EWS 23</li>
+  <li><strong>Sub-Inspector (Telecommunication) (30):</strong> OM 12 · SC 2 · ST-1 3 · ST-2 3 · OBC 2 · ALC/IB 2 · RBA 3 · EWS 3</li>
+</ul>
+<p>15% of the vacancies are reserved for women (horizontal reservation). Persons with benchmark disabilities are not eligible for these posts.</p>
+<h2>Who can apply</h2>
+<ul>
+  <li><strong>Sub-Inspector:</strong> a bachelor's degree from a recognised university.</li>
+  <li><strong>Sub-Inspector (Telecommunication):</strong> a 4-year B.E./B.Tech in Computer Science, Electronics &amp; Communication, Telecommunication, Information Technology, Mechatronics, Data Science, Electrical and Electronics, Artificial Intelligence and Machine Learning, or Cyber Security.</li>
+  <li><strong>Age on 01.01.2026:</strong> 18 to 28 years for all categories (born between 01.01.1998 and 01.01.2008); up to 30 for in-service police personnel. Ex-servicemen deduct their service period from their age; the result may be up to 3 years over the limit.</li>
+  <li><strong>Domicile:</strong> a valid J&amp;K domicile certificate by the last date, 20.02.2027.</li>
+  <li><strong>Fee:</strong> ₹700; ₹600 for SC, ST-1, ST-2 and EWS. Online only.</li>
+</ul>
+<h2>Selection</h2>
+<ul>
+  <li><strong>Written exam:</strong> objective questions in English, one-fourth mark cut for each wrong answer. Merit is decided by this exam. NCC bonus: 5% of the maximum marks for a "C" certificate, 3% for "B", 2% for "A".</li>
+  <li><strong>Physical Standard Test:</strong> six times the vacancies in each category are called, on written merit. Men: height 5'6", chest 32" (33½" expanded). Women: height 5'2". Gorkha and Bot candidates get 2" off the height.</li>
+  <li><strong>Physical Endurance Test:</strong> men run 1600 m in 6½ minutes and do 20 push-ups; women run 1000 m in 6½ minutes and put a 4 kg shot 14½ feet in three attempts. PST and PET are qualifying only.</li>
+  <li>The syllabus and the online application steps will be notified separately.</li>
+</ul>
+<p>The last SI exam (Advt 02 of 2024) and its answer key: <a href="/exams/sub-inspector">JK Police Sub-Inspector</a>. SI Telecom (Advt 11 of 2025): <a href="/exams/sub-inspector-telecom">JK Police Sub-Inspector (Telecommunication)</a>.</p>
+<p>Other exams and their months: <a href="/calendar">JKSSB exam calendar 2027</a>.</p>
+<p><a href="${PDF}/Advertisement_Notification_14OF2026_26122026.pdf">Official advertisement (PDF, 18 pages)</a></p>
+<p>Notice No. JKSSB-PLAN/10/2023-03 (E-7139403), dated 26.12.2026.</p>`,
+    source_url: `${PDF}/Advertisement_Notification_14OF2026_26122026.pdf`,
+  },
+  {
     slug: "jkssb-exam-calendar-2027",
     title: "JKSSB Exam Calendar 2027 Out: Month-wise Schedule, PDF",
     category: "notification",
