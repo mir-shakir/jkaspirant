@@ -1,0 +1,1568 @@
+{
+ "questions": [
+  {
+   "n": 1,
+   "section": "Paramedical Science",
+   "topic": "Anatomy and Physiology",
+   "text": "The primary organic component of bone matrix that provides tensile strength and resistance to torsion is:",
+   "options": [
+    "Hydroxyapatite crystals",
+    "Calcium phosphate",
+    "Type I collagen",
+    "Osteocalcin"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 2,
+   "section": "Paramedical Science",
+   "topic": "Anatomy and Physiology",
+   "text": "According to the alveolar gas equation, the alveolar partial pressure of oxygen (PAO₂) is directly influenced by which of the following parameters?",
+   "options": [
+    "Arterial PCO₂",
+    "Mixed venous PO₂",
+    "Respiratory exchange ratio",
+    "Pulmonary capillary blood flow"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 3,
+   "section": "Paramedical Science",
+   "topic": "Anatomy and Physiology",
+   "text": "The plateau phase (Phase 2) of the ventricular action potential is primarily maintained by a balance between which two ionic currents?",
+   "options": [
+    "Inward Na⁺ and outward K⁺",
+    "Inward Ca²⁺ and outward K⁺",
+    "Inward Na⁺ and outward Cl⁻",
+    "Inward Ca²⁺ and inward Na⁺"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 4,
+   "section": "Paramedical Science",
+   "topic": "Anatomy and Physiology",
+   "text": "The second heart sound (S2) is produced by:",
+   "options": [
+    "Closure of the atrioventricular valves during ventricular systole",
+    "Opening of the semilunar valves during ventricular systole",
+    "Closure of the semilunar valves during ventricular diastole",
+    "Opening of the atrioventricular valves during ventricular diastole"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 5,
+   "section": "Paramedical Science",
+   "topic": "Anatomy and Physiology",
+   "text": "The enterohepatic circulation of bile salts is essential for maintaining the bile salt pool. Which specific transporter located on the basolateral membrane of hepatocytes is responsible for the uptake of conjugated bile salts from portal blood?",
+   "options": [
+    "NTCP (Sodium-Taurocholate Co-transporting Polypeptide)",
+    "BSEP (Bile Salt Export Pump)",
+    "OATP (Organic Anion Transporting Polypeptide)",
+    "MRP2 (Multidrug Resistance Protein 2)"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 6,
+   "section": "Paramedical Science",
+   "topic": "Anatomy and Physiology",
+   "text": "The cephalic phase of gastric acid secretion is mediated by the vagus nerve and accounts for approximately 30% of the total acid response to a meal. The vagal efferent fibers stimulate acid secretion by directly acting on which receptor on the parietal cell?",
+   "options": [
+    "CCK-2 receptor",
+    "H2 receptor",
+    "M3 muscarinic receptor",
+    "GIP receptor"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 7,
+   "section": "Paramedical Science",
+   "topic": "Anatomy and Physiology",
+   "text": "In a resting neuron, the membrane potential is maintained at approximately -70 mV primarily due to:",
+   "options": [
+    "Na⁺/K⁺ ATPase pump activity",
+    "High membrane permeability to K⁺ and low permeability to Na⁺",
+    "High intracellular concentration of Cl⁻",
+    "Active transport of Ca²⁺ out of the cell"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 8,
+   "section": "Paramedical Science",
+   "topic": "Anatomy and Physiology",
+   "text": "Which bone is categorized as an \"irregular bone\" and contains unique structures known as facets for costal cartilage?",
+   "options": [
+    "Sphenoid bone",
+    "Sternum",
+    "Thoracic vertebra",
+    "Maxillary bone"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 9,
+   "section": "Paramedical Science",
+   "topic": "Anatomy and Physiology",
+   "text": "In smooth muscle contraction, calcium ions initiate the process by binding to which regulatory protein, which then activates myosin light-chain kinase?",
+   "options": [
+    "Troponin C",
+    "Tropomyosin",
+    "Caldesmon",
+    "Calmodulin"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 10,
+   "section": "Paramedical Science",
+   "topic": "Anatomy and Physiology",
+   "text": "The Vagus nerve provides autonomic motor control to several organs. Which of the following is a function of the Vagus nerve?",
+   "options": [
+    "Secretion of tears",
+    "Constriction of the pupil",
+    "Movement of the head and pectoral girdle",
+    "Constriction of respiratory passageways"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 11,
+   "section": "Paramedical Science",
+   "topic": "Pathology and Microbiology",
+   "text": "The irreversible phase of ischemic cell injury is marked by the loss of mitochondrial function and the inability to regenerate ATP. This leads to the uncontrolled influx of which ion, ultimately causing the activation of phospholipases and endonucleases?",
+   "options": [
+    "Sodium (Na⁺)",
+    "Chloride (Cl⁻)",
+    "Calcium (Ca²⁺)",
+    "Potassium (K⁺)"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 12,
+   "section": "Paramedical Science",
+   "topic": "Pathology and Microbiology",
+   "text": "The peptidoglycan layer of Gram-positive bacteria is composed of alternating N-acetylglucosamine (NAG) and N-acetylmuramic acid (NAM) residues cross-linked by peptide bridges. The enzyme that cleaves the β-1,4 glycosidic bond between NAG and NAM is:",
+   "options": [
+    "Penicillin-Binding Protein (PBP)",
+    "Autolysin",
+    "Lysozyme",
+    "Transpeptidas"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 13,
+   "section": "Paramedical Science",
+   "topic": "Pathology and Microbiology",
+   "text": "The bacterial endotoxin, lipopolysaccharide (LPS), is a component of the outer membrane of Gram-negative bacteria. The toxic moiety responsible for the pyrogenic and shock-inducing properties of LPS is:",
+   "options": [
+    "O-antigen polysaccharide",
+    "Core oligosaccharide",
+    "Porin proteins",
+    "Lipid A"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 14,
+   "section": "Paramedical Science",
+   "topic": "Pathology and Microbiology",
+   "text": "The Ziehl-Neelsen stain is used to identify acid-fast bacilli (AFB) in clinical specimens. The cell wall component that confers acid-fastness to Mycobacterium tuberculosis is:",
+   "options": [
+    "Lipoteichoic acid",
+    "Mycolic acid",
+    "Peptidoglycan",
+    "Lipoarabinomannan (LAM)"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 15,
+   "section": "Paramedical Science",
+   "topic": "Pathology and Microbiology",
+   "text": "A throat swab is collected for the diagnosis of streptococcal pharyngitis. The swab should be collected from which anatomical site to maximize the recovery of Streptococcus pyogenes?",
+   "options": [
+    "Posterior pharyngeal wall and tonsillar crypts",
+    "Buccal mucosa",
+    "Tongue surface",
+    "Anterior nasal cavity"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 16,
+   "section": "Paramedical Science",
+   "topic": "Pathology and Microbiology",
+   "text": "Which disinfectant acts by releasing nascent oxygen?",
+   "options": [
+    "Glutaraldehyde",
+    "Hydrogen peroxide",
+    "Phenol",
+    "Chlorhexidine"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 17,
+   "section": "Paramedical Science",
+   "topic": "Pathology and Microbiology",
+   "text": "The causative organism of gas gangrene is:",
+   "options": [
+    "Clostridium tetani",
+    "Clostridium perfringens",
+    "Bacillus anthracis",
+    "Clostridioides difficile"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 18,
+   "section": "Paramedical Science",
+   "topic": "Pathology and Microbiology",
+   "text": "The fungal cell wall contains ergosterol as the principal sterol in the plasma membrane. Which antifungal agent exerts its fungicidal effect by binding directly to ergosterol and forming pores in the fungal membrane?",
+   "options": [
+    "Fluconazole",
+    "Caspofungin",
+    "Flucytosine",
+    "Amphotericin B"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 19,
+   "section": "Paramedical Science",
+   "topic": "Pathology and Microbiology",
+   "text": "The predominant leukocyte in the acute inflammatory response that arrives within the first 6-24 hours at the site of injury is the:",
+   "options": [
+    "Neutrophil",
+    "Macrophage",
+    "Lymphocyte",
+    "Eosinophil"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 20,
+   "section": "Paramedical Science",
+   "topic": "Pathology and Microbiology",
+   "text": "Which of the following is classified as an opportunistic pathogen?",
+   "options": [
+    "Vibrio cholerae",
+    "Candida albicans",
+    "Corynebacterium diphtheriae",
+    "Salmonella Typhi"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 21,
+   "section": "Paramedical Science",
+   "topic": "Clinical Biochemistry",
+   "text": "In the hexokinase method for blood glucose estimation, glucose is first converted to:",
+   "options": [
+    "Glucosamine",
+    "Glucose-6-phosphate",
+    "Fructose-6-phosphate",
+    "Glycogen"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 22,
+   "section": "Paramedical Science",
+   "topic": "Clinical Biochemistry",
+   "text": "Which principle is fundamentally used in colorimetric estimation of serum analytes like glucose, cholesterol, and creatinine?",
+   "options": [
+    "Nernst equation",
+    "Beer-Lambert law",
+    "Faraday's law",
+    "Ohm's law"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 23,
+   "section": "Paramedical Science",
+   "topic": "Clinical Biochemistry",
+   "text": "As per diagnostic criteria of the World Health Organization, in an Oral Glucose Tolerance Test (OGTT), the diagnostic plasma glucose value at 2 hours for diabetes mellitus is:",
+   "options": [
+    "< 100 mg/dL",
+    "100-139 mg/dL",
+    "140-199 mg/dL",
+    "≥ 200 mg/Dl"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 24,
+   "section": "Paramedical Science",
+   "topic": "Clinical Biochemistry",
+   "text": "Which anticoagulant is preferred for plasma glucose estimation to minimize glycolysis?",
+   "options": [
+    "EDTA",
+    "Sodium citrate",
+    "Sodium fluoride",
+    "Heparin"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 25,
+   "section": "Paramedical Science",
+   "topic": "Clinical Biochemistry",
+   "text": "The chromogen formed in the enzymatic cholesterol method is detected by:",
+   "options": [
+    "Fluorescence",
+    "Chemiluminescence",
+    "Colorimetric measurement",
+    "Electrochemical detection"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 26,
+   "section": "Paramedical Science",
+   "topic": "Clinical Biochemistry",
+   "text": "The normal adult serum sodium range is approximately:",
+   "options": [
+    "90-110 mEq/L",
+    "115-130 mEq/L",
+    "135-145 mEq/L",
+    "150-165 mEq/L"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 27,
+   "section": "Paramedical Science",
+   "topic": "Clinical Biochemistry",
+   "text": "Hyperkalemia is most commonly associated with:",
+   "options": [
+    "Excessive aldosterone",
+    "Renal failure",
+    "Diarrhea only",
+    "Insulin overdose"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 28,
+   "section": "Paramedical Science",
+   "topic": "Clinical Biochemistry",
+   "text": "In a colorimeter, the relationship between absorbance (A) and concentration (c) is given by:",
+   "options": [
+    "A = k/c",
+    "A = k·c",
+    "A = c²",
+    "A = log(1/c)"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 29,
+   "section": "Paramedical Science",
+   "topic": "Clinical Biochemistry",
+   "text": "The Friedewald formula is used to estimate LDL-cholesterol concentration from the lipid profile. This formula is valid only when triglycerides are below which level?",
+   "options": [
+    "150 mg/dL",
+    "200 mg/dL",
+    "400 mg/dL",
+    "500 mg/dL"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 30,
+   "section": "Paramedical Science",
+   "topic": "Clinical Biochemistry",
+   "text": "The enzymatic method for serum total cholesterol estimation uses cholesterol esterase and cholesterol oxidase. The final colored product in this assay is usually measured at which wavelength?",
+   "options": [
+    "340 nm",
+    "505 nm",
+    "540 nm",
+    "620 nm"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 31,
+   "section": "Paramedical Science",
+   "topic": "Medical Terminology",
+   "text": "The suffix \"-itis\" indicates inflammation. Which of the following correctly denotes inflammation of the renal pelvis?",
+   "options": [
+    "Glomerulonephritis",
+    "Urethritis",
+    "Cystitis",
+    "Pyelonephritis"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 32,
+   "section": "Paramedical Science",
+   "topic": "Medical Terminology",
+   "text": "The suffix \"-asthenia\" is used to denote:",
+   "options": [
+    "Weakness",
+    "Pain",
+    "Paralysis",
+    "Enlargement"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 33,
+   "section": "Paramedical Science",
+   "topic": "Medical Terminology",
+   "text": "The abbreviation \"ac\" (or \"a.c.\") is commonly used in prescriptions to instruct the patient to take medication:",
+   "options": [
+    "After meals",
+    "Before meals",
+    "At bedtime",
+    "As needed"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 34,
+   "section": "Paramedical Science",
+   "topic": "Medical Terminology",
+   "text": "The Latin abbreviation \"stat\" in a prescription order indicates that the medication must be:",
+   "options": [
+    "Administered orally",
+    "Administered as needed",
+    "Administered at bedtime",
+    "Administered immediately"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 35,
+   "section": "Paramedical Science",
+   "topic": "Medical Terminology",
+   "text": "The abbreviation \"gtt\" in a prescription denotes:",
+   "options": [
+    "Tablet",
+    "Capsule",
+    "Drop",
+    "Suppository"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 36,
+   "section": "Paramedical Science",
+   "topic": "Medical Terminology",
+   "text": "The notation \"NPO\" (nil per os) in a patient's medical record means that the patient should:",
+   "options": [
+    "Receive nothing by mouth",
+    "Receive oral medication only",
+    "Receive only clear liquids",
+    "Receive nothing through the rectum"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 37,
+   "section": "Paramedical Science",
+   "topic": "Medical Terminology",
+   "text": "The abbreviation \"SS\" in a prescription typically stands for:",
+   "options": [
+    "One half",
+    "One",
+    "Before meals",
+    "At bedtime"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 38,
+   "section": "Paramedical Science",
+   "topic": "Medical Terminology",
+   "text": "Match the following prescription components with their correct definitions:\nColumn - A (Component)\ni. Superscription\nii. Inscription\niii. Subscription\niv. Signatura (Sig)\nColumn - B (Definition)\na) Instructions to the patient on how to take the medication\nb) The symbol \"Rx\" at the beginning of the prescription\nc) Directions to the pharmacist regarding compounding or dispensing\nd) The body of the prescription listing medications, strengths, and quantities\nChoose the correct option:",
+   "options": [
+    "i-b, ii-d, iii-c, iv-a",
+    "i-a, ii-b, iii-c, iv-d",
+    "i-b, ii-c, iii-a, iv-d",
+    "i-d, ii-a, iii-b, iv-c"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 39,
+   "section": "Paramedical Science",
+   "topic": "Medical Terminology",
+   "text": "Match the parts of a prescription with their examples:\nColumn - A (Component)\ni. Inscription\nii. Signatura (Sig)\niii. Subscription\niv. Superscription\nColumn - B (Example)\na) \"Sig: 1 tab po bid\"\nb) \"Amoxicillin 500 mg, Dispense #21\"\nc) \"M. et ft. caps. No. XXX\" (Mix and make capsules)\nd) \"Rx\"\nChoose the correct option:",
+   "options": [
+    "i-c, ii-a, iii-b, iv-d",
+    "i-a, ii-b, iii-c, iv-d",
+    "i-b, ii-c, iii-a, iv-d",
+    "i-b, ii-a, iii-c, iv-d"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 40,
+   "section": "Paramedical Science",
+   "topic": "Medical Terminology",
+   "text": "\"Arthralgia\" means:",
+   "options": [
+    "Inflammation of a joint",
+    "Removal of a joint",
+    "Pain in a joint",
+    "Stiffness of a joint"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 41,
+   "section": "Paramedical Science",
+   "topic": "First Aid and Emergency Care",
+   "text": "The AED (Automated External Defibrillator) pads should be placed on an adult patient's chest in which standard position?",
+   "options": [
+    "One pad on the left side of the chest and one on the right side of the abdomen",
+    "One pad on the upper right chest (below the clavicle) and one on the lower left chest (above the apex)",
+    "One pad on the center of the chest and one on the center of the back",
+    "One pad on the left lower ribcage and one on the right upper abdomen"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 42,
+   "section": "Paramedical Science",
+   "topic": "First Aid and Emergency Care",
+   "text": "The most common type of shock encountered in trauma patients is:",
+   "options": [
+    "Cardiogenic shock",
+    "Neurogenic shock",
+    "Anaphylactic shock",
+    "Hemorrhagic shock"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 43,
+   "section": "Paramedical Science",
+   "topic": "First Aid and Emergency Care",
+   "text": "The classic \"triad of death\" in trauma patients includes hypothermia, coagulopathy, and:",
+   "options": [
+    "Hypertension",
+    "Acidosis",
+    "Bradycardia",
+    "Hyperglycemia"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 44,
+   "section": "Paramedical Science",
+   "topic": "First Aid and Emergency Care",
+   "text": "The most effective method for controlling severe, life-threatening external hemorrhage from an extremity is:",
+   "options": [
+    "Application of a tourniquet",
+    "Direct pressure and elevation",
+    "Pressure point compression",
+    "Application of a hemostatic dressing"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 45,
+   "section": "Paramedical Science",
+   "topic": "First Aid and Emergency Care",
+   "text": "The term \"hemostatic dressing\" refers to a wound dressing that:",
+   "options": [
+    "Provides a physical barrier against infection only",
+    "Promotes clot formation by absorbing water and concentrating clotting factors",
+    "Acts only as a bandage to provide compression",
+    "Contains a local anesthetic to reduce pain"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 46,
+   "section": "Paramedical Science",
+   "topic": "First Aid and Emergency Care",
+   "text": "In emergency fracture management, the primary purpose of splinting a fracture before transport is to:",
+   "options": [
+    "Realign the fractured bone ends perfectly",
+    "Completely immobilize the joint above and below the fracture",
+    "Prevent further soft tissue, vascular, and nerve damage",
+    "Reduce pain by applying traction"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 47,
+   "section": "Paramedical Science",
+   "topic": "First Aid and Emergency Care",
+   "text": "A traction splint is specifically indicated for the emergency management of which type of fracture?",
+   "options": [
+    "Mid-shaft femoral fracture",
+    "Colles' fracture of the wrist",
+    "Tibial plateau fracture",
+    "Clavicular fracture"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 48,
+   "section": "Paramedical Science",
+   "topic": "First Aid and Emergency Care",
+   "text": "According to the \"Rule of Nines\" for an adult, the percentage of Total Body Surface Area (TBSA) assigned to the anterior trunk (chest and abdomen) is:",
+   "options": [
+    "9%",
+    "18%",
+    "27%",
+    "36%"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 49,
+   "section": "Paramedical Science",
+   "topic": "First Aid and Emergency Care",
+   "text": "In burn management, the Parkland formula is used to calculate the fluid resuscitation volume for the first 24 hours. The formula is: 4 mL × body weight (kg) × % TBSA burned. Half of this total volume should be administered in which time frame?",
+   "options": [
+    "In the first 4 hours",
+    "In the first 6 hours",
+    "In the first 8 hours",
+    "In the first 12 hours"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 50,
+   "section": "Paramedical Science",
+   "topic": "First Aid and Emergency Care",
+   "text": "A laceration with avulsed tissue that is completely separated from its blood supply and cannot be reattached is termed a:",
+   "options": [
+    "Amputation",
+    "Avulsion",
+    "Degloving injury",
+    "Shearing injury"
+   ],
+   "answer": 1,
+   "note": "Answer changed in JKSSB's final answer key."
+  },
+  {
+   "n": 51,
+   "section": "Paramedical Science",
+   "topic": "First Aid and Emergency Care",
+   "text": "In first aid, the \"ABC\" mnemonic stands for:",
+   "options": [
+    "Airway, Breathing, Circulation",
+    "Airway, Blood pressure, Circulation",
+    "Alertness, Breathing, Cervical spine",
+    "Airway, Breathing, Chest compression"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 52,
+   "section": "Paramedical Science",
+   "topic": "First Aid and Emergency Care",
+   "text": "In CPR with an advanced airway (e.g., endotracheal tube), the recommended ventilation rate is:",
+   "options": [
+    "1 breath every 3-5 seconds (10-12/min)",
+    "1 breath every 6 seconds (10/min)",
+    "1 breath every 10 seconds (6/min)",
+    "Continuous breathing without pauses"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 53,
+   "section": "Paramedical Science",
+   "topic": "First Aid and Emergency Care",
+   "text": "A key sign of early shock is:",
+   "options": [
+    "Warm, flushed skin only",
+    "Slow, strong pulse",
+    "Rapid, weak pulse and anxiety",
+    "High blood pressure consistently"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 54,
+   "section": "Paramedical Science",
+   "topic": "First Aid and Emergency Care",
+   "text": "When a casualty is unconscious but breathing normally, the first aid position is:",
+   "options": [
+    "Place them in recovery (side) position if no spinal injury",
+    "Keep them lying flat on their back with head tilted forward excessively",
+    "Sit them upright immediately",
+    "Shake them vigorously to wake them"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 55,
+   "section": "Paramedical Science",
+   "topic": "First Aid and Emergency Care",
+   "text": "A burn involving the epidermis and dermis with blister formation is classified as:",
+   "options": [
+    "Superficial (first-degree) burn",
+    "Superficial partial-thickness (second-degree) burn",
+    "Full-thickness (third-degree) burn",
+    "Fourth-degree burn"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 56,
+   "section": "Paramedical Science",
+   "topic": "Pharmacology",
+   "text": "The oral hypoglycemic drug that acts by inhibiting the enzyme dipeptidyl peptidase-4 and is contraindicated in patients with a history of pancreatitis is:",
+   "options": [
+    "Metformin",
+    "Glimepiride",
+    "Sitagliptin",
+    "Pioglitazone"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 57,
+   "section": "Paramedical Science",
+   "topic": "Pharmacology",
+   "text": "A drug with a high first-pass metabolism is given by which route to avoid hepatic degradation?",
+   "options": [
+    "Oral",
+    "Sublingual",
+    "Rectal",
+    "Intramuscular"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 58,
+   "section": "Paramedical Science",
+   "topic": "Pharmacology",
+   "text": "The drug that irreversibly inhibits platelet aggregation by blocking the cyclooxygenase-1 (COX-1) enzyme and is contraindicated in children with viral infections due to the risk of Reye's syndrome is:",
+   "options": [
+    "Paracetamol",
+    "Ibuprofen",
+    "Aspirin",
+    "Naproxen"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 59,
+   "section": "Paramedical Science",
+   "topic": "Pharmacology",
+   "text": "The drug of choice for the management of an acute attack of angina pectoris is:",
+   "options": [
+    "Verapamil",
+    "Isosorbide dinitrate",
+    "Nitroglycerin",
+    "Propranolol"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 60,
+   "section": "Paramedical Science",
+   "topic": "Pharmacology",
+   "text": "Match the drug with its primary mechanism of action:\nColumn-A (Drug)\ni. Omeprazole\nii. Atorvastatin\niii. Losartan\niv. Enalapril\nColumn-B (Mechanism of Action)\na) HMG-CoA reductase inhibitor\nb) Proton pump inhibitor\nc) ACE inhibitor\nd) Angiotensin receptor blocker\nChoose the correct option:",
+   "options": [
+    "i-c, ii-a, iii-d, iv-b",
+    "i-a, ii-b, iii-c, iv-d",
+    "i-b, ii-c, iii-a, iv-d",
+    "i-b, ii-a, iii-d, iv-c"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 61,
+   "section": "Paramedical Science",
+   "topic": "Pharmacology",
+   "text": "Match the drug with its major adverse effect:\nColumn - A (Drug)\ni. Gentamicin\nii. Phenytoin\niii. Nifedipine\niv. Captopril\nColumn - B (Adverse Effect)\na) Dry cough\nb) Ototoxicity and nephrotoxicity\nc) Gingival hyperplasia\nd) Flushing and ankle edema\nChoose the correct option:",
+   "options": [
+    "i-b, ii-c, iii-d, iv-a",
+    "i-a, ii-b, iii-c, iv-d",
+    "i-b, ii-c, iii-a, iv-d",
+    "i-c, ii-a, iii-b, iv-d"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 62,
+   "section": "Paramedical Science",
+   "topic": "Pharmacology",
+   "text": "Match the drug with the correct storage condition as per indian pharmacopoeia:\nColumn-A (Drug)\ni. Insulin injection\nii. Nitroglycerin\niii. Digoxin\niv. Vitamin C tablet\nColumn-B (Storage Condition)\na) Store below 25°C (cool place)\nb) Store in a light-resistant container\nc) Store in a refrigerator (2°C to 8°C)\nd) Store in a tightly closed container\nChoose the correct option:",
+   "options": [
+    "i-b, ii-c, iii-a, iv-d",
+    "i-a, ii-b, iii-c, iv-d",
+    "i-c, ii-a, iii-b, iv-d",
+    "i-c, ii-b, iii-a, iv-d"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 63,
+   "section": "Paramedical Science",
+   "topic": "Pharmacology",
+   "text": "Which antihypertensive drug is contraindicated during pregnancy because of fetal renal toxicity?",
+   "options": [
+    "Labetalol",
+    "Nifedipine",
+    "Enalapril",
+    "Methyldopa"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 64,
+   "section": "Paramedical Science",
+   "topic": "Pharmacology",
+   "text": "Which oral antidiabetic drug is contraindicated in severe renal impairment because of the risk of lactic acidosis?",
+   "options": [
+    "Metformin",
+    "Pioglitazone",
+    "Glibenclamide",
+    "Voglibose"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 65,
+   "section": "Paramedical Science",
+   "topic": "Pharmacology",
+   "text": "The antidote for paracetamol poisoning is:",
+   "options": [
+    "Flumazenil",
+    "Naloxone",
+    "Atropine",
+    "N-acetylcysteine"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 66,
+   "section": "Paramedical Science",
+   "topic": "Pharmacology",
+   "text": "A patient receiving warfarin should avoid concurrent use of:",
+   "options": [
+    "Vitamin C",
+    "Aspirin",
+    "Calcium carbonate",
+    "Antacids"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 67,
+   "section": "Paramedical Science",
+   "topic": "Pharmacology",
+   "text": "Which insulin preparation has the fastest onset of action?",
+   "options": [
+    "Insulin lispro",
+    "Regular insulin",
+    "NPH insulin",
+    "Insulin glargine"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 68,
+   "section": "Paramedical Science",
+   "topic": "Pharmacology",
+   "text": "Which antiemetic commonly produces extrapyramidal adverse effects?",
+   "options": [
+    "Ondansetron",
+    "Domperidone",
+    "Doxylamine",
+    "Metoclopramide"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 69,
+   "section": "Paramedical Science",
+   "topic": "Pharmacology",
+   "text": "Consider the following statements regarding adverse drug reactions:\nI. Type A reactions are dose dependent.\nII. Type B reactions are unpredictable.\nIII. Stevens-Johnson syndrome is generally considered a severe Type B reaction.\nIV. Type A reactions are usually unrelated to the pharmacological action of the drug.\nWhich of the above statement is/are correct?",
+   "options": [
+    "I and II only",
+    "II and IV only",
+    "I, II and III only",
+    "I, II, III and IV"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 70,
+   "section": "Paramedical Science",
+   "topic": "Pharmacology",
+   "text": "Which drug is most commonly used as a first-line agent for acute migraine headache relief?",
+   "options": [
+    "Paracetamol",
+    "Sumatriptan",
+    "Aspirin",
+    "Diazepam"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 71,
+   "section": "Paramedical Science",
+   "topic": "Hospital and Patient Care",
+   "text": "The correct position for feeding a patient who is at risk of aspiration is:",
+   "options": [
+    "Supine position",
+    "Left lateral position",
+    "Fowler's position",
+    "Trendelenburg position"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 72,
+   "section": "Paramedical Science",
+   "topic": "Hospital and Patient Care",
+   "text": "The \"Korotkoff sounds\" are auscultated during blood pressure measurement. The point at which the sound becomes muffled and then disappears corresponds to:",
+   "options": [
+    "Systolic blood pressure",
+    "Diastolic blood pressure",
+    "Pulse pressure",
+    "Mean arterial pressure"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 73,
+   "section": "Paramedical Science",
+   "topic": "Hospital and Patient Care",
+   "text": "The recommended frequency for changing a patient's position to prevent pressure ulcers (bedsores) is:",
+   "options": [
+    "Every 1 hour",
+    "Every 2 hours",
+    "Every 3 hours",
+    "Every 4 hours"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 74,
+   "section": "Paramedical Science",
+   "topic": "Hospital and Patient Care",
+   "text": "In the context of patient records, the abbreviation \"SOAP\" stands for:",
+   "options": [
+    "Subjective, Objective, Assessment, Plan",
+    "Symptom, Observation, Analysis, Prescription",
+    "Subjective, Observation, Assessment, Procedure",
+    "Status, Objective, Action, Plan"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 75,
+   "section": "Paramedical Science",
+   "topic": "Hospital and Patient Care",
+   "text": "The Indian standard for the classification of Biomedical Waste as per the Biomedical Waste Management Rules (2016) categorizes waste into how many categories?",
+   "options": [
+    "4 categories",
+    "8 categories",
+    "10 categories",
+    "12 categories"
+   ],
+   "answer": 0,
+   "note": "Answer changed in JKSSB's final answer key."
+  },
+  {
+   "n": 76,
+   "section": "Paramedical Science",
+   "topic": "Hospital and Patient Care",
+   "text": "The \"6-step\" hand hygiene technique recommended by WHO for healthcare workers takes approximately how much time?",
+   "options": [
+    "10 seconds",
+    "20 seconds",
+    "40 seconds",
+    "60 seconds"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 77,
+   "section": "Paramedical Science",
+   "topic": "Hospital and Patient Care",
+   "text": "\"Nosocomial infection\" means:",
+   "options": [
+    "Infection acquired in the community",
+    "Infection due to food only",
+    "Infection acquired in a healthcare facility",
+    "Infection due to vaccination"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 78,
+   "section": "Paramedical Science",
+   "topic": "Hospital and Patient Care",
+   "text": "While making an occupied bed, the nurse should primarily:",
+   "options": [
+    "Remove all side rails",
+    "Turn the patient every 30 minutes",
+    "Keep the patient in a sitting position throughout",
+    "Maintain proper body alignment and patient safety"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 79,
+   "section": "Paramedical Science",
+   "topic": "Hospital and Patient Care",
+   "text": "The cuff width of a blood pressure apparatus should ideally be approximately:",
+   "options": [
+    "20% of arm circumference",
+    "40% of arm circumference",
+    "60% of arm circumference",
+    "Equal to arm circumference"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 80,
+   "section": "Paramedical Science",
+   "topic": "Hospital and Patient Care",
+   "text": "The single most effective measure to prevent healthcare-associated infections is:",
+   "options": [
+    "Hand hygiene",
+    "Wearing shoe covers",
+    "Routine antibiotic prophylaxis",
+    "Daily fumigation"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 81,
+   "section": "Paramedical Science",
+   "topic": "Hospital and Patient Care",
+   "text": "The minimum recommended duration for alcohol-based hand rub is approximately:",
+   "options": [
+    "5-10 seconds",
+    "10-15 seconds",
+    "20-30 seconds",
+    "60 seconds"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 82,
+   "section": "Paramedical Science",
+   "topic": "Hospital and Patient Care",
+   "text": "The abbreviation \"P/A\" (or \"P/A view\") in a radiology report indicates:",
+   "options": [
+    "Postero-anterior view",
+    "Per abdomen examination",
+    "Pulmonary angiography",
+    "Primary assessment"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 83,
+   "section": "Paramedical Science",
+   "topic": "Hospital and Patient Care",
+   "text": "In a patient's discharge summary, the term \"DAMA\" stands for:",
+   "options": [
+    "Discharge with Advanced Medical Assistance",
+    "Discharge After Medical Assessment",
+    "Discharge and Medical Authorization",
+    "Discharge Against Medical Advice"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 84,
+   "section": "Paramedical Science",
+   "topic": "Hospital and Patient Care",
+   "text": "Match the following patient record types with their correct retention periods as per Indian regulations:\nColumn - A (Record Type)\ni. Inpatient medical record\nii. Outpatient (OPD) record\niii. Medicolegal records (MLR)\nColumn - B (Retention Period)\na) 3 years from the date of last consultation\nb) 5 years from the date of discharge\nc) 3 years from the date of discharge\nChoose the correct option:",
+   "options": [
+    "i-a, ii-c, iii-b",
+    "i-c, ii-b, iii-a",
+    "i-b, ii-c, iii-a",
+    "i-c, ii-a, iii-b"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 85,
+   "section": "Paramedical Science",
+   "topic": "Hospital and Patient Care",
+   "text": "In a patient's case sheet, \"N/V\" commonly stands for:",
+   "options": [
+    "No visit",
+    "Normal vision",
+    "Nausea and vomiting",
+    "Night voltage"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 86,
+   "section": "Paramedical Science",
+   "topic": "Laboratory Techniques",
+   "text": "The recommended order of draw for blood collection using a vacuum tube system (as per CLSI guidelines) places which tube first?",
+   "options": [
+    "Sodium citrate (light blue top) - coagulation studies",
+    "Serum separator tube (SST - gold top)",
+    "EDTA (lavender top) - hematology",
+    "Blood culture bottle (aerobic)"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 87,
+   "section": "Paramedical Science",
+   "topic": "Laboratory Techniques",
+   "text": "The anticoagulant EDTA (Ethylene Diamine Tetraacetic Acid) acts by:",
+   "options": [
+    "Binding to calcium ions, preventing coagulation",
+    "Binding to magnesium ions, preventing platelet aggregation",
+    "Binding to thrombin, inhibiting fibrin formation",
+    "Binding to vitamin K, inhibiting clotting factor synthesis"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 88,
+   "section": "Paramedical Science",
+   "topic": "Laboratory Techniques",
+   "text": "The site of choice for venipuncture in adults is the:",
+   "options": [
+    "Dorsal venous arch",
+    "Basilic vein",
+    "Median cubital vein",
+    "Cephalic vein"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 89,
+   "section": "Paramedical Science",
+   "topic": "Laboratory Techniques",
+   "text": "The principle of the Sahli's acid hematin method for hemoglobin estimation is based on:",
+   "options": [
+    "Alkaline hematin formation",
+    "Cyanmethemoglobin formation",
+    "Acid hematin formation, which is compared to a brown color standard",
+    "Oxyhemoglobin formation measured spectrophotometrically"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 90,
+   "section": "Paramedical Science",
+   "topic": "Laboratory Techniques",
+   "text": "The blood group antigen \"D\" in the Rh system is also known as:",
+   "options": [
+    "Rh factor (Rho)",
+    "Rh antigen C",
+    "Rh antigen E",
+    "Kell antigen"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 91,
+   "section": "Paramedical Science",
+   "topic": "Laboratory Techniques",
+   "text": "The normal specific gravity of urine is:",
+   "options": [
+    "1.001 - 1.010",
+    "1.005 - 1.025",
+    "1.015 - 1.030",
+    "1.025 - 1.040"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 92,
+   "section": "Paramedical Science",
+   "topic": "Laboratory Techniques",
+   "text": "The Leishman stain, commonly used for peripheral blood smears, contains which two dyes in a single solution?",
+   "options": [
+    "Methylene blue and eosin",
+    "Methylene blue and fuchsin",
+    "Crystal violet and iodine",
+    "Haematoxylin and eosin"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 93,
+   "section": "Paramedical Science",
+   "topic": "Laboratory Techniques",
+   "text": "When handling a compound microscope, the focusing knob that should be used only with the low-power objective (4x or 10x) and never with the high-power (100x oil immersion) objective is:",
+   "options": [
+    "Coarse adjustment knob",
+    "Fine adjustment knob",
+    "Condenser knob",
+    "Aperture diaphragm lever"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 94,
+   "section": "Paramedical Science",
+   "topic": "Laboratory Techniques",
+   "text": "The principle of a microscope's resolving power (resolution) is determined by the numerical aperture (NA) of the objective lens and the wavelength (λ) of light used, as described by Abbe's formula. The Abbe's formula is:",
+   "options": [
+    "Resolving power = NA × λ",
+    "Resolving power = 2 × NA / λ",
+    "Resolving power = λ / (2 × NA)",
+    "Resolving power = NA / λ"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 95,
+   "section": "Paramedical Science",
+   "topic": "Laboratory Techniques",
+   "text": "The anticoagulant-to-blood ratio recommended for routine coagulation testing using trisodium citrate is:",
+   "options": [
+    "1:4",
+    "1:5",
+    "1:9",
+    "1:10"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 96,
+   "section": "Paramedical Science",
+   "topic": "Laboratory Techniques",
+   "text": "Agglutination of red cells with anti-A serum but not with anti-B serum indicates blood group:",
+   "options": [
+    "A",
+    "B",
+    "AB",
+    "O"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 97,
+   "section": "Paramedical Science",
+   "topic": "Laboratory Techniques",
+   "text": "The reagent commonly used for detecting urinary protein by the heat coagulation test is:",
+   "options": [
+    "Benedict's reagent",
+    "Ehrlich's reagent",
+    "Fouchet's reagent",
+    "Acetic acid"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 98,
+   "section": "Paramedical Science",
+   "topic": "Laboratory Techniques",
+   "text": "The urinary ketone body principally detected by Rothera's test is:",
+   "options": [
+    "Acetone only",
+    "β-Hydroxybutyrate only",
+    "Acetoacetate",
+    "Pyruvate"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 99,
+   "section": "Paramedical Science",
+   "topic": "Laboratory Techniques",
+   "text": "The ideal angle between the spreader slide and the glass slide during peripheral blood smear preparation is approximately:",
+   "options": [
+    "5-10°",
+    "15-20°",
+    "30-45°",
+    "70-80°"
+   ],
+   "answer": 2,
+   "note": "Answer changed in JKSSB's final answer key."
+  },
+  {
+   "n": 100,
+   "section": "Paramedical Science",
+   "topic": "Laboratory Techniques",
+   "text": "The biological indicator used to monitor steam sterilization in an autoclave contains spores of:",
+   "options": [
+    "Bacillus atrophaeus",
+    "Clostridium tetani",
+    "Geobacillus stearothermophilus",
+    "Bacillus anthracis"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 101,
+   "section": "Paramedical Science",
+   "topic": "Radiology",
+   "text": "The X-ray beam emerging from the X-ray tube is heterogeneous (polyenergetic). The process of removing low-energy X-rays from the beam to increase the average energy and reduce patient skin dose is called:",
+   "options": [
+    "Collimation",
+    "Filtration",
+    "Grid usage",
+    "Scatter reduction"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 102,
+   "section": "Paramedical Science",
+   "topic": "Radiology",
+   "text": "The maximum permissible annual radiation dose limit for a radiation worker (occupational exposure) as recommended by the International Commission on Radiological Protection (ICRP) is:",
+   "options": [
+    "1 mSv/year",
+    "20 mSv/year",
+    "50 mSv/year",
+    "100 mSv/year"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 103,
+   "section": "Paramedical Science",
+   "topic": "Radiology",
+   "text": "The principle of ultrasound imaging relies on the transmission and reception of sound waves. The frequency range used for diagnostic medical ultrasound is typically:",
+   "options": [
+    "1 - 5 MHz",
+    "2 - 18 MHz",
+    "20 - 40 MHz",
+    "100 - 200 MHz"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 104,
+   "section": "Paramedical Science",
+   "topic": "Radiology",
+   "text": "In an abdominal X-ray, the presence of free air under the diaphragm in an erect film is indicative of:",
+   "options": [
+    "Normal bowel gas pattern",
+    "Intestinal obstruction",
+    "Ascites",
+    "Perforated hollow viscus"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 105,
+   "section": "Paramedical Science",
+   "topic": "Radiology",
+   "text": "The \"closed tube\" or \"closed cone\" technique in ultrasound refers to the use of:",
+   "options": [
+    "A water bath for superficial structures",
+    "A vaginal probe for pelvic imaging",
+    "A stand-off pad for small parts imaging",
+    "A transesophageal probe for cardiac imaging"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 106,
+   "section": "Paramedical Science",
+   "topic": "Radiology",
+   "text": "The \"lead apron\" used during X-ray procedures protects the wearer from:",
+   "options": [
+    "Primary radiation only",
+    "Scatter radiation",
+    "Both primary and scatter radiation",
+    "Radiation-induced electromagnetic interference"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 107,
+   "section": "Paramedical Science",
+   "topic": "Radiology",
+   "text": "Match the radiological sign with its correct diagnostic interpretation:\nColumn-A (Sign)\ni. Air bronchogram\nii. Deep sulcus sign\niii. Meniscus sign\niv. Air-fluid levels\nColumn-B (Interpretation)\na) Pneumothorax\nb) Lobar consolidation\nc) Bowel obstruction\nd) Pleural effusion\nChoose the correct option:",
+   "options": [
+    "i-c, ii-a, iii-b, iv-d",
+    "i-a, ii-b, iii-c, iv-d",
+    "i-b, ii-d, iii-a, iv-c",
+    "i-b, ii-a, iii-d, iv-c"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 108,
+   "section": "Paramedical Science",
+   "topic": "Radiology",
+   "text": "Match the patient position with the correct radiological projection:\nColumn-A (Position)\ni. Standing against cassette, facing cassette\nii. Lying supine, X-ray tube below the cassette\niii. Lying on side, X-ray beam horizontal\niv. Standing with back to cassette, facing X-ray tube\nColumn-B (Projection)\na) AP projection\nb) PA projection\nc) Lateral decubitus\nd) Lateral projection\nChoose the correct option:",
+   "options": [
+    "i-b, ii-c, iii-a, iv-d",
+    "i-a, ii-b, iii-c, iv-d",
+    "i-b, ii-a, iii-c, iv-d",
+    "i-d, ii-a, iii-b, iv-c"
+   ],
+   "answer": 2,
+   "note": "JKSSB's answer pairs iv with a lateral view, but a patient with the back to the cassette gives an AP view. No option is fully right."
+  },
+  {
+   "n": 109,
+   "section": "Paramedical Science",
+   "topic": "Radiology",
+   "text": "Match the ultrasound term with its correct definition:\nColumn-A (Term)\ni. Anechoic\nii. Echogenic\niii. Hypoechoic\niv. Acoustic shadowing\nColumn-B (Definition)\na) Absence of echoes (black on image)\nb) Having high amplitude echoes (bright)\nc) Tissue that transmits sound well, with low echogenicity\nd) Loss of echoes distal to a highly attenuating structure\nChoose the correct option:",
+   "options": [
+    "i-a, ii-b, iii-c, iv-d",
+    "i-b, ii-a, iii-c, iv-d",
+    "i-a, ii-b, iii-d, iv-c",
+    "i-c, ii-a, iii-b, iv-d"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 110,
+   "section": "Paramedical Science",
+   "topic": "Radiology",
+   "text": "In echocardiography (cardiac ultrasound), the most common patient position is:",
+   "options": [
+    "Supine with right arm raised",
+    "Left lateral decubitus",
+    "Prone",
+    "Sitting upright"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 111,
+   "section": "Paramedical Science",
+   "topic": "Communication and Ethics",
+   "text": "The fundamental ethical principle that ensures a patient's right to make their own informed decisions regarding their medical care is:",
+   "options": [
+    "Justice",
+    "Beneficence",
+    "Autonomy",
+    "Non-maleficence"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 112,
+   "section": "Paramedical Science",
+   "topic": "Communication and Ethics",
+   "text": "The term \"iatrogenic\" refers to:",
+   "options": [
+    "A disease caused by medical treatment",
+    "A disease that is inherited from parents",
+    "A disease that is self-inflicted",
+    "A disease of unknown origin"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 113,
+   "section": "Paramedical Science",
+   "topic": "Communication and Ethics",
+   "text": "In medical report writing, the term \"triage\" refers to:",
+   "options": [
+    "The final diagnosis of a patient",
+    "The medication reconciliation process",
+    "The discharge summary of a patient",
+    "The process of prioritizing patients based on the severity of their condition"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 114,
+   "section": "Paramedical Science",
+   "topic": "Communication and Ethics",
+   "text": "In report writing, the most important characteristic is:",
+   "options": [
+    "Personal opinion",
+    "Objectivity",
+    "Comprehensive vocabulary",
+    "Persuasive presentation"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 115,
+   "section": "Paramedical Science",
+   "topic": "Communication and Ethics",
+   "text": "In medical documentation, abbreviations should:",
+   "options": [
+    "Be used freely without explanation",
+    "Replace all medical terminology",
+    "Be standardized and unambiguous",
+    "Never be used"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 116,
+   "section": "Paramedical Science",
+   "topic": "Communication and Ethics",
+   "text": "Which sentence is grammatically correct?",
+   "options": [
+    "The patient had took the medicine.",
+    "The patient has taken the medicine.",
+    "The patient were taking the medicine.",
+    "The patient have took the medicine."
+   ],
+   "answer": 1
+  },
+  {
+   "n": 117,
+   "section": "Paramedical Science",
+   "topic": "Communication and Ethics",
+   "text": "Which ethical principle is best represented by \"Do no harm\"?",
+   "options": [
+    "Justice",
+    "Beneficence",
+    "Non-maleficence",
+    "Fidelity"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 118,
+   "section": "Paramedical Science",
+   "topic": "Communication and Ethics",
+   "text": "In legal English, the phrase \"force majeure\" most accurately means:",
+   "options": [
+    "A minor contractual breach",
+    "A criminal offense under the Indian Penal Code",
+    "A voluntary termination of a contract",
+    "An unforeseeable event that prevents performance of a contract"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 119,
+   "section": "Paramedical Science",
+   "topic": "Communication and Ethics",
+   "text": "In formal medical documentation, the abbreviation \"c/o\" correctly denotes:",
+   "options": [
+    "Care of",
+    "Complains of",
+    "Checked on",
+    "Condition observed"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 120,
+   "section": "Paramedical Science",
+   "topic": "Communication and Ethics",
+   "text": "A healthcare professional who reports a medication error immediately despite the possibility of disciplinary action is primarily demonstrating:",
+   "options": [
+    "Beneficence",
+    "Advocacy",
+    "Altruism",
+    "Accountability"
+   ],
+   "answer": 3
+  }
+ ]
+}

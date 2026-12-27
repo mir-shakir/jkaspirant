@@ -16,6 +16,18 @@ import advt08 from "./data/advt-08-2026.json";
 import jeCivil from "./data/junior-engineer-civil.json";
 import juniorAssistant from "./data/junior-assistant.json";
 import jeMech from "./data/junior-engineer-mechanical.json";
+import juniorPharmacist from "./data/junior-pharmacist.json";
+import juniorStaffNurse from "./data/junior-staff-nurse.json";
+import staffNurseGrade2 from "./data/staff-nurse-grade-2.json";
+import mphw from "./data/mphw.json";
+import juniorLabTechnician from "./data/junior-lab-technician.json";
+import nursingAid from "./data/nursing-aid.json";
+import juniorOphthalmicTechnician from "./data/junior-ophthalmic-technician.json";
+import healthEducator from "./data/health-educator.json";
+import sanitaryInspector from "./data/sanitary-inspector.json";
+import juniorTheatreTechnician from "./data/junior-theatre-technician.json";
+import advt012026 from "./data/advt-01-2026.json";
+import warder from "./data/warder.json";
 
 /** Category order used in every table. */
 export const CATEGORIES = ["OM", "SC", "ST-1", "ST-2", "OBC", "ALC/IB", "RBA", "EWS"] as const;
@@ -29,6 +41,8 @@ export interface ExamFacts {
   advert: { no: string; date: string; items?: string | null };
   /** Replaces the generated page title when people search for the exam in other words. */
   seoTitle?: string | null;
+  /** Replaces the generated search description. */
+  seoDescription?: string | null;
   postsTotal: number;
   postsNote?: string | null;
   /** Category-wise posts; counts follow CATEGORIES. */
@@ -67,6 +81,7 @@ export interface ExamFacts {
     intro: string;
     source: string;
     pdf: string;
+    pdfLabel?: string;
     /** e.g. "120 marks · 2 hours" */
     paper: string;
     sections: { name: string; marks: number; topics: string[] }[];
@@ -85,13 +100,15 @@ export interface ExamFacts {
     /** rows: [category, main-list cut-off, women's cut-off or null] */
     tables: { label: string; rows: [string, number | null, number | null][] }[];
   } | null;
+  /** Last exam's marks of the people called for document verification (about three per post), while no final list is out. Rows: [category, lowest, highest]. Never call these cut-offs. */
+  lastShortlist?: { held: string; outOf: number; rows: [string, number | null, number | null][] } | null;
   papers: { title: string; url: string }[];
   docs: { label: string; url: string }[];
   notes: string[];
   checked: string;
 }
 
-const all = [subInspector, subInspectorTelecom, constableExecutive, constableArmed, constableTelecom, faa, mts, advt08, jeCivil, jeMech, juniorAssistant] as unknown as ExamFacts[];
+const all = [subInspector, subInspectorTelecom, constableExecutive, constableArmed, constableTelecom, faa, mts, advt08, jeCivil, jeMech, juniorAssistant, juniorPharmacist, juniorStaffNurse, staffNurseGrade2, mphw, juniorLabTechnician, nursingAid, juniorOphthalmicTechnician, healthEducator, sanitaryInspector, juniorTheatreTechnician, advt012026, warder] as unknown as ExamFacts[];
 
 export const examFacts: Record<string, ExamFacts> = Object.fromEntries(all.map((e) => [e.slug, e]));
 
