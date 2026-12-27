@@ -9,7 +9,7 @@ import { getNotificationBySlug, getNotificationSlugs } from "@/lib/queries/notif
 import { cutoffPageLists, examOgImage, examStage, getToolsForExamSlug, toolHref } from "@/config/rank-predictor";
 import { getResultForExam, resultName, resultState } from "@/content/results";
 import { getExamFacts } from "@/content/exams";
-import { upcomingEvents } from "@/content/calendar";
+import { calendarEvents, todayIST, upcomingEvents } from "@/content/calendar";
 import { papers as practicePapers, paperLabel } from "@/practice/papers";
 import { siteConfig } from "@/config/site";
 import { liveExams } from "@/config/exams";
@@ -91,6 +91,11 @@ export default async function NotificationDetailPage({ params }: PageProps) {
   // Before the exam, point to its previous paper as a timed test.
   const examAhead = upcomingEvents().some((e) => e.kind === "exam" && e.examSlug && covered.includes(e.examSlug));
   const practice = examAhead ? practicePapers.filter((pp) => pp.forExams.some((s) => covered.includes(s))).slice(0, 2) : [];
+  // An admit card update whose card is not on JKSSB yet: say so, and give a practice test meanwhile.
+  // The hourly sync adds `action` (the download button) once the card is up, which ends this.
+  const cardEvent = calendarEvents.find((e) => e.kind === "admit_card" && e.href === `/notifications/${notification.slug}`);
+  const waiting = notification.category === "admit_card" && !notification.action && !!cardEvent && examAhead && nextSteps.length === 0;
+  const waitingPaper = waiting ? practice.find((pp) => notification.title.includes(pp.searchName)) ?? practice[0] : undefined;
   let sourceHost: string | null = null;
   try {
     if (notification.source_url) sourceHost = new URL(notification.source_url).hostname.replace(/^www\./, "");
@@ -168,10 +173,24 @@ export default async function NotificationDetailPage({ params }: PageProps) {
         </>
       )}
 
+      {waiting && cardEvent && (
+        <section className="mt-5 rounded-3xl bg-[hsl(var(--panel-soft))] p-5" aria-label="Admit card status">
+          <p className="text-[17px] font-semibold leading-snug">Not on JKSSB yet</p>
+          <p className="mt-1 text-[14.5px] leading-6 text-[hsl(var(--muted))]">
+            {cardEvent.date > todayIST() ? `Due ${formatLongDate(cardEvent.date)}. ` : ""}We check every hour and add the download button here.
+          </p>
+          {waitingPaper && (
+            <Link href={`/practice/${waitingPaper.slug}`} className="btn-primary mt-4 w-full sm:w-auto" data-event="update_next_step" data-event-label={notification.slug}>
+              Practise the {waitingPaper.mock ? "mock test" : `${waitingPaper.year} paper`}
+            </Link>
+          )}
+        </section>
+      )}
+
       {notification.body && <div className="notice-body mt-4" dangerouslySetInnerHTML={{ __html: notification.body }} />}
 
       {notification.source_url && (
-        <a href={notification.source_url} target="_blank" rel="noopener noreferrer" className={`${notification.action || nextSteps.length ? "btn-secondary" : "btn-primary"} mt-7 w-full sm:w-auto`}>
+        <a href={notification.source_url} target="_blank" rel="noopener noreferrer" className={`${notification.action || nextSteps.length || waiting ? "btn-secondary" : "btn-primary"} mt-7 w-full sm:w-auto`}>
           Open official notice
           {sourceHost && <span className="font-normal opacity-80">· {sourceHost}</span>}
         </a>
