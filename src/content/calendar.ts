@@ -62,7 +62,7 @@ export const calendarEvents: CalendarEvent[] = [
   { date: "2026-12-24", title: "Sub-Inspector (Telecommunication) answer key objections open", board: "JKSSB", kind: "deadline", note: "Three working days, in person", examSlug: "sub-inspector-telecom", href: SI_TELECOM_KEY_UPDATE },
   { date: "2026-12-24", title: "Warder (288 posts): applications open", board: "JKSSB", kind: "deadline", note: "Advt 05 of 2026", href: WARDER_APPLY },
   { date: "2026-12-27", title: "Constable (Photographer) admit card", board: "JKSSB", kind: "admit_card", note: "On jkssb.nic.in", examSlug: "constable-telecom-photographer", href: "/notifications/jkp-constable-photographer-admit-card-2026" },
-  { date: "2026-12-28", title: "Constable (Telecommunication) admit card", board: "JKSSB", kind: "admit_card", note: "On jkssb.nic.in · moved from 24 Dec", examSlug: "constable-telecom-photographer", href: TELECOM_POSTPONED },
+  { date: "2026-12-28", title: "Constable (Telecommunication) admit card", board: "JKSSB", kind: "admit_card", note: "On jkssb.nic.in · moved from 24 Dec", examSlug: "constable-telecom-photographer", href: "/notifications/jkp-constable-telecom-admit-card-2026" },
   { date: "2026-12-29", title: "Junior Engineer (Civil): last date to apply", board: "JKSSB", kind: "deadline", note: "11:59 PM", examSlug: "junior-engineer-civil", href: JE_CIVIL_APPLY },
   { date: "2026-12-30", title: "Constable (Photographer) exam", board: "JKSSB", kind: "exam", examSlug: "constable-telecom-photographer", href: CONSTABLE_UPDATE },
   { date: "2026-12-31", title: "Constable (Telecommunication) exam", board: "JKSSB", kind: "exam", note: "Postponed from 27 Dec", examSlug: "constable-telecom-photographer", href: TELECOM_POSTPONED },

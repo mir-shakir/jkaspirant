@@ -328,7 +328,7 @@ export const contentNotifications: ContentNotification[] = [
 </ul>
 <h2>How to download</h2>
 <ul>
-  <li>On jkssb.nic.in, open the Download AdmitCard link on the homepage and choose the Constable (Telecommunication) entry once it is listed.</li>
+  <li>On jkssb.nic.in, open Download AdmitCard and choose Constable (Telecommunication) once it is listed. On a phone, tap Menu, then the + beside Download AdmitCard.</li>
   <li>Log in with your username and password, then enter the OTP sent to your registered email ID and mobile number.</li>
   <li>Download and print the admit card. Bring a clear printed copy to the exam.</li>
 </ul>
@@ -338,11 +338,11 @@ export const contentNotifications: ContentNotification[] = [
   <li>After the exam, hand the admit card back to the invigilator, signed by you and the invigilator.</li>
 </ul>
 <h2>Can't download it?</h2>
-<p>Email <strong>ssbjk-grievance@jk.gov.in</strong> with your name, father's name, mother's name, date of birth, application number, post name and advertisement number, or visit the Board two days before the exam with proof that you applied and paid the fee. The same applies if the photo on the admit card is wrong. No claims are taken on exam day.</p>
+<p>Email <strong>ssbjk-grievance@jk.gov.in</strong> with your name, father's name, mother's name, date of birth, application number, post name and advertisement number, or visit the Board on <strong>29 December</strong> (two days before the exam) with proof that you applied and paid the fee. The same applies if the photo on the admit card is wrong. No claims are taken on exam day.</p>
 <p>The same notice covers Sub-Inspector (Telecommunication), exam 23.12.2026; Constable (Telecommunication), exam 27.12.2026 (since postponed to 31.12.2026); and Constable (Photographer), exam 30.12.2026.</p>
 <p><a href="${PDF}/ADMIT_CARD_NOTICE_18122026.pdf">Official notice (PDF)</a></p>
 <p>Notice No. JKSSB-COE0EXAM (UT)/6/2026-03 (7990247), dated 18.12.2026.</p>`,
-    source_url: `${PDF}/ADMIT_CARD_NOTICE_18122026.pdf`,
+    source_url: `${PDF}/POSTPONEMENT_NOTICE_CONSTABLE_TELECOM_24122026.pdf`,
     exam: { slug: "constable-telecom-photographer", title: "JK Police Constable (Telecom & Photographer)" },
   },
   {
@@ -361,7 +361,7 @@ export const contentNotifications: ContentNotification[] = [
 </ul>
 <h2>How to download</h2>
 <ul>
-  <li>On jkssb.nic.in, open the Download AdmitCard link on the homepage and choose the Constable (Photographer) entry once it is listed.</li>
+  <li>On jkssb.nic.in, open Download AdmitCard and choose Constable (Photographer) once it is listed. On a phone, tap Menu, then the + beside Download AdmitCard.</li>
   <li>Log in with your username and password, then enter the OTP sent to your registered email ID and mobile number.</li>
   <li>Download and print the admit card. Bring a clear printed copy to the exam.</li>
 </ul>
@@ -371,7 +371,7 @@ export const contentNotifications: ContentNotification[] = [
   <li>After the exam, hand the admit card back to the invigilator, signed by you and the invigilator.</li>
 </ul>
 <h2>Can't download it?</h2>
-<p>Email <strong>ssbjk-grievance@jk.gov.in</strong> with your name, father's name, mother's name, date of birth, application number, post name and advertisement number, or visit the Board two days before the exam with proof that you applied and paid the fee. The same applies if the photo on the admit card is wrong. No claims are taken on exam day.</p>
+<p>Email <strong>ssbjk-grievance@jk.gov.in</strong> with your name, father's name, mother's name, date of birth, application number, post name and advertisement number, or visit the Board on <strong>28 December</strong> (two days before the exam) with proof that you applied and paid the fee. The same applies if the photo on the admit card is wrong. No claims are taken on exam day.</p>
 <p>The same notice covers Sub-Inspector (Telecommunication), exam 23.12.2026; Constable (Telecommunication), exam 27.12.2026 (since postponed to 31.12.2026); and Constable (Photographer), exam 30.12.2026.</p>
 <p><a href="${PDF}/ADMIT_CARD_NOTICE_18122026.pdf">Official notice (PDF)</a></p>
 <p>Notice No. JKSSB-COE0EXAM (UT)/6/2026-03 (7990247), dated 18.12.2026.</p>`,
