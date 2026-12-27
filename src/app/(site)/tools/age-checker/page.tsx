@@ -13,16 +13,18 @@ export const metadata = buildMetadata({
   canonicalPath: "/tools/age-checker",
 });
 
-/** Last "d Mon yyyy" date in a text (e.g. an extended deadline), or null. */
+/** Last "d Mon yyyy" date in a text, or null. What stands in brackets, e.g. "(extended from 22 Dec 2026)", is history. */
 function lastDate(text: string) {
-  const all = text.match(/\d{1,2} [A-Z][a-z]{2} \d{4}/g);
+  const all = text.replace(/\([^)]*\)/g, "").match(/\d{1,2} [A-Z][a-z]{2} \d{4}/g);
   return all ? new Date(all[all.length - 1]) : null;
 }
 
 export default function AgeCheckerPage() {
   const today = new Date(new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata" }).format(new Date()));
+  const hubParts = new Set(Object.entries(liveExams).flatMap(([slug, e]) => (examFacts[slug] ? e.parts ?? [] : [])));
   const rules: AgeRule[] = Object.values(examFacts)
-    .filter((f) => f.age?.rows?.length)
+    // A post of a bigger advertisement has the same dates and age limit as its hub page: list the hub once.
+    .filter((f) => f.age?.rows?.length && !hubParts.has(f.slug))
     .map((f) => {
       const close = f.dates.find(([k]) => k === "Last date to apply")?.[1] ?? "";
       const opens = f.dates.find(([k]) => k === "Applications open")?.[1] ?? "";
