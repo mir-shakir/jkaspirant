@@ -68,7 +68,7 @@ export default function CalendarPage() {
     {
       q: `Is the JKSSB exam calendar ${year} out?`,
       a: out
-        ? `Yes. JKSSB published its tentative ${year} calendar on ${published}. The schedule and the official PDF are at the top of this page.`
+        ? `Yes. JKSSB published its tentative ${year} calendar on ${published}. The full schedule is on this page, month by month, with a link to the official PDF below it.`
         : `Not yet. JKSSB published its ${previous.year} calendar on ${previous.published}, so the ${year} one is due around now. It will be on this page as soon as JKSSB publishes it.`,
     },
     {
@@ -103,23 +103,28 @@ export default function CalendarPage() {
       <Breadcrumb items={breadcrumbItems} />
       <PageHeader title={`JKSSB exam calendar ${year}`} lede={out ? "When each exam is planned, and every confirmed exam date, admit card and last date." : "Every confirmed exam date, admit card and last date, from official notices."} />
 
-      <section className="mt-5 rounded-3xl bg-[hsl(var(--focus))] p-5 text-[hsl(var(--focus-fg))]" aria-label={`Official ${year} calendar`}>
-        <p className="text-[19px] font-semibold leading-snug">{out ? `JKSSB's ${year} calendar is out` : `JKSSB's own ${year} calendar isn't out yet`}</p>
-        <p className="mt-1.5 text-[14.5px] leading-6 opacity-85">
-          {out ? `Published ${published}. Months are tentative; exact dates come in separate notices.` : `The ${previous.year} one came out on ${previous.published}, so it's due around now. You'll find it here the day it's published.`}
-        </p>
-        {pdf && (
-          <a href={pdf} target="_blank" rel="noopener noreferrer" className="btn-primary mt-4 w-full" data-event="pdf_open">
-            Official calendar PDF <span className="font-normal opacity-80">· jkssb.nic.in</span>
-          </a>
-        )}
-      </section>
+      {out ? (
+        <p className="mt-2 text-[14px] leading-6 text-[hsl(var(--muted))]">Published by JKSSB on {published}. Months are tentative; exact dates come in separate notices.</p>
+      ) : (
+        <section className="mt-5 rounded-3xl bg-[hsl(var(--focus))] p-5 text-[hsl(var(--focus-fg))]" aria-label={`Official ${year} calendar`}>
+          <p className="text-[19px] font-semibold leading-snug">{`JKSSB's own ${year} calendar isn't out yet`}</p>
+          <p className="mt-1.5 text-[14.5px] leading-6 opacity-85">{`The ${previous.year} one came out on ${previous.published}, so it's due around now. You'll find it here the day it's published.`}</p>
+        </section>
+      )}
 
       {out && periods.length > 0 && (
         <Section title="Month by month" className="!mt-7">
           <PlanSearch entries={planEntries()}>
             <PlanMonths periods={periods} />
           </PlanSearch>
+          {pdf && (
+            <p className="mt-3 text-[13.5px] text-[hsl(var(--muted))]">
+              Source:{" "}
+              <a href={pdf} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4" data-event="pdf_open">
+                JKSSB exam calendar {year} (PDF)
+              </a>
+            </p>
+          )}
         </Section>
       )}
 
