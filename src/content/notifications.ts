@@ -352,12 +352,20 @@ export const contentNotifications: ContentNotification[] = [
   },
   {
     slug: "jkp-constable-photographer-admit-card-2026",
-    title: "JKP Constable Photographer Admit Card 2026: Release Date, Download Link",
+    title: "JKP Constable Photographer Admit Card 2026 Out: Download Link, Exam 30 December",
     category: "admit_card",
     published_at: "2026-12-18T17:15:00+05:30",
+    updated_at: "2026-12-28T03:05:00+05:30",
     summary:
-      "JKSSB will release admit cards for the JK Police Constable (Photographer) written exam from 27 December 2026. The OMR-based exam is on 30 December 2026.",
+      "JKP Constable (Photographer) admit card 2026 is out. Direct link to JKSSB's admit card login, how to download it and exam-day rules. Exam on 30 December 2026.",
+    // Live since 28 Dec: JKSSB's homepage "Download AdmitCard" menu lists Constable (Photographer)(15 of 2025).
+    action: {
+      href: "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx",
+      label: "Download admit card",
+      note: "JKSSB's login page. Use the username and password from your application.",
+    },
     body: `
+<p><strong>Admit cards are out (28 December).</strong> Use the button above to go straight to JKSSB's admit card login.</p>
 <p>JKSSB has issued a notice on admit cards for the OMR-based written exam for <strong>Constable (Photographer), Home Department</strong> (Advertisement Notification 15 of 2025, Item 326).</p>
 <h2>Key dates</h2>
 <ul>
@@ -366,7 +374,7 @@ export const contentNotifications: ContentNotification[] = [
 </ul>
 <h2>How to download</h2>
 <ul>
-  <li>On jkssb.nic.in, open Download AdmitCard and choose Constable (Photographer) once it is listed. On a phone, tap Menu, then the + beside Download AdmitCard.</li>
+  <li>Open JKSSB's admit card login (the button at the top of this page), or on jkssb.nic.in choose Download AdmitCard → Constable (Photographer)(15 of 2025). On a phone, tap Menu, then the + beside Download AdmitCard.</li>
   <li>Log in with your username and password, then enter the OTP sent to your registered email ID and mobile number.</li>
   <li>Download and print the admit card. Bring a clear printed copy to the exam.</li>
 </ul>
