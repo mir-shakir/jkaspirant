@@ -68,7 +68,8 @@
     "Telecom"
    ],
    "update": "jkp-constable-telecom-admit-card-2026",
-   "status": "open"
+   "status": "open",
+   "lastCheck": "2026-12-28 03:03 IST: waiting"
   },
   {
    "id": "admit-constable-photographer-2026",
@@ -81,9 +82,10 @@
     "Photographer"
    ],
    "update": "jkp-constable-photographer-admit-card-2026",
-   "status": "escalated",
-   "lastCheck": "2026-12-27 21:02 IST: waiting",
-   "escalatedAt": "2026-12-27 21:02"
+   "status": "live",
+   "lastCheck": "2026-12-28 03:03 IST: live",
+   "escalatedAt": "2026-12-27 21:02",
+   "link": "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx"
   }
  ]
 }
