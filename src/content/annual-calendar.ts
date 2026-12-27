@@ -43,8 +43,8 @@ const ARI = "ARI & Trainings";
 const HEALTH = "Health & Medical Education";
 
 const NEW_POLICE: PlanPost[] = [
-  { name: "Sub-Inspector (Home)", aka: "jkpsi si police" },
-  { name: "Sub-Inspector (Telecommunication)", aka: "jkpsi si police telecom" },
+  { name: "Sub-Inspector (Home)", aka: "jkpsi si police", href: "/exams/jkp-si-2027" },
+  { name: "Sub-Inspector (Telecommunication)", aka: "jkpsi si police telecom", href: "/exams/jkp-si-2027" },
   { name: "Constable (Executive Police)", aka: "jkp police" },
   { name: "Constable (Armed/IRP/SDRF)", aka: "jkp police" },
   { name: "Constable (Telecommunication)", aka: "jkp police telecom" },

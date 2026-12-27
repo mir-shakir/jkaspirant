@@ -134,7 +134,9 @@ export default async function ExamOverviewPage({ params }: PageProps) {
                     ? `${rankTools.map((t) => listLabel(t)).join(" or ")} · category-wise, updated through the day`
                     : "Score and expected rank in under a minute"
                   : rankTool.early
-                    ? `${rankTool.name}, open merit · our early estimate`
+                    ? rankTool.early.byCategory
+                      ? "Our early estimate, category-wise · check your score"
+                      : `${rankTool.name}, open merit · our early estimate`
                     : `Opens ${rankTool.opensOn ?? "after the exam"}`}
             </span>
           </span>
@@ -166,6 +168,12 @@ export default async function ExamOverviewPage({ params }: PageProps) {
             />
           )}
           {facts?.pastCutoffs && <Row href={`/exams/${exam.slug}/previous-cut-off`} title="Previous year cut-off" sub="Category-wise, from the last final selection list" />}
+        </GroupList>
+      )}
+
+      {liveExams[exam.slug]?.next && (
+        <GroupList className="mt-5">
+          <Row href={`/exams/${liveExams[exam.slug].next}`} title={liveExams[liveExams[exam.slug].next!].title} sub={`${liveExams[liveExams[exam.slug].next!].posts} posts · ${liveExams[liveExams[exam.slug].next!].status}`} />
         </GroupList>
       )}
 

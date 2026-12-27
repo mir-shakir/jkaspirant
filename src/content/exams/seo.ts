@@ -45,7 +45,7 @@ export function examSeoTitle(f: ExamFacts, stage?: "before" | "held" | "key" | n
 
 export function examSeoDescription(f: ExamFacts, stage?: "before" | "held" | "key" | null) {
   const held = examDate(f).join(", ");
-  if (f.seoDescription && !stage) return f.seoDescription;
+  if (f.seoDescription && stage !== "held" && stage !== "key") return f.seoDescription;
   if (stage === "key")
     return `${name(f)}: JKSSB's provisional answer key is out (exam held ${held}). Download it, check your score, then see the expected cut-off by category and predict your rank. ${fmt(f.postsTotal)} posts.`;
   if (stage === "held")

@@ -14,7 +14,9 @@ export const metadata = buildMetadata({
 const breadcrumbItems = [{ name: "Tools", path: "/tools" }];
 
 export default function ToolsPage() {
-  const open = rankExams;
+  // Open first, then the ones still to come, closed ones last.
+  const order = (e: (typeof rankExams)[number]) => (e.isOpen ? 0 : e.closedOn ? 2 : 1);
+  const open = [...rankExams].sort((a, b) => order(a) - order(b));
   return (
     <div className="page-shell py-4 sm:py-8">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(buildBreadcrumbJsonLd(breadcrumbItems)) }} />
@@ -33,7 +35,9 @@ export default function ToolsPage() {
                   ? "Closed · expected cut-off by category"
                   : e.isOpen
                     ? "Your score and expected rank in under a minute"
-                    : `Locked · opens ${e.opensOn ?? "after the exam"}`
+                    : e.early?.byCategory
+                      ? "Check your score against the early estimate"
+                      : `Locked · opens ${e.opensOn ?? "after the exam"}`
               }
             />
           ))}

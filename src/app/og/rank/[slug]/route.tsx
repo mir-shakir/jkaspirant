@@ -78,7 +78,7 @@ export async function GET(_req: Request, { params }: { params: { slug: string } 
             <div style={{ display: "flex", border: `2px solid ${LINE}`, borderRadius: 14, height: 56, padding: "0 18px", alignItems: "center", fontSize: 22, color: MUTED }}>Select your category</div>
           </div>
           <div style={{ display: "flex", marginTop: 30, height: 64, borderRadius: 16, background: ACCENT, color: "#fff", alignItems: "center", justifyContent: "center", fontSize: 26, fontWeight: 600 }}>
-            {open ? "Predict my rank" : `Opens ${first.opensOn ?? "after the exam"}`}
+            {open || first.early?.byCategory ? "Predict my rank" : `Opens ${first.opensOn ?? "after the exam"}`}
           </div>
         </div>
       </div>
