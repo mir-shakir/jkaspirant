@@ -8,6 +8,8 @@ export interface CutoffGroup {
   exam: string;
   source: string;
   outOf: number | string;
+  /** This year's expected cut-off page, when the exam has one. */
+  expected?: { href: string; label: string };
   rows: { label: string; byCat: Record<string, [number | null, number | null]> }[];
 }
 
@@ -75,6 +77,12 @@ export function CutoffExplorer({ groups, categories }: { groups: CutoffGroup[]; 
                 );
               })}
             </ul>
+            {g.expected && (
+              <Link href={g.expected.href} className="row border-t" data-event="cutoffs_to_expected">
+                <span className="min-w-0 flex-1 text-[14.5px] font-medium">{g.expected.label}</span>
+                <span aria-hidden className="text-[hsl(var(--muted))]">→</span>
+              </Link>
+            )}
           </section>
         ))}
       </div>

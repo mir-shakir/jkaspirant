@@ -9,7 +9,7 @@ import { rankExams, toolHref } from "@/config/rank-predictor";
 import { getExamFacts } from "@/content/exams";
 import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
 import { OptionContent, QuestionBody } from "@/practice/components/QuestionText";
-import { LETTERS, accepted, fmtDuration, getPaper, papers, paperName } from "@/practice/papers";
+import { LETTERS, accepted, fmtDuration, getPaper, papers, paperLabel, paperName, relatedPapers } from "@/practice/papers";
 import { cutoffLists } from "@/practice/cutoffs";
 import { fmtMarks } from "@/practice/score";
 
@@ -118,6 +118,7 @@ export default function PaperPage({ params }: { params: { paper: string } }) {
     },
   ];
 
+  const more = relatedPapers(p).slice(0, 3);
   const sections = p.sections.map(([name]) => {
     const qs = p.questions.filter((q) => q.section === name);
     return { name, qs, range: numberRanges(qs.map((q) => q.n)) };
@@ -206,6 +207,17 @@ export default function PaperPage({ params }: { params: { paper: string } }) {
       <Link href={`/practice/${p.slug}/attempt`} className="btn-secondary mt-8 w-full">
         Take the test, get a detailed report
       </Link>
+
+      {more.length > 0 && (
+        <>
+          <h2 className="mt-10 text-[21px]">{exams.length > 0 ? "More tests for this exam" : "More tests"}</h2>
+          <GroupList className="mt-3">
+            {more.map((x) => (
+              <Row key={x.slug} href={`/practice/${x.slug}`} title={paperLabel(x)} sub={`Timed test · ${x.questions.length} questions · ${fmtDuration(x.durationMin)}`} />
+            ))}
+          </GroupList>
+        </>
+      )}
 
       {!p.mock && (
         <>

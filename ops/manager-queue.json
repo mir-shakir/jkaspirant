@@ -1,0 +1,4 @@
+{
+ "_note": "Things the hourly sync found but must not do itself: new exam pages, judgement calls, anything uncertain. The sync adds an item in the same branch as its change; the daily site manager does it and removes it. Fields: added (YYYY-MM-DD), what (one plain sentence), source (official PDF URL), why.",
+ "items": []
+}

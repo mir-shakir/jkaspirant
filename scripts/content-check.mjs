@@ -1,0 +1,180 @@
+#!/usr/bin/env node
+// Checks the content files against our page standards, before anything is published. Fast, no build,
+// no network. The hourly sync runs it before every pull request; the daily site manager reads its TODO lines.
+//
+//   node scripts/content-check.mjs            # exit 1 when there is an ERROR
+//   node scripts/content-check.mjs --json     # the same as JSON
+//   CHECK_DATE=2026-12-29 node scripts/content-check.mjs   # as if it were that day
+//
+// ERROR  a page would be wrong, broken or a dead end: fix it before merging.
+// WARN   gone stale or weak: fix it in the same change when it takes one line, else leave it to the manager.
+// TODO   bigger work for the site manager (a new exam page, a practice paper), never for the hourly sync.
+//
+// When a new kind of mistake reaches the site, add a rule here so that it can't happen twice.
+
+import { readFileSync, readdirSync } from "node:fs";
+import { createRequire } from "node:module";
+
+const ts = createRequire(import.meta.url)("typescript");
+/** Load a content file that has only type imports. */
+async function load(path) {
+  const js = ts.transpileModule(readFileSync(path, "utf8"), { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 } }).outputText;
+  return import("data:text/javascript;base64," + Buffer.from(js).toString("base64"));
+}
+
+const [{ contentNotifications }, { calendarEvents }, { annualCalendar }, { liveExams }, { rankExams }, { spotlight }] = await Promise.all(
+  ["src/content/notifications.ts", "src/content/calendar.ts", "src/content/annual-calendar.ts", "src/config/exams.ts", "src/config/rank-predictor.ts", "src/config/spotlight.ts"].map(load),
+);
+const dataDir = "src/content/exams/data/";
+const facts = readdirSync(dataDir).filter((f) => f.endsWith(".json")).map((f) => ({ file: f, ...JSON.parse(readFileSync(dataDir + f, "utf8")) }));
+const factsIndex = readFileSync("src/content/exams/index.ts", "utf8");
+const papersSrc = readFileSync("src/practice/papers.ts", "utf8");
+const resultsSrc = readFileSync("src/content/results/index.ts", "utf8");
+const watch = JSON.parse(readFileSync("ops/watch.json", "utf8")).items;
+
+const today = process.env.CHECK_DATE || new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata" }).format(new Date());
+const days = (iso) => Math.round((Date.parse(iso) - Date.parse(today)) / 86_400_000);
+const out = [];
+const say = (level, where, what) => out.push({ level, where, what });
+
+// --- Links -----------------------------------------------------------------------------------------
+const updateSlugs = new Set(contentNotifications.map((n) => n.slug));
+const paperSlugs = new Set([...papersSrc.matchAll(/^\s+slug: "([^"]+)"/gm)].map((m) => m[1]));
+const resultSlugs = new Set([...resultsSrc.matchAll(/slug: "([^"]+)"/g)].map((m) => m[1]));
+const toolSlugs = new Set(rankExams.map((t) => t.toolSlug));
+const cutoffExams = new Set(rankExams.map((t) => t.examSlug));
+function checkLink(where, href) {
+  if (!href?.startsWith("/")) return;
+  const [, a, b, c] = href.split(/[?#]/)[0].split("/");
+  const bad =
+    (a === "exams" && b && !liveExams[b]) ||
+    (a === "exams" && c === "expected-cut-off" && !cutoffExams.has(b)) ||
+    (a === "notifications" && b && !updateSlugs.has(b)) ||
+    (a === "practice" && b && b !== "topics" && !paperSlugs.has(b)) ||
+    (a === "results" && b && !resultSlugs.has(b)) ||
+    (a === "tools" && b && b !== "age-checker" && !toolSlugs.has(b));
+  if (bad) say("ERROR", where, `links to ${href}, which does not exist`);
+}
+
+// --- Updates ---------------------------------------------------------------------------------------
+const advertOf = (text) => [...text.matchAll(/\b(\d{2}) of (20\d\d)\b/g)].map((m) => `${m[1]} of ${m[2]}`);
+const hubFor = (advert) => facts.find((f) => f.advert?.no === advert && !liveExams[f.slug]?.unlisted) ?? facts.find((f) => f.advert?.no === advert);
+const WORDS = [
+  [/Jammu (and|or|&|&amp;) Kashmir (division|list|merit)/i, 'says "Jammu and Kashmir" for the merit lists: write "Jammu division" and "Kashmir division"'],
+  [/not (an )?official|unofficial|the notice always wins|please note that/i, "has a caveat we don't use"],
+  [/stay tuned|don't miss|hurry|golden opportunity|exciting/i, "has marketing copy"],
+];
+const seen = new Set();
+for (const n of contentNotifications) {
+  const at = `update ${n.slug}`;
+  const age = -days(n.published_at.slice(0, 10));
+  const fresh = age <= 14; // older updates have found their ranking: don't touch their wording
+  if (seen.has(n.slug)) say("ERROR", at, "slug is used twice");
+  seen.add(n.slug);
+  for (const m of n.body.matchAll(/href="([^"]+)"/g)) checkLink(at, m[1]);
+  if (n.exam && !liveExams[n.exam.slug]) say("ERROR", at, `exam "${n.exam.slug}" is not in src/config/exams.ts, so the update is hidden`);
+  if (!fresh) continue;
+
+  if (!/^https:\/\/jkssb\.nic\.in\//.test(n.source_url ?? "")) say("ERROR", at, "source_url must be the official jkssb.nic.in PDF");
+  if (n.title.length < 35 || n.title.length > 95) say("WARN", at, `title is ${n.title.length} characters: aim for 45 to 75`);
+  if (!/20\d\d/.test(n.title)) say("WARN", at, "title has no year");
+  if (!/^(JKSSB|JKP|JK Police)\b/.test(n.title)) say("WARN", at, 'title should start with "JKSSB" or "JKP", then the post name');
+  if (/^(JKSSB )?(Advt|Advertisement|Notification)\b/i.test(n.title)) say("ERROR", at, "title leads with the advertisement number: name the posts");
+  if (n.summary.length < 60 || n.summary.length > 300) say("WARN", at, `summary is ${n.summary.length} characters: aim for 80 to 220, with the dates and posts`);
+  for (const [re, msg] of WORDS) if (re.test(`${n.title} ${n.summary} ${n.body}`)) say("ERROR", at, msg);
+
+  // Every update leads somewhere on our own site.
+  const adverts = [...new Set(advertOf(`${n.title} ${n.summary} ${n.body.slice(0, 700)}`))];
+  const page = adverts.map(hubFor).find(Boolean);
+  if (!n.exam && page && adverts.length === 1) say("ERROR", at, `is about Advt ${page.advert.no}: add exam: { slug: "${page.slug}", title: "${liveExams[page.slug]?.title ?? page.title}" }`);
+  if (!n.exam && !/href="\/(exams|calendar|notifications|practice)/.test(n.body)) say("ERROR", at, "is a dead end: set `exam`, or link our exam page or /calendar in the body");
+  if (["admit_card", "answer_key", "result"].includes(n.category) && !n.exam) say("ERROR", at, `is a ${n.category} update without an exam`);
+  const isNew = n.category === "notification" && /\b(recruitment|posts)\b/i.test(n.title) && adverts.length === 1 && !page;
+  if (isNew) say("TODO", at, `new advertisement ${adverts[0]} has no exam page: build it (facts, syllabus, calendar links), before applications open`);
+  if (n.exam) {
+    const f = facts.find((x) => x.slug === n.exam.slug);
+    const planned = f?.dates.find(([k]) => k === "Exam date")?.[1];
+    if (/exam( date)?:<\/strong> not announced/i.test(n.body) && planned && !/not announced|to be notified$/i.test(planned.split("(")[0])) say("WARN", at, `says the exam date is not announced, but the exam page has: ${planned}`);
+  }
+  if (n.category === "admit_card") {
+    const href = `/notifications/${n.slug}`;
+    if (!calendarEvents.some((e) => e.kind === "admit_card" && e.href === href)) say("ERROR", at, `no admit_card event in src/content/calendar.ts opens this update (href: "${href}")`);
+    if (!watch.some((w) => w.update === n.slug)) say("ERROR", at, "is not on the watch list (ops/watch.json), so the download button would never be added");
+  }
+}
+
+// --- Calendar --------------------------------------------------------------------------------------
+for (const e of calendarEvents) {
+  const at = `calendar ${e.date} ${e.title}`;
+  checkLink(at, e.href);
+  if (e.examSlug && !liveExams[e.examSlug]) say("ERROR", at, `examSlug "${e.examSlug}" does not exist`);
+  if (days(e.date) < 0) continue;
+  if (!e.href) say("ERROR", at, "opens nothing: set href");
+  if (e.kind === "admit_card" && !/admit-card/.test(e.href ?? "")) say("ERROR", at, "must open the admit card update, not another notice");
+  if (e.kind === "exam" && !e.examSlug) say("ERROR", at, "is an exam without examSlug, so its page and practice papers don't know it is coming");
+}
+for (const p of annualCalendar.periods) for (const g of p.groups) {
+  checkLink(`annual calendar ${p.id}`, g.link?.href);
+  for (const x of g.posts) checkLink(`annual calendar ${p.id} ${x.name}`, x.href);
+}
+
+// --- Exam pages ------------------------------------------------------------------------------------
+const MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ");
+const isoOf = (d, m, y) => `${y}-${String(MONTHS.indexOf(m.slice(0, 3)) + 1).padStart(2, "0")}-${d.padStart(2, "0")}`;
+for (const f of facts) {
+  const at = `exam ${f.slug}`;
+  const live = liveExams[f.slug];
+  if (!live) say("ERROR", at, "has facts but is not in src/config/exams.ts");
+  if (!factsIndex.includes(`./data/${f.file}`)) say("ERROR", at, "is not imported in src/content/exams/index.ts");
+  if (live?.posts && live.posts !== f.postsTotal) say("ERROR", at, `posts differ: ${live.posts} in config, ${f.postsTotal} in the facts`);
+  const total = f.postTables.find((t) => /^(Total|All posts)$/.test(t.label));
+  const sum = (t) => t.counts.reduce((a, b) => a + b, 0);
+  const got = total ? sum(total) : f.postTables.reduce((a, t) => a + sum(t), 0);
+  if (f.postTables.length && got !== f.postsTotal) say("ERROR", at, `category table adds up to ${got}, not ${f.postsTotal}`);
+  for (const [k, v] of f.dates) {
+    // The age checker reads these two names; anything else shows an open form as closed.
+    if (/^last date/i.test(k) && k !== "Last date to apply") say("ERROR", at, `date row "${k}" must be named "Last date to apply"`);
+    if (k === "Applications open" && / to |–/.test(v.replace(/\([^)]*\)/g, ""))) say("ERROR", at, 'split "Applications open" and "Last date to apply" into two rows');
+  }
+  const exam = f.dates.filter(([k]) => k.startsWith("Exam")).map(([, v]) => v).join(" ");
+  const year = exam.match(/20\d\d/)?.[0];
+  if (live?.awaited && year && f.seoTitle && !f.seoTitle.includes(year) && !f.seoTitle.includes(`-${year.slice(2)}`)) say("WARN", at, `title doesn't have the exam year ${year}: "${f.seoTitle}"`);
+  if (f.seoTitle && f.seoTitle.length > 95) say("WARN", at, `title is ${f.seoTitle.length} characters`);
+  if (!f.syllabus && !f.expectedSyllabus && !f.pattern && live?.awaited && !live.parts) say("TODO", at, "has no syllabus or pattern: add JKSSB's, or the closest earlier one as expectedSyllabus");
+}
+
+// --- Things that go stale by themselves ------------------------------------------------------------
+function stale(where, text, year = today.slice(0, 4)) {
+  for (const m of text.matchAll(/(objections from|admit card(?: from)?|last date|Apply until|closes?|exams? on|moved to|·|Apply) (\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*(?: (20\d\d))?/gi)) {
+    let gap = days(isoOf(m[2], m[3], m[4] ?? year));
+    // No year in the text: take the nearest one ("29 Dec" read on 5 January was last week, not next winter).
+    if (!m[4] && gap < -200) gap += 365;
+    else if (!m[4] && gap > 200) gap -= 365;
+    const grace = /objections/i.test(m[1]) ? 5 : /^Apply$/i.test(m[1]) ? 400 : 1;
+    if (gap < -grace) say("WARN", where, `"${m[0]}" has passed: "${text}"`);
+  }
+}
+for (const [slug, e] of Object.entries(liveExams)) stale(`status of ${slug}`, e.status);
+if (spotlight) {
+  stale("homepage card", spotlight.detail);
+  checkLink("homepage card", spotlight.primaryCta.href);
+  checkLink("homepage card", spotlight.secondaryCta?.href);
+}
+for (const w of watch) if (w.status === "open" && days(w.from) < -2) say("WARN", `watch ${w.id}`, `due ${w.from}, still not live: check JKSSB by hand`);
+
+// --- What the manager should prepare ---------------------------------------------------------------
+for (const e of calendarEvents) {
+  if (e.kind !== "exam" || days(e.date) < 0 || days(e.date) > 45) continue;
+  if (!cutoffExams.has(e.examSlug)) say("TODO", `exam ${e.examSlug}`, `${e.title} is on ${e.date} and has no expected cut-off page: decide whether it needs one`);
+  if (!papersSrc.includes(`"${e.examSlug}"`)) say("TODO", `exam ${e.examSlug}`, `${e.title} is on ${e.date} and has no practice paper`);
+}
+
+const order = { ERROR: 0, WARN: 1, TODO: 2 };
+out.sort((a, b) => order[a.level] - order[b.level]);
+const errors = out.filter((x) => x.level === "ERROR").length;
+if (process.argv.includes("--json")) console.log(JSON.stringify(out, null, 1));
+else {
+  for (const x of out) console.log(`${x.level}  ${x.where}: ${x.what}`);
+  console.log(`content-check ${today}: ${errors} errors, ${out.filter((x) => x.level === "WARN").length} warnings, ${out.filter((x) => x.level === "TODO").length} to do`);
+}
+process.exit(errors ? 1 : 0);

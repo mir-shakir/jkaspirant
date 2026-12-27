@@ -41,6 +41,27 @@ Add more sources here (JKBOSE, KU, JU, JKP) only after a script exists for them.
 8. After any merge that changed the site, once the deploy is live: `node scripts/seo-check.mjs` (must exit 0; report any problem to the owner) and `node scripts/indexnow.mjs <each changed or new page path>` (e.g. the new update, its exam page, the expected cut-off page).
 9. Report: what was new, what was published, any source that failed, each watch item checked (state and reason), and the site check result.
 
+## What each kind of notice needs
+The page templates do the rest by themselves: next-step buttons, practice paper buttons on admit card pages, "due / not on JKSSB yet" box, links between cut-off pages, share images, sitemap. Don't hand-write those into the body. Never edit anything outside content and state files to make a page look right: add an item to `ops/manager-queue.json` instead.
+
+| Notice | Do |
+|---|---|
+| New advertisement | Update "JKSSB <post> Recruitment <year>: <n> Posts, Apply from <date>" with dates, posts by category, who can apply, age, fee, selection. Two calendar events (applications open, last date). If the exam has a page, set `exam`; if not, link `/calendar` in the body: **the site manager builds the exam page the next morning** (the checker prints it as TODO). Don't build one yourself. |
+| Date change or postponement | New update, and correct every place that has the old date: calendar event (date, note), the exam's `dates` in `src/content/exams/data/`, `status`, homepage card, and the older updates' key dates. The calendar's admit card event keeps opening the admit card update, never the postponement notice. |
+| Admit card notice | One update per post (title forms in step 7), a calendar event of kind `admit_card` whose `href` is that update, a watch list item. Give "two days before the exam" and similar as a real date. |
+| Exam held, answer key, objections | Step 7b of the routine and "When an exam moves a stage" in CLAUDE.md. Status says "Objections closed" from the day after the last day. |
+| Last date extended | Update, calendar event, `Last date to apply` row, `status`. |
+| Syllabus published | Update, and a `manager-queue` item: the manager puts the syllabus on the exam page. |
+| New question papers | `jkssb-papers.mjs` adds the links. If a paper is for an exam in `src/config/exams.ts`, add a `manager-queue` item. |
+
+In `dates`, the rows are named exactly `Applications open` and `Last date to apply` (the age checker reads them), one date each; history goes in brackets, e.g. "1 Jan 2027 (extended from 22 Dec 2026)".
+
+## Check before every pull request
+`node scripts/content-check.mjs` (about a second).
+- **ERROR**: fix it before merging. Never merge with an ERROR your change caused. An older ERROR you can't fix with content files goes to `ops/manager-queue.json`; it doesn't block an urgent notice.
+- **WARN** about a date that has passed (status, homepage card): fix it in this run, even when there is no new notice. That is the housekeeping step; the script finds the lines for you. One such pull request a day is enough, so combine them. Other WARN lines: fix when it is one line, else leave them.
+- **TODO**: leave it. The site manager reads the same output every morning.
+
 ## Rules
 - Official sources and links only. Every item links to the original notice.
 - Never re-announce an item on Telegram (the script handles this; don't bypass it).
