@@ -52,7 +52,7 @@ export const liveExams: Record<string, LiveExam> = {
     title: "JK Police Sub-Inspector (Telecommunication)",
     board: "JKSSB",
     posts: 104,
-    status: "Answer key out · objections from 24 Dec · rank predictor open",
+    status: "Provisional answer key out · final key awaited · rank predictor open",
     next: "jkp-si-2027",
   },
   "constable-executive": {
@@ -117,6 +117,13 @@ export const liveExams: Record<string, LiveExam> = {
     board: "JKSSB",
     posts: 288,
     status: "Apply until 22 Jan 2027 · exam February–March 2027",
+    awaited: true,
+  },
+  "junior-stenographer": {
+    title: "Junior Stenographer",
+    board: "JKSSB",
+    posts: 19,
+    status: "Written exam February–March 2027 · official syllabus and 2024 paper",
     awaited: true,
   },
   "junior-pharmacist": {

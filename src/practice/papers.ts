@@ -30,6 +30,7 @@ import healthEducator2026 from "./data/jkssb-health-educator-2026.json";
 import ophthalmic2026 from "./data/jkssb-junior-ophthalmic-technician-2026.json";
 import theatre2026 from "./data/jkssb-junior-theatre-technician-2026.json";
 import paramedical2026 from "./data/jkssb-paramedical-assistant-2026.json";
+import stenographer2024 from "./data/jkssb-junior-stenographer-2024.json";
 import storeClerk2026 from "./data/jkssb-junior-store-clerk-2026.json";
 
 import type { Paper, Question } from "./types";
@@ -576,10 +577,29 @@ export const papers: Paper[] = [
     cutoffs: [],
     questions: storeClerk2026.questions as Question[],
   },
+  {
+    slug: "jkssb-junior-stenographer-2024",
+    searchName: "JKSSB Junior Stenographer",
+    title: "JKSSB Junior Stenographer 2024 question paper",
+    post: "Junior Stenographer and Junior Scale Stenographer (Advts 04 of 2021, 05 of 2021 and 02 of 2022)",
+    year: 2024,
+    heldOn: "2024-12-31",
+    ...constableCommon,
+    durationMin: 60,
+    sections: sectionsOf(stenographer2024.questions as Question[]),
+    questionPdf: "https://jkssb.nic.in/Pdf/SET-A%20JR.%20STENOGRAPHER%2031-12-2024_0001.pdf",
+    answerKeys: [
+      { label: "Provisional answer key (31.12.2024)", url: "https://jkssb.nic.in/Pdf/PROVISIONAL_ANS_KEY_SHIFT_I_31122024.pdf" },
+      { label: "Final answer key (17.03.2025)", url: "https://jkssb.nic.in/Pdf/Final_Answer_Key_Jr_Stenographer_Shift_I_17032025.pdf" },
+    ],
+    forExams: ["junior-stenographer", "junior-assistant"],
+    cutoffs: [],
+    questions: stenographer2024.questions as Question[],
+  },
 ];
 
 /** Bump when papers or answers change (sitemap lastModified). */
-export const practiceUpdated = new Date("2026-12-27");
+export const practiceUpdated = new Date("2026-12-28");
 
 export const getPaper = (slug: string) => papers.find((p) => p.slug === slug) ?? null;
 export const papersForExam = (examSlug: string) => papers.filter((p) => p.forExams.includes(examSlug));
@@ -590,7 +610,7 @@ export const relatedPapers = (p: Paper) => papers.filter((x) => x.slug !== p.slu
 /** The practice list, grouped by what people are preparing for. A new kind of exam needs a line here. */
 const GROUPS: { title: string; exams: string[] }[] = [
   { title: "Class-IV (MTS)", exams: ["class-iv-mts"] },
-  { title: "Junior Assistant", exams: ["junior-assistant"] },
+  { title: "Junior Assistant and Stenographer", exams: ["junior-assistant", "junior-stenographer"] },
   { title: "Health department", exams: ["junior-staff-nurse", "staff-nurse-grade-2", "mphw", "junior-lab-technician", "sanitary-inspector", "health-educator", "junior-ophthalmic-technician", "junior-theatre-technician", "advt-08-2026", "advt-01-2026"] },
   { title: "JK Police", exams: ["constable-executive", "constable-armed-irp-sdrf", "constable-telecom-photographer", "sub-inspector", "sub-inspector-telecom"] },
   { title: "Junior Engineer", exams: ["junior-engineer-civil", "junior-engineer-mechanical"] },

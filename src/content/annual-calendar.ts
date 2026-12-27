@@ -116,7 +116,8 @@ export const annualCalendar: {
             { name: "Nursing Aid G-III", href: "/exams/nursing-aid" },
           ],
         },
-        { advt: "07 of 2025", dept: "Various departments", posts: [{ name: "Junior Scale Stenographer / Junior Stenographer", aka: "steno" }] },
+        // JKSSB's table prints 07 of 2025 here; the posts were advertised in 08 of 2025 (type test and shorthand notices).
+        { advt: "08 of 2025", dept: "Various departments", posts: [{ name: "Junior Scale Stenographer / Junior Stenographer", aka: "steno", href: "/exams/junior-stenographer" }] },
         { advt: "07 of 2025", dept: HEALTH, posts: n("Extension Educator", "Warden", "Service Engineer", "Refrigerator Mechanic", "Insect Collector") },
         { advt: "05 of 2026", dept: "Home Department", posts: [{ name: "Warder", aka: "jail", href: "/exams/warder" }] },
       ],

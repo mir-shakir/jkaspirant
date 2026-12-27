@@ -1,4 +1,5 @@
 import { GroupList, Row, Section } from "@/components/ui";
+import { fmtDuration } from "@/practice/types";
 import { CATEGORIES, type ExamFacts } from "@/content/exams";
 
 // Renders the verified facts of one exam: answer first (at a glance), then the
@@ -147,7 +148,7 @@ export function ExamFactsView({ facts }: { facts: ExamFacts }) {
         {p ? (
           <>
             <p className="mb-2 text-[14.5px]">
-              {[p.questions && `${p.questions} questions`, `${p.total} marks`, p.durationMin && `${p.durationMin / 60} hours`, `−${p.negative} for each wrong answer`].filter(Boolean).join(" · ")}
+              {[p.questions && `${p.questions} questions`, `${p.total} marks`, p.durationMin && fmtDuration(p.durationMin), `−${p.negative} for each wrong answer`].filter(Boolean).join(" · ")}
             </p>
             <div className="surface-card overflow-hidden">
               <table className="w-full text-[14px]">

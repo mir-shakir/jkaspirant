@@ -136,6 +136,7 @@ for (const f of facts) {
     if (/^last date/i.test(k) && k !== "Last date to apply") say("ERROR", at, `date row "${k}" must be named "Last date to apply"`);
     if (k === "Applications open" && / to |–/.test(v.replace(/\([^)]*\)/g, ""))) say("ERROR", at, 'split "Applications open" and "Last date to apply" into two rows');
   }
+  for (const [k, v] of f.dates) if (/^admit card/i.test(k) && /week|7 days/i.test(v)) say("ERROR", at, `says the admit card comes "${v}": JKSSB gives it 3 days before the exam since its notice of 25 November 2026`);
   const exam = f.dates.filter(([k]) => k.startsWith("Exam")).map(([, v]) => v).join(" ");
   const year = exam.match(/20\d\d/)?.[0];
   if (live?.awaited && year && f.seoTitle && !f.seoTitle.includes(year) && !f.seoTitle.includes(`-${year.slice(2)}`)) say("WARN", at, `title doesn't have the exam year ${year}: "${f.seoTitle}"`);

@@ -88,7 +88,7 @@ export const contentNotifications: ContentNotification[] = [
 <h2>Main months</h2>
 <ul>
   <li><strong>March 2027 (PET/PST):</strong> Sub-Inspector, Constable (Executive Police), Constable (Armed/IRP), Sub-Inspector (Telecommunication), Constable (Telecommunication), Constable (Photographer), Warder</li>
-  <li><strong>February–March 2027 (written):</strong> Junior Stenographer (Advt 07 of 2025), the Health posts of Advt 01 of 2026 (Staff Nurse G-II, Junior Pharmacist G-II, Technician G-II and more), Junior Pharmacist, Junior Staff Nurse, Lab Technician, MPHW and more (Advt 08 of 2026), Warder written exam</li>
+  <li><strong>February–March 2027 (written):</strong> <a href="/exams/junior-stenographer">Junior Stenographer</a> (Advt 08 of 2025), the Health posts of Advt 01 of 2026 (Staff Nurse G-II, Junior Pharmacist G-II, Technician G-II and more), Junior Pharmacist, Junior Staff Nurse, Lab Technician, MPHW and more (Advt 08 of 2026), Warder written exam</li>
   <li><strong>April–May 2027:</strong> Stock Assistant, Fisheries, Supervisor, Transport posts (Advt 13 of 2025), Veterinary Pharmacist, Assistant Compiler, Draftsman Civil (Jal Shakti)</li>
   <li><strong>May–June 2027:</strong> Class-IV (MTS) and Sanitation Worker, Junior Engineer (Civil), Junior Engineer (Mechanical), DMRRR posts, Horticulture Technician Grade-IV</li>
   <li><strong>July–August 2027:</strong> the posts of Advt 04 of 2026 (Machineman, Binder, Head Weaver, Computer Assistant and more)</li>
