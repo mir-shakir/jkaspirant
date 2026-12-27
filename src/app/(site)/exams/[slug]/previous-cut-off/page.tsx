@@ -115,6 +115,16 @@ export default function PreviousCutoffPage({ params }: { params: { slug: string 
         </div>
       )}
 
+      {tool && (
+        <GroupList className="mt-3">
+          <Row
+            href={`/exams/${f.slug}/expected-cut-off`}
+            title={`${name.replace(/^JKSSB /, "")} expected cut-off ${tool.examDate.slice(0, 4)}`}
+            sub={tool.closedOn ? "This year's final estimates, category-wise" : tool.isOpen ? "This year, category-wise, updated through the day" : tool.early ? "Our early estimate for this year" : `Opens ${tool.opensOn ?? "after the exam"}`}
+          />
+        </GroupList>
+      )}
+
       <section className="mt-8" aria-labelledby="by-category">
         <h2 id="by-category" className="mb-3 text-[21px]">
           By category
@@ -138,13 +148,6 @@ export default function PreviousCutoffPage({ params }: { params: { slug: string 
           <Row key={pp.slug} href={`/practice/${pp.slug}`} title={`${pp.mock ? paperLabel(pp) : `Practise the ${paperLabel(pp)}`}`} sub="Timed test, then see your score against these cut-offs" />
         ))}
         <Row href={pc.pdf} external title="Official final selection list (PDF)" sub={pc.source} />
-        {tool && (
-          <Row
-            href={`/exams/${f.slug}/expected-cut-off`}
-            title={`${name.replace(/^JKSSB /, "")} expected cut-off ${tool.examDate.slice(0, 4)}`}
-            sub={tool.closedOn ? "Final estimates, category-wise" : tool.isOpen ? "Category-wise, updated through the day" : `Opens ${tool.opensOn ?? "after the exam"}`}
-          />
-        )}
         {tool && toolHref(tool).startsWith("/tools/") && <Row href={toolHref(tool)} title={`${tool.fullName} rank predictor`} sub={tool.isOpen ? "Open now" : `Opens ${tool.opensOn ?? "after the exam"}`} />}
         <Row href={`/exams/${f.slug}`} title={`${f.title} exam page`} sub="Exam date, posts, syllabus and official notices" />
       </GroupList>

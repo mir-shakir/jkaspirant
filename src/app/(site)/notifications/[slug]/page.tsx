@@ -10,9 +10,9 @@ import { cutoffPageLists, examOgImage, examStage, getToolsForExamSlug, toolHref 
 import { getResultForExam, resultName, resultState } from "@/content/results";
 import { getExamFacts } from "@/content/exams";
 import { calendarEvents, todayIST, upcomingEvents } from "@/content/calendar";
-import { papers as practicePapers, paperLabel } from "@/practice/papers";
+import { papers as practicePapers, paperLabel, type Paper } from "@/practice/papers";
 import { siteConfig } from "@/config/site";
-import { liveExams } from "@/config/exams";
+import { isLiveExam, liveExams } from "@/config/exams";
 
 export const revalidate = 3600;
 
@@ -52,7 +52,14 @@ export default async function NotificationDetailPage({ params }: PageProps) {
   const next: { href: string; label: string; external?: boolean; primary?: boolean }[] = [];
   const after: typeof next = []; // closed exams come after the ones still open
   let heldNote: string | null = null;
-  for (const slug of covered) {
+  // A new recruitment's update: the reader wants the exam page, not the last exam's result or answer key.
+  const recruitment = notification.category === "notification" && /\b(recruitment|new posts|apply)\b/i.test(notification.title);
+  if (recruitment && notification.exam && isLiveExam(notification.exam.slug)) {
+    const slug = notification.exam.slug;
+    next.push({ href: `/exams/${slug}`, label: "Syllabus, eligibility and dates" });
+    if (getToolsForExamSlug(slug).some((t) => t.early && !t.isOpen && !t.closedOn)) next.push({ href: `/exams/${slug}/expected-cut-off`, label: "See the expected cut-off" });
+  }
+  for (const slug of recruitment ? [] : covered) {
     // After the predictor closes, the reader's next move is the result page (same URL before and after).
     const res = getResultForExam(slug);
     if (res && !getToolsForExamSlug(slug).some((t) => !t.closedOn)) {
@@ -95,7 +102,8 @@ export default async function NotificationDetailPage({ params }: PageProps) {
   // The hourly sync adds `action` (the download button) once the card is up, which ends this.
   const cardEvent = calendarEvents.find((e) => e.kind === "admit_card" && e.href === `/notifications/${notification.slug}`);
   const waiting = notification.category === "admit_card" && !notification.action && !!cardEvent && examAhead && nextSteps.length === 0;
-  const waitingPaper = waiting ? practice.find((pp) => notification.title.includes(pp.searchName)) ?? practice[0] : undefined;
+  // Any admit card update, before and after the card is out: the previous paper is the reader's next step until the exam.
+  const cardPaper = notification.category === "admit_card" && nextSteps.length === 0 ? practice.find((pp) => notification.title.includes(pp.searchName)) ?? practice[0] : undefined;
   let sourceHost: string | null = null;
   try {
     if (notification.source_url) sourceHost = new URL(notification.source_url).hostname.replace(/^www\./, "");
@@ -173,17 +181,15 @@ export default async function NotificationDetailPage({ params }: PageProps) {
         </>
       )}
 
+      {!waiting && notification.action && cardPaper && <PractiseButton paper={cardPaper} from={notification.slug} />}
+
       {waiting && cardEvent && (
         <section className="mt-5 rounded-3xl bg-[hsl(var(--panel-soft))] p-5" aria-label="Admit card status">
           <p className="text-[17px] font-semibold leading-snug">Not on JKSSB yet</p>
           <p className="mt-1 text-[14.5px] leading-6 text-[hsl(var(--muted))]">
             {cardEvent.date > todayIST() ? `Due ${formatLongDate(cardEvent.date)}. ` : ""}We check every hour and add the download button here.
           </p>
-          {waitingPaper && (
-            <Link href={`/practice/${waitingPaper.slug}`} className="btn-primary mt-4 w-full sm:w-auto" data-event="update_next_step" data-event-label={notification.slug}>
-              Practise the {waitingPaper.mock ? "mock test" : `${waitingPaper.year} paper`}
-            </Link>
-          )}
+          {cardPaper && <PractiseButton paper={cardPaper} from={notification.slug} primary />}
         </section>
       )}
 
@@ -208,5 +214,14 @@ export default async function NotificationDetailPage({ params }: PageProps) {
 
       <TelegramNudge className="mt-6" />
     </article>
+  );
+}
+
+/** The previous paper as the next step on an admit card update: main button while the card is awaited, second button once it is out. */
+function PractiseButton({ paper, from, primary }: { paper: Paper; from: string; primary?: boolean }) {
+  return (
+    <Link href={`/practice/${paper.slug}`} className={`${primary ? "btn-primary mt-4" : "btn-secondary mt-3"} w-full sm:w-auto`} data-event="update_next_step" data-event-label={from}>
+      Practise the {paper.mock ? "mock test" : `${paper.year} paper`}
+    </Link>
   );
 }

@@ -70,6 +70,28 @@ function addWomenFaq(faqs: { q: string; a: string }[], examSlug: string) {
   if (a) faqs.splice(1, 0, { q: "What is the cut-off for women (girls)?", a });
 }
 
+/**
+ * General searches ("jkp constable cut off") often land on the smaller exam of a group. When a bigger
+ * exam of the same group has been held, offer its cut-off near the top. Groups are the hubs in liveExams (`parts`).
+ */
+function BiggerExamRow({ exam }: { exam: RankExamConfig }) {
+  const group = Object.values(liveExams).find((e) => e.parts?.includes(exam.examSlug))?.parts ?? [];
+  const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata" }).format(new Date());
+  const own = liveExams[exam.examSlug]?.posts ?? 0;
+  const slug = group
+    .filter((s) => s !== exam.examSlug && (liveExams[s]?.posts ?? 0) > own && cutoffPageLists(s).some((t) => t.examDate <= today))
+    .sort((a, b) => (liveExams[b].posts ?? 0) - (liveExams[a].posts ?? 0))[0];
+  if (!slug) return null;
+  const lists = cutoffPageLists(slug);
+  const name = liveExams[slug].title.match(/\(([^)]+)\)/)?.[1] ?? liveExams[slug].title;
+  const day = new Date(lists[0].examDate).toLocaleDateString("en-IN", { day: "numeric", month: "long", timeZone: "Asia/Kolkata" });
+  return (
+    <GroupList className="mt-5">
+      <Row href={`/exams/${slug}/expected-cut-off`} title={`Sat the ${name} exam on ${day}?`} sub={lists.length > 1 ? `Expected cut-off for ${lists.map(listLabel).join(" and ")}` : "See its expected cut-off"} />
+    </GroupList>
+  );
+}
+
 const searchName = (t: RankExamConfig) => t.searchName ?? `${t.board} ${t.name}`;
 /** Heading form: drop the board prefix ("JKSSB SI" -> "SI"). */
 const shortName = (t: RankExamConfig) => searchName(t).replace(/^JKSSB /, "");
@@ -166,6 +188,8 @@ export default async function ExpectedCutoffPage({ params }: { params: { slug: s
         title={`${shortName(exam)} expected cut-off ${year}`}
         lede={`Category-wise, out of ${max}. ${exam.posts} posts.`}
       />
+
+      <BiggerExamRow exam={exam} />
 
       <div className="mt-5">
         <CutoffCard examLabel={name} cutoffs={cutoffs.map((c) => ({ ...c, cutoff: roundCut(c.cutoff) }))} shared={shared} updatedAt={new Date()} outOf={max} />
@@ -456,6 +480,8 @@ async function OpenLists({ exam, lists }: { exam: RankExamConfig; lists: RankExa
         title={`${shortName(exam)} expected cut-off ${year}`}
         lede={`Predict your rank and see category-wise cut-offs, out of ${max}, for each merit list. Updated ${updated} IST${sharedAll > 0 ? ` from ${sharedAll.toLocaleString("en-IN")} shared scores` : ""}.`}
       />
+
+      <BiggerExamRow exam={exam} />
 
       <MeritLists storeKey={exam.examSlug} options={options} />
 

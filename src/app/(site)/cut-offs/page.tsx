@@ -3,6 +3,7 @@ import { PageHeader } from "@/components/ui";
 import { CutoffExplorer, type CutoffGroup } from "@/components/cutoffs/CutoffExplorer";
 import { buildMetadata, buildBreadcrumbJsonLd } from "@/lib/seo";
 import { CATEGORIES, examFacts } from "@/content/exams";
+import { cutoffPageLists } from "@/config/rank-predictor";
 
 export const metadata = buildMetadata({
   title: "JKSSB Previous Cut-offs: Category-wise (OM, SC, ST, OBC, RBA, EWS)",
@@ -19,6 +20,7 @@ export default function CutoffsPage() {
       exam: f.title,
       source: f.pastCutoffs!.source,
       outOf: f.pastCutoffs!.outOf,
+      ...(cutoffPageLists(f.slug).length > 0 ? { expected: { href: `/exams/${f.slug}/expected-cut-off`, label: `Expected cut-off ${cutoffPageLists(f.slug)[0].examDate.slice(0, 4)}` } } : {}),
       rows: f.pastCutoffs!.tables.map((t) => ({
         label: t.label,
         byCat: Object.fromEntries(t.rows.map(([c, m, w]) => [c, [m, w]])) as Record<string, [number | null, number | null]>,
