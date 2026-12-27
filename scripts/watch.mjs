@@ -146,7 +146,8 @@ if (due.length) {
   const home = fetchText(HOME);
   for (const item of due) {
     const r = check(item, home);
-    const late = r.state === "waiting" && (item.from < todayIST() || hourIST() >= 21);
+    // A late card is reported by the 9 PM run only: JKSSB often uploads during the day, and one message a day is enough.
+    const late = r.state === "waiting" && hourIST() === 21;
     const needsOwner = r.state === "unsure" || late;
     results.push({ id: item.id, name: item.name, update: item.update, ...r, needsOwner });
     if (has("--write")) {
