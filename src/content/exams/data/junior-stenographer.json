@@ -1,0 +1,291 @@
+{
+ "slug": "junior-stenographer",
+ "title": "Junior Stenographer",
+ "board": "JKSSB",
+ "seoTitle": "JKSSB Junior Stenographer 2027: Exam Date, Syllabus & Question Paper",
+ "seoDescription": "JKSSB Junior Stenographer and Junior Scale Stenographer: 19 posts (Advt 08 of 2025). Written exam planned for February–March 2027. Official syllabus, 60-mark pattern and the 2024 question paper with answers.",
+ "advert": {
+  "no": "08 of 2025",
+  "date": "27 Sep 2025",
+  "items": "180-182, 215-217, 233, 236, 241, 242, 246, 249, 252-254"
+ },
+ "postsTotal": 19,
+ "postsNote": "Junior Stenographer and Junior Scale Stenographer posts in 8 departments. The one district post is in Udhampur.",
+ "postTables": [
+  {
+   "label": "Jammu division",
+   "counts": [
+    5,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "label": "Kashmir division",
+   "counts": [
+    6,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "label": "UT",
+   "counts": [
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "label": "District",
+   "counts": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "postList": [
+  [
+   "Jal Shakti",
+   5
+  ],
+  [
+   "Agriculture Production",
+   4
+  ],
+  [
+   "Forest, Ecology & Environment",
+   3
+  ],
+  [
+   "Transport",
+   3
+  ],
+  [
+   "Higher Education",
+   1
+  ],
+  [
+   "Industries & Commerce",
+   1
+  ],
+  [
+   "Law, Justice & Parliamentary Affairs",
+   1
+  ],
+  [
+   "Science & Technology",
+   1
+  ]
+ ],
+ "pay": "Level-6B (35600-112800)",
+ "cadre": "UT, divisional and district cadres",
+ "qualification": [
+  [
+   "",
+   "Graduation from a recognised university, with at least 65 words per minute in shorthand and 35 in typing"
+  ]
+ ],
+ "age": {
+  "asOn": "1 Jan 2025",
+  "rows": [
+   [
+    "OM",
+    "40"
+   ],
+   [
+    "SC/ST-1/ST-2/RBA/ALC-IB/EWS/OBC",
+    "43"
+   ],
+   [
+    "PwBD",
+    "42"
+   ]
+  ],
+  "min": null,
+  "note": "Born on or before 1 January 2007. Ex-servicemen: up to 48. Government and contractual employees: up to 40."
+ },
+ "fee": [
+  [
+   "general",
+   "₹700"
+  ],
+  [
+   "SC/ST-1/ST-2/EWS/PwBD",
+   "₹600"
+  ]
+ ],
+ "dates": [
+  [
+   "Applications",
+   "20 Oct 2025 – 25 Nov 2025 (closed)"
+  ],
+  [
+   "Type test",
+   "9 to 13 Feb 2026 (result 17 Jul 2026)"
+  ],
+  [
+   "Shorthand test",
+   "Scheduled from 1 Sep 2026 at NIELIT Jammu and Srinagar"
+  ],
+  [
+   "Exam date",
+   "February–March 2027 (JKSSB calendar 2027); exact date to be notified"
+  ]
+ ],
+ "status": null,
+ "pattern": {
+  "questions": 60,
+  "marksEach": 1,
+  "total": 60,
+  "negative": 0.25,
+  "durationMin": 60,
+  "sections": [
+   [
+    "General Awareness with special reference to J&K",
+    20
+   ],
+   [
+    "General English and Comprehension",
+    20
+   ],
+   [
+    "General Intelligence and Reasoning",
+    10
+   ],
+   [
+    "Computer Applications",
+    10
+   ]
+  ],
+  "sectionUnit": "marks"
+ },
+ "negativeText": null,
+ "syllabusNote": null,
+ "syllabus": {
+  "source": "https://jkssb.nic.in/Pdf/Syllabus_JrAsstt_Steno_23122025.pdf",
+  "sections": [
+   {
+    "name": "General Awareness with special reference to J&K",
+    "questions": 20,
+    "marks": 20,
+    "topics": [
+     [
+      null,
+      "Current events of national and international importance; political and physical divisions of India; Indian culture, heritage and freedom struggle; census, its features and functions; important rivers and lakes; weather, climate, crops and means of transport of India."
+     ],
+     [
+      "J&K UT",
+      "History; economy; geography (weather, climate, crops, rivers, lakes, flora and fauna); heritage and culture; important tourist destinations."
+     ]
+    ]
+   },
+   {
+    "name": "General English and Comprehension",
+    "questions": 20,
+    "marks": 20,
+    "topics": [
+     [
+      null,
+      "Tenses; narration; modals; articles; reading comprehension; fill in the blanks with phrases, pronouns, homonyms and homophones; clauses; synonyms and antonyms; pairs of words and their use in sentences; rearranging jumbled sentences; idioms and phrases; prepositions; active and passive voice; error spotting; sentence correction; spelling correction."
+     ]
+    ]
+   },
+   {
+    "name": "General Intelligence and Reasoning",
+    "questions": 10,
+    "marks": 10,
+    "topics": [
+     [
+      null,
+      "Number, letter and semantic series; speed, distance and time; statements and conclusions; logical and mental reasoning; word building; numerical operations; semantic, symbolic, number and figural analogy and classification; problem solving."
+     ],
+     [
+      null,
+      "Symbolic operations; trends; space orientation and visualization; Venn diagrams; drawing inferences; punched hole, pattern folding and unfolding; figural pattern folding and completion; indexing; address matching; date and city matching; classification of centre codes and roll numbers; small and capital letters."
+     ]
+    ]
+   },
+   {
+    "name": "Computer Applications",
+    "questions": 10,
+    "marks": 10,
+    "topics": [
+     [
+      null,
+      "Basic applications of a computer and its components; fundamentals of computer science; hardware and software; open-source technologies; input and output devices; MS Word, Excel, Access and PowerPoint, PDF, internet and email; computer viruses and anti-virus; IT terms and abbreviations; role of IT in governance."
+     ]
+    ]
+   }
+  ],
+  "note": null
+ },
+ "expectedSyllabus": null,
+ "selection": [
+  "Type test: at least 35 words per minute with 90% accuracy (held February 2026)",
+  "Shorthand test: at least 65 words per minute (from 1 September 2026)",
+  "Written exam (OMR): 60 of the 100 points. The skill test carries the other 40",
+  "Document verification",
+  "Posts allotted on merit and the order of preference in your form"
+ ],
+ "physical": null,
+ "extras": [
+  [
+   "Passed the type test",
+   "1,608 candidates"
+  ]
+ ],
+ "weightage": null,
+ "pastCutoffs": null,
+ "papers": [
+  {
+   "title": "Junior Stenographer 2024, Set A",
+   "url": "https://jkssb.nic.in/Pdf/SET-A%20JR.%20STENOGRAPHER%2031-12-2024_0001.pdf"
+  }
+ ],
+ "docs": [
+  {
+   "label": "Advertisement 08 of 2025 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/ADVT08OF2025_27092025.pdf"
+  },
+  {
+   "label": "Official syllabus, December 2025 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Syllabus_JrAsstt_Steno_23122025.pdf"
+  },
+  {
+   "label": "Last date extended to 25 November 2025 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Extension_08OF2025_17112025.pdf"
+  },
+  {
+   "label": "Shorthand test notice, August 2026 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/AdmitCard_Notice_27082026.pdf"
+  },
+  {
+   "label": "Exam calendar 2027 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Annual_Calendar_2027_24122026.pdf"
+  }
+ ],
+ "notes": [],
+ "checked": "2026-12-28"
+}

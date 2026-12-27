@@ -1,5 +1,6 @@
 import { womenAnswer } from "@/components/exam/WomenCutoffs";
 import type { ExamFacts } from "./index";
+import { fmtDuration } from "@/practice/types";
 
 // Search titles, descriptions and FAQ answers built only from verified facts.
 
@@ -72,7 +73,7 @@ export function examFaqJsonLd(f: ExamFacts) {
     const p = f.pattern;
     qa.push([
       `What is the ${f.title} exam pattern?`,
-      `${p.questions ? `${p.questions} objective questions, ` : ""}${p.total} marks${p.durationMin ? `, ${p.durationMin / 60} hours` : ""}, with ${p.negative} marks deducted for each wrong answer. Sections: ${p.sections.map(([s, n]) => `${s} (${n})`).join(", ")}.`,
+      `${p.questions ? `${p.questions} objective questions, ` : ""}${p.total} marks${p.durationMin ? `, ${fmtDuration(p.durationMin)}` : ""}, with ${p.negative} marks deducted for each wrong answer. Sections: ${p.sections.map(([s, n]) => `${s} (${n})`).join(", ")}.`,
     ]);
   }
   for (const s of f.syllabus?.sections.filter((x) => x.name.startsWith("Technical: ")) ?? [])
