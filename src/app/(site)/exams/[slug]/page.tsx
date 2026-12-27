@@ -18,6 +18,8 @@ import { listLabel } from "@/components/rank/meritListOptions";
 import { AtAGlance, ExamFactsView } from "@/components/exam/ExamFactsView";
 import { WomenCutoffs } from "@/components/exam/WomenCutoffs";
 
+export const revalidate = 1800; // "Today", "Tomorrow" and the next event move on by themselves
+
 interface PageProps {
   params: { slug: string };
 }
@@ -168,7 +170,11 @@ export default async function ExamOverviewPage({ params }: PageProps) {
         <p className="mt-5 flex items-center justify-between gap-3 rounded-2xl bg-[hsl(var(--panel-soft))] px-4 py-3.5 text-[14.5px]">
           <span>
             <span className="text-[hsl(var(--muted))]">Next: </span>
-            <strong className="font-semibold">{nextEvent.title}</strong>
+            {nextEvent.href ? (
+              <Link href={nextEvent.href} className="font-semibold underline underline-offset-4">{nextEvent.title}</Link>
+            ) : (
+              <strong className="font-semibold">{nextEvent.title}</strong>
+            )}
             {nextEvent.tentative && <span className="text-[hsl(var(--muted))]"> (expected)</span>}
           </span>
           <span className="shrink-0 font-mono-num text-[13px] font-semibold text-[hsl(var(--accent))]">{relativeDay(nextEvent.date)}</span>
