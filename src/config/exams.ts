@@ -21,6 +21,8 @@ export interface LiveExam {
   parts?: string[];
   /** Keep the page but leave it out of exam lists (e.g. a hub whose parts are listed). */
   unlisted?: boolean;
+  /** The next recruitment for the same post, shown on this exam's page and its closed predictor. */
+  next?: string;
   /** Search title in the words people use, for pages without exam facts (e.g. a hub). */
   seoTitle?: string;
 }
@@ -37,12 +39,21 @@ export const liveExams: Record<string, LiveExam> = {
     board: "JKSSB",
     posts: 669,
     status: "Objections closed · final answer key awaited",
+    next: "jkp-si-2027",
+  },
+  "jkp-si-2027": {
+    title: "JK Police SI: new recruitment",
+    board: "JKSSB",
+    posts: 274,
+    status: "Apply 22 Jan to 20 Feb 2027 · exam August–September 2027",
+    awaited: true,
   },
   "sub-inspector-telecom": {
     title: "JK Police Sub-Inspector (Telecommunication)",
     board: "JKSSB",
     posts: 104,
     status: "Answer key out · objections from 24 Dec · rank predictor open",
+    next: "jkp-si-2027",
   },
   "constable-executive": {
     title: "JK Police Constable (Executive)",

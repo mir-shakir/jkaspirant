@@ -68,11 +68,13 @@ export const contentNotifications: ContentNotification[] = [
   <li><strong>Physical Endurance Test:</strong> men run 1600 m in 6½ minutes and do 20 push-ups; women run 1000 m in 6½ minutes and put a 4 kg shot 14½ feet in three attempts. PST and PET are qualifying only.</li>
   <li>The syllabus and the online application steps will be notified separately.</li>
 </ul>
+<p>What marks may be needed, by category: <a href="/exams/jkp-si-2027/expected-cut-off">JKPSI expected cut-off 2027</a>.</p>
 <p>The last SI exam (Advt 02 of 2024) and its answer key: <a href="/exams/sub-inspector">JK Police Sub-Inspector</a>. SI Telecom (Advt 11 of 2025): <a href="/exams/sub-inspector-telecom">JK Police Sub-Inspector (Telecommunication)</a>.</p>
 <p>Other exams and their months: <a href="/calendar">JKSSB exam calendar 2027</a>.</p>
 <p><a href="${PDF}/Advertisement_Notification_14OF2026_26122026.pdf">Official advertisement (PDF, 18 pages)</a></p>
 <p>Notice No. JKSSB-PLAN/10/2023-03 (E-7139403), dated 26.12.2026.</p>`,
     source_url: `${PDF}/Advertisement_Notification_14OF2026_26122026.pdf`,
+    exam: { slug: "jkp-si-2027", title: "JK Police SI: new recruitment" },
   },
   {
     slug: "jkssb-exam-calendar-2027",

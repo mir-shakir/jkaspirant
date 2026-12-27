@@ -17,7 +17,9 @@ import { CATEGORIES, getExamFacts } from "@/content/exams";
 import { CategoryTable as FactsTable } from "@/components/exam/ExamFactsView";
 import { WomenCutoffs, womenAnswer } from "@/components/exam/WomenCutoffs";
 import { OpensIn } from "@/components/rank/OpensIn";
+import { EarlyCheck } from "@/components/rank/EarlyCheck";
 import { getCutoffStats } from "@/lib/queries/rank";
+import { liveExams } from "@/config/exams";
 import { papersForExam, paperLabel } from "@/practice/papers";
 import { expectedCutoffs } from "@/lib/rank";
 import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
@@ -84,7 +86,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
       : t.isOpen
       ? `${t.fullName} ${year} expected cut-off for every category, out of ${t.totalQuestions * t.marksPerCorrect}, from the scores aspirants are sharing${t.answerKeyReleased ? ", with JKSSB's answer key" : ""}. Predict your rank. ${t.posts} posts. Updated through the day.`
       : t.early
-      ? `${t.fullName} ${year} expected cut-off: ${t.early.low} to ${t.early.high} for open merit, our early estimate. 2024 cut-off by category, women's cut-off, ${t.posts} posts and the exam pattern.`
+      ? `${t.fullName} ${year} expected cut-off: ${t.early.low} to ${t.early.high} for open merit, our early estimate${t.early.byCategory ? `, with SC, ST, OBC, RBA, ALC and EWS. Check your score now. ${t.posts} posts, exam ${t.examWhen ?? "date out"}.` : `. 2024 cut-off by category, women's cut-off, ${t.posts} posts and the exam pattern.`}`
       : `${t.fullName} ${year} expected cut-off, category-wise, from ${t.opensOn ?? "the exam day"}. Previous year cut-off, ${t.posts} posts by category and the exam pattern.`,
     canonicalPath: `/exams/${t.examSlug}/expected-cut-off`,
     keywords: [
@@ -229,6 +231,9 @@ function Locked({ exam, lists }: { exam: RankExamConfig; lists: RankExamConfig[]
   const pc = facts?.pastCutoffs;
   const pastYear = pc?.source.match(/of (20\d\d)/)?.[1] ?? "";
   const opens = new Date(exam.examDate).toLocaleDateString("en-IN", { day: "numeric", month: "long", timeZone: "Asia/Kolkata" });
+  // Only months known so far: no day to count down to.
+  const when = exam.examWhen ? `after the exam (${exam.examWhen})` : `from ${opens}, after the exam`;
+  const byCat = exam.early?.byCategory;
   const seatsOf = (t: RankExamConfig) => CATEGORIES.map((c) => (c === "OM" ? t.openSeats : t.reserved[c]?.posts ?? null));
   const multi = lists.length > 1;
   // A second post on the same exam page that has no predictor and no earlier cut-off (Photographer).
@@ -238,6 +243,8 @@ function Locked({ exam, lists }: { exam: RankExamConfig; lists: RankExamConfig[]
     { name: exam.fullName, path: `/exams/${exam.examSlug}` },
     { name: "Expected cut-off", path: `/exams/${exam.examSlug}/expected-cut-off` },
   ];
+  // The last recruitment's predictor, when this exam is named as its next one.
+  const previous = rankExams.filter((t) => liveExams[t.examSlug]?.next === exam.examSlug);
   const omPast = pc?.tables
     .map((t) => {
       const v = t.rows.find((r) => r[0] === "OM")?.[1];
@@ -247,9 +254,10 @@ function Locked({ exam, lists }: { exam: RankExamConfig; lists: RankExamConfig[]
     .join(" and ");
   const faqs = [
     ...(exam.early ? [{ q: `What will the ${shortName(exam)} cut-off be in ${year}?`, a: `Our early estimate for open merit is ${exam.early.low} to ${exam.early.high} out of ${max}. ${exam.early.why} It will change with how hard the paper is.` }] : []),
+    ...(byCat ? [{ q: `What is the category-wise ${shortName(exam)} expected cut-off ${year}?`, a: `Early ranges out of ${max}: ${CATEGORIES.map((c) => `${c} ${byCat[c][0]} to ${byCat[c][1]}`).join(", ")}. ${exam.early!.basis ?? ""}` }] : []),
     {
       q: `When will the ${shortName(exam)} expected cut-off ${year} be out?`,
-      a: `On ${opens}, after the exam. Enter your right and wrong answers in the rank predictor and the expected cut-off for every category appears here, updated through the day.`,
+      a: `${exam.examWhen ? `After the exam, which JKSSB plans for ${exam.examWhen}` : `On ${opens}, after the exam`}. Enter your right and wrong answers in the rank predictor and the expected cut-off for every category appears here, updated through the day.`,
     },
     ...(omPast ? [{ q: `What was the ${shortName(exam)} cut-off last time?`, a: `In the ${pastYear || "last"} recruitment the lowest open merit (OM) marks selected were ${omPast}, out of ${pc!.outOf}.` }] : []),
     {
@@ -290,15 +298,36 @@ function Locked({ exam, lists }: { exam: RankExamConfig; lists: RankExamConfig[]
           </>
         ) : null}
         <p className={exam.early ? "mt-4 border-t border-[hsl(var(--focus-fg)/0.18)] pt-4 text-[15.5px] font-semibold leading-snug" : "text-[19px] font-semibold leading-snug"}>
-          {exam.early ? `Every category from ${opens}, after the exam` : `Expected cut-off from ${opens}, after the exam`}
+          {byCat ? `Updated from real scores ${when}` : exam.early ? `Every category ${when}` : `Expected cut-off ${when}`}
         </p>
         <p className="mt-1.5 text-[14px] opacity-80">
           It comes from the scores candidates enter in the rank predictor{multi ? `, with a separate estimate for each list (${lists.map(listLabel).join(", ")})` : ""}.
         </p>
-        <p className="mt-3 inline-flex rounded-full bg-[hsl(var(--focus-fg)/0.12)] px-3 py-1.5 text-[13.5px] font-semibold">
-          <OpensIn iso={exam.examDate} />
-        </p>
+        {!exam.examWhen && (
+          <p className="mt-3 inline-flex rounded-full bg-[hsl(var(--focus-fg)/0.12)] px-3 py-1.5 text-[13.5px] font-semibold">
+            <OpensIn iso={exam.examDate} />
+          </p>
+        )}
       </section>
+
+      {byCat && (
+        <section className="mt-7" aria-labelledby="early-by-category">
+          <h2 id="early-by-category" className="mb-3 text-[21px]">
+            Early estimate by category
+          </h2>
+          <FactsTable columns={["Expected cut-off", "Posts"]} values={[CATEGORIES.map((c) => `${byCat[c][0]}–${byCat[c][1]}`), seatsOf(exam)]} />
+          <p className="mt-2 text-[13px] leading-5 text-[hsl(var(--muted))]">Out of {max}, if the paper has the same marks as last time. {exam.early!.basis}</p>
+        </section>
+      )}
+
+      {exam.early?.byCategory && (
+        <EarlyCheck
+          exam={{ totalQuestions: exam.totalQuestions, marksPerCorrect: exam.marksPerCorrect, negativePerWrong: exam.negativePerWrong, posts: exam.posts, appeared: exam.appeared, model: exam.model, openSeats: exam.openSeats, reserved: exam.reserved }}
+          early={exam.early.byCategory}
+          categories={exam.categories}
+          paper="the last SI paper or a full mock test"
+        />
+      )}
 
       {papersForExam(exam.examSlug).length > 0 && (
         <section className="mt-6" aria-labelledby="practise">
@@ -322,13 +351,13 @@ function Locked({ exam, lists }: { exam: RankExamConfig; lists: RankExamConfig[]
         </section>
       )}
 
-      <section className="mt-8" aria-labelledby="posts">
+      {!byCat && <section className="mt-8" aria-labelledby="posts">
         <h2 id="posts" className="mb-3 text-[21px]">
           Posts this time
         </h2>
         <FactsTable columns={multi ? lists.map(listLabel) : ["Posts"]} values={lists.map(seatsOf)} />
         {multi && <p className="mt-2 text-[13px] text-[hsl(var(--muted))]">Separate merit lists: you compete only within yours.</p>}
-      </section>
+      </section>}
 
       {others.map((t) => (
         <section key={t.label} className="mt-8" aria-labelledby="other-post">
@@ -354,6 +383,9 @@ function Locked({ exam, lists }: { exam: RankExamConfig; lists: RankExamConfig[]
           .map((t) => (
             <Row key={t.toolSlug} href={toolHref(t)} title={`${t.fullName} rank predictor`} sub={`Opens ${t.opensOn ?? "after the exam"}`} />
           ))}
+        {previous.map((t) => (
+          <Row key={t.toolSlug} href={toolHref(t)} title={`${t.fullName} ${t.examDate.slice(0, 4)} expected cut-off`} sub="The last exam: category-wise, from shared scores" />
+        ))}
         <Row href={`/exams/${exam.examSlug}`} title={`${exam.fullName} exam page`} sub="Exam date, admit card, syllabus and official notices" />
       </GroupList>
 

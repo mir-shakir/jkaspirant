@@ -1,0 +1,257 @@
+{
+ "slug": "jkp-si-2027",
+ "title": "JK Police Sub-Inspector (new recruitment)",
+ "board": "JKSSB",
+ "seoTitle": "JKPSI New Recruitment 2027: 274 SI Posts, Exam Date, Syllabus",
+ "seoDescription": "JK Police SI new recruitment: 274 posts, 244 Sub-Inspector and 30 SI Telecom (Advt 14 of 2026). Apply 22 January to 20 February 2027, exam August–September 2027. Age, syllabus, physical test and expected cut-off.",
+ "advert": {
+  "no": "14 of 2026",
+  "date": "26 Dec 2026",
+  "items": "343, 344"
+ },
+ "postsTotal": 274,
+ "postsNote": "244 Sub-Inspector and 30 Sub-Inspector (Telecommunication), UT cadre.",
+ "postTables": [
+  {
+   "label": "Sub-Inspector",
+   "counts": [
+    98,
+    21,
+    25,
+    25,
+    19,
+    9,
+    24,
+    23
+   ]
+  },
+  {
+   "label": "SI (Telecommunication)",
+   "counts": [
+    12,
+    2,
+    3,
+    3,
+    2,
+    2,
+    3,
+    3
+   ]
+  }
+ ],
+ "postList": null,
+ "pay": "Level-6C (35700-113100)",
+ "cadre": "UT",
+ "qualification": [
+  [
+   "Sub-Inspector",
+   "Bachelor's degree from a recognised university"
+  ],
+  [
+   "SI Telecommunication",
+   "4-year B.E./B.Tech in Computer Science, Electronics & Communication, Telecommunication, IT, Mechatronics, Data Science, Electrical & Electronics, AI & ML, or Cyber Security"
+  ]
+ ],
+ "age": {
+  "asOn": "1 Jan 2026",
+  "rows": [
+   [
+    "all categories",
+    "28"
+   ],
+   [
+    "in-service police",
+    "30"
+   ]
+  ],
+  "min": 18,
+  "note": "Born between 1 January 1998 and 1 January 2008. Ex-servicemen may deduct their service; the result may be up to 3 years over the limit. Persons with benchmark disabilities are not eligible for these posts."
+ },
+ "fee": [
+  [
+   "general",
+   "₹700"
+  ],
+  [
+   "SC/ST-1/ST-2/EWS",
+   "₹600"
+  ]
+ ],
+ "dates": [
+  [
+   "Applications open",
+   "22 Jan 2027"
+  ],
+  [
+   "Last date to apply",
+   "20 Feb 2027"
+  ],
+  [
+   "Exam date",
+   "August–September 2027 (JKSSB calendar 2027); exact date to be notified"
+  ],
+  [
+   "Physical test (PET/PST)",
+   "October–November 2027 (JKSSB calendar 2027); exact dates to be notified"
+  ]
+ ],
+ "status": null,
+ "pattern": null,
+ "negativeText": "One-fourth of the marks of the question for each wrong answer",
+ "syllabusNote": "To be notified",
+ "syllabus": null,
+ "expectedSyllabus": {
+  "intro": "JKSSB hasn't published the syllabus for this recruitment yet. This is its official syllabus for the last Sub-Inspector exam, held on 29 November 2026. SI Telecommunication has its own, more technical paper.",
+  "source": "JKSSB syllabus for Sub-Inspector (Home), notice of 26 December 2024",
+  "pdf": "https://jkssb.nic.in/Pdf/Syllabus_SI_Home_Department_26122024.pdf",
+  "pdfLabel": "Last SI syllabus notice (PDF)",
+  "paper": "200 marks · 100 questions · 2 hours",
+  "sections": [
+   {
+    "name": "General Intelligence & Reasoning",
+    "marks": 40,
+    "topics": [
+     "Analogies and classification",
+     "Number and figural series",
+     "Coding and decoding",
+     "Statement and conclusion",
+     "Syllogism",
+     "Venn diagrams",
+     "Space visualization",
+     "Paper folding and embedded figures",
+     "Problem solving and decision making"
+    ]
+   },
+   {
+    "name": "General Awareness",
+    "marks": 40,
+    "topics": [
+     "History, culture and geography of India and J&K",
+     "Economics and general policy",
+     "Science and scientific research",
+     "Sports",
+     "People in news",
+     "Current affairs"
+    ]
+   },
+   {
+    "name": "Quantitative Aptitude",
+    "marks": 30,
+    "topics": [
+     "Percentage",
+     "Ratio and proportion",
+     "Averages",
+     "Interest",
+     "Profit, loss and discount",
+     "Partnership",
+     "Mixture and alligation",
+     "Time and distance",
+     "Time and work"
+    ]
+   },
+   {
+    "name": "English Comprehension",
+    "marks": 30,
+    "topics": [
+     "Spot the error",
+     "Fill in the blanks",
+     "Synonyms and antonyms",
+     "Idioms and one-word substitution",
+     "Active and passive voice",
+     "Direct and indirect speech",
+     "Cloze passage",
+     "Comprehension passages"
+    ]
+   },
+   {
+    "name": "Mathematical Abilities",
+    "marks": 30,
+    "topics": [
+     "Algebra",
+     "Geometry",
+     "Mensuration",
+     "Trigonometry, heights and distances",
+     "Statistics and probability"
+    ]
+   },
+   {
+    "name": "Computer Proficiency",
+    "marks": 30,
+    "topics": [
+     "Computer basics and memory",
+     "Windows and MS Office",
+     "Internet and email",
+     "Networking",
+     "Cyber security"
+    ]
+   }
+  ]
+ },
+ "selection": [
+  "Written test (merit) + NCC bonus marks",
+  "Physical Standard Test: six times the posts in each category are called, qualifying",
+  "Physical Endurance Test: qualifying",
+  "Document verification, medical"
+ ],
+ "physical": [
+  [
+   "PST_male",
+   "Height 5'6\" min; chest 32\" unexpanded, 33.5\" expanded"
+  ],
+  [
+   "PST_female",
+   "Height 5'2\" min"
+  ],
+  [
+   "relaxation",
+   "Height relaxed by 2\" for Gorkha community / Bot tribe"
+  ],
+  [
+   "PET_male",
+   "1600 m in 6.5 min; 20 push-ups"
+  ],
+  [
+   "PET_female",
+   "1000 m in 6.5 min; shot put (4 kg) 14.5 ft in three attempts"
+  ],
+  [
+   "ex_servicemen",
+   "Same up to 30 years. Above 30 to 40: men 1600 m in 7.5 min and 16 push-ups; women 1000 m in 7.5 min and shot put 12.5 ft. Above 40: men 8.5 min and 12 push-ups; women 8.5 min and 10.5 ft"
+  ]
+ ],
+ "extras": [
+  [
+   "NCC bonus",
+   "5% of maximum marks (C certificate), 3% (B), 2% (A)"
+  ],
+  [
+   "Women",
+   "15% of posts (S.O. 288 of 2022)"
+  ]
+ ],
+ "weightage": null,
+ "pastCutoffs": null,
+ "papers": [
+  {
+   "title": "Sub-Inspector (Finance) 2024, Set A (similar level)",
+   "url": "https://jkssb.nic.in/Pdf/SET-A SUB-INSPECTOR (FINANCE) 10-03-2024.pdf"
+  },
+  {
+   "title": "Constable (Executive/Armed/IRP/SDRF) 2024, Set A (similar level)",
+   "url": "https://jkssb.nic.in/Pdf/SET-A CONSTABLE 01-12-2024_0001.pdf"
+  }
+ ],
+ "docs": [
+  {
+   "label": "Advertisement 14 of 2026 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Advertisement_Notification_14OF2026_26122026.pdf"
+  },
+  {
+   "label": "Exam calendar 2027 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Annual_Calendar_2027_24122026.pdf"
+  }
+ ],
+ "notes": [],
+ "checked": "2026-12-27",
+ "womenQuota": "15%"
+}

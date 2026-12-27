@@ -5,6 +5,8 @@ import { RankPredictor } from "@/components/rank/RankPredictor";
 import { CutoffCard } from "@/components/rank/CutoffCard";
 import { expectedCutoffs } from "@/lib/rank";
 import { getCutoffStats } from "@/lib/queries/rank";
+import { EarlyCheck } from "@/components/rank/EarlyCheck";
+import { liveExams } from "@/config/exams";
 import { OpensIn } from "@/components/rank/OpensIn";
 import { CategoryTable, PaperSection, SpreadSection } from "@/components/rank/CutoffSections";
 import { ClosedResults } from "@/components/rank/ClosedResults";
@@ -52,6 +54,14 @@ export function generateMetadata({ params }: PageProps): Metadata {
   }
   if (!exam.isOpen) {
     const opens = new Date(exam.examDate).toLocaleDateString("en-IN", { day: "numeric", month: "short", timeZone: "Asia/Kolkata" });
+    if (exam.early?.byCategory)
+      return buildMetadata({
+        title: `${exam.searchName ?? exam.fullName} Rank Predictor ${year}: Check Your Score for ${exam.posts} Posts`,
+        description: `${exam.fullName} ${year} rank predictor: enter your right and wrong answers from the last paper or a mock test and compare your score with the early expected cut-off for your category. Exam ${exam.examWhen ?? "date out"}.`,
+        canonicalPath: `/tools/${exam.toolSlug}`,
+        ogImage: `/og/rank/${exam.examSlug}`,
+        keywords: [`${exam.searchName} rank predictor ${year}`, `${exam.searchName} score calculator`, `${exam.fullName} rank predictor`],
+      });
     return buildMetadata({
       title: `${exam.fullName} Rank Predictor ${year} (Opens ${opens})`,
       description: `The ${exam.name} ${year} rank predictor opens on ${opens}, after the exam. Enter your right and wrong answers to get your score out of ${exam.totalQuestions * exam.marksPerCorrect} and expected rank for the ${exam.posts} posts, category-wise.`,
@@ -226,7 +236,9 @@ function NotOpenYet({ exam, year }: { exam: NonNullable<ReturnType<typeof getRan
   const faqs = [
     {
       q: `When does the ${exam.name} rank predictor open?`,
-      a: `On ${opens}, after the exam ends. Until then there is nothing to enter, because the answer key isn't out.`,
+      a: exam.examWhen
+        ? `With real scores, after the exam, which JKSSB plans for ${exam.examWhen}. Until then you can compare a score from the last paper or a mock test with the early estimate.`
+        : `On ${opens}, after the exam ends. Until then there is nothing to enter, because the answer key isn't out.`,
     },
     {
       q: `How is the ${exam.name} score calculated?`,
@@ -251,24 +263,39 @@ function NotOpenYet({ exam, year }: { exam: NonNullable<ReturnType<typeof getRan
 
       <section className="rounded-3xl bg-[hsl(var(--focus))] p-5 text-[hsl(var(--focus-fg))] sm:p-6" aria-labelledby="locked-title">
         <p className="flex items-center gap-2 font-mono-num text-[11px] uppercase tracking-[0.16em] opacity-75">
-          <svg viewBox="0 0 20 20" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden>
-            <rect x="4" y="9" width="12" height="8" rx="2" />
-            <path d="M7 9V6.5a3 3 0 0 1 6 0V9" />
-          </svg>
-          {exam.board} {exam.name} {year} · locked
+          {!exam.early?.byCategory && (
+            <svg viewBox="0 0 20 20" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden>
+              <rect x="4" y="9" width="12" height="8" rx="2" />
+              <path d="M7 9V6.5a3 3 0 0 1 6 0V9" />
+            </svg>
+          )}
+          {exam.board} {exam.name} {year}{exam.early?.byCategory ? "" : " · locked"}
         </p>
         <h1 id="locked-title" className="mt-3 text-[30px] leading-[1.1] sm:text-[36px]">
-          Rank predictor opens {opens}
+          {exam.early?.byCategory ? `${exam.searchName ?? exam.name} rank predictor ${year}` : `Rank predictor opens ${opens}`}
         </h1>
-        <p className="mt-2 text-[14.5px] opacity-80">After the exam ends. There&apos;s nothing to enter until then.</p>
-        <p className="mt-4 inline-flex rounded-full bg-[hsl(var(--focus-fg)/0.12)] px-3 py-1.5 text-[13.5px] font-semibold">
-          <OpensIn iso={exam.examDate} />
+        <p className="mt-2 text-[14.5px] opacity-80">
+          {exam.early?.byCategory ? `Try a score now against our early estimate. Ranks from real scores come after the exam${exam.examWhen ? `, planned for ${exam.examWhen}` : ""}.` : <>After the exam ends. There&apos;s nothing to enter until then.</>}
         </p>
+        {!exam.examWhen && (
+          <p className="mt-4 inline-flex rounded-full bg-[hsl(var(--focus-fg)/0.12)] px-3 py-1.5 text-[13.5px] font-semibold">
+            <OpensIn iso={exam.examDate} />
+          </p>
+        )}
       </section>
+
+      {exam.early?.byCategory && (
+        <EarlyCheck
+          exam={{ totalQuestions: exam.totalQuestions, marksPerCorrect: exam.marksPerCorrect, negativePerWrong: exam.negativePerWrong, posts: exam.posts, appeared: exam.appeared, model: exam.model, openSeats: exam.openSeats, reserved: exam.reserved }}
+          early={exam.early.byCategory}
+          categories={exam.categories}
+          paper="the last SI paper or a full mock test"
+        />
+      )}
 
       <section className="surface-card mt-5 p-4" aria-labelledby="how">
         <h2 id="how" className="text-[17px] leading-tight">
-          How it will work
+          {exam.early?.byCategory ? "After the exam" : "How it will work"}
         </h2>
         <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-[14.5px]">
           {steps.map((s) => (
@@ -284,7 +311,7 @@ function NotOpenYet({ exam, year }: { exam: NonNullable<ReturnType<typeof getRan
         <dl className="mt-3 divide-y text-[14.5px]">
           {(
             [
-              ["Exam", new Date(exam.examDate).toLocaleDateString("en-IN", { weekday: "short", day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Kolkata" })],
+              ["Exam", exam.examWhen ?? new Date(exam.examDate).toLocaleDateString("en-IN", { weekday: "short", day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Kolkata" })],
               ...(admit ? [["Admit card", admit]] : []),
               ["Marking", `+${exam.marksPerCorrect} right · −${exam.negativePerWrong} wrong · out of ${max} (${exam.totalQuestions} questions)`],
             ] as [string, string][]
@@ -313,7 +340,7 @@ function NotOpenYet({ exam, year }: { exam: NonNullable<ReturnType<typeof getRan
       <TelegramNudge className="mt-4" title="Get a message when it opens" sub="Exam updates, the answer key and this predictor, on Telegram" />
 
       <GroupList className="mt-6">
-        <Row href={`/exams/${exam.examSlug}/expected-cut-off`} title={`${exam.name} expected cut-off ${year}`} sub={`From ${exam.opensOn ?? "exam day"}`} />
+        <Row href={`/exams/${exam.examSlug}/expected-cut-off`} title={`${exam.name} expected cut-off ${year}`} sub={exam.early?.byCategory ? "Our early estimate, category-wise" : `From ${exam.opensOn ?? "exam day"}`} />
         {facts?.pastCutoffs && <Row href={`/exams/${exam.examSlug}/previous-cut-off`} title={`${exam.name} previous year cut-off`} sub="Category-wise, from the last final selection list" />}
         <Row href={`/exams/${exam.examSlug}`} title={`${exam.fullName} exam page`} sub="Pattern, syllabus, selection steps and official notices" />
       </GroupList>
@@ -343,6 +370,7 @@ function NotOpenYet({ exam, year }: { exam: NonNullable<ReturnType<typeof getRan
  * visitor's own saved score.
  */
 function Closed({ exam, year, snap }: { exam: NonNullable<ReturnType<typeof getRankExam>>; year: string; snap: RankSnapshot }) {
+  const next = liveExams[exam.examSlug]?.next;
   const max = exam.totalQuestions * exam.marksPerCorrect;
   const cutoffs = expectedCutoffs(exam, snap, snap.catCounts);
   const omPred = predict(exam, 0, { total: snap.total, histogram: snap.histogram, above: 0, catAbove: 0, catTotal: snap.catCounts.OM ?? 0 }, "OM");
@@ -428,6 +456,12 @@ function Closed({ exam, year, snap }: { exam: NonNullable<ReturnType<typeof getR
           ))}
         </dl>
       </section>
+
+      {next && (
+        <GroupList className="mt-5">
+          <Row href={`/exams/${next}/expected-cut-off`} title={`${liveExams[next].title}: expected cut-off`} sub={`${liveExams[next].posts} posts · ${liveExams[next].status}`} />
+        </GroupList>
+      )}
 
       <ClosedResults exam={exam} snap={snap} />
 

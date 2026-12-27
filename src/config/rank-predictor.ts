@@ -48,7 +48,9 @@ export interface RankExamConfig {
   /** Shown while closed, e.g. "29 Nov, after the exam". */
   opensOn?: string;
   /** Our open-merit range before the exam, shown on the locked expected cut-off page. Remove when the predictor opens. */
-  early?: { low: number; high: number; why: string };
+  early?: { low: number; high: number; why: string; byCategory?: Record<string, [number, number]>; basis?: string };
+  /** Set while JKSSB has given only months, e.g. "August–September 2027"; examDate is then the first day of that window. Remove it when the date comes. */
+  examWhen?: string;
   /**
    * Set when the tool has run its course (ISO date). The page then shows the frozen
    * results from src/content/rank-snapshots instead of the calculator; isOpen must be false.
@@ -427,6 +429,53 @@ export const rankExams: RankExamConfig[] = [
     uncertainty: 6,
     early: { low: 61, high: 69, why: "Open merit closed at 60.75 in 2024, when there were 502 posts. With this year's 174 posts, it would have closed near 65." },
   }),
+  {
+    toolSlug: "jkp-si-2027-rank-predictor",
+    examKey: "jkp-si-2027",
+    examSlug: "jkp-si-2027",
+    name: "Sub-Inspector (JKPSI)",
+    fullName: "JK Police Sub-Inspector",
+    searchName: "JKPSI",
+    board: "JKSSB",
+    examDate: "2027-08-01",
+    examWhen: "August–September 2027",
+    opensOn: "after the exam, August–September 2027",
+    // The last SI paper (syllabus of 26.12.2024): 100 questions x 2 marks, 0.5 off. The new syllabus is not out: check it.
+    totalQuestions: 100,
+    marksPerCorrect: 2,
+    negativePerWrong: 0.5,
+    // Advertisement 14 of 2026, Item 343: 98 + 21 + 25 + 25 + 19 + 9 + 24 + 23 = 244. Item 344 (Telecom, 30 posts) has no predictor yet.
+    posts: 244,
+    registered: 0,
+    // About as many as sat the SI paper of 29 Nov 2026 (our figure, not official).
+    appeared: 97000,
+    categories: JK_CATEGORIES,
+    openSeats: 98,
+    // `gap`s fitted so the model gives the early estimates below.
+    reserved: {
+      SC: { posts: 21, share: 0.07, gap: 13 },
+      "ST-1": { posts: 25, share: 0.08, gap: 13 },
+      "ST-2": { posts: 25, share: 0.07, gap: 5 },
+      OBC: { posts: 19, share: 0.07, gap: 3 },
+      "ALC/IB": { posts: 9, share: 0.04, gap: 8 },
+      RBA: { posts: 24, share: 0.16, gap: 2 },
+      EWS: { posts: 23, share: 0.08, gap: 10 },
+    },
+    // Worked out 27 Dec 2026 from the 692 scores shared after the SI paper of 29 Nov (rank-snapshots/jkp-si-2026.json),
+    // with these seats in place of 669: two methods gave OM 150.5 and 153.5. Redo it when the real SI cut-off is out.
+    model: { anchorScore: 152, anchorRank: 98, spread: 28, uncertainty: 15, selectionTilt: 2.25, sampleDoubt: 0.6, topBoost: 40, ignoreScoresFrom: 192 },
+    leaderboardMaxScore: 190,
+    answerKeyReleased: false,
+    patternVerified: false,
+    isOpen: false,
+    early: {
+      low: 145,
+      high: 159,
+      why: "Our estimate for the last SI exam is 142, with 267 open merit posts. This time there are 98, so the line should be higher.",
+      basis: "Worked out from the 692 scores candidates shared after the SI paper of 29 November 2026, with this recruitment's posts. The result of that exam isn't out yet; we'll update these when it is.",
+      byCategory: { OM: [145, 159], SC: [121, 135], "ST-1": [121, 135], "ST-2": [127, 141], OBC: [131, 145], "ALC/IB": [128, 142], RBA: [136, 150], EWS: [125, 139] },
+    },
+  },
 ];
 
 export function getRankExam(toolSlug: string) {
