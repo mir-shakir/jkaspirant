@@ -82,10 +82,15 @@
     "Photographer"
    ],
    "update": "jkp-constable-photographer-admit-card-2026",
-   "status": "live",
+   "status": "done",
    "lastCheck": "2026-12-28 03:03 IST: live",
    "escalatedAt": "2026-12-27 21:02",
-   "link": "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx"
+   "link": "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx",
+   "postedAt": "2026-12-28 03:08",
+   "posted": {
+    "@jkaspirant_in": 48,
+    "@JkExamSpark_jkssb": 2243
+   }
   }
  ]
 }
