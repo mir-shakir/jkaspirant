@@ -1,0 +1,302 @@
+{
+ "slug": "junior-staff-nurse",
+ "title": "Junior Staff Nurse",
+ "board": "JKSSB",
+ "seoTitle": "JKSSB Junior Staff Nurse 2027: Syllabus, Question Paper & Exam Date",
+ "seoDescription": "JKSSB Junior Staff Nurse: 48 posts (Advt 08 of 2026). Exam planned for February–March 2027. Syllabus of the last exam with marks for each section, the 2026 question paper with answers, posts by category and eligibility.",
+ "advert": {
+  "no": "08 of 2026",
+  "date": "4 Aug 2026",
+  "items": "152-159"
+ },
+ "postsTotal": 48,
+ "postsNote": "Posts are under Health Services Kashmir, by district.",
+ "postTables": [
+  {
+   "label": "All posts",
+   "counts": [
+    19,
+    1,
+    5,
+    5,
+    5,
+    3,
+    5,
+    5
+   ]
+  }
+ ],
+ "postList": [
+  [
+   "Pulwama",
+   11
+  ],
+  [
+   "Kulgam",
+   10
+  ],
+  [
+   "Baramulla",
+   8
+  ],
+  [
+   "Budgam",
+   7
+  ],
+  [
+   "Srinagar",
+   5
+  ],
+  [
+   "Kupwara",
+   4
+  ],
+  [
+   "Anantnag",
+   2
+  ],
+  [
+   "Ganderbal",
+   1
+  ]
+ ],
+ "pay": "Level-4 (25500-81100)",
+ "cadre": null,
+ "qualification": [
+  [
+   "",
+   "Matric or above with Science and a diploma in General Nursing Midwifery"
+  ]
+ ],
+ "age": {
+  "asOn": "1 Jan 2026",
+  "rows": [
+   [
+    "OM",
+    "40"
+   ],
+   [
+    "SC/ST-1/ST-2/RBA/ALC-IB/EWS/OBC",
+    "43"
+   ],
+   [
+    "PwBD",
+    "42"
+   ]
+  ],
+  "min": null,
+  "note": null
+ },
+ "fee": [
+  [
+   "general",
+   "₹600"
+  ],
+  [
+   "SC/ST-1/ST-2/EWS/PwBD",
+   "₹500"
+  ]
+ ],
+ "dates": [
+  [
+   "Applications",
+   "10 Sep 2026 – 24 Oct 2026 (closed)"
+  ],
+  [
+   "Exam date",
+   "February–March 2027 (JKSSB calendar 2027); exact date to be notified"
+  ]
+ ],
+ "status": null,
+ "pattern": null,
+ "negativeText": "One-fourth of the marks of the question for each wrong answer",
+ "syllabusNote": "To be notified",
+ "syllabus": null,
+ "expectedSyllabus": {
+  "intro": "JKSSB hasn't published the syllabus for these posts yet. This is its official syllabus for the last Junior Staff Nurse exam, held on 28 June 2026.",
+  "source": "JKSSB syllabus for Advertisement 07 of 2025, 30 August 2025",
+  "pdf": "https://jkssb.nic.in/Pdf/Syllabi_07OF2025_30082025.pdf",
+  "pdfLabel": "Syllabus notice, August 2025 (PDF)",
+  "paper": "120 marks · 2 hours",
+  "sections": [
+   {
+    "name": "Anatomy and Physiology",
+    "marks": 10,
+    "topics": [
+     "Cells, tissues and membranes",
+     "All body systems",
+     "Sense organs"
+    ]
+   },
+   {
+    "name": "Community Health Nursing I",
+    "marks": 10,
+    "topics": [
+     "Community health nursing process",
+     "Health assessment",
+     "Epidemiology",
+     "Family health care",
+     "Referral, records and minor ailments"
+    ]
+   },
+   {
+    "name": "Fundamentals of Nursing",
+    "marks": 25,
+    "topics": [
+     "Nursing process and care plan",
+     "Bed making, comfort, moving and lifting",
+     "Nutrition, elimination and safety needs",
+     "Patient assessment",
+     "Asepsis and therapeutic care",
+     "Care of the dying",
+     "Introduction to pharmacology"
+    ]
+   },
+   {
+    "name": "Nutrition",
+    "marks": 5,
+    "topics": [
+     "Introduction",
+     "Classification of food"
+    ]
+   },
+   {
+    "name": "Medical Surgical Nursing I",
+    "marks": 10,
+    "topics": [
+     "Assessment and disease mechanisms",
+     "Clinical pharmacology",
+     "Fluids, electrolytes and acid-base balance",
+     "Pain, operation theatre and surgery",
+     "Respiratory, digestive, endocrine, renal and neurological disorders",
+     "Emergency management"
+    ]
+   },
+   {
+    "name": "Paediatric Nursing",
+    "marks": 10,
+    "topics": [
+     "Newborn and healthy child",
+     "The sick child",
+     "Behavioral disorders",
+     "Congenital defects",
+     "Childhood diseases",
+     "Child welfare"
+    ]
+   },
+   {
+    "name": "Mental Health and Psychiatric Nursing",
+    "marks": 10,
+    "topics": [
+     "History and assessment",
+     "Mental disorders",
+     "Therapies and psychopharmacology",
+     "Legal aspects",
+     "Psychiatric emergencies"
+    ]
+   },
+   {
+    "name": "Medical Surgical Nursing II",
+    "marks": 10,
+    "topics": [
+     "Oncology",
+     "Breast, skin, eye and ENT disorders",
+     "Heart and blood disorders",
+     "Communicable and sexually transmitted diseases",
+     "Musculoskeletal disorders",
+     "Emergency and disaster nursing"
+    ]
+   },
+   {
+    "name": "Community Health Nursing II",
+    "marks": 10,
+    "topics": [
+     "Health system, services and planning in India",
+     "National health programmes",
+     "Demography and family welfare",
+     "Health team",
+     "Vital health statistics"
+    ]
+   },
+   {
+    "name": "Midwifery",
+    "marks": 20,
+    "topics": [
+     "Reproductive system and foetal development",
+     "Care in pregnancy, labour and puerperium",
+     "Care of the baby at birth",
+     "Complications and high-risk cases",
+     "Obstetric operations and drugs",
+     "Ethical and legal aspects"
+    ]
+   }
+  ]
+ },
+ "selection": [
+  "Written test (OMR), objective type, in English. Selection is on written marks only",
+  "Document verification"
+ ],
+ "physical": null,
+ "extras": [],
+ "weightage": null,
+ "pastCutoffs": null,
+ "lastShortlist": {
+  "held": "28 June 2026",
+  "outOf": 120,
+  "rows": [
+   [
+    "OM",
+    91.5,
+    108.75
+   ],
+   [
+    "SC",
+    77.75,
+    98.0
+   ],
+   [
+    "ST-1",
+    69.25,
+    85.0
+   ],
+   [
+    "ST-2",
+    87.25,
+    96.25
+   ],
+   [
+    "OBC",
+    88.5,
+    94.0
+   ],
+   [
+    "ALC/IB",
+    94.25,
+    98.0
+   ],
+   [
+    "RBA",
+    88.0,
+    107.5
+   ],
+   [
+    "EWS",
+    98.25,
+    98.25
+   ]
+  ]
+ },
+ "papers": [],
+ "docs": [
+  {
+   "label": "Advertisement 08 of 2026 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Advertisement_08OF2026_04082026.pdf"
+  },
+  {
+   "label": "Exam calendar 2027 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Annual_Calendar_2027_24122026.pdf"
+  }
+ ],
+ "notes": [],
+ "checked": "2026-12-27"
+}

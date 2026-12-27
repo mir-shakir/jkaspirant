@@ -1,0 +1,1567 @@
+{
+ "questions": [
+  {
+   "n": 1,
+   "section": "Sanitary Inspector",
+   "topic": "Biomedical waste",
+   "text": "Human anatomical waste (tissues, organs, body parts) should be disposed of in which color-coded container?",
+   "options": [
+    "Red container",
+    "Blue container",
+    "Yellow container",
+    "White translucent container"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 2,
+   "section": "Sanitary Inspector",
+   "topic": "Biomedical waste",
+   "text": "A sharps container should be sealed and disposed of when it is filled to what capacity?",
+   "options": [
+    "50% full",
+    "2/3rd full",
+    "3/4th full",
+    "Completely full"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 3,
+   "section": "Sanitary Inspector",
+   "topic": "Biomedical waste",
+   "text": "As per Bio-Medical Waste Management Rules, 2016, what concentration of sodium hypochlorite solution is recommended for disinfection of spills?",
+   "options": [
+    "0.5% Sodium hypochlorite",
+    "1% Sodium hypochlorite",
+    "5% Sodium hypochlorite",
+    "10% Sodium hypochlorite"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 4,
+   "section": "Sanitary Inspector",
+   "topic": "Biomedical waste",
+   "text": "As per Bio-Medical Waste Management Rules 2016, the quality specification for plastic bags used for waste collection requires:",
+   "options": [
+    "Non-chlorinated plastic bags of ≥ 20 microns thickness",
+    "Non-chlorinated plastic bags of ≥ 30 microns thickness",
+    "Non-chlorinated plastic bags of ≥ 50 microns thickness",
+    "Chlorinated plastic bags of ≥ 40 microns thickness"
+   ],
+   "answer": 0,
+   "note": "JKSSB kept A after an objection. Training material on these rules gives 50 microns (C)."
+  },
+  {
+   "n": 5,
+   "section": "Sanitary Inspector",
+   "topic": "Biomedical waste",
+   "text": "Which of the following waste items can be disposed of by incineration?\nI. Human anatomical waste\nII. Cytotoxic waste\nIII. Sharps waste\nIV. Infectious waste\nSelect the correct answer using the code given below:",
+   "options": [
+    "I, II, and IV only",
+    "II and III only",
+    "I, III, and IV only",
+    "I, II, III, and IV"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 6,
+   "section": "Sanitary Inspector",
+   "topic": "Biomedical waste",
+   "text": "Consider the following statements:\nI. Incineration is suitable for anatomical waste.\nII. Autoclaving followed by shredding is recommended for contaminated recyclable plastics.\nIII. Glass implants are discarded in White containers.\nIV. Soiled waste contaminated with blood belongs to Yellow category.\nChoose the correct answer.",
+   "options": [
+    "I, II and IV only",
+    "II and III only",
+    "I and IV only",
+    "All are correct"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 7,
+   "section": "Sanitary Inspector",
+   "topic": "Disaster management",
+   "text": "The START (Simple Triage and Rapid Treatment) triage system in mass casualty incidents uses which of the following parameters to categorize victims?",
+   "options": [
+    "Pulse, Pupils, Pain response",
+    "Respirations, Perfusion, Mental status",
+    "Blood pressure, Temperature, Oxygen saturation",
+    "Glasgow Coma Scale, Heart rate, Respiratory rate"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 8,
+   "section": "Sanitary Inspector",
+   "topic": "Disaster management",
+   "text": "The 'Golden Hour' concept in disaster management refers to:",
+   "options": [
+    "The first 60 minutes after injury during which prompt treatment significantly increases survival",
+    "The first 24 hours after a disaster when rescue operations should begin",
+    "The time taken for the first response team to arrive at the disaster site",
+    "The period of disaster preparedness training"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 9,
+   "section": "Sanitary Inspector",
+   "topic": "Disaster management",
+   "text": "In a mass casualty triage, a patient with an open femur fracture, bleeding controlled with tourniquet, vital signs stable, and alert mental status should be assigned which triage category?",
+   "options": [
+    "Immediate (Red)",
+    "Delayed (Yellow)",
+    "Minor (Green)",
+    "Expectant (Black)"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 10,
+   "section": "Sanitary Inspector",
+   "topic": "Disaster management",
+   "text": "During a chemical disaster, multiple victims present with excessive salivation, lacrimation, urination, defecation, and miosis. The likely causative agent is:",
+   "options": [
+    "Chlorine gas",
+    "Cyanide",
+    "Carbon monoxide",
+    "Organophosphate compounds"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 11,
+   "section": "Sanitary Inspector",
+   "topic": "Disaster management",
+   "text": "A patient presents after a building collapse with burns on the entire anterior chest, anterior right arm, and anterior right leg. Using the Rule of Nines, the estimated total body surface area burned is:",
+   "options": [
+    "27%",
+    "36%",
+    "18%",
+    "22.5%"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 12,
+   "section": "Sanitary Inspector",
+   "topic": "Disaster management",
+   "text": "The Disaster Management Act 2005 established the National Disaster Response Force (NDRF) for specialized disaster response. The NDRF functions under the:",
+   "options": [
+    "Ministry of Home Affairs",
+    "Ministry of Defence",
+    "Ministry of Health and Family Welfare",
+    "Ministry of Environment and Forests"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 13,
+   "section": "Sanitary Inspector",
+   "topic": "Water and sanitation",
+   "text": "According to the CPHEEO manual, the minimum self-cleansing velocity in a sanitary sewer designed to flow full is typically:",
+   "options": [
+    "0.3 m/s",
+    "0.6 m/s",
+    "0.8 m/s",
+    "1.2 m/s"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 14,
+   "section": "Sanitary Inspector",
+   "topic": "Water and sanitation",
+   "text": "The \"Threshold Odour Number\" (TON) is a physical parameter for water quality. It is determined by:",
+   "options": [
+    "Direct sensory evaluation without dilution",
+    "The maximum dilution of a sample with odour-free water at which the odour is just detectable",
+    "The total volume of sample required to neutralize a standard odour-producing agent",
+    "A chemical test measuring hydrogen sulphide concentration"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 15,
+   "section": "Sanitary Inspector",
+   "topic": "Water and sanitation",
+   "text": "According to IS 10500:2012, consider the following statements regarding total hardness (as CaCO₃) in drinking water:\nStatement-I: The acceptable limit is 200 mg/L, and the permissible limit in the absence of an alternate source is 600 mg/L.\nStatement-II: The primary health concern associated with exceeding the permissible limit is methemoglobinemia (Blue Baby Syndrome).\nStatement-III: Operational problems such as scaling, encrustation of pipes, and formation of kidney stones (urolithiasis) are associated with long-term consumption of water with hardness exceeding the permissible limit.\nChoose the most appropriate option from the following:",
+   "options": [
+    "Statement I and III are correct, and Statement II is incorrect.",
+    "Statement I and II are correct, and Statement III is incorrect.",
+    "Statement I is correct, but Statement II and III are incorrect.",
+    "Statement II is correct, but Statement I and III are incorrect."
+   ],
+   "answer": 0
+  },
+  {
+   "n": 16,
+   "section": "Sanitary Inspector",
+   "topic": "Water and sanitation",
+   "text": "For a city with narrow, congested lanes where door-to-door collection by motorized vehicles is impossible, the Municipal Solid Waste (Management & Handling) Rules recommend which primary collection system?",
+   "options": [
+    "Large communal bins placed at street corners for self-deposition",
+    "A bell-ringing system for a tractor-trailer",
+    "A tricycle or handcart system with multiple containers for segregated waste, with a defined transfer point",
+    "Direct discharge of household waste into open drains"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 17,
+   "section": "Sanitary Inspector",
+   "topic": "Water and sanitation",
+   "text": "What is the significance of the presence of Bacillus cereus in a water sample that has passed a standard coliform test?",
+   "options": [
+    "It confirms the water is safe for all purposes",
+    "It signifies the presence of heavy metal contamination",
+    "It is a definitive indicator of fecal contamination from animals",
+    "It indicates resistance to chlorination and a risk of gastroenteritis even in coliform-free water"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 18,
+   "section": "Sanitary Inspector",
+   "topic": "Water and sanitation",
+   "text": "Chlorine demand of a well water sample is found to be 1.8 mg/L. To achieve a combined residual chlorine level of 0.5 mg/L after 60 minutes of contact time for disinfection at a household level, what dose of bleaching powder (containing 30% available chlorine) must be added to 1000 litres of water?",
+   "options": [
+    "2.3 grams",
+    "7.67 grams",
+    "4.3 grams",
+    "23.0 grams"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 19,
+   "section": "Sanitary Inspector",
+   "topic": "Water and sanitation",
+   "text": "In a standard multiple-tube fermentation test for coliforms, a \"Presumptive Positive\" result is indicated by:",
+   "options": [
+    "Growth of specific colonies on EMB agar",
+    "Formation of acid and gas in lactose broth within 48 hours at 35°C",
+    "Presence of a red ring after addition of Kovac's reagent to tryptone water",
+    "Absence of any change in a brilliant green bile broth tube"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 20,
+   "section": "Sanitary Inspector",
+   "topic": "Non-communicable diseases",
+   "text": "According to the Population Based Screening Framework by the Government of India for Non-Communicable Diseases, the \"Oral Glucose Tolerance Test\" (OGTT) is the confirmatory test for diabetes. It is specifically recommended for which group?",
+   "options": [
+    "Individuals with a random blood glucose value between 140-200 mg/dL during initial screening",
+    "All individuals above 30 years as the primary screening tool",
+    "Only individuals with a fasting blood glucose >126 mg/dL",
+    "All diagnosed hypertensives regardless of their blood glucose level"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 21,
+   "section": "Sanitary Inspector",
+   "topic": "Non-communicable diseases",
+   "text": "As per the Indian Hypertension Control Initiative (IHCI) guidelines, what is the first-line drug protocol for initiating pharmacological treatment in an uncomplicated hypertensive patient?",
+   "options": [
+    "A calcium channel blocker (e.g., Amlodipine) as monotherapy",
+    "A combination of thiazide diuretic and potassium sparing diuretics (e.g., Spironolactone)",
+    "A combination of an Angiotensin-Converting Enzyme inhibitor and a beta-blocker",
+    "A fixed-dose combination of a long-acting calcium channel blocker and a long-acting Angiotensin-Converting Enzyme inhibitor/ Angiotensin Receptor Blockers"
+   ],
+   "answer": 3,
+   "note": "JKSSB kept D after an objection. IHCI's state protocols start with amlodipine alone (A)."
+  },
+  {
+   "n": 22,
+   "section": "Sanitary Inspector",
+   "topic": "Non-communicable diseases",
+   "text": "In hypertensive patients, the presence of microalbuminuria is an early marker of target organ damage. What is the clinical significance of microalbuminuria in this context?",
+   "options": [
+    "It is a definitive sign of liver cirrhosis",
+    "It predicts the onset of diabetic retinopathy but has no relation to cardiovascular risk",
+    "It is a benign finding with no long-term significance",
+    "It is an early indicator of hypertensive nephropathy and an independent predictor of cardiovascular events"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 23,
+   "section": "Sanitary Inspector",
+   "topic": "Non-communicable diseases",
+   "text": "Under the NPCBVI, school eye screening programmes are a key strategy for the prevention of blindness due to uncorrected refractive errors. The recommended standard of visual acuity for screening a child in the age group of 6-9 years is:",
+   "options": [
+    "6/60 in one eye",
+    "6/12 in one eye",
+    "6/9 in the better eye",
+    "6/6 in both eyes"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 24,
+   "section": "Sanitary Inspector",
+   "topic": "Non-communicable diseases",
+   "text": "The Diabetes in Pregnancy Study Group India recommends a specific, simplified single-step test for the screening of Gestational Diabetes Mellitus in the community setting, which is:",
+   "options": [
+    "Fasting plasma glucose",
+    "HbA1c estimation",
+    "A 75-gram glucose load given regardless of the fasting state, and measuring a single 2-hour plasma glucose value",
+    "A 100-gram Oral Glucose Tolerance Test done after an overnight fast, measuring fasting and 2-hour values"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 25,
+   "section": "Sanitary Inspector",
+   "topic": "Non-communicable diseases",
+   "text": "The \"ischemic core\" in an acute arterial occlusion is defined as the brain tissue where:",
+   "options": [
+    "Electrical function is absent but membrane integrity is preserved",
+    "Cerebral blood flow is reduced to 20-25 mL/100g/min",
+    "Cerebral blood flow falls below 8-10 mL/100g/min, resulting in irreversible membrane failure",
+    "Cerebral blood flow is normal but glucose extraction is impaired"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 26,
+   "section": "Sanitary Inspector",
+   "topic": "Non-communicable diseases",
+   "text": "The most common site for a hypertensive intracerebral hemorrhage is the:",
+   "options": [
+    "Putamen and external capsule",
+    "Occipital lobe",
+    "Frontal lobe",
+    "Corpus callosum"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 27,
+   "section": "Sanitary Inspector",
+   "topic": "Communicable diseases",
+   "text": "A village reports a sudden outbreak of acute diarrheal disease affecting nearly 40% of the population within 48 hours. All affected individuals attended a wedding feast. This epidemiological pattern is most suggestive of which mode of transmission?",
+   "options": [
+    "Propagated epidemic through direct contact",
+    "Common-vehicle, point-source exposure",
+    "Vector-borne transmission via mechanical spread",
+    "Slow, modern epidemic through multiple vehicles"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 28,
+   "section": "Sanitary Inspector",
+   "topic": "Immunization",
+   "text": "As per the current Universal Immunization Programme (UIP) in India, the booster dose of Diphtheria, Pertussis, and Tetanus (DPT) is given at:",
+   "options": [
+    "10 weeks",
+    "14 weeks",
+    "9-12 months",
+    "16-24 months"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 29,
+   "section": "Sanitary Inspector",
+   "topic": "Immunization",
+   "text": "In the immunization cold chain system, the Oral Polio Vaccine (OPV) and the Measles-Rubella (MR) vaccine are sensitive to heat and must be stored at specific temperature ranges at the PHC level. The correct temperature for their long-term storage in the Ice-Lined Refrigerator (ILR) is:",
+   "options": [
+    "+2°C to +8°C",
+    "0°C to +4°C",
+    "-15°C to -25°C",
+    "- 40°C"
+   ],
+   "answer": 0,
+   "note": "Answer changed in JKSSB's final answer key."
+  },
+  {
+   "n": 30,
+   "section": "Sanitary Inspector",
+   "topic": "Immunization",
+   "text": "A newborn baby acquires temporary protection against measles from its mother. This transfer of maternal IgG antibodies across the placenta is an example of:",
+   "options": [
+    "Natural active immunity",
+    "Artificial active immunity",
+    "Artificial passive immunity",
+    "Natural passive immunity"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 31,
+   "section": "Sanitary Inspector",
+   "topic": "Immunization",
+   "text": "Tetanus toxoid is produced by treating the tetanus exotoxin with formaldehyde. This process converts the toxin into a harmless but immunogenic form called a toxoid. This type of vaccination induces:",
+   "options": [
+    "Active immunity against the organism's capsule",
+    "Active immunity against the exotoxin",
+    "Passive immunity against the spores",
+    "Natural passive immunity against the toxin"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 32,
+   "section": "Sanitary Inspector",
+   "topic": "Disinfection and sterilization",
+   "text": "In a primary health centre, a surgical scalpel for incision and drainage of an abscess is best reprocessed by:",
+   "options": [
+    "High-level disinfection with 2% glutaraldehyde",
+    "Intermediate-level disinfection with 0.5% chlorine solution",
+    "Low-level disinfection with 70% isopropyl alcohol",
+    "Sterilization by autoclaving"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 33,
+   "section": "Sanitary Inspector",
+   "topic": "Disinfection and sterilization",
+   "text": "Which of the following disinfectants is reliably sporicidal and is used as the liquid chemical sterilant of choice for heat-sensitive semi-critical equipment like endoscopes, requiring a contact time of 6-10 hours?",
+   "options": [
+    "70% Isopropyl alcohol",
+    "Povidone-iodine (10% solution)",
+    "Chlorhexidine gluconate (4% solution)",
+    "2% Activated Glutaraldehyde (Cidex)"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 34,
+   "section": "Sanitary Inspector",
+   "topic": "Disinfection and sterilization",
+   "text": "The primary difference between an antiseptic and a disinfectant is that an antiseptic is:",
+   "options": [
+    "More concentrated and sporicidal",
+    "Applied to living tissues to inhibit or destroy microorganisms",
+    "Used only on medical devices, not on surfaces",
+    "Effective only against Gram-negative bacteria"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 35,
+   "section": "Sanitary Inspector",
+   "topic": "Vector control",
+   "text": "The Integrated Vector Management approach for controlling Aedes aegypti (dengue/chikungunya vector) in an urban slum emphasizes multiple strategies. Which of the following is an example of environmental management for vector control?",
+   "options": [
+    "Introduction of larvivorous fish (Gambusia) in water bodies",
+    "Fogging with pyrethrum extract to kill adult mosquitoes",
+    "Distribution of Insecticide-Treated Bed Nets",
+    "Source reduction by draining stagnant water, covering water containers, and proper solid waste disposal."
+   ],
+   "answer": 3
+  },
+  {
+   "n": 36,
+   "section": "Sanitary Inspector",
+   "topic": "Communicable diseases",
+   "text": "The Iceberg Phenomenon in infectious diseases refers to the large number of subclinical (unapparent) infections in the community compared to the tip of the iceberg which represents clinical cases. This concept is best demonstrated for which of the following diseases?",
+   "options": [
+    "Tetanus",
+    "Poliomyelitis",
+    "Rabies",
+    "Cutaneous Anthrax"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 37,
+   "section": "Sanitary Inspector",
+   "topic": "Communicable diseases",
+   "text": "The practice of open defecation leads to the contamination of soil. Which of the following diseases is transmitted when filariform larvae from fecally contaminated soil penetrate the intact skin of a person walking barefoot?",
+   "options": [
+    "Ascariasis",
+    "Hookworm infection (Ancylostomiasis)",
+    "Guinea worm disease (Dracunculiasis)",
+    "Enterobiasis (Pinworm infection)"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 38,
+   "section": "Sanitary Inspector",
+   "topic": "Water and sanitation",
+   "text": "Consider the following statements regarding the technical definitions under the Swachh Bharat Mission (Gramin) Phase II:\nStatement-I: An ODF (Open Defecation Free) village is defined as one where every household has constructed a toilet, regardless of whether it is being used or not.\nStatement-II: An ODF Plus village is one that has sustained its ODF status and has implemented either solid waste management or liquid waste management systems, ensuring a visually clean environment.\nStatement-III: An ODF Plus Plus (Model) village is one where the entire population exclusively uses community toilet complexes and has no household toilets.\nWhich of the above statements is/are correct?",
+   "options": [
+    "Statement I only",
+    "Statement II only",
+    "Statement I and III only",
+    "Statement I, II, and III"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 39,
+   "section": "Sanitary Inspector",
+   "topic": "Vector control",
+   "text": "The Integrated Vector Management strategy for controlling Anopheles culicifacies, the primary rural malaria vector in India, emphasizes Indoor Residual Spraying (IRS) because this vector is:",
+   "options": [
+    "Exophagic and exophilic",
+    "Endophagic and endophilic",
+    "Active only during daytime",
+    "A permanent water breeder"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 40,
+   "section": "Sanitary Inspector",
+   "topic": "Vector control",
+   "text": "An ASHA worker is conducting a household survey to identify mosquito breeding sites. She finds a container with clean, clear water in a discarded tyre in the backyard, containing larvae that hang at an angle just below the water surface with a short siphon tube. This is diagnostic of:",
+   "options": [
+    "Anopheles stephensi",
+    "Culex quinquefasciatus",
+    "Aedes aegypti",
+    "Mansonia uniformis"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 41,
+   "section": "Sanitary Inspector",
+   "topic": "Anatomy and physiology",
+   "text": "Which type of epithelium is specialized to withstand mechanical stress and distension and is found lining the urinary bladder?",
+   "options": [
+    "Simple squamous epithelium",
+    "Stratified squamous keratinized epithelium",
+    "Transitional epithelium",
+    "Simple columnar ciliated epithelium"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 42,
+   "section": "Sanitary Inspector",
+   "topic": "Anatomy and physiology",
+   "text": "The part of the nervous system that carries motor commands from the central nervous system to skeletal muscles, allowing voluntary movement, is the:",
+   "options": [
+    "Autonomic nervous system",
+    "Somatic nervous system",
+    "Sympathetic division",
+    "Parasympathetic division"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 43,
+   "section": "Sanitary Inspector",
+   "topic": "Anatomy and physiology",
+   "text": "Match the following tissues with their characteristic function or location.\nColumn-A (Tissue Type)\ni. Stratified Squamous Epithelium (Non-Keratinized)\nii. Areolar (Loose) Connective Tissue\niii. Hyaline Cartilage\niv. Pseudo-stratified Ciliated Columnar Epithelium\nColumn-B (Function/Location)\na) Lining of the trachea and bronchi\nb) Lines the mouth, esophagus, and vagina\nc) Binds skin to underlying muscles, packing tissue\nd) Forms the costal cartilages and embryonic skeleton\nOptions:",
+   "options": [
+    "i - a, ii - c, iii - b, iv - d",
+    "i - b, ii - d, iii - a, iv - c",
+    "i - c, ii - a, iii - d, iv - b",
+    "i - b, ii - c, iii - d, iv - a"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 44,
+   "section": "Sanitary Inspector",
+   "topic": "Anatomy and physiology",
+   "text": "Match the bone with its correct morphological classification.\nColumn-A (Bone)\ni. Humerus\nii. Frontal bone\niii. Carpal bones (Wrist)\niv. Vertebra\nColumn-B (Classification)\na) Short bone\nb) Irregular bone\nc) Long bone\nd) Flat bone\nMatch the correct pair:",
+   "options": [
+    "i - c, ii - d, iii - a, iv - b",
+    "i - a, ii - d, iii - b, iv - c",
+    "i - d, ii - a, iii - c, iv - b",
+    "i - b, ii - c, iii - d, iv - a"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 45,
+   "section": "Sanitary Inspector",
+   "topic": "Anatomy and physiology",
+   "text": "A muscle that appears striated under the microscope but is under involuntary control is:",
+   "options": [
+    "Skeletal muscle",
+    "Smooth muscle",
+    "Multi-unit smooth muscle",
+    "Cardiac muscle"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 46,
+   "section": "Sanitary Inspector",
+   "topic": "Anatomy and physiology",
+   "text": "Which cells of the gastric glands secrete hydrochloric acid, which is essential for the activation of pepsinogen and provides an acidic pH in the stomach?",
+   "options": [
+    "Chief (Peptic) cells",
+    "Parietal (Oxyntic) cells",
+    "G-cells",
+    "Mucus neck cells"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 47,
+   "section": "Sanitary Inspector",
+   "topic": "Anatomy and physiology",
+   "text": "The normal Glomerular Filtration Rate (GFR) in a healthy adult human is approximately:",
+   "options": [
+    "50 mL/min",
+    "125 mL/min",
+    "500 mL/min",
+    "1.5 L/min"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 48,
+   "section": "Sanitary Inspector",
+   "topic": "Anatomy and physiology",
+   "text": "The neurotransmitter released at the neuromuscular junction that binds to nicotinic receptors on the motor end plate, initiating skeletal muscle contraction, is:",
+   "options": [
+    "Dopamine",
+    "Norepinephrine",
+    "Acetylcholine",
+    "Serotonin"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 49,
+   "section": "Sanitary Inspector",
+   "topic": "Anatomy and physiology",
+   "text": "Match the physiological process in Column-A with its primary anatomical site in Column-B.\nColumn-A (Physiological Process)\ni. Glomerular Filtration\nii. Major reabsorption of nutrients (glucose, amino acids)\niii. Action of ADH (water reabsorption)\niv. External gas exchange (O₂ and CO₂)\nColumn-B (Primary Anatomical Site)\na) Distal Convoluted Tubule and Collecting Duct\nb) Renal Corpuscle (Bowman's capsule)\nc) Alveoli of lungs\nd) Proximal Convoluted Tubule (PCT)\nMatch the correct pair:",
+   "options": [
+    "i - b, ii - d, iii - a, iv - c",
+    "i - d, ii -a, iii - b, iv - c",
+    "i - c, ii - d, iii - b, iv - a",
+    "i - b, ii - a, iii - d, iv - c"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 50,
+   "section": "Sanitary Inspector",
+   "topic": "Anatomy and physiology",
+   "text": "Match the hormone in Column-A with the gland that secretes it in Column-B.\nColumn-A (Hormone)\ni. Aldosterone\nii. Melatonin\niii. Epinephrine (Adrenaline)\niv. Calcitonin\nColumn-B (Endocrine Gland)\na) Adrenal Medulla\nb) Thyroid Gland\nc) Adrenal Cortex (Zona Glomerulosa)\nd) Pineal Gland\nMatch the correct pair:",
+   "options": [
+    "i - d, ii - b, iii - a, iv - c",
+    "i - b, ii -a, iii - c, iv - d",
+    "i - c, ii - d, iii - b, iv - a",
+    "i - c, ii - d, iii - a, iv - b"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 51,
+   "section": "Sanitary Inspector",
+   "topic": "Anatomy and physiology",
+   "text": "The most important and abundant buffer system in the blood plasma and interstitial fluid, which is also a major physiological buffer against acute metabolic acidosis, is the:",
+   "options": [
+    "Phosphate buffer system",
+    "Protein buffer system",
+    "Bicarbonate buffer system",
+    "Ammonia buffer system"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 52,
+   "section": "Sanitary Inspector",
+   "topic": "Nutrition",
+   "text": "The physiological fuel values (Atwater factors) of carbohydrates, proteins, and fats are 4 kcal/g, 4 kcal/g, and 9 kcal/g respectively. However, the \"net\" or actual physiological energy available from protein is lower when used as an energy source. This is primarily due to:",
+   "options": [
+    "Incomplete digestion and absorption of dietary protein",
+    "The energy cost of converting ammonia to urea in the liver for excretion",
+    "Energy lost as heat through the Specific Dynamic Action (SDA) of protein",
+    "The lower oxygen consumption required to metabolize amino acids"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 53,
+   "section": "Sanitary Inspector",
+   "topic": "Nutrition",
+   "text": "Linoleic acid (omega-6) and Alpha-linolenic acid (omega-3) are Essential Fatty Acids (EFAs) that cannot be synthesized de novo by the human body. Which of the following oils is a particularly rich source of Alpha-linolenic acid (Omega-3) and is traditionally promoted in India?",
+   "options": [
+    "Coconut oil",
+    "Palm oil",
+    "Sunflower oil",
+    "Mustard oil"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 54,
+   "section": "Sanitary Inspector",
+   "topic": "Nutrition",
+   "text": "Dietary iron exists in two forms: Haem (from animal sources) and Non-Haem (from plant sources). The absorption of non-haem iron is significantly enhanced by the simultaneous intake of:",
+   "options": [
+    "Phytates (present in bran and whole cereals)",
+    "Oxalates (present in spinach)",
+    "Ascorbic acid",
+    "Calcium"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 55,
+   "section": "Sanitary Inspector",
+   "topic": "Nutrition",
+   "text": "Certain foods contain naturally occurring substances called goitrogens, which interfere with iodine uptake by the thyroid gland. Which of the following commonly consumed foods in India is a known source of goitrogens?",
+   "options": [
+    "Rice",
+    "Wheat",
+    "Cassava (Tapioca)",
+    "Pulses (Lentils)"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 56,
+   "section": "Sanitary Inspector",
+   "topic": "Nutrition",
+   "text": "In a child with clinical features of marasmus, which of the following laboratory findings is most characteristically normal, distinguishing it biochemically from Kwashiorkor?",
+   "options": [
+    "Serum albumin concentration",
+    "Blood glucose level",
+    "Serum potassium concentration",
+    "Hemoglobin level"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 57,
+   "section": "Sanitary Inspector",
+   "topic": "Nutrition",
+   "text": "Pellagra is a deficiency disease caused by a lack of niacin (Vitamin B3) or its precursor tryptophan. Which staple diet, historically common in certain parts of the world, is most associated with primary pellagra due to its low niacin and tryptophan content?",
+   "options": [
+    "Maize based diet",
+    "Wheat-based diet",
+    "Rice-based diet",
+    "Potato-based diet"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 58,
+   "section": "Sanitary Inspector",
+   "topic": "Nutrition",
+   "text": "Pernicious anemia, a specific cause of Vitamin B12 deficiency, is characterized by a lack of Intrinsic Factor. Which specific cells of the gastric mucosa are destroyed in this autoimmune condition?",
+   "options": [
+    "Chief cells (Peptic cells)",
+    "G-cells (Gastrin secreting cells)",
+    "Mucus neck cells",
+    "Parietal cells (Oxyntic cells)"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 59,
+   "section": "Sanitary Inspector",
+   "topic": "Food safety",
+   "text": "A health worker suspects that turmeric powder is adulterated with lead chromate to enhance its yellow color. A simple bedside/field test to detect this adulteration involves:",
+   "options": [
+    "Adding a few drops of iodine solution - turns blue-black",
+    "Rubbing the dry powder on white cloth - leaves a yellow stain",
+    "Dissolving the sample in water, adding a few drops of concentrated hydrochloric acid, and heating - the solution turns magenta/pink",
+    "Biting the grain - feels gritty between the teeth"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 60,
+   "section": "Sanitary Inspector",
+   "topic": "Food safety",
+   "text": "Consumption of unrefined mustard oil adulterated with Argemone mexicana (Mexican poppy seed oil) leads to a serious public health condition characterized by:",
+   "options": [
+    "Acute liver failure (Hepatic veno-occlusive disease)",
+    "Epidemic dropsy",
+    "Lathyrism",
+    "Cardiac arrhythmias and sudden death"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 61,
+   "section": "Sanitary Inspector",
+   "topic": "Water and sanitation",
+   "text": "For a well-maintained public swimming pool, the recommended free residual chlorine level, which is bactericidal and viricidal, is generally maintained between:",
+   "options": [
+    "0.1 - 0.2 mg/L",
+    "1.0 - 1.5 mg/L",
+    "5.0 - 10.0 mg/L",
+    "10.0 - 20.0 mg/L"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 62,
+   "section": "Sanitary Inspector",
+   "topic": "Hospital infection control",
+   "text": "A Surgical Site Infection (SSI) that develops in a patient after an abdominal surgery, with organisms traced back to the patient's own skin flora (e.g., Staphylococcus aureus from the nares) entering the wound during surgery, is classified as:",
+   "options": [
+    "Exogenous cross-infection",
+    "Endogenous auto-infection",
+    "Environmental infection from the Operating Theatre air",
+    "Fomite-borne infection from surgical instruments"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 63,
+   "section": "Sanitary Inspector",
+   "topic": "Hospital infection control",
+   "text": "High-touch surfaces in an Intensive Care Unit (ICU), such as bed rails, ventilator control panels, and IV pump touchscreens, require frequent cleaning and disinfection. According to standard infection control protocols, the recommended frequency for cleaning and disinfecting these surfaces is:",
+   "options": [
+    "Once daily in the morning",
+    "At the end of each nursing shift (every 8-12 hours)",
+    "Only when the patient is discharged (terminal cleaning)",
+    "Multiple times per shift, at least every 4-6 hours, and whenever visibly soiled"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 64,
+   "section": "Sanitary Inspector",
+   "topic": "Biomedical waste",
+   "text": "A hospital's laboratory generates highly infectious liquid waste containing viable cultures of Mycobacterium tuberculosis and concentrated sputum samples. According to the BMW Rules, 2016, the mandatory pre-treatment of this liquid waste before discharge into the hospital Effluent Treatment Plant (ETP) is:",
+   "options": [
+    "Dilution with copious amounts of tap water",
+    "Filtration through a 0.2-micron filter",
+    "Chemical disinfection or autoclaving to achieve complete sterilization",
+    "Passing through a grease trap"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 65,
+   "section": "Sanitary Inspector",
+   "topic": "Food safety",
+   "text": "During a routine post-mortem inspection in a sheep slaughterhouse, the veterinary inspector finds multiple fluid-filled cysts in the liver and lungs of the carcass. This condition is most likely caused by the larval stage of which parasite?",
+   "options": [
+    "Echinococcus granulosus",
+    "Fasciola hepatica",
+    "Taenia saginata",
+    "Trichinella spiralis"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 66,
+   "section": "Sanitary Inspector",
+   "topic": "Food safety",
+   "text": "Under the Food Safety and Standards Act, 2006, all Food Business Operators (FBOs), including eating establishments, must be licensed or registered with FSSAI. A small roadside dhaba with an annual turnover of less than Rs. 12 lakhs falls under the category requiring:",
+   "options": [
+    "Central License from FSSAI, New Delhi",
+    "State License from the State Food Safety Authority",
+    "Basic Registration from the Designated Officer/Registering Authority",
+    "No license or registration is required for petty food business operators"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 67,
+   "section": "Sanitary Inspector",
+   "topic": "Food safety",
+   "text": "According to the FSSAI regulations on hygienic practices, food handlers in an eating establishment must undergo a medical examination at specified intervals to rule out communicable diseases transmissible through food. The mandatory periodicity for this medical fitness check-up is:",
+   "options": [
+    "Once in a lifetime when applying for a food handler card",
+    "Once every year (annual check-up)",
+    "Every five years",
+    "Only when the food handler complains of being sick"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 68,
+   "section": "Sanitary Inspector",
+   "topic": "Food safety",
+   "text": "The \"Temperature Danger Zone\" (TDZ) is the range of temperatures in which pathogenic bacteria multiply most rapidly in perishable food. According to FSSAI Food Safety Display (FSD) guidelines for eating establishments, hot food must be held for service at a temperature above:",
+   "options": [
+    "30°C",
+    "45°C",
+    "60°C",
+    "100°C"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 69,
+   "section": "Sanitary Inspector",
+   "topic": "Food safety",
+   "text": "The per-animal water requirement for a well-equipped, modern sheep/goat slaughterhouse (for slaughter, evisceration, washing of carcass, and cleaning of premises) is significantly higher than the requirement for domestic use. The CPHEEO manual recommends a minimum water supply of approximately:",
+   "options": [
+    "10-20 liters per animal",
+    "50-100 liters per animal",
+    "200-500 liters per animal",
+    "1500-2000 liters per animal"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 70,
+   "section": "Sanitary Inspector",
+   "topic": "Hospital infection control",
+   "text": "A hospital designs an Airborne Infection Isolation Room (AIIR) for a patient with active, infectious pulmonary tuberculosis. The engineering specification for the ventilation system of this room, compared to the adjacent corridor, requires:",
+   "options": [
+    "Positive air pressure in the room relative to the corridor",
+    "Neutral air pressure (equal pressure)",
+    "Negative air pressure in the room, and direct exhaust to the outside away from any air intakes",
+    "Sealed room with no ventilation"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 71,
+   "section": "Sanitary Inspector",
+   "topic": "Maternal and child health",
+   "text": "According to the Maternal Health guidelines under NHM, the primary goal of focused antenatal care is:",
+   "options": [
+    "To identify high-risk pregnancies and provide intensive follow-up",
+    "To promote institutional delivery by providing a cash incentive only",
+    "To provide a minimum of 4 ANC visits, tetanus immunization, IFA supplementation, and identification of complications in every pregnancy through a holistic, woman-centered approach",
+    "To perform an ultrasound in every trimester"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 72,
+   "section": "Sanitary Inspector",
+   "topic": "Maternal and child health",
+   "text": "A 22-year-old primigravida reports at 16 weeks of pregnancy for her first ANC visit. She has no history of any TT immunization and her childhood TT/DPT status is unknown. According to the National Immunization Schedule for pregnant women, the recommended TT schedule for her is:",
+   "options": [
+    "Single dose of TT at this visit",
+    "Two doses of TT: one now (TT1) and the second (TT2) after 4 weeks, with a booster (TT Booster) in any subsequent pregnancy within 3 years",
+    "No TT is required if she will deliver in a hospital",
+    "A single booster dose of Tdap (Tetanus, reduced diphtheria, acellular pertussis) is now preferred over TT"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 73,
+   "section": "Sanitary Inspector",
+   "topic": "Maternal and child health",
+   "text": "The Ministry of Health and Family Welfare, under the Home-Based Newborn Care (HBNC) and Home-Based Postnatal Care (HBPNC) programs, has specified a schedule of home visits by ASHAs for the mother and newborn. For an institutional delivery with a normal, healthy mother and baby discharged after 48 hours, the recommended schedule of additional ASHA home visits during the first 6 weeks is:",
+   "options": [
+    "Only one visit at the end of 6 weeks",
+    "Visits on days 3, 7, 14, 21, 28, and 42 post-delivery",
+    "Visits on days 5, 10, 15, and 30 only",
+    "Visits only if the mother calls the ASHA with a complaint"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 74,
+   "section": "Sanitary Inspector",
+   "topic": "Immunization",
+   "text": "The Rotavirus vaccine, introduced under the Universal Immunization Programme (UIP) in India to prevent severe dehydrating diarrhoea in infants, is an orally administered, live attenuated vaccine. The recommended schedule for the Rotavirus vaccine (RVV, 5 drops per dose) in the UIP is:",
+   "options": [
+    "Single dose at 6 weeks",
+    "Three doses at 10, 14 weeks, and 9 months",
+    "Three doses at 6, 10, and 14 weeks",
+    "Two doses at 6 months and 12 months"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 75,
+   "section": "Sanitary Inspector",
+   "topic": "Demography and family planning",
+   "text": "According to the National Family Health Survey-5 (NFHS-5, 2019-21), India's Total Fertility Rate (TFR) has reached a historic low. The TFR which represents the \"replacement level fertility\" for a population is approximately:",
+   "options": [
+    "1.5 children per woman",
+    "2.1 children per woman",
+    "2.5 children per woman",
+    "3.0 children per woman"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 76,
+   "section": "Sanitary Inspector",
+   "topic": "Demography and family planning",
+   "text": "The Emergency Contraceptive Pill (ECP), available under the brand \"Ezy Pill\" or \"I-Pill\" in India, contains a high dose of Levonorgestrel. Its primary mechanism of action is:",
+   "options": [
+    "Inducing abortion of an already implanted blastocyst",
+    "Causing a chemical sterilization by damaging the fallopian tubes if taken within 72 hours of unprotected intercourse",
+    "Inhibiting ovulation, and possibly preventing fertilization, if taken within 72 hours of unprotected intercourse",
+    "Creating a chronic hostile endometrial lining that prevents implantation for the entire menstrual cycle if taken within 72 hours of unprotected intercourse"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 77,
+   "section": "Sanitary Inspector",
+   "topic": "Demography and family planning",
+   "text": "The Antara Programme, launched by the Government of India, provides the injectable contraceptive Depot Medroxyprogesterone Acetate. The frequency of administration of this 150 mg (or 300 mg) intramuscular injection is:",
+   "options": [
+    "Once a week",
+    "Every 3 months",
+    "Every 6 months",
+    "Once a year"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 78,
+   "section": "Sanitary Inspector",
+   "topic": "Demography and family planning",
+   "text": "The Postpartum Intrauterine Contraceptive Device insertion within 10 minutes of placental expulsion (post-placental) or within 48 hours of delivery (immediate postpartum) is promoted under the Family Planning Programme. The chief advantage of this timing for the woman is:",
+   "options": [
+    "The uterus is enlarged, making insertion technically simpler and safer, with less perceived discomfort, and it guarantees that the woman is not pregnant",
+    "The expulsion rate is zero because the cervix is still open",
+    "It does not require any trained provider; the ASHA can insert it",
+    "It eliminates the need for any other immunization for the newborn"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 79,
+   "section": "Sanitary Inspector",
+   "topic": "Demography and family planning",
+   "text": "The shape of India's population pyramid is changing from a broad base (expansive type) to a more bulbous or \"bell-shaped\" structure. This demographic transition indicates:",
+   "options": [
+    "A high birth rate and high death rate",
+    "A declining birth rate and a growing proportion of the population in the working-age group",
+    "An increasing elderly population with a negligible working-age population",
+    "A reversal of the dependency ratio with more children than adults"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 80,
+   "section": "Sanitary Inspector",
+   "topic": "Maternal and child health",
+   "text": "During a postnatal home visit on day 7 after delivery, the ASHA examines the mother. Which of the following maternal physical findings during this visit is an abnormal danger sign requiring urgent referral to a health facility?",
+   "options": [
+    "Moderate lochia rubra (red vaginal discharge) without foul smell",
+    "Mild lower abdominal cramping (afterpains) during breastfeeding",
+    "Foul-smelling, purulent lochia with fever (temperature >38°C), indicating puerperal sepsis",
+    "Mild bilateral pedal edema that subsides with leg elevation"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 81,
+   "section": "Sanitary Inspector",
+   "topic": "Health education",
+   "text": "A health communication campaign is being designed to increase ORS use during diarrhoeal episodes. Based on the principles of IEC planning, what should be the FIRST step in the planning process?",
+   "options": [
+    "Designing and producing IEC materials",
+    "Training the communicators",
+    "Problem identification",
+    "Monitoring and evaluation"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 82,
+   "section": "Sanitary Inspector",
+   "topic": "Health education",
+   "text": "According to the National Medical Commission curriculum for community medicine, what is the PRIMARY reason for adopting Behaviour Change Communication (BCC) over earlier strategies like IEC?",
+   "options": [
+    "BCC requires less resources and infrastructure",
+    "BCC is a dynamic process that specifies the behaviour to be changed within specified time, methods and outcomes",
+    "BCC focuses only on awareness generation through mass media",
+    "BCC is easier to implement in urban areas only"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 83,
+   "section": "Sanitary Inspector",
+   "topic": "Health education",
+   "text": "According to the CBSE textbook \"Health Education, Public Relations and Public Health,\" which of the following is the CORRECT sequence of steps in the process of behavioral change?",
+   "options": [
+    "Awareness → Interest → Evaluation → Trial → Adoption",
+    "Interest → Awareness → Evaluation → Trial → Adoption",
+    "Awareness → Evaluation → Interest → Trial → Adoption",
+    "Trial → Awareness → Interest → Evaluation → Adoption"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 84,
+   "section": "Sanitary Inspector",
+   "topic": "Health education",
+   "text": "In the context of the communication process as described in Indian health education textbooks, what is the PRIMARY characteristic of a \"homogenous audience\"?",
+   "options": [
+    "An audience that has the same socio-economic status",
+    "An audience that shares similar characteristics, making communication more effective",
+    "An audience that belongs to the same geographic region",
+    "An audience that has the same level of education"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 85,
+   "section": "Sanitary Inspector",
+   "topic": "Health education",
+   "text": "In the comparison between IEC and BCC as presented in Indian academic literature, which of the following statements is CORRECT regarding their communication processes?",
+   "options": [
+    "IEC involves two-way communication with feedback, while BCC involves one-way communication without feedback",
+    "IEC is communicated directly to targeted groups, while BCC is conveyed through media like radio and newspapers",
+    "IEC involves interpersonal relationships, while BCC has no relationships as messages are conveyed through indirect sources",
+    "IEC is a one-way process with no feedback from recipients, while BCC is a two-way process"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 86,
+   "section": "Sanitary Inspector",
+   "topic": "Health administration",
+   "text": "The role of a Sanitary Inspector in India is governed by which of the following legislations?",
+   "options": [
+    "Indian Nursing Council Act",
+    "Medical Council of India Act",
+    "Public Health Act and Municipal Corporation Acts",
+    "Drugs and Cosmetics Act"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 87,
+   "section": "Sanitary Inspector",
+   "topic": "Biostatistics",
+   "text": "'Flower colour' is classified as which type of variable in biostatistics?",
+   "options": [
+    "Quantitative variable",
+    "Qualitative variable",
+    "Continuous variable",
+    "Absolute variable"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 88,
+   "section": "Sanitary Inspector",
+   "topic": "Health administration",
+   "text": "In the Indian healthcare delivery system, at which level of the Panchayati Raj system is the Primary Health Centre (PHC) typically located?",
+   "options": [
+    "Gram Panchayat level",
+    "Block Panchayat (Panchayat Samiti) level",
+    "District Panchayat (Zila Parishad) level",
+    "State level"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 89,
+   "section": "Sanitary Inspector",
+   "topic": "Biostatistics",
+   "text": "If the Crude Birth Rate of a district is 30 per 1000 population and the mid-year population is 500,000, what is the total number of live births?",
+   "options": [
+    "15,000",
+    "1,500",
+    "150,000",
+    "30,000"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 90,
+   "section": "Sanitary Inspector",
+   "topic": "Immunization",
+   "text": "Intensified Mission Indradhanush (IMI) 5.0 is a recent initiative under which national health programme?",
+   "options": [
+    "Universal Immunization Programme",
+    "National Tuberculosis Elimination Programme",
+    "National AIDS Control Programme",
+    "National Vector Borne Disease Control Programme"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 91,
+   "section": "Sanitary Inspector",
+   "topic": "Occupational health",
+   "text": "A worker in a battery manufacturing plant presents with abdominal colic, wrist drop, and a bluish-black line on the gums. These findings are CLASSIC features of:",
+   "options": [
+    "Mercury poisoning",
+    "Lead poisoning",
+    "Arsenic poisoning",
+    "Cadmium poisoning"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 92,
+   "section": "Sanitary Inspector",
+   "topic": "Occupational health",
+   "text": "A textile mill worker complains of chest tightness, cough, and wheezing on the first day after returning to work following the weekly holiday. This condition is characteristic of:",
+   "options": [
+    "Silicosis",
+    "Byssinosis",
+    "Bagassosis",
+    "Farmer's Lung"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 93,
+   "section": "Sanitary Inspector",
+   "topic": "Occupational health",
+   "text": "Biological monitoring of workers exposed to lead should ideally include:",
+   "options": [
+    "Complete Blood Count (CBC) and serum lead level",
+    "Blood lead level and urinary lead level",
+    "Serum calcium level and alkaline phosphatase",
+    "Complete blood count, blood lead level, and urinary lead level"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 94,
+   "section": "Sanitary Inspector",
+   "topic": "Occupational health",
+   "text": "A nurse working in a hospital develops contact dermatitis on the hands after using latex gloves. This condition is classified as:",
+   "options": [
+    "Physical dermatitis",
+    "Chemical dermatitis due to primary irritants",
+    "Biological dermatitis",
+    "Sensitisation dermatitis"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 95,
+   "section": "Sanitary Inspector",
+   "topic": "Pharmacology",
+   "text": "Which of the following statements correctly distinguishes \"Pharmacokinetics\" from \"Pharmacodynamics\"?",
+   "options": [
+    "Pharmacokinetics is the study of drug action on the body, while Pharmacodynamics is the study of drug movement through the body",
+    "Pharmacokinetics is the study of drug movement through the body while Pharmacodynamics is the study of drug action on the body",
+    "Both terms are synonymous and can be used interchangeably",
+    "Pharmacokinetics deals with adverse effects, while Pharmacodynamics deals with therapeutic effects"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 96,
+   "section": "Sanitary Inspector",
+   "topic": "Pharmacology",
+   "text": "A patient on warfarin (an anticoagulant) is prescribed a new drug that inhibits cytochrome P-450 enzymes in the liver. This drug interaction would MOST likely result in:",
+   "options": [
+    "Decreased warfarin effect due to increased metabolism",
+    "Increased warfarin effect due to decreased metabolism",
+    "No change in warfarin effect",
+    "Increased excretion of warfarin through kidneys"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 97,
+   "section": "Sanitary Inspector",
+   "topic": "Pharmacology",
+   "text": "Which of the following antihypertensive drugs is listed as an essential drug at the Primary Health Centre level in the Indian Public Health Standards guidelines?",
+   "options": [
+    "Amlodipine Tablets",
+    "Atenolol Tablets",
+    "Methyldopa Tablets",
+    "Enalapril Maleate Tablets"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 98,
+   "section": "Sanitary Inspector",
+   "topic": "Pharmacology",
+   "text": "According to the receptor occupation theory, the ability of a drug to produce a maximal response (efficacy) depends upon:",
+   "options": [
+    "The drug's ability to reach the receptor site only",
+    "The drug's duration of action",
+    "The drug's intrinsic activity once it occupies the receptor",
+    "The drug's molecular weight"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 99,
+   "section": "Sanitary Inspector",
+   "topic": "Pharmacology",
+   "text": "A patient develops severe skin rash, fever, and organ involvement after starting a new medication. This reaction is classified as which type of adverse drug reaction?",
+   "options": [
+    "Type A (Augmented) reaction",
+    "Type B (Bizarre) reaction",
+    "Type C (Chronic) reaction",
+    "Type D (Delayed) reaction"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 100,
+   "section": "Sanitary Inspector",
+   "topic": "Pharmacology",
+   "text": "A physician wants to administer 500 mg of a drug to a patient. The available injection is supplied as a 10% solution (100 mg/ml). How many millilitres should be administered?",
+   "options": [
+    "0.5 ml",
+    "1 ml",
+    "5 ml",
+    "50 ml"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 101,
+   "section": "Sanitary Inspector",
+   "topic": "First aid and emergency care",
+   "text": "A 25-year-old male is brought to the emergency department after a near-drowning incident in fresh water. Which of the following electrolyte disturbances is most likely to be seen immediately after rescue?",
+   "options": [
+    "Hypernatremia",
+    "Hyperkalemia",
+    "Hypocalcemia",
+    "No significant electrolyte imbalance"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 102,
+   "section": "Sanitary Inspector",
+   "topic": "First aid and emergency care",
+   "text": "A 20-year-old college student is stung by a scorpion and presents with priapism, cold extremities, and severe hypertension. Which medication is the specific antidote for this presentation?",
+   "options": [
+    "Atropine",
+    "Prazosin",
+    "Sodium bicarbonate",
+    "Calcium gluconate"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 103,
+   "section": "Sanitary Inspector",
+   "topic": "First aid and emergency care",
+   "text": "Regarding acetaminophen (paracetamol) poisoning, consider the following statements:\nI. Severe hepatotoxicity occurs due to the formation of the toxic metabolite N-acetyl-p-benzoquinone imine.\nII. N-acetylcysteine acts by replenishing glutathione stores and should ideally be given within 8-10 hours of ingestion.\nIII. The Rumack-Matthew nomogram is used to predict hepatotoxicity based on serum acetaminophen levels at a known time post-ingestion.\nWhich of the above statements is/are correct?",
+   "options": [
+    "I and II only",
+    "I and III only",
+    "II and III only",
+    "I, II, and III"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 104,
+   "section": "Sanitary Inspector",
+   "topic": "First aid and emergency care",
+   "text": "Regarding bleeding from a wound in a trauma patient, consider the following statements:\nI. Venous blood is dark red and oozes continuously.\nII. Direct pressure is the preferred initial method to control external hemorrhage.\nIII. Tourniquets should be applied as the first-line management for all extremity wounds.\nWhich of the above statements is/are correct?",
+   "options": [
+    "I and II only",
+    "I and III only",
+    "II and III only",
+    "I, II, and III"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 105,
+   "section": "Sanitary Inspector",
+   "topic": "First aid and emergency care",
+   "text": "A 25-year-old male is found collapsed and unresponsive at a bus stop. The scene has been deemed safe. He exhibits no normal breathing. According to standard Basic Life Support protocols, what constitutes the first action?",
+   "options": [
+    "Perform a prolonged pulse check for a minimum of 2 minutes",
+    "Give two initial rescue breaths, then evaluate for compressions",
+    "Passively raise the legs and wait for signs of breathing",
+    "Commence chest compressions and arrange for emergency help"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 106,
+   "section": "Sanitary Inspector",
+   "topic": "Store and inventory management",
+   "text": "In the context of hospital storekeeping, the ABC analysis of inventory control is based on which of the following principles?",
+   "options": [
+    "Frequency of use of items",
+    "Criticality of items for patient care",
+    "Annual consumption value of items",
+    "Shelf-life of items"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 107,
+   "section": "Sanitary Inspector",
+   "topic": "Store and inventory management",
+   "text": "The VED analysis in hospital inventory management classifies items based on:",
+   "options": [
+    "Value, Economy, and Demand",
+    "Vital, Essential, and Desirable",
+    "Volume, Expiry, and Distribution",
+    "Variable, Essential, and Disposable"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 108,
+   "section": "Sanitary Inspector",
+   "topic": "Store and inventory management",
+   "text": "Which of the following is the correct formula for calculating the Reorder Level?",
+   "options": [
+    "Maximum consumption × Maximum reorder period",
+    "Minimum consumption × Minimum reorder period",
+    "Average consumption × Average reorder period",
+    "Maximum consumption × Average reorder period"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 109,
+   "section": "Sanitary Inspector",
+   "topic": "Store and inventory management",
+   "text": "The Inventory Turnover Ratio is calculated as:",
+   "options": [
+    "Average inventory / Cost of goods consumed",
+    "Cost of goods consumed / Average inventory",
+    "Total purchases / Total issues",
+    "Opening stock / Closing stock"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 110,
+   "section": "Sanitary Inspector",
+   "topic": "Store and inventory management",
+   "text": "Which of the following documents is used by user departments to withdraw materials from the main hospital store?",
+   "options": [
+    "Purchase requisition",
+    "Material issue requisition/indent",
+    "Goods received note",
+    "Bin card"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 111,
+   "section": "Sanitary Inspector",
+   "topic": "Municipal administration",
+   "text": "Which Article of the Indian Constitution deals with the constitution of Municipalities?",
+   "options": [
+    "Article 243",
+    "Article 243P",
+    "Article 243R",
+    "Article 243Q"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 112,
+   "section": "Sanitary Inspector",
+   "topic": "Municipal administration",
+   "text": "The Municipal Commissioner in a Municipal Corporation is appointed by:",
+   "options": [
+    "The Mayor of the Corporation",
+    "The State Government",
+    "The State Public Service Commission",
+    "The Ministry of Urban Development, Government of India"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 113,
+   "section": "Sanitary Inspector",
+   "topic": "Municipal administration",
+   "text": "Which of the following is a key feature of the Municipal Bond financing mechanism recently promoted for urban infrastructure?",
+   "options": [
+    "It is a grant from the Central Government",
+    "It is a loan from the World Bank to the Municipality",
+    "It is a tax collected by the Municipality for infrastructure projects",
+    "It is a debt instrument issued by a Municipality to raise funds from the capital market"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 114,
+   "section": "Sanitary Inspector",
+   "topic": "Municipal administration",
+   "text": "The concept of 'Property Tax' as a major source of revenue for Municipal Corporations in India is based on:",
+   "options": [
+    "The annual rental value or capital value or unit area basis",
+    "The income of the property owner",
+    "The purchase price of the property only",
+    "A fixed percentage of the market value determined by the Central Government"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 115,
+   "section": "Sanitary Inspector",
+   "topic": "Municipal administration",
+   "text": "Area Sabhas were introduced in Municipal Corporation governance by which initiative?",
+   "options": [
+    "74th Constitutional Amendment directly",
+    "Jawaharlal Nehru National Urban Renewal Mission",
+    "The Community Participation Law of the respective state",
+    "Nagara Raj Bill proposed by the Central Government"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 116,
+   "section": "Sanitary Inspector",
+   "topic": "International health",
+   "text": "The 'Global Polio Eradication Initiative' (GPEI) was launched in 1988 by which partnership?",
+   "options": [
+    "WHO and UNICEF only",
+    "WHO, UNICEF, and the World Bank",
+    "WHO, UNICEF, Rotary International, and CDC (US)",
+    "WHO, UNDP, and the Global Fund"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 117,
+   "section": "Sanitary Inspector",
+   "topic": "International health",
+   "text": "Which of the following is a core indicator under the Sustainable Development Goal 3?",
+   "options": [
+    "Maternal Mortality Ratio",
+    "Total Fertility Rate",
+    "Crude Birth Rate",
+    "Population Growth Rate"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 118,
+   "section": "Sanitary Inspector",
+   "topic": "International health",
+   "text": "Which global health initiative focuses on reducing the burden of Non-Communicable Diseases (NCDs) and has set a target of a 25% relative reduction in premature mortality from NCDs by 2025?",
+   "options": [
+    "WHO 'Best Buys' and Global NCD Action Plan 2013-2020",
+    "The Global Fund",
+    "The Alma-Ata Declaration",
+    "The Millennium Development Goals (MDGs)"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 119,
+   "section": "Sanitary Inspector",
+   "topic": "International health",
+   "text": "The term 'Epidemiological Transition' refers to:",
+   "options": [
+    "The change in disease patterns from communicable to non-communicable diseases as countries develop",
+    "The shift from community health to hospital-based care",
+    "The transition of health systems from public to private sector",
+    "The migration of healthcare workers from developing to developed countries"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 120,
+   "section": "Sanitary Inspector",
+   "topic": "International health",
+   "text": "The Scheduled Caste Sub Plan and Tribal Sub Plan in the Indian context are examples of which international health principle?",
+   "options": [
+    "Health for all by 2000",
+    "Equity-oriented approach in health planning",
+    "Selective primary health care",
+    "Private sector regulation in health"
+   ],
+   "answer": 1
+  }
+ ]
+}

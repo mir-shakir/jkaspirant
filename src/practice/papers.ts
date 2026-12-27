@@ -21,6 +21,16 @@ import classIvMock2 from "./data/jkssb-class-iv-mock-2.json";
 import matric2023 from "./data/jkssb-matric-level-2023.json";
 import matric19May2024 from "./data/jkssb-matric-level-19-may-2024.json";
 import matric23May2024 from "./data/jkssb-matric-level-23-may-2024.json";
+import staffNurse2026 from "./data/jkssb-staff-nurse-2026.json";
+import juniorStaffNurse2026 from "./data/jkssb-junior-staff-nurse-2026.json";
+import mphw2026 from "./data/jkssb-mphw-2026.json";
+import technicianLab2026 from "./data/jkssb-technician-lab-2026.json";
+import sanitaryInspector2026 from "./data/jkssb-sanitary-inspector-2026.json";
+import healthEducator2026 from "./data/jkssb-health-educator-2026.json";
+import ophthalmic2026 from "./data/jkssb-junior-ophthalmic-technician-2026.json";
+import theatre2026 from "./data/jkssb-junior-theatre-technician-2026.json";
+import paramedical2026 from "./data/jkssb-paramedical-assistant-2026.json";
+import storeClerk2026 from "./data/jkssb-junior-store-clerk-2026.json";
 
 import type { Paper, Question } from "./types";
 
@@ -285,7 +295,7 @@ export const papers: Paper[] = [
       { label: "Provisional answer key (01.12.2024)", url: "https://jkssb.nic.in/Pdf/Provisional_Answer_Key_01122024.pdf" },
       { label: "Final answer key (15.01.2025)", url: "https://jkssb.nic.in/Pdf/Answer_Key_Constable_15012025.pdf" },
     ],
-    forExams: ["constable-executive", "constable-armed-irp-sdrf"],
+    forExams: ["constable-executive", "constable-armed-irp-sdrf", "warder"],
     cutoffs: [
       { examSlug: "constable-executive", name: "Executive" },
       { examSlug: "constable-armed-irp-sdrf", name: "" },
@@ -386,10 +396,190 @@ export const papers: Paper[] = [
     cutoffs: [],
     questions: jeMech2023.questions as Question[],
   },
+  {
+    slug: "jkssb-staff-nurse-2026",
+    searchName: "JKSSB Staff Nurse",
+    title: "JKSSB Staff Nurse Grade-II 2026 question paper",
+    post: "Staff Nurse Grade-II, Health & Medical Education Department (Advt 07 of 2025)",
+    year: 2026,
+    heldOn: "2026-07-12",
+    ...constableCommon,
+    sections: sectionsOf(staffNurse2026.questions as Question[]),
+    questionPdf: "https://jkssb.nic.in/Pdf/JUNIOR_STAFF_NURSE_G-II_2026.pdf",
+    answerKeys: [
+      { label: "Provisional answer key (12.07.2026)", url: "https://jkssb.nic.in/Pdf/Provisional_AnswerKey_12072026.pdf" },
+      { label: "Final answer key (05.08.2026)", url: "https://jkssb.nic.in/Pdf/Final_AnswerKey_05082026.pdf" },
+    ],
+    forExams: ["staff-nurse-grade-2", "junior-staff-nurse"],
+    cutoffs: [],
+    questions: staffNurse2026.questions as Question[],
+  },
+  {
+    slug: "jkssb-junior-staff-nurse-2026",
+    searchName: "JKSSB Junior Staff Nurse",
+    title: "JKSSB Junior Staff Nurse 2026 question paper",
+    post: "Junior Staff Nurse / Junior Male Nurse, Health & Medical Education Department (Advt 07 of 2025)",
+    year: 2026,
+    heldOn: "2026-06-28",
+    ...constableCommon,
+    sections: sectionsOf(juniorStaffNurse2026.questions as Question[]),
+    questionPdf: "https://jkssb.nic.in/Pdf/JUNIOR_STAFF_NURSE_2026.pdf",
+    answerKeys: [
+      { label: "Provisional answer key (28.06.2026)", url: "https://jkssb.nic.in/Pdf/PROV_ANSKEY_28062026.pdf" },
+      { label: "Final answer key (04.08.2026)", url: "https://jkssb.nic.in/Pdf/Final_Answerkey_04082026.pdf" },
+    ],
+    forExams: ["junior-staff-nurse", "staff-nurse-grade-2"],
+    cutoffs: [],
+    questions: juniorStaffNurse2026.questions as Question[],
+  },
+  {
+    slug: "jkssb-mphw-2026",
+    searchName: "JKSSB MPHW",
+    title: "JKSSB MPHW (FMPHW and MMPHW) 2026 question paper",
+    post: "Female and Male Multi-Purpose Health Worker, Health & Medical Education Department (Advt 07 of 2025)",
+    year: 2026,
+    heldOn: "2026-10-11",
+    ...constableCommon,
+    sections: sectionsOf(mphw2026.questions as Question[]),
+    questionPdf: "https://jkssb.nic.in/Pdf/FMPW_MALE_MULTIPURPOSE_2026.pdf",
+    answerKeys: [
+      { label: "Provisional answer key (11.10.2026)", url: "https://jkssb.nic.in/Pdf/PROV_ANSKEY_11102026.pdf" },
+      { label: "Final answer key (27.10.2026)", url: "https://jkssb.nic.in/Pdf/notice1_27102026.pdf" },
+    ],
+    forExams: ["mphw"],
+    cutoffs: [],
+    questions: mphw2026.questions as Question[],
+  },
+  {
+    slug: "jkssb-technician-lab-2026",
+    searchName: "JKSSB Lab Technician G-II",
+    title: "JKSSB Technician G-II (Lab and Medical Group) 2026 question paper",
+    post: "Technician G-II (Lab Group) and (Medical Group), Health & Medical Education Department (Advt 07 of 2025)",
+    year: 2026,
+    heldOn: "2026-10-07",
+    ...constableCommon,
+    sections: sectionsOf(technicianLab2026.questions as Question[]),
+    questionPdf: "https://jkssb.nic.in/Pdf/Technician%20G_II_2026.pdf",
+    answerKeys: [
+      { label: "Provisional answer key (07.10.2026)", url: "https://jkssb.nic.in/Pdf/PROV_ANSKEY_07102026.pdf" },
+      { label: "Final answer key (27.10.2026)", url: "https://jkssb.nic.in/Pdf/notice4_27102026.pdf" },
+    ],
+    forExams: ["junior-lab-technician", "advt-01-2026"],
+    cutoffs: [],
+    questions: technicianLab2026.questions as Question[],
+  },
+  {
+    slug: "jkssb-sanitary-inspector-2026",
+    searchName: "JKSSB Sanitary Inspector",
+    title: "JKSSB Sanitary Inspector 2026 question paper",
+    post: "Sanitary Inspector, Health & Medical Education Department (Advt 07 of 2025)",
+    year: 2026,
+    heldOn: "2026-07-09",
+    ...constableCommon,
+    sections: sectionsOf(sanitaryInspector2026.questions as Question[]),
+    questionPdf: "https://jkssb.nic.in/Pdf/SANITARY_INSPECTOR_2026.pdf",
+    answerKeys: [
+      { label: "Provisional answer key (09.07.2026)", url: "https://jkssb.nic.in/Pdf/Provisional_answerKey_09072026.pdf" },
+      { label: "Final answer key (04.08.2026)", url: "https://jkssb.nic.in/Pdf/Final_Answerkey2_04082026.pdf" },
+    ],
+    forExams: ["sanitary-inspector"],
+    cutoffs: [],
+    questions: sanitaryInspector2026.questions as Question[],
+  },
+  {
+    slug: "jkssb-health-educator-2026",
+    searchName: "JKSSB Health Educator",
+    title: "JKSSB Health Educator 2026 question paper",
+    post: "Health Educator, Health & Medical Education Department (Advt 07 of 2025)",
+    year: 2026,
+    heldOn: "2026-11-01",
+    ...constableCommon,
+    sections: sectionsOf(healthEducator2026.questions as Question[]),
+    questionPdf: "https://jkssb.nic.in/Pdf/HEALTH_EDUCATOR_22122026.pdf",
+    answerKeys: [
+      { label: "Provisional answer key (01.11.2026)", url: "https://jkssb.nic.in/Pdf/Provisional_AnswerKey_Health%20Educator_01112026.pdf" },
+      { label: "Final answer key (06.11.2026)", url: "https://jkssb.nic.in/Pdf/Final_Answer_Key_01112026.pdf" },
+    ],
+    forExams: ["health-educator"],
+    cutoffs: [],
+    questions: healthEducator2026.questions as Question[],
+  },
+  {
+    slug: "jkssb-junior-ophthalmic-technician-2026",
+    searchName: "JKSSB Junior Ophthalmic Technician",
+    title: "JKSSB Junior Ophthalmic Technician 2026 question paper",
+    post: "Junior Ophthalmic Technician, Health & Medical Education Department (Advt 07 of 2025)",
+    year: 2026,
+    heldOn: "2026-07-09",
+    ...constableCommon,
+    sections: sectionsOf(ophthalmic2026.questions as Question[]),
+    questionPdf: "https://jkssb.nic.in/Pdf/JUNIOR_OPHTHALMIC_TECHNICIAN_2026.pdf",
+    answerKeys: [
+      { label: "Provisional answer key (09.07.2026)", url: "https://jkssb.nic.in/Pdf/Provisional_answerKey_09072026.pdf" },
+      { label: "Final answer key (04.08.2026)", url: "https://jkssb.nic.in/Pdf/Final_Answerkey2_04082026.pdf" },
+    ],
+    forExams: ["junior-ophthalmic-technician"],
+    cutoffs: [],
+    questions: ophthalmic2026.questions as Question[],
+  },
+  {
+    slug: "jkssb-junior-theatre-technician-2026",
+    searchName: "JKSSB Junior Theatre Technician",
+    title: "JKSSB Junior Theatre Technician 2026 question paper",
+    post: "Junior Theatre Technician, Health & Medical Education Department (Advt 07 of 2025)",
+    year: 2026,
+    heldOn: "2026-10-29",
+    ...constableCommon,
+    sections: sectionsOf(theatre2026.questions as Question[]),
+    questionPdf: "https://jkssb.nic.in/Pdf/Jr_Theatre_Tecnican_2026.pdf",
+    answerKeys: [
+      { label: "Provisional answer key (29.10.2026)", url: "https://jkssb.nic.in/Pdf/PROV_ANSKEY_29102026.pdf" },
+      { label: "Final answer key (06.11.2026)", url: "https://jkssb.nic.in/Pdf/Final_Answer_Key_29102026.pdf" },
+    ],
+    forExams: ["junior-theatre-technician"],
+    cutoffs: [],
+    questions: theatre2026.questions as Question[],
+  },
+  {
+    slug: "jkssb-paramedical-assistant-2026",
+    searchName: "JKSSB Para Medical Assistant",
+    title: "JKSSB Para Medical Assistant 2026 question paper",
+    post: "Para Medical Assistant, Health & Medical Education Department (Advt 07 of 2025)",
+    year: 2026,
+    heldOn: "2026-09-10",
+    ...constableCommon,
+    sections: sectionsOf(paramedical2026.questions as Question[]),
+    questionPdf: "https://jkssb.nic.in/Pdf/PARAMEDICAL_ASSISTANT_2026.pdf",
+    answerKeys: [
+      { label: "Provisional answer key (10.09.2026)", url: "https://jkssb.nic.in/Pdf/prov_answer_10092026.pdf" },
+      { label: "Final answer key (09.10.2026)", url: "https://jkssb.nic.in/Pdf/Final_AnsKey_BCG_PARA_%2010092026_09102026.pdf" },
+    ],
+    forExams: ["advt-08-2026"],
+    cutoffs: [],
+    questions: paramedical2026.questions as Question[],
+  },
+  {
+    slug: "jkssb-junior-store-clerk-2026",
+    searchName: "JKSSB Junior Store Clerk",
+    title: "JKSSB Junior Store Clerk 2026 question paper",
+    post: "Junior Store Clerk, Health & Medical Education Department (Advt 07 of 2025)",
+    year: 2026,
+    heldOn: "2026-06-24",
+    ...constableCommon,
+    sections: sectionsOf(storeClerk2026.questions as Question[]),
+    questionPdf: "https://jkssb.nic.in/Pdf/JUNIOR_STORE_CLERK_2026.pdf",
+    answerKeys: [
+      { label: "Provisional answer key (24.06.2026)", url: "https://jkssb.nic.in/Pdf/PROV_ANSKEY_24062026.pdf" },
+      { label: "Final answer key (03.08.2026)", url: "https://jkssb.nic.in/Pdf/Final_AnswerKey1_03082026.pdf" },
+    ],
+    forExams: ["advt-01-2026"],
+    cutoffs: [],
+    questions: storeClerk2026.questions as Question[],
+  },
 ];
 
 /** Bump when papers or answers change (sitemap lastModified). */
-export const practiceUpdated = new Date("2026-12-25");
+export const practiceUpdated = new Date("2026-12-27");
 
 export const getPaper = (slug: string) => papers.find((p) => p.slug === slug) ?? null;
 export const papersForExam = (examSlug: string) => papers.filter((p) => p.forExams.includes(examSlug));
@@ -401,6 +591,7 @@ export const relatedPapers = (p: Paper) => papers.filter((x) => x.slug !== p.slu
 const GROUPS: { title: string; exams: string[] }[] = [
   { title: "Class-IV (MTS)", exams: ["class-iv-mts"] },
   { title: "Junior Assistant", exams: ["junior-assistant"] },
+  { title: "Health department", exams: ["junior-staff-nurse", "staff-nurse-grade-2", "mphw", "junior-lab-technician", "sanitary-inspector", "health-educator", "junior-ophthalmic-technician", "junior-theatre-technician", "advt-08-2026", "advt-01-2026"] },
   { title: "JK Police", exams: ["constable-executive", "constable-armed-irp-sdrf", "constable-telecom-photographer", "sub-inspector", "sub-inspector-telecom"] },
   { title: "Junior Engineer", exams: ["junior-engineer-civil", "junior-engineer-mechanical"] },
 ];

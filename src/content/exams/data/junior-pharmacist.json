@@ -1,0 +1,254 @@
+{
+ "slug": "junior-pharmacist",
+ "title": "Junior Pharmacist",
+ "board": "JKSSB",
+ "seoTitle": "JKSSB Junior Pharmacist 2027: Syllabus, 211 Posts & Exam Date",
+ "seoDescription": "JKSSB Junior Pharmacist: 211 posts (Advt 08 of 2026). Exam planned for February–March 2027. Closest official syllabus with marks for each section, posts by category and eligibility.",
+ "advert": {
+  "no": "08 of 2026",
+  "date": "4 Aug 2026",
+  "items": "119-128"
+ },
+ "postsTotal": 211,
+ "postsNote": "Posts are under Health Services Kashmir, by district.",
+ "postTables": [
+  {
+   "label": "All posts",
+   "counts": [
+    87,
+    18,
+    24,
+    21,
+    14,
+    10,
+    19,
+    18
+   ]
+  }
+ ],
+ "postList": [
+  [
+   "Pulwama",
+   40
+  ],
+  [
+   "Baramulla",
+   36
+  ],
+  [
+   "Kulgam",
+   34
+  ],
+  [
+   "Kupwara",
+   29
+  ],
+  [
+   "Budgam",
+   27
+  ],
+  [
+   "Anantnag",
+   20
+  ],
+  [
+   "Ganderbal",
+   11
+  ],
+  [
+   "Srinagar",
+   6
+  ],
+  [
+   "Shopian",
+   4
+  ],
+  [
+   "Bandipora",
+   4
+  ]
+ ],
+ "pay": "Level-4 (25500-81100)",
+ "cadre": null,
+ "qualification": [
+  [
+   "",
+   "10+2 with Science and a Degree/Diploma in Pharmacy"
+  ]
+ ],
+ "age": {
+  "asOn": "1 Jan 2026",
+  "rows": [
+   [
+    "OM",
+    "40"
+   ],
+   [
+    "SC/ST-1/ST-2/RBA/ALC-IB/EWS/OBC",
+    "43"
+   ],
+   [
+    "PwBD",
+    "42"
+   ]
+  ],
+  "min": null,
+  "note": null
+ },
+ "fee": [
+  [
+   "general",
+   "₹600"
+  ],
+  [
+   "SC/ST-1/ST-2/EWS/PwBD",
+   "₹500"
+  ]
+ ],
+ "dates": [
+  [
+   "Applications",
+   "10 Sep 2026 – 24 Oct 2026 (closed)"
+  ],
+  [
+   "Exam date",
+   "February–March 2027 (JKSSB calendar 2027); exact date to be notified"
+  ]
+ ],
+ "status": null,
+ "pattern": null,
+ "negativeText": "One-fourth of the marks of the question for each wrong answer",
+ "syllabusNote": "To be notified",
+ "syllabus": null,
+ "expectedSyllabus": {
+  "intro": "JKSSB hasn't published the syllabus for these posts yet. This is its official syllabus for the same post in its last advertisement (07 of 2025).",
+  "source": "JKSSB syllabus for Advertisement 07 of 2025, 30 August 2025",
+  "pdf": "https://jkssb.nic.in/Pdf/Syllabi_07OF2025_30082025.pdf",
+  "pdfLabel": "Syllabus notice, August 2025 (PDF)",
+  "paper": "120 marks · 2 hours",
+  "sections": [
+   {
+    "name": "Anatomy, Physiology and Health Programmes",
+    "marks": 20,
+    "topics": [
+     "Elementary physics and chemistry",
+     "Living matter, tissues and body systems",
+     "Bones, joints and muscles",
+     "Blood, heart and circulation; lymphatic system",
+     "Respiratory, digestive, urinary and nervous systems",
+     "Liver, nutrition and metabolism",
+     "Endocrine and exocrine glands",
+     "Ear, eye, skin and reproductive system",
+     "National health programmes"
+    ]
+   },
+   {
+    "name": "Public Health and Hygiene",
+    "marks": 20,
+    "topics": [
+     "History and modern concept of public health",
+     "Health committees and Five Year Plans",
+     "Health set-up at national, state, district and block level",
+     "Diseases: concepts, frequency, outbreak investigation",
+     "Insecticides, sterilization and disinfection, epidemiology"
+    ]
+   },
+   {
+    "name": "Basic Medical Information, Drugs and Antibiotics",
+    "marks": 20,
+    "topics": [
+     "Kinds and characteristics of drugs",
+     "Pharmaceutical processes",
+     "Dispensing, weighing, measuring, prescriptions",
+     "Dose calculation and abbreviations",
+     "Doses and incompatibility",
+     "Suppositories, ointments, sprays, inhalations, mixtures",
+     "Bazaar medicines"
+    ]
+   },
+   {
+    "name": "Record Keeping",
+    "marks": 5,
+    "topics": [
+     "Store records and procedures",
+     "Classification and codification",
+     "Stock books, indents and storing drugs"
+    ]
+   },
+   {
+    "name": "First Aid",
+    "marks": 15,
+    "topics": [
+     "Dressing and bandages",
+     "CPR and artificial respiration",
+     "Wounds, haemorrhage, shock, electric shock, asphyxia",
+     "Fractures and dislocation",
+     "Fainting, epilepsy, poisoning",
+     "Bites, stings, frostbite, foreign bodies",
+     "Transport of injured persons"
+    ]
+   },
+   {
+    "name": "Home Nursing",
+    "marks": 10,
+    "topics": [
+     "Sick room and bed making",
+     "Observation of the sick",
+     "Infection, diet and medicines",
+     "Care of aged, long-term and mentally ill patients",
+     "Preparation for operation and after care",
+     "Childbirth"
+    ]
+   },
+   {
+    "name": "Health Education",
+    "marks": 5,
+    "topics": [
+     "Principles, ethics and methods",
+     "History of health education in India"
+    ]
+   },
+   {
+    "name": "Sterilization and Disinfection",
+    "marks": 10,
+    "topics": [
+     "Physical, chemical and mechanical methods",
+     "Disposal of contaminated media",
+     "Sterilizing syringes, glassware and apparatus"
+    ]
+   },
+   {
+    "name": "Surgical Instruments and Patient Care",
+    "marks": 15,
+    "topics": [
+     "Names and uses of instruments",
+     "Instrument trays",
+     "Preparing the patient; pre- and post-operative care",
+     "Safety in the operation theatre"
+    ]
+   }
+  ]
+ },
+ "selection": [
+  "Written test (OMR), objective type, in English. Selection is on written marks only",
+  "Document verification"
+ ],
+ "physical": null,
+ "extras": [],
+ "weightage": null,
+ "pastCutoffs": null,
+ "lastShortlist": null,
+ "papers": [],
+ "docs": [
+  {
+   "label": "Advertisement 08 of 2026 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Advertisement_08OF2026_04082026.pdf"
+  },
+  {
+   "label": "Exam calendar 2027 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Annual_Calendar_2027_24122026.pdf"
+  }
+ ],
+ "notes": [],
+ "checked": "2026-12-27"
+}

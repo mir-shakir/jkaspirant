@@ -1,0 +1,1569 @@
+{
+ "questions": [
+  {
+   "n": 1,
+   "section": "Health Science",
+   "topic": "Anatomy and Physiology",
+   "text": "The Juxtaglomerular Apparatus (JGA) is strategically located at the point of contact between which two structures, playing a critical role in regulating glomerular filtration rate?",
+   "options": [
+    "Distal Convoluted Tubule and the afferent arteriole",
+    "Proximal Convoluted Tubule and the efferent arteriole",
+    "Loop of Henle and the vasa recta",
+    "Collecting duct and the peritubular capillaries"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 2,
+   "section": "Health Science",
+   "topic": "Anatomy and Physiology",
+   "text": "In the counter current mechanism, what is the primary role of the vasa recta in the renal medulla?",
+   "options": [
+    "To deliver oxygen and nutrients to the nephron",
+    "To actively transport NaCl into the medullary interstitium",
+    "To maintain the osmotic gradient by acting as a counter current exchanger",
+    "To carry the concentrated urine from the collecting duct to the renal pelvis"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 3,
+   "section": "Health Science",
+   "topic": "Anatomy and Physiology",
+   "text": "The presence of ketone bodies in urine is a clinical sign of:",
+   "options": [
+    "Gout",
+    "Starvation or Diabetes mellitus",
+    "Urinary tract infection",
+    "Kidney stones"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 4,
+   "section": "Health Science",
+   "topic": "Anatomy and Physiology",
+   "text": "What is the functional role of the 'podocytes' present in the kidney?",
+   "options": [
+    "They form the muscular wall of the urinary bladder",
+    "They secrete the hormone erythropoietin",
+    "They make up the visceral layer of Bowman's capsule, forming filtration slits",
+    "They are specialized cells of the JGA that release renin"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 5,
+   "section": "Health Science",
+   "topic": "Anatomy and Physiology",
+   "text": "Atrial Natriuretic Factor (ANF) is a hormone that opposes the Renin-Angiotensin mechanism. Its release is triggered by:",
+   "options": [
+    "A fall in blood pressure",
+    "An increase in blood flow to the atria of the heart",
+    "A decrease in glomerular filtration rate",
+    "Activation of osmoreceptors in the hypothalamus"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 6,
+   "section": "Health Science",
+   "topic": "Anatomy and Physiology",
+   "text": "Which of the following substances are correctly matched with the part of the nephron where they are primarily secreted?",
+   "options": [
+    "K⁺ and H⁺ ions : Proximal Convoluted Tubule",
+    "Glucose and Amino acids : Loop of Henle",
+    "Urea and Uric acid : Glomerulus",
+    "Ammonia and drugs : Distal Convoluted Tubule and Collecting Duct"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 7,
+   "section": "Health Science",
+   "topic": "Anatomy and Physiology",
+   "text": "During gametogenesis in human males, spermatogonia undergo a series of divisions. Which of the following correctly represents the sequence of cell types from the least to most differentiated?",
+   "options": [
+    "Spermatids → Spermatocytes → Spermatogonia → Spermatozoa",
+    "Spermatogonia → Spermatocytes → Spermatids → Spermatozoa",
+    "Spermatogonia → Spermatids → Spermatocytes → Spermatozoa",
+    "Spermatocytes → Spermatogonia → Spermatids → Spermatozoa"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 8,
+   "section": "Health Science",
+   "topic": "Anatomy and Physiology",
+   "text": "Human chorionic gonadotropin (hCG) is a key hormone secreted by the trophoblast cells of the blastocyst. What is the critical role of hCG in early pregnancy?",
+   "options": [
+    "To stimulate the growth of the placenta",
+    "To maintain the corpus luteum and its secretion of progesterone and estrogen",
+    "To suppress the maternal immune system",
+    "To initiate the process of parturition"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 9,
+   "section": "Health Science",
+   "topic": "Anatomy and Physiology",
+   "text": "The pineal gland, which secretes the hormone melatonin, is located in the brain. Its correct anatomical position is:",
+   "options": [
+    "Above the corpus callosum and between the cerebral hemispheres",
+    "Beneath the corpus callosum and between the cerebral hemispheres",
+    "Within the hypothalamus",
+    "Attached to the posterior pituitary"
+   ],
+   "answer": 1,
+   "note": "Answer changed in JKSSB's final answer key."
+  },
+  {
+   "n": 10,
+   "section": "Health Science",
+   "topic": "Anatomy and Physiology",
+   "text": "The cells of the thyroid gland are organized into spherical structures called follicles. The epithelial cells lining these follicles are primarily of which shape?",
+   "options": [
+    "Squamous",
+    "Ciliated columnar",
+    "Columnar",
+    "Cuboidal"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 11,
+   "section": "Health Science",
+   "topic": "Anatomy and Physiology",
+   "text": "A key event in the development of a human embryo is gastrulation. What is the primary outcome of this process?",
+   "options": [
+    "The formation of the blastocyst",
+    "The establishment of the three primary germ layers (ectoderm, mesoderm, endoderm)",
+    "The implantation of the blastocyst into the uterine wall",
+    "The development of the placenta"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 12,
+   "section": "Health Science",
+   "topic": "Anatomy and Physiology",
+   "text": "Which of the following correctly matches the adrenal cortex layer with its primary secretion?",
+   "options": [
+    "Zona glomerulosa - Glucocorticoids (e.g., cortisol)",
+    "Zona fasciculata - Mineralocorticoids (e.g., aldosterone)",
+    "Zona reticularis - Androgens",
+    "Zona glomerulosa - Androgens"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 13,
+   "section": "Health Science",
+   "topic": "Anatomy and Physiology",
+   "text": "In the male reproductive system, sperm complete their maturation and become motile in a highly coiled structure located on the posterior surface of the testis. This structure is the:",
+   "options": [
+    "Vas deferens",
+    "Epididymis",
+    "Seminiferous tubules",
+    "Prostate gland"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 14,
+   "section": "Health Science",
+   "topic": "Anatomy and Physiology",
+   "text": "In the zona fasciculata of the adrenal cortex, glucocorticoids like cortisol are produced. One of their major functions is to:",
+   "options": [
+    "Regulate electrolyte balance (Na⁺ and K⁺)",
+    "Influence metabolism and act as anti-inflammatory agents",
+    "Stimulate the development of male secondary sexual characteristics",
+    "Decrease blood glucose levels"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 15,
+   "section": "Health Science",
+   "topic": "Anatomy and Physiology",
+   "text": "Shortly after fertilization, the zygote undergoes cleavage to form a solid ball of cells. This stage is known as the:",
+   "options": [
+    "Blastocyst",
+    "Morula",
+    "Trophoblast",
+    "Embryoblast"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 16,
+   "section": "Health Science",
+   "topic": "Anatomy and Physiology",
+   "text": "Carbonic anhydrase plays a crucial role in CO₂ transport. In which of the following locations is this enzyme most actively involved in the conversion of CO₂ to bicarbonate?",
+   "options": [
+    "In the pulmonary capillaries within the plasma",
+    "In the red blood cells, both in tissues and in the lungs",
+    "In the alveolar epithelial cells",
+    "In the cerebrospinal fluid only"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 17,
+   "section": "Health Science",
+   "topic": "Anatomy and Physiology",
+   "text": "The final step in the blood coagulation cascade is the conversion of fibrinogen to fibrin. This step is catalyzed by which enzyme?",
+   "options": [
+    "Prothrombinase",
+    "Thromboplastin",
+    "Thrombin",
+    "Factor XIII (Fibrin-stabilizing factor)"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 18,
+   "section": "Health Science",
+   "topic": "Anatomy and Physiology",
+   "text": "The primary function of the HCO₃⁻ / Cl⁻ exchanger (chloride shift) in red blood cells is to:",
+   "options": [
+    "Actively secrete H⁺ ions to regulate blood pH",
+    "Maintain electrical neutrality during CO₂ transport",
+    "Actively transport chloride into the plasma",
+    "Actively transport bicarbonate into the RBC"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 19,
+   "section": "Health Science",
+   "topic": "Anatomy and Physiology",
+   "text": "The Haldane effect describes the influence of oxygen on CO₂ transport. Which of the following statements best describes this effect?",
+   "options": [
+    "Deoxygenated hemoglobin has a higher affinity for CO₂ and facilitates CO₂ transport",
+    "Oxygenated hemoglobin has a higher affinity for CO₂ and facilitates CO₂ transport",
+    "An increase in CO₂ causes a rightward shift of the oxyhemoglobin dissociation curve",
+    "An increase in temperature causes a leftward shift of the oxyhemoglobin dissociation curve"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 20,
+   "section": "Health Science",
+   "topic": "Anatomy and Physiology",
+   "text": "A patient is scheduled for a blood transfusion. The immediate spin phase of the major cross-match shows no agglutination, but after the addition of anti-human globulin (AHG) reagent, agglutination is observed. This indicates the presence of:",
+   "options": [
+    "IgM antibodies reacting at room temperature",
+    "Rouleaux formation",
+    "IgG antibodies that are clinically significant",
+    "A bacterial contamination of the donor unit"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 21,
+   "section": "Health Science",
+   "topic": "First Aid and Emergency Care",
+   "text": "After confirming that an adult victim is unresponsive, what is the immediate next step in the Basic Life Support (BLS) algorithm as per the Indian Nursing Council protocols?",
+   "options": [
+    "Open the airway",
+    "Start chest compressions",
+    "Call for help / activate the emergency response system",
+    "Check for breathing and pulse simultaneously"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 22,
+   "section": "Health Science",
+   "topic": "First Aid and Emergency Care",
+   "text": "During high-quality cardiopulmonary resuscitation (CPR) for an adult, after delivering 30 chest compressions, what is the correct next step?",
+   "options": [
+    "Check for a pulse",
+    "Give 2 rescue breaths",
+    "Defibrillate immediately",
+    "Continue compressions without interruption"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 23,
+   "section": "Health Science",
+   "topic": "First Aid and Emergency Care",
+   "text": "The primary survey in trauma management follows the ABCDE approach. What does the \"D\" stand for in this sequence?",
+   "options": [
+    "Defibrillation",
+    "Disability (neurological status)",
+    "Drugs (medication administration)",
+    "Drainage"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 24,
+   "section": "Health Science",
+   "topic": "First Aid and Emergency Care",
+   "text": "The START triage system is widely used in mass casualty incidents. Which of the following parameters is used to assess patients in this system?",
+   "options": [
+    "GCS Score",
+    "Injury Severity Score",
+    "RPM (Respiration, Perfusion, Mental status)",
+    "Vital Signs (complete set)"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 25,
+   "section": "Health Science",
+   "topic": "First Aid and Emergency Care",
+   "text": "The \"Golden Hour\" in trauma care refers to:",
+   "options": [
+    "The first hour after injury when prompt treatment can significantly reduce mortality",
+    "The time taken for blood to cross-match",
+    "The duration of the primary survey",
+    "The time required for a patient to reach the operating room"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 26,
+   "section": "Health Science",
+   "topic": "First Aid and Emergency Care",
+   "text": "A patient has been burned by splashing of a chemical. According to first aid protocols, what is the priority action?",
+   "options": [
+    "Take the victim to the hospital immediately",
+    "Flush the burned area with large amounts of water before taking the victim to hospital",
+    "Cover the burned area with ice",
+    "Apply a topical ointment"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 27,
+   "section": "Health Science",
+   "topic": "First Aid and Emergency Care",
+   "text": "For a \"Sucking Chest Wound\" (SCW), the correct first aid intervention is:",
+   "options": [
+    "Cover the wound with a sterile gauze pad only",
+    "Cover the wound with an occlusive dressing that does not allow air to pass",
+    "Apply ice to the wound",
+    "Wash the wound thoroughly"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 28,
+   "section": "Health Science",
+   "topic": "Infection Control and Waste Management",
+   "text": "The recommended duration for hand washing with soap and water in healthcare settings, as per WHO guidelines, is approximately:",
+   "options": [
+    "10 seconds",
+    "20-30 seconds",
+    "40-60 seconds",
+    "2 minutes"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 29,
+   "section": "Health Science",
+   "topic": "First Aid and Emergency Care",
+   "text": "A patient is in shock following a severe injury. The type of shock caused by inadequate blood volume is known as:",
+   "options": [
+    "Neurogenic shock",
+    "Cardiogenic shock",
+    "Hypovolemic shock",
+    "Anaphylactic shock"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 30,
+   "section": "Health Science",
+   "topic": "Fundamentals of Nursing",
+   "text": "During the administration of a cleansing enema, the patient complains of abdominal cramping and discomfort. What is the most appropriate nursing action?",
+   "options": [
+    "Increase the flow rate to complete the procedure faster",
+    "Clamp the tubing for a few minutes and instruct the patient to breathe deeply",
+    "Remove the tubing immediately and stop the procedure",
+    "Lower the enema bag to decrease the height and pressure"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 31,
+   "section": "Health Science",
+   "topic": "First Aid and Emergency Care",
+   "text": "A patient is to be transferred from the bed to a stretcher. Which of the following techniques is most appropriate when moving a patient with a suspected spinal injury?",
+   "options": [
+    "Two-person carry",
+    "Log-rolling technique",
+    "Direct lift",
+    "Drawing sheet method"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 32,
+   "section": "Health Science",
+   "topic": "First Aid and Emergency Care",
+   "text": "In the START triage system used during mass casualty incidents, a patient who is not breathing after opening the airway is categorized under which triage tag?",
+   "options": [
+    "Red (Immediate)",
+    "Yellow (Delayed)",
+    "Green (Minor)",
+    "Black (Deceased/Expectant)"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 33,
+   "section": "Health Science",
+   "topic": "Infection Control and Waste Management",
+   "text": "The Indian Nursing Council (INC) syllabus specifies the correct size for biomedical waste bags. According to BMW Rules, what is the minimum thickness required for these bags?",
+   "options": [
+    "30 microns",
+    "40 microns",
+    "50 microns",
+    "60 microns"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 34,
+   "section": "Health Science",
+   "topic": "Fundamentals of Nursing",
+   "text": "In the assessment of vital signs, a patient is found to have a respiratory rate of 28 breaths per minute. This finding is documented as:",
+   "options": [
+    "Eupnoea",
+    "Bradypnoea",
+    "Tachypnoea",
+    "Apnoea"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 35,
+   "section": "Health Science",
+   "topic": "Infection Control and Waste Management",
+   "text": "According to the \"cradle to grave\" concept in biomedical waste management, the healthcare facility's responsibility extends to:",
+   "options": [
+    "Patient admission to discharge",
+    "Waste tracking from generation to final disposal",
+    "Healthcare from birth to death",
+    "Waste handler training throughout career"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 36,
+   "section": "Health Science",
+   "topic": "First Aid and Emergency Care",
+   "text": "A patient presents with a sucking chest wound. After applying an occlusive dressing, the nurse notices the patient's respiratory distress worsening with signs of tension pneumothorax. What is the priority nursing intervention?",
+   "options": [
+    "Remove the occlusive dressing completely",
+    "\"Burp\" the dressing by lifting one corner to allow air to escape",
+    "Apply a second occlusive dressing over the first",
+    "Prepare for chest tube insertion"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 37,
+   "section": "Health Science",
+   "topic": "First Aid and Emergency Care",
+   "text": "The direct lift method for moving a patient is appropriate for:",
+   "options": [
+    "Patients with suspected spinal injuries",
+    "Patients who are fully conscious and can assist",
+    "Patients who are unconscious and need to be moved from the floor to a stretcher",
+    "Cardiac arrest patients only"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 38,
+   "section": "Health Science",
+   "topic": "Fundamentals of Nursing",
+   "text": "The nursing intervention of applying a cold compress to a patient with a localized injury primarily aims to:",
+   "options": [
+    "Promote vasodilation and muscle relaxation",
+    "Reduce local inflammation, pain, and edema",
+    "Increase blood flow to the area",
+    "Provide psychological comfort"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 39,
+   "section": "Health Science",
+   "topic": "Fundamentals of Nursing",
+   "text": "A nurse is providing mouth care to an unconscious patient. What is the correct patient position for this procedure, and why is it used?",
+   "options": [
+    "Supine position, as it allows the best access to the oral cavity",
+    "Semi-Fowler's position, to prevent aspiration of fluid into the lungs",
+    "Side-lying (lateral) position, to allow drainage of secretions and prevent aspiration",
+    "Trendelenburg position, to improve venous return to the heart"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 40,
+   "section": "Health Science",
+   "topic": "Fundamentals of Nursing",
+   "text": "When performing eye care for a patient during a bath, the correct technique to clean each eye is:",
+   "options": [
+    "Wipe from the outer canthus to the inner canthus",
+    "Wipe from the inner canthus to the outer canthus",
+    "Wipe using a circular motion around the eye",
+    "Wipe both eyes with the same portion of the cloth"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 41,
+   "section": "Health Science",
+   "topic": "Maternal and Child Health",
+   "text": "A mother with Rh-negative blood group should be referred to hospital for:",
+   "options": [
+    "Routine antenatal check-up",
+    "Anti-D immunoglobulin administration",
+    "Caesarean section planning",
+    "Blood transfusion"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 42,
+   "section": "Health Science",
+   "topic": "Community Health Nursing",
+   "text": "In family health assessment, the first step in the community health nursing process is:",
+   "options": [
+    "Planning",
+    "Implementation",
+    "Assessment",
+    "Evaluation"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 43,
+   "section": "Health Science",
+   "topic": "Community Health Nursing",
+   "text": "Secondary prevention in community health primarily involves:",
+   "options": [
+    "Health promotion and specific protection",
+    "Early diagnosis and prompt treatment",
+    "Rehabilitation and disability limitation",
+    "Immunization programs"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 44,
+   "section": "Health Science",
+   "topic": "Health Programmes and Health System",
+   "text": "The Revised National Tuberculosis Control Programme in India is now known as:",
+   "options": [
+    "National Tuberculosis Eradication Programme",
+    "National Tuberculosis Elimination Programme (NTEP)",
+    "Directly Observed Treatment Strategy (DOTS) Programme",
+    "Tuberculosis Control and Prevention Programme"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 45,
+   "section": "Health Science",
+   "topic": "Health Programmes and Health System",
+   "text": "In the Indian healthcare delivery system, the Sub-centre is the:",
+   "options": [
+    "Primary referral unit",
+    "Most peripheral health institution",
+    "District-level hospital",
+    "Medical college hospital"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 46,
+   "section": "Health Science",
+   "topic": "Community Health Nursing",
+   "text": "A community health nurse notices that immunization rates in a rural village have dropped. The nurse organizes a health education session for mothers. This action best exemplifies:",
+   "options": [
+    "Secondary prevention",
+    "Tertiary prevention",
+    "Primary prevention",
+    "Rehabilitation"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 47,
+   "section": "Health Science",
+   "topic": "Maternal and Child Health",
+   "text": "A primigravida at 36 weeks of gestation is admitted with preeclampsia. The nurse prioritizes which assessment first?",
+   "options": [
+    "Fetal heart rate",
+    "Blood pressure and urine protein",
+    "Fundal height measurement",
+    "Cervical dilation"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 48,
+   "section": "Health Science",
+   "topic": "Community Health Nursing",
+   "text": "The community health nurse is conducting a family health assessment. The first step in this nursing process is:",
+   "options": [
+    "Planning interventions",
+    "Implementing care",
+    "Data collection and assessment",
+    "Evaluation of outcomes"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 49,
+   "section": "Health Science",
+   "topic": "Community Health Nursing",
+   "text": "A community health nurse uses the nursing process to develop a care plan for a family with a malnourished child. The \"Planning\" phase would include:",
+   "options": [
+    "Weighing the child and assessing dietary intake",
+    "Identifying the problem as \"Imbalanced Nutrition: Less Than Body Requirements\"",
+    "Evaluating the child's weight after one month",
+    "Setting a goal for weight gain over one month"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 50,
+   "section": "Health Science",
+   "topic": "Community Health Nursing",
+   "text": "The primary focus of community health nursing, as distinguished from community-based nursing, is:",
+   "options": [
+    "Care of individuals in the hospital setting",
+    "Health care of individuals, families, and groups within the community",
+    "Acute care in community settings",
+    "Rehabilitation services"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 51,
+   "section": "Health Science",
+   "topic": "Community Health Nursing",
+   "text": "A community health nurse is implementing secondary prevention. Which nursing activity exemplifies this level of prevention?",
+   "options": [
+    "Providing immunization to children",
+    "Conducting a screening camp for diabetes",
+    "Educating about healthy eating habits",
+    "Providing rehabilitation services for stroke patients"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 52,
+   "section": "Health Science",
+   "topic": "Community Health Nursing",
+   "text": "The epidemiological triad in community health nursing comprises:",
+   "options": [
+    "Person, Place, and Time",
+    "Agent, Host, and Environment",
+    "Primary, Secondary, and Tertiary",
+    "Exposure, Disease, and Outcome"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 53,
+   "section": "Health Science",
+   "topic": "Community Health Nursing",
+   "text": "A community health nurse uses the nursing process to plan care for a community. The \"Implementation\" phase would involve:",
+   "options": [
+    "Conducting a community health needs assessment",
+    "Evaluating the effectiveness of the vaccination program",
+    "Analyzing collected health data",
+    "Administering a vaccination drive based on identified needs"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 54,
+   "section": "Health Science",
+   "topic": "Community Health Nursing",
+   "text": "The principle of \"patient autonomy\" in community-based nursing practice means the nurse should:",
+   "options": [
+    "Make decisions for the patient",
+    "Prioritize cost-effectiveness over patient choice",
+    "Follow all physician orders without question",
+    "Respect the patient's right to make informed decisions"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 55,
+   "section": "Health Science",
+   "topic": "Environmental Health and Sanitation",
+   "text": "The most reliable indicator used for detecting fecal contamination of water in community health practice is the presence of:",
+   "options": [
+    "Salmonella typhi",
+    "Vibrio cholerae",
+    "Escherichia coli",
+    "Staphylococcus aureus"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 56,
+   "section": "Health Science",
+   "topic": "Community Health Nursing",
+   "text": "The \"One Health\" approach, which is increasingly relevant in community health nursing, emphasizes the interconnection between:",
+   "options": [
+    "Physical, mental, and social health",
+    "Human, animal, and environmental health",
+    "Primary, secondary, and tertiary care",
+    "Prevention, promotion, and treatment service"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 57,
+   "section": "Health Science",
+   "topic": "Community Health Nursing",
+   "text": "The primary purpose of the \"post-visit connection\" in family home visiting programs is to:",
+   "options": [
+    "Conduct administrative supervision of the home visitor",
+    "Assess program effectiveness in connecting families to community resources",
+    "Collect demographic data for program reporting",
+    "Replace the need for routine follow-up visits"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 58,
+   "section": "Health Science",
+   "topic": "Community Health Nursing",
+   "text": "The \"School as a Gateway\" concept in community health recognizes that:",
+   "options": [
+    "Schools should have physical gates for security purposes",
+    "Children act as change agents carrying health messages to families",
+    "Schools are primarily for academic learning only",
+    "School health programs are isolated from community involvement"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 59,
+   "section": "Health Science",
+   "topic": "Communicable Diseases and Immunization",
+   "text": "A child with chickenpox should be excluded from school until:",
+   "options": [
+    "Fever subsides for 24 hours",
+    "The child completes a full course of antiviral medication",
+    "Blood tests show no viral particles",
+    "All vesicles have crusted (approximately 5-7 days after rash onset)"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 60,
+   "section": "Health Science",
+   "topic": "Community Health Nursing",
+   "text": "With reference to domiciliary health services provided by community health nurses:\nStatement-I: Domiciliary care aims to provide comprehensive health care in the patient's home environment.\nStatement-II: It reduces the burden on hospital-based services and promotes early discharge.\nStatement-III: Domiciliary services are limited to maternal and child health only.\nStatement-IV: Family participation and education are integral to domiciliary care.\nChoose the correct option:",
+   "options": [
+    "Statements I, II, and IV are correct",
+    "Statements I, III, and IV are correct",
+    "Statements II and III are correct",
+    "Statements III and IV are correct"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 61,
+   "section": "Health Science",
+   "topic": "Maternal and Child Health",
+   "text": "In domiciliary midwifery practice, the presence of a properly equipped delivery basket is crucial because it:",
+   "options": [
+    "Replaces the need for hospital transfer in all cases",
+    "Contains all needed bowls, dressings, medicines, and sterile equipment for conducting home deliveries",
+    "Serves as a medical record storage system for the midwife",
+    "Is used primarily for transporting the newborn to hospital"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 62,
+   "section": "Health Science",
+   "topic": "Maternal and Child Health",
+   "text": "Legal aspects of family planning in India include implementation of:",
+   "options": [
+    "The Medical Termination of Pregnancy Act only",
+    "The Marriage Act only",
+    "Only the population control policy",
+    "The Pre-Conception and Pre-Natal Diagnostic Techniques (PC-PNDT) Act and the MTP Act"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 63,
+   "section": "Health Science",
+   "topic": "Environmental Health and Sanitation",
+   "text": "A well used for drinking water in a rural Indian village should be protected from contamination by locating it at a minimum distance of _____ from potential sources of contaminants such as latrines:",
+   "options": [
+    "5 metres",
+    "10 metres",
+    "15 metres",
+    "25 metres"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 64,
+   "section": "Health Science",
+   "topic": "Environmental Health and Sanitation",
+   "text": "Groundwater sources such as wells and boreholes are preferred over surface water sources for community drinking water because:",
+   "options": [
+    "They generally provide water of good microbiological quality",
+    "They are always free from all contaminants",
+    "They require no treatment whatsoever",
+    "They have unlimited yield without risk of depletion"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 65,
+   "section": "Health Science",
+   "topic": "Health Programmes and Health System",
+   "text": "With reference to family welfare services provided in the Indian healthcare delivery system:\nStatement-I: Family planning services are provided at sub-centre, PHC, and CHC levels.\nStatement-II: Safe abortion services are available at various levels of care.\nStatement-III: Implementation of the Medical Termination of Pregnancy Act is a component of family welfare services.\nStatement-IV: Surgical specialist services are available at the village level as part of family welfare services.\nChoose the correct option:",
+   "options": [
+    "Statements II, III, and IV are correct",
+    "Statements I, II, and IV are correct",
+    "Statements I, II, and III are correct",
+    "Statements III, and IV are correct"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 66,
+   "section": "Health Science",
+   "topic": "Communicable Diseases and Immunization",
+   "text": "With reference to the Integrated Vector Management (IVM) strategy for malaria control in India:\nStatement-I: Indoor Residual Spraying (IRS) is a component of IVM.\nStatement-II: Long Lasting Insecticidal Nets (LLINs) are included in IVM strategies.\nStatement-III: Mass antibiotic administration is a key component of IVM.\nStatement-IV: Antilarval measures including source reduction are essential components of IVM.\nChoose the correct option:",
+   "options": [
+    "Statements I, II, and III are correct",
+    "Statements I, II, and IV are correct",
+    "Statements II, III, and IV are correct",
+    "Statements II and IV are correct"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 67,
+   "section": "Health Science",
+   "topic": "Communicable Diseases and Immunization",
+   "text": "With reference to the prevention and control measures for dengue fever in India:\nStatement-I: Disease and entomological surveillance are essential components of dengue control.\nStatement-II: Environmental management for source reduction is included in dengue control measures.\nStatement -III: Mass chemoprophylaxis with chloroquine is recommended for dengue prevention.\nStatement-IV: Behavioural change communication and social mobilization are integral to dengue control.\nChoose the correct option:",
+   "options": [
+    "Statements I, II, and III are correct",
+    "Statements I, II, and IV are correct",
+    "Statements II, III, and IV are correct",
+    "Statements I and III are correct"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 68,
+   "section": "Health Science",
+   "topic": "Environmental Health and Sanitation",
+   "text": "According to the recommended framework for community water safety, the \"multiple barrier approach\" operates on the principle that:",
+   "options": [
+    "A single water treatment method is sufficient if applied rigorously",
+    "Protection at multiple stages from source to consumption ensures contamination prevention",
+    "Only household-level boiling is needed for safe drinking water",
+    "Multiple types of filters should be used simultaneously at one treatment point"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 69,
+   "section": "Health Science",
+   "topic": "Environmental Health and Sanitation",
+   "text": "For monitoring water quality in rural communities, which of the following is the correct combination of approved water facility levels and their characteristics?",
+   "options": [
+    "Level 1 - Point source (protected well/spring within 250m); Level 2 - Communal faucet/piped reservoir; Level 3 - Individual household waterworks with treatment",
+    "Level 1 - Communal faucet; Level 2 - Waterworks system; Level 3 - Point source with protected spring",
+    "Level 1 - Individual household connection; Level 2 - Communal faucet; Level 3 - Hand pump",
+    "Level 1 - Borewell with hand pump; Level 2 - Piped water supply; Level 3 - Household treatment units"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 70,
+   "section": "Health Science",
+   "topic": "Communicable Diseases and Immunization",
+   "text": "The concept of \"herd immunity\" as applied to vector control in community health practice refers to:",
+   "options": [
+    "Immunizing livestock to prevent zoonotic disease transmission",
+    "Creating a barrier of protected individuals through vaccination",
+    "Eliminating breeding sites to break disease transmission at the source",
+    "Using chemical barriers to prevent vector entry into households"
+   ],
+   "answer": 2,
+   "note": "JKSSB kept C after an objection. Elsewhere, herd immunity means protection because enough people are immune."
+  },
+  {
+   "n": 71,
+   "section": "Health Science",
+   "topic": "Health Programmes and Health System",
+   "text": "With reference to the manpower provided on a contractual basis under the District Mental Health Programme (DMHP) at the district level:\nStatement-I: Psychiatrist and Clinical Psychologist are part of the DMHP contractual manpower.\nStatement-II: Psychiatric Nurse and Psychiatric Social Worker are included in the DMHP contractual team.\nStatement-III: Community Nurse and Monitoring & Evaluation Officer are provided under the DMHP on a contractual basis.\nStatement-IV: Occupational Therapist and Vocational Trainer are part of the core DMHP contractual manpower at the district level.\nChoose the correct option:",
+   "options": [
+    "Statements I, II, and III are correct",
+    "Statements I, II, and IV are correct",
+    "Statements II, III, and IV are correct",
+    "Statements II, and IV are correct"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 72,
+   "section": "Health Science",
+   "topic": "Health Programmes and Health System",
+   "text": "The Rashtriya Bal Swasthya Karyakram (RBSK) under the National Health Mission provides for:",
+   "options": [
+    "Mental health services only for urban adolescents",
+    "Periodic screening of children (0-18 years) through schools and Anganwadi centers for early detection and management of illnesses",
+    "Establishment of child psychiatry wards in all district hospitals",
+    "Training of all teachers as mental health professionals"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 73,
+   "section": "Health Science",
+   "topic": "Mental Health",
+   "text": "According to the 'Intervention Model' for school mental health programmes, tertiary prevention (Level IV) targets:",
+   "options": [
+    "The entire school community for mental well-being",
+    "All students and teachers for mental health knowledge and attitudes",
+    "High-risk individuals to protect against onset of disorder",
+    "People who have already developed the disorder for treatment and relapse prevention"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 74,
+   "section": "Health Science",
+   "topic": "Mental Health",
+   "text": "According to the NMHP framework, the provisions for psychotropic drugs at the Primary Health Centre level were based on:",
+   "options": [
+    "Recommendations of the WHO essential medicines list",
+    "Individual physician prescribing preferences",
+    "State government formulary decisions only",
+    "Recommendations of a task force to include appropriate psychotropic drugs in the essential drugs list of India"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 75,
+   "section": "Health Science",
+   "topic": "Communicable Diseases and Immunization",
+   "text": "The MMR vaccine is contraindicated in a child with:",
+   "options": [
+    "Egg allergy, including anaphylactic egg allergy",
+    "Current treatment with immunosuppressive therapy (chemotherapy/high-dose steroids)",
+    "Mild cough and low-grade fever less than 38°C",
+    "Family history of convulsions"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 76,
+   "section": "Health Science",
+   "topic": "Communicable Diseases and Immunization",
+   "text": "A child presents with a documented history of high fever (39.5°C) and moderate diarrhoea. The appropriate nursing action regarding the scheduled vaccine visit is:",
+   "options": [
+    "Postpone all vaccines until the child is symptom-free for 48 hours",
+    "Administer injectable vaccines but postpone oral vaccines (OPV, Rotavirus)",
+    "Proceed with all scheduled vaccines as scheduled",
+    "Administer only the OPV and Rotavirus vaccines, postpone injectable vaccines"
+   ],
+   "answer": 0,
+   "note": "Answer changed in JKSSB's final answer key."
+  },
+  {
+   "n": 77,
+   "section": "Health Science",
+   "topic": "Communicable Diseases and Immunization",
+   "text": "The pentavalent vaccine in India's Universal Immunization Programme includes protection against:",
+   "options": [
+    "Diphtheria, Tetanus, Pertussis, Hepatitis B, and Haemophilus influenzae type B",
+    "Diphtheria, Polio, Pertussis, Hepatitis A, and Rotavirus",
+    "Diphtheria, Tetanus, Mumps, Rubella, and Varicella",
+    "Diphtheria, Tetanus, Pertussis, Hepatitis B, and Typhoid"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 78,
+   "section": "Health Science",
+   "topic": "Communicable Diseases and Immunization",
+   "text": "The classic measles rash in children typically appears:",
+   "options": [
+    "First on the trunk and then spreads to the face and limbs",
+    "Firstly behind the ear, then spreading over face, trunk, and limbs within a few hours",
+    "First on the extremities, then spreading to the trunk and face",
+    "Simultaneously all over the body as maculopapular lesions"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 79,
+   "section": "Health Science",
+   "topic": "Communicable Diseases and Immunization",
+   "text": "A child in an institutional setting has been exposed to measles. The community health nurse should administer immunoglobulin for passive immunization:",
+   "options": [
+    "Immediately before exposure to ensure protection",
+    "At the onset of the rash to reduce symptom severity",
+    "Within five days after exposure to lessen the severity or prevent the disease",
+    "Only after confirmation of measles through laboratory testing"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 80,
+   "section": "Health Science",
+   "topic": "Communicable Diseases and Immunization",
+   "text": "In the management of a patient exposed to a suspected rabid animal bite, the community health nurse's priority action, according to the Integrated Disease Surveillance Programme, is to:",
+   "options": [
+    "Refer the patient to the nearest hospital for rabies immunoglobulin administration only",
+    "Document the case and report to the Integrated Disease Surveillance Programme (IDSP) for outbreak surveillance",
+    "Provide wound cleaning and refer for post-exposure prophylaxis immediately",
+    "Administer the first dose of rabies vaccine and observe the patient for 24 hours"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 81,
+   "section": "Health Science",
+   "topic": "Communicable Diseases and Immunization",
+   "text": "A patient with suspected dengue fever presents with high fever, retro-orbital pain, and severe joint pain. Which of the following medications should the nurse advise the patient to AVOID due to increased bleeding risk?",
+   "options": [
+    "Paracetamol",
+    "Aspirin and Ibuprofen",
+    "Chloroquine",
+    "Doxycycline"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 82,
+   "section": "Health Science",
+   "topic": "Communicable Diseases and Immunization",
+   "text": "The National Drug Policy for treatment of malaria in India provides complete drug schedules for:",
+   "options": [
+    "Only Plasmodium falciparum cases",
+    "Only Plasmodium vivax cases",
+    "Treatment of different species of malarial parasite in different age groups",
+    "Treatment of all vector-borne diseases"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 83,
+   "section": "Health Science",
+   "topic": "Communicable Diseases and Immunization",
+   "text": "The characteristic pattern of fever in typhoid fever that the community health nurse should educate the community about is:",
+   "options": [
+    "Intermittent fever with chills and rigors",
+    "Remittent fever with daily exacerbations",
+    "Prolonged high fever that gets worse day by day",
+    "Sudden high fever lasting for 3 days then subsiding"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 84,
+   "section": "Health Science",
+   "topic": "Health Programmes and Health System",
+   "text": "The WHO SAFE strategy for trachoma elimination, implemented in India, stands for:",
+   "options": [
+    "Surgery, Antibiotics, Facial hygiene, Environmental cleanliness",
+    "Screening, Assessment, Follow-up, Education",
+    "Surveillance, Awareness, Facilitation, Evaluation",
+    "Sanitation, Antibiotics, Fly control, Education"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 85,
+   "section": "Health Science",
+   "topic": "Mental Health",
+   "text": "According to the psychometric evaluation of the MERIT screening tool, the average time required for a community health worker to administer the tool is:",
+   "options": [
+    "2 minutes",
+    "5 minutes",
+    "10 minutes",
+    "15 minutes"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 86,
+   "section": "Health Science",
+   "topic": "Mental Health",
+   "text": "In the psychometric validation study of MERIT conducted with Accredited Social Health Activists (ASHAs), the concurrent validity between ASHA screening and mental health professional assessment demonstrated:",
+   "options": [
+    "Poor agreement (k = 0.2)",
+    "Moderate agreement (k = 0.5)",
+    "Substantial agreement (k = 0.792)",
+    "Perfect agreement (k = 1.0)"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 87,
+   "section": "Health Science",
+   "topic": "Mental Health",
+   "text": "The sensitivity of the MERIT screening tool was found to be 62.5%, which indicates that:",
+   "options": [
+    "The tool correctly identifies all individuals without mental disorders",
+    "The tool misses approximately 37.5% of individuals who actually have a mental disorder",
+    "The tool has a high false positive rate",
+    "The tool is not suitable for community screening purposes"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 88,
+   "section": "Health Science",
+   "topic": "Mental Health",
+   "text": "The SMART Mental Health project integrated a mobile-based Electronic Decision Support System (EDSS) that enabled:",
+   "options": [
+    "ASHAs to prescribe psychiatric medications independently",
+    "ASHAs to screen and refer high-risk individuals while physicians used the system for diagnosis and management",
+    "Complete automation of mental health services without human intervention",
+    "Online psychiatric consultations only, without community involvement"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 89,
+   "section": "Health Science",
+   "topic": "Community Health Nursing",
+   "text": "At the endline assessment (8th week) of the nurse-led intervention for dermatophytosis and scabies, the mean quality of life score in the intervention group (13.16 ± 7.30) compared to the control group (18.83 ± 7.30) indicated:",
+   "options": [
+    "Worse quality of life in the intervention group",
+    "Better quality of life in the intervention group",
+    "No significant difference between groups",
+    "The control group had better quality of life"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 90,
+   "section": "Health Science",
+   "topic": "Maternal and Child Health",
+   "text": "The Integrated Management of Neonatal and Childhood Illness (IMNCI) framework recommends which of the following as a strong evidence-based intervention for diarrhoea management?",
+   "options": [
+    "Antibiotics for all cases of diarrhoea",
+    "ORS and zinc supplementation",
+    "Exclusive intravenous fluid therapy",
+    "Cessation of all oral feeding"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 91,
+   "section": "Health Science",
+   "topic": "Nutrition",
+   "text": "In nutrition education practice, the principle of \"helping the community to understand that the right kind of food should be selected as per individual needs\" is based on the concept of:",
+   "options": [
+    "Universal dietary recommendations applicable to all age groups",
+    "Individualized nutrition planning considering age, activity, and physiological state",
+    "Fixed meal patterns for entire communities",
+    "Exclusive reliance on supplements for nutritional needs"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 92,
+   "section": "Health Science",
+   "topic": "Nutrition",
+   "text": "A community health nurse planning nutrition education sessions should link the teaching with other activities like:",
+   "options": [
+    "Only immunization programmes",
+    "Maternal and child care activities",
+    "Only school health services",
+    "Administrative meetings of health officials"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 93,
+   "section": "Health Science",
+   "topic": "Nutrition",
+   "text": "Match the following nursing roles in nutrition education with their correct descriptions:\nColumn - A (Nursing Role)\ni. Detecting early cases of malnutrition\nii. Identifying nutritional deficiencies\niii. Encouraging parents for regular checkups\niv. Referring severe cases\nColumn - B (Description)\na) Monitoring child growth and identifying cases of Vitamin A, iron, and iodine deficiencies\nb) Guiding parents to bring children for regular health monitoring and growth assessment\nc) Recognizing signs of undernutrition and referring severe cases immediately\nd) Identifying severe malnutrition cases and ensuring timely referral to higher facilities\nChoose the correct option:",
+   "options": [
+    "i-a, ii-c, iii-d, iv-b",
+    "i-d, ii-c, iii-b, iv-a",
+    "i-b, ii-d, iii-a, iv-c",
+    "i-c, ii-a, iii-b, iv-d"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 94,
+   "section": "Health Science",
+   "topic": "Health Education and Communication",
+   "text": "A nutrition educator prepares a poster containing 12 different nutritional messages, six illustrations, several paragraphs of text, and multiple statistical figures. Despite being factually correct, the poster is poorly understood by the target population. The principal design problem is:",
+   "options": [
+    "Excessive use of visual reinforcement",
+    "Failure to provide sufficient scientific information",
+    "Information overload and inadequate message prioritization",
+    "Excessive audience participation"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 95,
+   "section": "Health Science",
+   "topic": "Health Education and Communication",
+   "text": "A nutrition educator tells mothers, \"You should give your children a balanced diet,\" but does not explain what foods should be combined or how meals can be prepared using locally available foods. The principal weakness of this communication is:",
+   "options": [
+    "Excessive use of reinforcement",
+    "Lack of a specific and actionable message",
+    "Excessive audience participation",
+    "Inappropriate use of demonstration"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 96,
+   "section": "Health Science",
+   "topic": "Health Education and Communication",
+   "text": "Which objective is most appropriately written for a community nutrition-education session?",
+   "options": [
+    "Mothers will understand balanced nutrition",
+    "Mothers will become aware of healthy food",
+    "Mothers will identify three locally available sources of dietary protein",
+    "Mothers will know the importance of nutrition"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 97,
+   "section": "Health Science",
+   "topic": "Health Education and Communication",
+   "text": "A flip chart on complementary feeding contains one illustration and message on each page. The educator reveals each page sequentially while discussing it with mothers. The major advantage of this material is:",
+   "options": [
+    "It permits sequential presentation of information",
+    "It eliminates the need for verbal communication",
+    "It provides unlimited information in a single display",
+    "It is primarily designed for individual written assessment"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 98,
+   "section": "Health Science",
+   "topic": "Health Education and Communication",
+   "text": "A nurse first demonstrates preparation of an inexpensive nutritious meal and then asks each mother to prepare the same meal independently. Which method is being used?",
+   "options": [
+    "Lecture and seminar",
+    "Demonstration and return demonstration",
+    "Symposium and panel discussion",
+    "Role play and debate"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 99,
+   "section": "Health Science",
+   "topic": "Health Education and Communication",
+   "text": "A community health nurse uses television to communicate a nutrition message but provides no opportunity for viewers to ask questions or clarify misconceptions. Which limitation of mass media is most evident?",
+   "options": [
+    "Limited immediate feedback",
+    "Excessive individualization",
+    "Excessive learner participation",
+    "Inability to reach large populations"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 100,
+   "section": "Health Science",
+   "topic": "Health Education and Communication",
+   "text": "In a community health education programme, the assessment of participants' knowledge before the intervention (pre-test) is essential because:",
+   "options": [
+    "It determines the number of participants to be included",
+    "It establishes the baseline knowledge level against which the effectiveness of teaching can be measured",
+    "It replaces the need for post-test evaluation",
+    "It identifies participants who should be excluded"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 101,
+   "section": "Health Science",
+   "topic": "Health Education and Communication",
+   "text": "A community health nurse should conduct health education programmes bilingually in local languages because:",
+   "options": [
+    "It is a legal requirement for all health programmes",
+    "It ensures clear understanding and community engagement",
+    "It reduces the preparation time for health education materials",
+    "It replaces the need for visual aids"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 102,
+   "section": "Health Science",
+   "topic": "Health Education and Communication",
+   "text": "With reference to the health education methods that can be effectively utilized during community health programmes:\nStatement-I: Health education can be effectively delivered through health talks using posters and charts.\nStatement-II: Health education can be effectively delivered through audio-visual aids and video demonstrations.\nStatement-III: Health education can be effectively delivered through distribution of pamphlets and home visits.\nStatement-IV: Health education can be effectively delivered through prescribing medications without explanation.\nChoose the correct option:",
+   "options": [
+    "Statements I and II are correct",
+    "Statements I, II, and III are correct",
+    "Statements II, III, and IV are correct",
+    "Statements I, III, and IV are correct"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 103,
+   "section": "Health Science",
+   "topic": "Health Education and Communication",
+   "text": "A planned teaching programme on government health schemes for people living below the poverty line demonstrated that the improvement in knowledge mean score was:",
+   "options": [
+    "2.5",
+    "5.0",
+    "9.87",
+    "15.0"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 104,
+   "section": "Health Science",
+   "topic": "Health Education and Communication",
+   "text": "A health education programme should be designed to equip individuals, families, and the community to:",
+   "options": [
+    "Rely completely on hospital-based curative services",
+    "Deal more effectively with health problems confronting them",
+    "Avoid all traditional health practices",
+    "Seek health care only in emergencies"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 105,
+   "section": "Health Science",
+   "topic": "Health Programmes and Health System",
+   "text": "The \"rotation of team duties\" in self-managed healthcare organizations has been found to:",
+   "options": [
+    "Reduce flexibility and collaboration among nurses",
+    "Increase job enrichment and expose nurses to new challenges and skills",
+    "Create rigid hierarchical structures",
+    "Decrease nursing satisfaction and increase burnout"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 106,
+   "section": "Health Science",
+   "topic": "Health Education and Communication",
+   "text": "A community health nurse is using the COMFORT model for communicating with a family. The \"O\" in COMFORT stands for:",
+   "options": [
+    "Options for treatment and decision-making",
+    "Observation of patient symptoms",
+    "Orientation of the healthcare team",
+    "Organization of medical records"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 107,
+   "section": "Health Science",
+   "topic": "Health Education and Communication",
+   "text": "The health communication cycle, according to the HHS framework, consists of four stages. The first stage involves:",
+   "options": [
+    "Implementing the message and tracking exposure",
+    "Assessing the effectiveness of the message",
+    "Deciding how to use communication, defining the target population, and determining objectives",
+    "Developing messages and collaborating with the audience for feedback"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 108,
+   "section": "Health Science",
+   "topic": "Health Education and Communication",
+   "text": "The systematic health communication planning and implementation method helps the program team focus on which principle?",
+   "options": [
+    "Reaching all populations using a single communication method",
+    "The right message on the right audience at the right time",
+    "Minimizing the use of resources for communication",
+    "Using only broadcast media for maximum reach"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 109,
+   "section": "Health Science",
+   "topic": "Health Education and Communication",
+   "text": "According to the competency-based approach in nursing education, the core communication competencies for nurses should be:",
+   "options": [
+    "Limited to verbal skills only",
+    "Scaffolded across chapters with observable communication skills/behaviors",
+    "Based only on practical experience without theoretical foundation",
+    "The same for all healthcare workers regardless of role"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 110,
+   "section": "Health Science",
+   "topic": "Health Programmes and Health System",
+   "text": "In the planning of healthcare facilities in India, the total floor area required per hospital bed, when considering all essential services including outpatient department, laboratory, imaging, and support services, is approximately:",
+   "options": [
+    "2 m²",
+    "6 m²",
+    "8 m²",
+    "70 m²"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 111,
+   "section": "Health Science",
+   "topic": "Maternal and Child Health",
+   "text": "A nursing student is calculating the Expected Date of Delivery (EDD) for a primigravida. According to the midwifery skills curriculum, this calculation is part of which competency area?",
+   "options": [
+    "Postnatal assessment",
+    "Antenatal assessment and counseling",
+    "Newborn resuscitation",
+    "Family planning counseling"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 112,
+   "section": "Health Science",
+   "topic": "Maternal and Child Health",
+   "text": "A nurse educating a pregnant woman about folic acid supplementation should emphasize that folic acid deficiency early in pregnancy can result in:",
+   "options": [
+    "Congenital cataracts due to impaired lens development",
+    "Cleft palate caused primarily by impaired calcium deposition",
+    "Gestational diabetes",
+    "Neural tube defects and premature separation of placenta"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 113,
+   "section": "Health Science",
+   "topic": "Maternal and Child Health",
+   "text": "The recommended daily dose of folic acid during pregnancy, according to drug intervention guidelines, is:",
+   "options": [
+    "100-200 mg",
+    "400-800 mg",
+    "1000-1200 mg",
+    "2000-3000 mg"
+   ],
+   "answer": 1,
+   "note": "The paper prints mg by mistake. The dose is 400–800 micrograms (mcg) a day, not milligrams."
+  },
+  {
+   "n": 114,
+   "section": "Health Science",
+   "topic": "Maternal and Child Health",
+   "text": "A nurse monitoring a woman in labor should use the partograph to:",
+   "options": [
+    "Document the woman's dietary intake",
+    "Assess the newborn's Apgar score",
+    "Plot and interpret progress during the first stage of labor",
+    "Record the woman's blood type"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 115,
+   "section": "Health Science",
+   "topic": "Maternal and Child Health",
+   "text": "According to the clinical requirements for labor room posting, a nursing student should be able to perform pervaginal examination for a woman in labor:",
+   "options": [
+    "Only under direct supervision of a consultant",
+    "If indicated, as part of the assessment of the woman in labor",
+    "Only after obtaining written consent from the hospital administration",
+    "Only during the fourth stage of labor"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 116,
+   "section": "Health Science",
+   "topic": "Maternal and Child Health",
+   "text": "A woman in labor is being monitored using alternative positions such as upright positions. This nursing intervention is categorized under:",
+   "options": [
+    "Pain management techniques",
+    "Assessment of the woman in labor",
+    "Preparation for delivery",
+    "Essential newborn care"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 117,
+   "section": "Health Science",
+   "topic": "Maternal and Child Health",
+   "text": "The primary drug of first choice for treating hypertension in pregnancy, due to its safety profile for both mother and fetus, is:",
+   "options": [
+    "Labetalol",
+    "Nifedipine",
+    "Methyldopa",
+    "Propranolol"
+   ],
+   "answer": 0,
+   "note": "Answer changed in JKSSB's final answer key."
+  },
+  {
+   "n": 118,
+   "section": "Health Science",
+   "topic": "Maternal and Child Health",
+   "text": "When assisting in an abnormal vaginal delivery, the nurse should be prepared to manage complications using specific procedures. Which of the following is a skill listed for managing postpartum hemorrhage?",
+   "options": [
+    "Visual inspection of cervix with acetic acid",
+    "Bimanual compression of uterus and balloon tamponade",
+    "Cervical biopsy",
+    "Breast examination"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 119,
+   "section": "Health Science",
+   "topic": "Maternal and Child Health",
+   "text": "In the obstetric nursing curriculum, the administration of magnesium sulphate is a specific clinical skill. The indication for this drug is primarily:",
+   "options": [
+    "Induction of labor",
+    "Management of pre-eclampsia and eclampsia",
+    "Prevention of postpartum hemorrhage",
+    "Lactation suppression"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 120,
+   "section": "Health Science",
+   "topic": "Maternal and Child Health",
+   "text": "A woman in preterm labour is prescribed a tocolytic agent. Which of the following is a well-documented contraindication for tocolytic therapy that the nurse must assess before administration?",
+   "options": [
+    "Placenta previa with active bleeding",
+    "Gestational diabetes mellitus",
+    "Fetal growth restriction",
+    "Maternal anaemia"
+   ],
+   "answer": 0
+  }
+ ]
+}

@@ -1,0 +1,1568 @@
+{
+ "questions": [
+  {
+   "n": 1,
+   "section": "Theatre Technician",
+   "topic": "Anatomy and physiology",
+   "text": "Which molecule directly donates phosphate groups for ATP synthesis during oxidative phosphorylation?",
+   "options": [
+    "ADP",
+    "Creatine phosphate",
+    "NADH",
+    "Glucose-6-phosphate"
+   ],
+   "answer": 2,
+   "note": "JKSSB's answer. NADH supplies electrons, not phosphate; in this step free phosphate joins ADP."
+  },
+  {
+   "n": 2,
+   "section": "Theatre Technician",
+   "topic": "Anatomy and physiology",
+   "text": "Which feature distinguishes a typical cervical vertebra from a lumbar vertebra?",
+   "options": [
+    "Larger vertebral body",
+    "Bifid spinous process",
+    "Absence of transverse processes",
+    "Presence of facets for ribs"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 3,
+   "section": "Theatre Technician",
+   "topic": "Anatomy and physiology",
+   "text": "Which ligament of the hip joint is intracapsular and contains a blood vessel supplying the femoral head?",
+   "options": [
+    "Iliofemoral",
+    "Pubofemoral",
+    "Ischiofemoral",
+    "Ligamentum teres"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 4,
+   "section": "Theatre Technician",
+   "topic": "Anatomy and physiology",
+   "text": "Which hormone is primarily responsible for the closure of epiphyseal plates during puberty?",
+   "options": [
+    "Growth",
+    "Thyroxine",
+    "Oestrogen",
+    "Cortisol"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 5,
+   "section": "Theatre Technician",
+   "topic": "Anatomy and physiology",
+   "text": "Which intracapsular structure in the knee joint provides stability and acts as a shock absorber?",
+   "options": [
+    "Bursa",
+    "Meniscus",
+    "Ligament",
+    "Synovium"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 6,
+   "section": "Theatre Technician",
+   "topic": "Anatomy and physiology",
+   "text": "Match the bone with its correct type:\nColumn-A\ni. Femur\nii. Sternum\niii. Patella\niv. Vertebra\nColumn-B\na) Flat bone\nb) Sesamoid bone\nc) Irregular bone\nd) Long bone\nOption:",
+   "options": [
+    "i-d, ii-a, iii-b, iv-c",
+    "i-a, ii-b, iii-c, iv-d",
+    "i-c, ii-d, iii-a, iv-b",
+    "i-b, ii-c, iii-d, iv-a"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 7,
+   "section": "Theatre Technician",
+   "topic": "Anatomy and physiology",
+   "text": "Which cranial bone contains the hypophyseal fossa (sella turcica)?",
+   "options": [
+    "Temporal",
+    "Occipital",
+    "Sphenoid",
+    "Ethmoid"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 8,
+   "section": "Theatre Technician",
+   "topic": "Anatomy and physiology",
+   "text": "Which muscle group forms the fleshy part of the buttock and extends the hip joint?",
+   "options": [
+    "Hamstrings",
+    "Quadriceps",
+    "Gluteals",
+    "Adductors"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 9,
+   "section": "Theatre Technician",
+   "topic": "Anatomy and physiology",
+   "text": "Which vein in the lower limb is the longest in the body?",
+   "options": [
+    "Small saphenous",
+    "Femoral",
+    "Great saphenous",
+    "Popliteal"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 10,
+   "section": "Theatre Technician",
+   "topic": "Anatomy and physiology",
+   "text": "Which substance released from platelets promotes vasoconstriction during haemostasis?",
+   "options": [
+    "Thromboxane A₂",
+    "Serotonin",
+    "Histamine",
+    "Heparin"
+   ],
+   "answer": 1,
+   "note": "JKSSB's answer. Thromboxane A₂ (A) also comes from platelets and narrows vessels."
+  },
+  {
+   "n": 11,
+   "section": "Theatre Technician",
+   "topic": "Anatomy and physiology",
+   "text": "Which cells in the alveoli secrete surfactant to reduce surface tension?",
+   "options": [
+    "Type I pneumocytes",
+    "Type II pneumocytes",
+    "Alveolar macrophages",
+    "Goblet cells"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 12,
+   "section": "Theatre Technician",
+   "topic": "Anatomy and physiology",
+   "text": "Which hypothalamic hormone inhibits the release of prolactin from the anterior pituitary?",
+   "options": [
+    "TRH",
+    "GnRH",
+    "Dopamine",
+    "Somatostatin"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 13,
+   "section": "Theatre Technician",
+   "topic": "Anatomy and physiology",
+   "text": "A patient cannot abduct the arm or shrug shoulders. Which nerve(s) are affected?",
+   "options": [
+    "Axillary nerve (deltoid) only",
+    "Spinal accessory nerve (trapezius) only",
+    "Both axillary and spinal accessory nerves",
+    "Radial nerve (triceps and wrist extensors)"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 14,
+   "section": "Theatre Technician",
+   "topic": "Anatomy and physiology",
+   "text": "A patient with polyuria (10 L/day), extreme thirst, low urine specific gravity, and normal blood glucose most likely has:",
+   "options": [
+    "Diabetes mellitus type I",
+    "Diabetes insipidus (ADH deficiency or resistance)",
+    "Chronic renal failure",
+    "Hyperparathyroidism"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 15,
+   "section": "Theatre Technician",
+   "topic": "Anatomy and physiology",
+   "text": "Which muscle group forms the hamstrings?",
+   "options": [
+    "Rectus femoris, vastus muscles",
+    "Biceps femoris, semitendinosus, semimembranosus",
+    "Gluteus maximus, gluteus medius",
+    "Sartorius, gracilis"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 16,
+   "section": "Theatre Technician",
+   "topic": "Anatomy and physiology",
+   "text": "Which statement about the renin-angiotensin-aldosterone system is FALSE?",
+   "options": [
+    "Renin is released when renal blood flow decreases",
+    "Angiotensin II is a potent vasoconstrictor",
+    "Aldosterone promotes potassium reabsorption",
+    "ACE converts angiotensin I to angiotensin II"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 17,
+   "section": "Theatre Technician",
+   "topic": "Anatomy and physiology",
+   "text": "Which statement about platelets is TRUE?",
+   "options": [
+    "Are fragments of lymphocytes",
+    "Have a nucleus",
+    "Are produced from megakaryocytes",
+    "Have a lifespan of 30 days"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 18,
+   "section": "Theatre Technician",
+   "topic": "Anatomy and physiology",
+   "text": "The smooth muscle of the urinary bladder, which contracts during micturition, is known as the:",
+   "options": [
+    "Urethral sphincter",
+    "Trigone muscle",
+    "Detrusor muscle",
+    "Pyramidalis muscle"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 19,
+   "section": "Theatre Technician",
+   "topic": "Anatomy and physiology",
+   "text": "The primary site of the second hydroxylation reaction required for the conversion of vitamin D to its active form, 1,25-dihydroxyvitamin D (calcitriol), is:",
+   "options": [
+    "Liver",
+    "Skin",
+    "Kidney",
+    "Parathyroid gland"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 20,
+   "section": "Theatre Technician",
+   "topic": "Anatomy and physiology",
+   "text": "The ovarian cycle is regulated by a complex interplay of hormones. At which stage of the cycle does the corpus luteum produce peak levels of progesterone?",
+   "options": [
+    "Late follicular phase",
+    "Ovulatory phase",
+    "Early luteal phase",
+    "Mid-luteal phase"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 21,
+   "section": "Theatre Technician",
+   "topic": "Operating theatre equipment",
+   "text": "A patient with a cardiac pacemaker is scheduled for surgery requiring monopolar electrosurgery. Which of the following is the most significant risk associated with using electrosurgery in this patient?",
+   "options": [
+    "Capacitive coupling leading to an unintended burn at the dispersive electrode site",
+    "Thermal injury to surrounding tissues from excessive power settings",
+    "Insulation failure of the active electrode resulting in direct coupling",
+    "Electromagnetic interference causing malfunction of the implanted device"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 22,
+   "section": "Theatre Technician",
+   "topic": "Operating theatre management",
+   "text": "According to standard zoning principles in the operating theatre, which of the following areas is classified as a semi-restricted area requiring personnel to wear appropriate scrub attire and masks?",
+   "options": [
+    "The substerile and instrument-processing areas",
+    "Dressing rooms and lounges",
+    "The anesthesia induction room",
+    "The patient receiving/holding area"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 23,
+   "section": "Theatre Technician",
+   "topic": "Sterilization",
+   "text": "The Bowie-Dick test is performed to evaluate the efficacy of which aspect of a sterilizer?",
+   "options": [
+    "The air removal system of a pre-vacuum steam sterilizer",
+    "The biological effectiveness of the sterilization cycle using Geobacillus stearothermophilus",
+    "The temperature accuracy of a dry heat sterilizer",
+    "The chemical saturation of an ethylene oxide sterilizer"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 24,
+   "section": "Theatre Technician",
+   "topic": "Sterilization",
+   "text": "The biological indicator organism used to test the efficacy of a hot air oven (dry heat sterilization) is:",
+   "options": [
+    "Bacillus stearothermophilus (Geobacillus stearothermophilus)",
+    "Bacillus subtilis",
+    "Bacillus pumilus",
+    "Clostridium tetani"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 25,
+   "section": "Theatre Technician",
+   "topic": "Surgical instruments",
+   "text": "During an open cholecystectomy, the surgeon needs to explore the common bile duct for stones. Which instrument is specifically used for this purpose?",
+   "options": [
+    "Bakes dilator",
+    "Fogarty catheter",
+    "Schnidt forceps",
+    "Oschner trocar"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 26,
+   "section": "Theatre Technician",
+   "topic": "Surgical instruments",
+   "text": "Which of the following obstetrical forceps is specifically designed to assist with rotational delivery when the baby's head is not aligned with the birth canal?",
+   "options": [
+    "Simpson forceps",
+    "Kielland forceps",
+    "Ventouse",
+    "Tongs forceps"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 27,
+   "section": "Theatre Technician",
+   "topic": "Surgical instruments",
+   "text": "During a tonsillectomy, the surgeon snare the lower pole of the tonsil at the end of dissection. The instrument used is the Eve's tonsillar snare. What is the advantage of using this snare over scissors?",
+   "options": [
+    "It provides better visualization",
+    "It allows for better precision",
+    "It is faster than using scissors",
+    "It minimizes bleeding by crushing the vascular pedicle"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 28,
+   "section": "Theatre Technician",
+   "topic": "Surgical instruments",
+   "text": "A patient is undergoing a laparoscopic Nissen fundoplication. The surgeon needs to grasp the upper portion of the fundus of the stomach. Which laparoscopic instrument is most appropriate?",
+   "options": [
+    "Endo-grasper",
+    "Endo-Babcock",
+    "Endo-Allis",
+    "Endo-retractor"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 29,
+   "section": "Theatre Technician",
+   "topic": "Surgical instruments",
+   "text": "The Joseph button-end knife, Ballenger swivel knife, and Cottle elevator are all considered instruments for which surgical specialty?",
+   "options": [
+    "Neuro",
+    "Cardiovascular",
+    "Ear, Nose, and Throat",
+    "Ortho"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 30,
+   "section": "Theatre Technician",
+   "topic": "Surgical instruments",
+   "text": "During a microsurgical procedure for a cerebral aneurysm, the surgeon requests a specialized clip to occlude the neck of the aneurysm. Which of the following clips is considered the world standard for this purpose?",
+   "options": [
+    "Cushing clip",
+    "Heifetz clip",
+    "Yasargil clip",
+    "Drake clip"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 31,
+   "section": "Theatre Technician",
+   "topic": "Surgical instruments",
+   "text": "A patient with a severe subarachnoid hemorrhage is in the operating room for aneurysm clipping. The surgeon needs to use bipolar coagulation to achieve hemostasis in the surgical field. Which of the following forceps is a classic choice for this purpose in microsurgery?",
+   "options": [
+    "Malis bipolar forceps",
+    "Adson forceps",
+    "Cushing forceps",
+    "Allis forceps"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 32,
+   "section": "Theatre Technician",
+   "topic": "Surgical instruments",
+   "text": "During a neurosurgical procedure, the surgeon requests a suction device that can also be used for gentle retraction in confined areas. Which of the following is the most appropriate instrument?",
+   "options": [
+    "Yankauer suction",
+    "Poole suction",
+    "Frazier suction",
+    "Sump suction"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 33,
+   "section": "Theatre Technician",
+   "topic": "Surgical procedures",
+   "text": "A patient is undergoing a Sistrunk procedure for excision of a thyroglossal duct cyst. To ensure complete removal and prevent recurrence, the surgeon must resect the cyst along with which specific anatomical structure?",
+   "options": [
+    "The entire thyroid isthmus",
+    "The pyramidal lobe of the thyroid",
+    "The strap muscles bilaterally",
+    "The central portion of the hyoid bone"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 34,
+   "section": "Theatre Technician",
+   "topic": "Surgical instruments",
+   "text": "A 60-year-old patient is undergoing a cervical discectomy. The surgeon needs to maintain continuous exposure of the operative site without requiring a surgical assistant to hold the retractors. Which self-retaining retractor is specifically designed for this spinal procedure?",
+   "options": [
+    "Greenberg retractor",
+    "Beckmann-Adson laminectomy retractor",
+    "Caspar retractor",
+    "Taylor spinal retractor"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 35,
+   "section": "Theatre Technician",
+   "topic": "Surgical procedures",
+   "text": "A patient presents with a thyroglossal cyst. Which of the following is the most characteristic clinical feature used to differentiate this cyst from other midline neck swellings?",
+   "options": [
+    "It transilluminates brightly",
+    "It is located below the cricoid cartilage",
+    "It moves upward with protrusion of the tongue",
+    "It is pulsatile and has a bruit"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 36,
+   "section": "Theatre Technician",
+   "topic": "Surgical procedures",
+   "text": "A patient is scheduled for a sentinel lymph node biopsy for breast cancer. The procedure involves injecting a dye and/or radioactive material into the breast mass to identify the sentinel node. Which of the following correctly describes the sentinel lymph node?",
+   "options": [
+    "The largest lymph node in the axillary chain",
+    "The first lymph node to receive lymphatic drainage from the tumor",
+    "A lymph node located within the breast parenchyma",
+    "A lymph node that always contains metastatic cells"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 37,
+   "section": "Theatre Technician",
+   "topic": "Surgical procedures",
+   "text": "During a thyroidectomy, the surgeon must identify and preserve a critical structure to prevent postoperative hypocalcemia. Which structure must be meticulously preserved?",
+   "options": [
+    "The vagus nerve",
+    "The recurrent laryngeal nerve",
+    "The parathyroid glands",
+    "The carotid artery"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 38,
+   "section": "Theatre Technician",
+   "topic": "Surgical procedures",
+   "text": "A patient with a history of ulcerative colitis undergoes a surveillance colonoscopy. The procedure is performed under sedation. Which of the following is the most common complication associated with colonoscopy?",
+   "options": [
+    "Perforation of the colon",
+    "Bleeding after polypectomy",
+    "Reaction to sedative medications",
+    "Infection"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 39,
+   "section": "Theatre Technician",
+   "topic": "Surgical procedures",
+   "text": "A patient with severe, medically refractory gastroparesis is scheduled for a gastrostomy tube placement for enteral feeding. The most appropriate procedure for long-term gastric access is:",
+   "options": [
+    "Percutaneous endoscopic gastrostomy",
+    "Nasogastric tube insertion",
+    "Jejunostomy tube",
+    "Total parenteral nutrition only"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 40,
+   "section": "Theatre Technician",
+   "topic": "Surgical procedures",
+   "text": "A patient is scheduled for a flexible sigmoidoscopy for evaluation of rectal bleeding. Unlike a colonoscopy, a sigmoidoscopy:",
+   "options": [
+    "Requires a full bowel preparation with oral laxatives",
+    "Can only visualize the rectum and the distal (left) colon",
+    "Requires general anesthesia",
+    "Cannot be used to take biopsies"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 41,
+   "section": "Theatre Technician",
+   "topic": "Surgical procedures",
+   "text": "A patient is undergoing a Total Abdominal Hysterectomy (TAH). The surgical technologist anticipates the standard dissection sequence using the \"Clamp, Clamp, Cut, Tie\" (CCCT) technique. Which of the following paired ligaments is encountered and ligated LAST in an abdominal hysterectomy, but FIRST in a vaginal hysterectomy?",
+   "options": [
+    "Infundibulopelvic ligament",
+    "Round ligament",
+    "Cardinal ligament",
+    "Uterosacral ligament"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 42,
+   "section": "Theatre Technician",
+   "topic": "Surgical instruments",
+   "text": "During a Cesarean section, the surgeon makes a uterine incision and requires an instrument to provide exposure and protect the bladder. Which instrument should the surgical technologist have ready?",
+   "options": [
+    "Auvard weighted speculum",
+    "Bladder blade",
+    "Gelpi retractor",
+    "Graves speculum"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 43,
+   "section": "Theatre Technician",
+   "topic": "Operating theatre equipment",
+   "text": "A woman is scheduled for a Laparoscopically Assisted Vaginal Hysterectomy (LAVH). To allow proper access and manipulation during the procedure, the patient must be positioned in which type of stirrups?",
+   "options": [
+    "Candy cane hanging stirrups",
+    "Posterior knee support stirrups",
+    "Allen low lithotomy stirrups",
+    "Fiberglass hanging stirrups"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 44,
+   "section": "Theatre Technician",
+   "topic": "Surgical instruments",
+   "text": "A patient is undergoing a diagnostic laparoscopy. The surgeon plans to insufflate the abdominal cavity to create a pneumoperitoneum before inserting the laparoscope. Which instrument is used for this initial insufflation?",
+   "options": [
+    "Lahey forceps",
+    "Kleppinger bipolar forceps",
+    "Veress needle",
+    "Babcock forceps"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 45,
+   "section": "Theatre Technician",
+   "topic": "Surgical instruments",
+   "text": "In a laparoscopic procedure, the surgeon needs to coagulate and seal the fallopian tubes. Which bipolar instrument is specifically designed for this purpose?",
+   "options": [
+    "Kleppinger bipolar forceps",
+    "Jorgenson scissors",
+    "Lahey clamp",
+    "Bonney's myomectomy clamp"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 46,
+   "section": "Theatre Technician",
+   "topic": "Surgical instruments",
+   "text": "The surgeon needs to apply strong traction on the cervix to facilitate dissection during vaginal hysterectomy. The Lahey or Goiter clamp is most appropriately used in this context to:",
+   "options": [
+    "Grasp the fallopian tubes",
+    "Hold the uterus or fibroid growth",
+    "Retract the bladder",
+    "Cut the cardinal ligaments"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 47,
+   "section": "Theatre Technician",
+   "topic": "Surgical procedures",
+   "text": "A patient requires a cervical conization for suspected cervical intraepithelial neoplasia. Following the procedure, the surgeon applies Lugol's solution to the cervix to assess for abnormal tissue. A normal, healthy squamous epithelium will appear:",
+   "options": [
+    "White",
+    "No color change (pale)",
+    "Brown/black",
+    "Blue"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 48,
+   "section": "Theatre Technician",
+   "topic": "Surgical procedures",
+   "text": "During a spermatocelectomy, the surgeon encounters a large, broad-based spermatocele that cannot be completely dissected off the epididymis. To ensure complete removal, the surgeon should consider performing:",
+   "options": [
+    "A simple aspiration of the cyst fluid",
+    "A partial or complete epididymectomy along with the spermatocele excision",
+    "A vasectomy to prevent future recurrences",
+    "An orchidopexy to fix the testis in place"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 49,
+   "section": "Theatre Technician",
+   "topic": "Surgical procedures",
+   "text": "During a vasectomy, the standard technique to isolate the vas deferens involves:",
+   "options": [
+    "A large midline scrotal incision with visualization of both vasa simultaneously",
+    "Grasping the vas deferens with a vas tenaculum and using a sharp dissector to remove peri-vasal tissue",
+    "Using a laparoscopic approach to access the vas deferens intra-abdominally",
+    "Sectioning the vas deferens without prior isolation"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 50,
+   "section": "Theatre Technician",
+   "topic": "Surgical procedures",
+   "text": "Which of the following is the most common type of penile implant used for the surgical treatment of erectile dysfunction?",
+   "options": [
+    "Malleable (semi-rigid) rods",
+    "Mechanical hydraulic implants",
+    "Inflatable three-piece implants",
+    "Penile venous ligation devices"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 51,
+   "section": "Theatre Technician",
+   "topic": "Surgical procedures",
+   "text": "During ureteroscopic electrohydraulic lithotripsy (EHL) for a ureteral stone, the probe is placed directly on the ureteral mucosa. According to research on EHL trauma, which of the following mechanisms of injury is most likely to occur?",
+   "options": [
+    "Thermal injury from the heated irrigation fluid",
+    "A small, nonthermal, punched-like defect from the rapid initial plasma",
+    "Extensive ureteral perforation from cavitation bubble expansion",
+    "A pressure wave causing distal ureteral rupture"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 52,
+   "section": "Theatre Technician",
+   "topic": "Surgical instruments",
+   "text": "A 6-year-old child is brought to the emergency department with a history of sudden-onset coughing and wheezing after aspirating a peanut during a snack. Direct visualization and retrieval of the foreign body is planned. Which type of endoscope is most appropriate for this procedure?",
+   "options": [
+    "Flexible bronchoscope",
+    "Rigid bronchoscope",
+    "Mediastinoscope",
+    "Thoracoscope"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 53,
+   "section": "Theatre Technician",
+   "topic": "Surgical instruments",
+   "text": "A patient with a centrally located large lung tumor undergoes a pneumonectomy. The surgeon must clamp, divide, and securely ligate the main bronchus. Which of the following is a crushing clamp with sharp spikes in the jaw, specifically designed for use on the bronchus?",
+   "options": [
+    "Bailey rib contractor",
+    "Duval clamp",
+    "Sarot clamp",
+    "Alexander periosteotome"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 54,
+   "section": "Theatre Technician",
+   "topic": "Surgical procedures",
+   "text": "During a left pneumonectomy, the incision most commonly used for this procedure is:",
+   "options": [
+    "Median sternotomy",
+    "Anterolateral thoracotomy",
+    "Posterolateral thoracotomy",
+    "Chevron incision"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 55,
+   "section": "Theatre Technician",
+   "topic": "Surgical instruments",
+   "text": "Following a pneumonectomy, the surgeon closes the chest. Which of the following instruments is used to approximate the ribs and narrow the intercostal space?",
+   "options": [
+    "Finochietto rib retractor",
+    "Bailey rib contractor",
+    "Bethune rib shear",
+    "Doyen rib raspatory"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 56,
+   "section": "Theatre Technician",
+   "topic": "Surgical procedures",
+   "text": "During a carotid endarterectomy, the surgeon must be mindful of the anatomical structures adjacent to the carotid sheath to avoid injury. Which of the following cranial nerves is at the highest risk of iatrogenic injury during this procedure?",
+   "options": [
+    "Olfactory nerve (CN I)",
+    "Optic nerve (CN II)",
+    "Hypoglossal nerve (CN XII)",
+    "Abducens nerve (CN VI)"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 57,
+   "section": "Theatre Technician",
+   "topic": "Surgical procedures",
+   "text": "A patient with cirrhosis and portal hypertension has experienced recurrent variceal bleeding that has not been controlled by endoscopic sclerotherapy. The surgical team is considering a portosystemic shunt. A distal splenorenal shunt (Warren shunt) is chosen over a total portacaval shunt. What is the major advantage of the Warren shunt in this scenario?",
+   "options": [
+    "It is a technically simpler procedure",
+    "It preserves portal blood flow to the liver, reducing the risk of encephalopathy",
+    "It completely eliminates the risk of future variceal bleeding",
+    "It requires a shorter hospital stay"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 58,
+   "section": "Theatre Technician",
+   "topic": "Surgical procedures",
+   "text": "During evaluation of a newly created radiocephalic AV fistula in a patient with end-stage renal disease, a palpable thrill is noted. What does the presence of a thrill indicate?",
+   "options": [
+    "The fistula is thrombosed and non-functional",
+    "There is turbulent blood flow through the anastomosis, indicating patency",
+    "There is an infection at the anastomotic site",
+    "The fistula is too small and will likely fail"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 59,
+   "section": "Theatre Technician",
+   "topic": "Surgical instruments",
+   "text": "A patient with a femoral-femoral bypass graft presents with decreased pulses in the grafted leg. Duplex ultrasound confirms a stenosis at the distal anastomosis. The surgeon decides to perform a thrombectomy. What is the most appropriate instrument for this procedure?",
+   "options": [
+    "Fogarty embolectomy catheter",
+    "Doyen rib raspatory",
+    "Sarot clamp",
+    "Finochietto retractor"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 60,
+   "section": "Theatre Technician",
+   "topic": "Surgical procedures",
+   "text": "A 55-year-old patient with a history of chronic pancreatitis and a large splenic artery pseudoaneurysm is scheduled for a splenectomy. Which of the following portosystemic shunt procedures might be performed in a patient with complications of portal hypertension related to splenic vein thrombosis?",
+   "options": [
+    "Side-to-side splenorenal shunt",
+    "End-to-side portacaval shunt",
+    "Mesocaval shunt",
+    "Distal splenorenal shunt"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 61,
+   "section": "Theatre Technician",
+   "topic": "Surgical procedures",
+   "text": "A patient who underwent carotid endarterectomy develops severe headache and uncontrolled hypertension three days after surgery. The surgeon suspects cerebral hyperperfusion syndrome. Which of the following best characterizes this postoperative complication?",
+   "options": [
+    "Ipsilateral neck swelling and bruising",
+    "Hoarseness and difficulty swallowing",
+    "A severe, unilateral headache on the side of the surgery, refractory to usual analgesics",
+    "A low-grade fever and chills"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 62,
+   "section": "Theatre Technician",
+   "topic": "Surgical procedures",
+   "text": "Cleft lip results from the failure of fusion between which of the following embryological structures?",
+   "options": [
+    "Maxillary process with the lateral nasal process",
+    "Maxillary process with the medial nasal process",
+    "Medial nasal process with the lateral nasal process",
+    "Maxillary process with the mandibular process"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 63,
+   "section": "Theatre Technician",
+   "topic": "Surgical procedures",
+   "text": "A patient is interested in breast reduction using liposuction alone. This technique is most appropriate for patients who:",
+   "options": [
+    "Require a reduction of more than 50% of breast volume",
+    "Have firm, glandular-predominant breast tissue",
+    "Have significant breast ptosis (sagging) preoperatively",
+    "Have fat-predominant breast tissue and good skin elasticity"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 64,
+   "section": "Theatre Technician",
+   "topic": "Surgical procedures",
+   "text": "A patient with persistent nasal obstruction due to a post-traumatic deviated nasal septum undergoes septorhinoplasty. Which of the following represents a common complication in the postoperative period?",
+   "options": [
+    "Complete loss of olfactory function",
+    "Epistaxis (nosebleed)",
+    "Hyponasal speech",
+    "Facial nerve paralysis"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 65,
+   "section": "Theatre Technician",
+   "topic": "Surgical procedures",
+   "text": "In reduction mammoplasty, the free nipple graft technique is rarely performed because it:",
+   "options": [
+    "Requires the longest surgical time",
+    "Has a high rate of nipple necrosis and permanently loses sensation",
+    "Is only suitable for small breasts",
+    "Results in the shortest scar"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 66,
+   "section": "Theatre Technician",
+   "topic": "Surgical procedures",
+   "text": "A patient who underwent a cleft lip repair as an infant now requires a secondary rhinoplasty to correct nasal deformity. This is a common secondary procedure because:",
+   "options": [
+    "Primary cleft lip repair always corrects the nasal deformity.",
+    "The nasal deformity in cleft lip patients does not respond to primary lip repair.",
+    "The primary cleft lip repair does not address the underlying nasal cartilage deformity.",
+    "Nasal growth ceases after primary surgery."
+   ],
+   "answer": 2
+  },
+  {
+   "n": 67,
+   "section": "Theatre Technician",
+   "topic": "Surgical procedures",
+   "text": "A patient undergoes liposuction for body contouring of the abdomen and thighs. The tumescent technique is used, which involves:",
+   "options": [
+    "Injection of a large volume of dilute local anesthetic and epinephrine into the fatty tissue",
+    "Ultrasonic energy to liquefy fat before aspiration",
+    "Use of a laser to melt fat before aspiration",
+    "Dry liposuction without fluid infiltration"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 68,
+   "section": "Theatre Technician",
+   "topic": "Surgical procedures",
+   "text": "A patient with keratoconus and significant corneal scarring undergoes penetrating keratoplasty. Which of the following is the most common long-term complication following this procedure?",
+   "options": [
+    "Graft rejection",
+    "Astigmatism",
+    "Glaucoma",
+    "Endophthalmitis"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 69,
+   "section": "Theatre Technician",
+   "topic": "Surgical procedures",
+   "text": "The surgical procedure to correct strabismus by weakening a rectus muscle is known as:",
+   "options": [
+    "Resection",
+    "Advancement",
+    "Recession",
+    "Tuck"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 70,
+   "section": "Theatre Technician",
+   "topic": "Surgical procedures",
+   "text": "A patient presents with a full-thickness macular hole. Which of the following surgical procedures is the standard of care for this condition?",
+   "options": [
+    "Scleral buckle",
+    "Pneumatic retinopexy",
+    "Pars plana vitrectomy with internal limiting membrane peeling",
+    "Laser photocoagulation"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 71,
+   "section": "Theatre Technician",
+   "topic": "Occupational safety",
+   "text": "A nurse manager is implementing an ergonomics educational program in the operating room. The primary goal of this program is to reduce the incidence of:",
+   "options": [
+    "Latex allergies and chemical sensitivities",
+    "Musculoskeletal disorders from awkward postures and lifting",
+    "Infectious disease transmission from bloodborne pathogens",
+    "Radiation-induced cataracts from fluoroscopy"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 72,
+   "section": "Theatre Technician",
+   "topic": "Occupational safety",
+   "text": "A surgical technologist reports experiencing chronic back pain and fatigue. These symptoms are most consistent with which category of occupational risk factors as defined by the International Labour Organization?",
+   "options": [
+    "Biological hazards",
+    "Chemical hazards",
+    "Physical hazards",
+    "Ergonomic, psychosocial, and organisational factors"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 73,
+   "section": "Theatre Technician",
+   "topic": "Occupational safety",
+   "text": "In the operating room, the maximum permissible occupational exposure limit for waste anaesthetic gases (e.g., nitrous oxide) over an 8-hour time-weighted average, as recommended by NIOSH, is:",
+   "options": [
+    "5 ppm",
+    "10 ppm",
+    "25 ppm",
+    "50 ppm"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 74,
+   "section": "Theatre Technician",
+   "topic": "Occupational safety",
+   "text": "Which of the following statements regarding the \"fire triangle\" in the operating room is factually correct?",
+   "options": [
+    "The oxidizer component includes only oxygen delivered via endotracheal tubes.",
+    "Alcohol-based skin preparations are considered a fuel source even after they are completely dry.",
+    "A fibre-optic light source can serve as an ignition source if it reaches temperatures above 150°C.",
+    "Surgical drapes are not considered a significant fuel source because they are flame-retardant."
+   ],
+   "answer": 2
+  },
+  {
+   "n": 75,
+   "section": "Theatre Technician",
+   "topic": "Occupational safety",
+   "text": "According to Atomic Energy (Radiation Protection) Rules, 2004, what is the maximum permissible cumulative effective occupational radiation dose for a radiation worker in India over a block of five years?",
+   "options": [
+    "20 mSv",
+    "50 mSv",
+    "100 mSv",
+    "150 mSv"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 76,
+   "section": "Theatre Technician",
+   "topic": "Occupational safety",
+   "text": "A radiation worker in India is required to wear a Thermoluminescent Dosimeter (TLD) badge. Where should this badge be positioned when a lead apron is used?",
+   "options": [
+    "Outside the lead apron at the thyroid level",
+    "On the wrist to monitor extremity dose",
+    "Under the lead apron at the chest level",
+    "At the waist level over the apron"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 77,
+   "section": "Theatre Technician",
+   "topic": "Occupational safety",
+   "text": "A new hospital requires a fire safety plan for its operation theatres. The recently updated National Guidelines on Fire and Life Safety in Healthcare Facilities (2026) mandate which of the following evacuation strategies for high-risk patients in ICUs and OTs?",
+   "options": [
+    "Immediate vertical evacuation using elevators",
+    "Horizontal and phased evacuation strategies",
+    "Complete building evacuation within 10 minutes",
+    "Evacuation only after arrival of fire services"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 78,
+   "section": "Theatre Technician",
+   "topic": "Occupational safety",
+   "text": "In the context of chemical hazard management in Indian healthcare facilities, what is the primary purpose of a Material Safety Data Sheet (MSDS) as per OHS standards?",
+   "options": [
+    "To list the cost and procurement details of the chemical",
+    "To provide information on potential hazards, safe handling, storage, and emergency procedures",
+    "To serve as a legal document for chemical disposal only",
+    "To replace the need for risk assessment in the workplace"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 79,
+   "section": "Theatre Technician",
+   "topic": "Occupational safety",
+   "text": "While working in a radiation zone, such as an OT with a C-arm, what personal protective measure is considered the most effective for shielding an OT nurse from scattered radiation, and what is the minimum lead equivalent recommended by Indian standards?",
+   "options": [
+    "Thyroid shield only (0.5 mm Pb)",
+    "Lead apron with 0.5 mm lead equivalent front coverage",
+    "Double layer of standard surgical gowns",
+    "Mobile lead shield positioned 1 meter from the source"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 80,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "According to the BIS standards list for surgical instruments, which of the following is the correct BIS standard number for Sigmoidoscopes?",
+   "options": [
+    "IS 5738: 1970",
+    "IS 5750: 1970",
+    "IS 11318: 1985",
+    "IS 11319: 1985"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 81,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "A standard Biliary Tract Procedure Tray is being prepared in an Indian hospital. According to BIS standards, which of the following instruments, standardized under IS 7561:1992, is a mandatory component of this tray?",
+   "options": [
+    "Bakes dilator",
+    "Gall bladder forceps",
+    "Desjardin Gallstone forceps",
+    "Cholecystectomy clamp"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 82,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "In a standard 'Minor Procedure Tray' used for outpatient procedures like skin biopsy and suturing, the basic set includes instruments like scissors, hemostatic artery forceps, tissue tweezers, and needle holders. Which of the following is an essential accessory included in such a tray for fluid management and waste collection?",
+   "options": [
+    "A gallstone scoop",
+    "A kidney tray",
+    "A thyroid retractor",
+    "A sigmoidoscope"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 83,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "A standard 'Thyroidectomy Tray' is being prepared for a scheduled surgery. The surgical technologist is verifying the tray against BIS guidelines. Which of the following instruments, often included in a thyroid tray, is also listed under a BIS standard for a different specialty set?",
+   "options": [
+    "Bakes dilator",
+    "Desjardin gallstone forceps",
+    "Self-retaining retractor",
+    "Twins gastrectomy clamp"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 84,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "In an Abdominal Hysterectomy tray, which retractor system component is specifically designed to attach to the operating table rail and support the hysterectomy tray instruments?",
+   "options": [
+    "Deaver retractor blade",
+    "Crossbar with Cam III Joints",
+    "Rail Extender with Power Rail Clamp",
+    "Straight Arm with Cam Joint"
+   ],
+   "answer": 2,
+   "note": "Answer changed in JKSSB's final answer key."
+  },
+  {
+   "n": 85,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "According to standard vaginal hysterectomy tray composition, the Gelpi-Bubis weighted vaginal speculum is specifically advantageous because it:",
+   "options": [
+    "Eliminates the need for any retractors during the procedure",
+    "Provides self-retaining retraction and controls vaginal exposure, reducing the need for an assistant",
+    "Can only be used for cervical repair, not hysterectomy",
+    "Is a disposable single-use instrument"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 86,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "The Veress needle is an essential component of a basic laparoscopy tray. Its primary function in laparoscopic surgery is to:",
+   "options": [
+    "Perform tissue dissection and coagulation",
+    "Create pneumoperitoneum by insufflating carbon dioxide into the peritoneal cavity",
+    "Grasp and manipulate the fallopian tubes",
+    "Provide optical access to the peritoneal cavity"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 87,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "In a basic laparoscopy tray for gynecological procedures, the Hasson trocar is preferred over a Veress needle in patients who have:",
+   "options": [
+    "Never undergone abdominal surgery",
+    "A history of previous abdominal surgery",
+    "Normal body mass index",
+    "No history of pelvic inflammatory disease"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 88,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "In a Vaginal Hysterectomy tray, the Heaney forceps is characterized by which distinctive feature compared to standard Pean forceps?",
+   "options": [
+    "It has a straight shaft with no curvature",
+    "It is a double-tooth grasping forceps designed specifically for uterine and vaginal tissue",
+    "It is used only for holding needles during suturing",
+    "It has a single-action jaw with a locking mechanism"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 89,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "In a Cervical Cone Tray, the use of bipolar electrodes offers which advantage over monopolar electrodes during cervical conization?",
+   "options": [
+    "Higher cutting speed and less operator control",
+    "Ability to operate in saline irrigation without dispersing current through the patient",
+    "Lower equipment cost and easier maintenance",
+    "No need for any irrigation during the procedure"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 90,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "According to international standards referenced in Indian medical equipment tenders, laparoscopic devices for gynecological surgery commonly use which trocar sizes for instrument access?",
+   "options": [
+    "2 mm and 4 mm only",
+    "5 mm and 10 mm",
+    "8 mm and 12 mm",
+    "15 mm and 20 mm"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 91,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "In a Vaginal Hysterectomy tray, the Jacobs vulselium forceps serves which specific purpose?",
+   "options": [
+    "Clamping blood vessels in the broad ligament",
+    "Grasping and stabilizing the cervix or uterine fundus during the procedure",
+    "Retracting the bladder during dissection",
+    "Cutting the uterosacral ligaments"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 92,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "A permanent pacemaker insertion tray is being prepared. Which of the following instruments, as per standard tray composition, is considered a basic requirement and is included in a standard pacemaker tray?",
+   "options": [
+    "Sagittal saw blade",
+    "Scalpel blades (#10, #11, #15)",
+    "Bone holding forceps",
+    "Trocar with cannula"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 93,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "A CABG leg tray includes instruments for harvesting the saphenous vein. According to standard cardiovascular instrument trays, which clamp is specifically designed for occluding vessels during this part of the procedure?",
+   "options": [
+    "Allis clamp",
+    "Babcock clamp",
+    "DeBakey cross-action bulldog clamp",
+    "Kocher clamp"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 94,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "The Alvi Small Charnley Style Locking Frame Set is a self-retaining retractor system designed for use during anterior total hip arthroplasty. The blades in this system help retract the hip capsule and musculature, permitting an unobstructed view of the:",
+   "options": [
+    "Femoral head",
+    "Acetabulum",
+    "Sciatic nerve",
+    "Greater trochanter"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 95,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "According to standard practice, a large fragment locking plate instrument set is typically organized with a multi-layer sterilization tray. In a standard three-layer configuration, which of the following instruments is found on the lower (bottom) layer?",
+   "options": [
+    "Drill bits and guide wires",
+    "Screwdrivers and quick-connect handles",
+    "Bone holding forceps and reduction clamps",
+    "Depth gauge and torque handle"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 96,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "The Amstutz Femoral Head-Neck Elevator, designed for acetabular exposure during hip surgery, is available in which two blade widths?",
+   "options": [
+    "22 mm and 32 mm",
+    "50 mm and 67 mm",
+    "10 mm and 15 mm",
+    "40 mm and 60 mm"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 97,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "In the APC Hip Retractor Series, the single prong retractor is designed to be placed around the inferior-posterior edge of the acetabulum for wide exposure during total hip replacement. What feature helps hold this retractor in place?",
+   "options": [
+    "A ratcheting lock mechanism",
+    "Modular weights",
+    "A suction attachment",
+    "A screw-in pin system"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 98,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "The Whelan Large Anterior Hip Weitlaner Retractor with Ergonomic Handle is a self-retaining retractor for anterior approach THA. According to the instrument specifications, the retractor is available in which two blade configurations?",
+   "options": [
+    "Curved and straight",
+    "Blunt and sharp",
+    "Short and long",
+    "Wide and narrow"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 99,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "A basic eye microscope tray is set up for an ophthalmic microsurgical procedure. The microscope provides what magnification range typically required for cataract and vitreoretinal surgeries?",
+   "options": [
+    "2× to 10× magnification",
+    "4× to 40× magnification",
+    "10× to 100× magnification",
+    "1× to 5× magnification"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 100,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "In cataract extraction surgery, according to a standardized instrument checklist, the fine-toothed forceps is required for which of the following steps?",
+   "options": [
+    "Performing capsulotomy only",
+    "Hydrating wounds with BSS",
+    "Removing the nucleus with a vectus loop",
+    "First scleral incision, scleral tunnel and main sclerocorneal incision"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 101,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "A surgeon performing a glaucoma procedure with an Ahmed valve needs to place a traction suture. According to the instrument tray guide for glaucoma devices, which needle size is recommended for Tenon's traction suture placement?",
+   "options": [
+    "S-29 needle with 6-0 polyglactin",
+    "CV-1 needle with 7-0 polypropylene",
+    "TG-140-8 needle with 8-0 polyglactin",
+    "TG-100-8 needle with 8-0 nylon"
+   ],
+   "answer": 0,
+   "note": "Answer changed in JKSSB's final answer key."
+  },
+  {
+   "n": 102,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "In a basic eye muscle procedure tray for strabismus surgery, which type of forceps is identified as critical for tying sutures during rectus muscle recession?",
+   "options": [
+    "McPherson tying forceps",
+    "Bishop harmon iris forceps",
+    "Colibri forceps with teeth",
+    "Nugent forceps"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 103,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "As per the NMC prescribed instrument list for ENT Major Operation Theatre, which instrument is correctly paired with its procedure tray?",
+   "options": [
+    "Freer elevator - Tonsillectomy tray",
+    "Asch forceps - Septoplasty tray",
+    "Walsham forceps - Nasal bone fracture set",
+    "Blakesley forceps - Myringotomy tray"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 104,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "According to Indian ENT instrument tray classification, the Myringotomy set is categorized under which subspecialty of ENT?",
+   "options": [
+    "Rhinology",
+    "Otology",
+    "Laryngology",
+    "Bronchoscopy"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 105,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "The NMC guidelines for ENT OT require how many sets of Tonsillectomy and Adenoidectomy instruments for a major operation theatre?",
+   "options": [
+    "1 set",
+    "2 sets",
+    "3 sets",
+    "4 sets"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 106,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "As per NMC ENT OT guidelines, a FESS (Functional Endoscopic Sinus Surgery) set should contain which combination of endoscopes?",
+   "options": [
+    "0 degree and 30 degree, 4 mm and 2.7 mm sizes",
+    "Only 0 degree, 4 mm size",
+    "70 degree only",
+    "0 degree and 90 degree, 5 mm size"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 107,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "According to the World Health Organization (WHO) surgical guidelines for a craniotomy, which instrument is specifically recommended for the critical step of creating burr holes to access the cranial cavity?",
+   "options": [
+    "Stille bone rongeur",
+    "De Vilbis bone forceps",
+    "Hudson brace with a set of 3 different sized burrs and perforators",
+    "Kerrison rongeur, 40° up-biting"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 108,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "A Gigli saw is part of a standard Craniotomy Tray. What is the primary purpose of this flexible wire saw during a craniotomy?",
+   "options": [
+    "To create the initial burr holes",
+    "To cut the bone flap between the burr holes",
+    "To elevate the skull flap",
+    "To drill screw holes for bone flap fixation"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 109,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "Which of the following accessory instruments is considered essential for a choledochoscopy tray to facilitate stone removal through the working channel of the choledochoscope?",
+   "options": [
+    "Laparoscopic ultrasound probe",
+    "0.035\" floppy-tipped guidewire (150 cm)",
+    "Nitinol stone retrieval baskets",
+    "Cystic duct dilators"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 110,
+   "section": "Theatre Technician",
+   "topic": "Instrument trays and standards",
+   "text": "Match the instrument/accessory in Column -A with its correct description in Column - B:\nColumn - A\ni. Flexible video choledochoscope\nii. Rigid choledochoscope with distal curvature\niii. Olsen cholangiography fixation clamp\niv. Nitinol stone retrieval basket\nColumn - B\na) Channel for 6 Fr. catheter; used to secure cholangiogram catheter\nb) Outer caliber ≤ 3.2 mm with operating channel ≥ 1.1 mm\nc) Cost-effective alternative; autoclavable; two working channels\nd) Used to capture and extract bile duct stones under direct visualization\nOptions:",
+   "options": [
+    "i-b, ii-c, iii-a, iv-d",
+    "i-c, ii-b, iii-d, iv-a",
+    "i-d, ii-a, iii-c, iv-b",
+    "i-a, ii-d, iii-b, iv-c"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 111,
+   "section": "Theatre Technician",
+   "topic": "Anaesthesia",
+   "text": "In a Combined Spinal-Epidural Anaesthesia (CSEA) study on lower limb surgeries, Epidural Volume Extension with 10 mL of normal saline resulted in:",
+   "options": [
+    "Lower sensory block level compared to no EVE",
+    "Higher sensory block level and prolonged two-segment regression time",
+    "Increased need for epidural top-ups",
+    "Faster motor recovery without affecting sensory block"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 112,
+   "section": "Theatre Technician",
+   "topic": "Anaesthesia",
+   "text": "Which sensory level of blockade is considered ideal for a Caesarean section?",
+   "options": [
+    "T10",
+    "T8",
+    "T6",
+    "T4"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 113,
+   "section": "Theatre Technician",
+   "topic": "Anaesthesia",
+   "text": "In a child undergoing a caudal block, a definite \"pop\" sensation is felt as the needle traverses which structure?",
+   "options": [
+    "Supraspinous ligament",
+    "Interspinous ligament",
+    "Sacrococcygeal ligament",
+    "Ligamentum flavum"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 114,
+   "section": "Theatre Technician",
+   "topic": "Anaesthesia",
+   "text": "The addition of which of the following to a local anaesthetic solution has been shown to increase the risk of transient neurological symptoms?",
+   "options": [
+    "Epinephrine",
+    "Phenylephrine",
+    "Clonidine",
+    "Neostigmine"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 115,
+   "section": "Theatre Technician",
+   "topic": "Anaesthesia",
+   "text": "The spinal cord in an adult typically ends at:",
+   "options": [
+    "Lower border of L3",
+    "Lower border of L4",
+    "Lower border of L1",
+    "Lower border of S2"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 116,
+   "section": "Theatre Technician",
+   "topic": "Anaesthesia",
+   "text": "Which local anaesthetic is most cardiotoxic?",
+   "options": [
+    "Procaine",
+    "Lidocaine",
+    "Prilocaine",
+    "Bupivacaine"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 117,
+   "section": "Theatre Technician",
+   "topic": "Anaesthesia",
+   "text": "In the management of hypotension following spinal anaesthesia, which approach to fluid administration has been shown to be superior?",
+   "options": [
+    "Co-loading at the time of induction",
+    "Prior infusion of fluids (preloading)",
+    "Post-loading after the onset of hypotension",
+    "Fluid administration is not helpful"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 118,
+   "section": "Theatre Technician",
+   "topic": "Anaesthesia",
+   "text": "Which type of block is Bier's block classified as?",
+   "options": [
+    "Subarachnoid block",
+    "Peripheral nerve block",
+    "Intravenous regional block",
+    "Epidural block"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 119,
+   "section": "Theatre Technician",
+   "topic": "Anaesthesia",
+   "text": "For complete anaesthesia of the whole foot, which nerves require blocking?",
+   "options": [
+    "Superficial peroneal and deep peroneal nerves only",
+    "Tibial nerve only",
+    "Sural nerve only",
+    "Superficial peroneal, deep peroneal, tibial, saphenous, and sural nerves"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 120,
+   "section": "Theatre Technician",
+   "topic": "Anaesthesia",
+   "text": "The success of a spinal anaesthetic block is most reliably indicated by:",
+   "options": [
+    "Ability to palpate anatomical landmarks",
+    "Positive aspiration of cerebrospinal fluid",
+    "Use of ultrasound guidance to locate the space",
+    "Patient reporting of loss of sensation"
+   ],
+   "answer": 1
+  }
+ ]
+}

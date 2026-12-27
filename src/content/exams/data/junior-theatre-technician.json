@@ -1,0 +1,222 @@
+{
+ "slug": "junior-theatre-technician",
+ "title": "Junior Theatre Technician",
+ "board": "JKSSB",
+ "seoTitle": "JKSSB Junior Theatre Technician 2027: Syllabus, Paper & Exam Date",
+ "seoDescription": "JKSSB Junior Theatre Technician: 10 posts (Advt 08 of 2026). Exam planned for February–March 2027. Syllabus of the last exam with marks for each section, the 2026 question paper with answers, posts by category and eligibility.",
+ "advert": {
+  "no": "08 of 2026",
+  "date": "4 Aug 2026",
+  "items": "130-134"
+ },
+ "postsTotal": 10,
+ "postsNote": "Posts are under Health Services Kashmir, by district.",
+ "postTables": [
+  {
+   "label": "All posts",
+   "counts": [
+    3,
+    3,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0
+   ]
+  }
+ ],
+ "postList": [
+  [
+   "Kulgam",
+   3
+  ],
+  [
+   "Baramulla",
+   3
+  ],
+  [
+   "Budgam",
+   2
+  ],
+  [
+   "Ganderbal",
+   1
+  ],
+  [
+   "Pulwama",
+   1
+  ]
+ ],
+ "pay": "Level-4 (25500-81100)",
+ "cadre": null,
+ "qualification": [
+  [
+   "",
+   "Matric or above with a Degree/Diploma in Operational Theatre Technology"
+  ]
+ ],
+ "age": {
+  "asOn": "1 Jan 2026",
+  "rows": [
+   [
+    "OM",
+    "40"
+   ],
+   [
+    "SC/ST-1/ST-2/RBA/ALC-IB/EWS/OBC",
+    "43"
+   ],
+   [
+    "PwBD",
+    "42"
+   ]
+  ],
+  "min": null,
+  "note": null
+ },
+ "fee": [
+  [
+   "general",
+   "₹600"
+  ],
+  [
+   "SC/ST-1/ST-2/EWS/PwBD",
+   "₹500"
+  ]
+ ],
+ "dates": [
+  [
+   "Applications",
+   "10 Sep 2026 – 24 Oct 2026 (closed)"
+  ],
+  [
+   "Exam date",
+   "February–March 2027 (JKSSB calendar 2027); exact date to be notified"
+  ]
+ ],
+ "status": null,
+ "pattern": null,
+ "negativeText": "One-fourth of the marks of the question for each wrong answer",
+ "syllabusNote": "To be notified",
+ "syllabus": null,
+ "expectedSyllabus": {
+  "intro": "JKSSB hasn't published the syllabus for these posts yet. This is its official syllabus for the last Junior Theatre Technician exam, held on 29 October 2026.",
+  "source": "JKSSB syllabus for Advertisement 07 of 2025, 30 August 2025",
+  "pdf": "https://jkssb.nic.in/Pdf/Syllabi_07OF2025_30082025.pdf",
+  "pdfLabel": "Syllabus notice, August 2025 (PDF)",
+  "paper": "120 marks · 2 hours",
+  "sections": [
+   {
+    "name": "Anatomy and Physiology",
+    "marks": 20,
+    "topics": [
+     "Elementary physics and chemistry",
+     "Living matter and tissues",
+     "Bones, joints and muscles",
+     "Blood, heart and circulation",
+     "Lymphatic, respiratory, digestive, urinary and nervous systems",
+     "Endocrine and exocrine glands",
+     "Ear, eye, skin and reproductive system"
+    ]
+   },
+   {
+    "name": "Surgical Instruments and Surgical Procedures",
+    "marks": 50,
+    "topics": [
+     "Pre-operative care and patient protection",
+     "Instruments for each type of surgery",
+     "General, gastrointestinal and gynaecologic surgery",
+     "Genitourinary, thoracic and cardiovascular surgery",
+     "Orthopaedic and neurological surgery",
+     "Plastic, ENT, ophthalmic and pediatric surgery"
+    ]
+   },
+   {
+    "name": "Anaesthesia",
+    "marks": 10,
+    "topics": [
+     "General anaesthesia",
+     "Conduction anaesthesia: spinal, epidural, caudal, regional, local, topical",
+     "Preparing the patient"
+    ]
+   },
+   {
+    "name": "Surgical Procedures and Monitoring",
+    "marks": 40,
+    "topics": [
+     "Safety for operation room staff",
+     "Radiation, infection and chemical hazards",
+     "Preparation of instrument trays for each type of surgery"
+    ]
+   }
+  ]
+ },
+ "selection": [
+  "Written test (OMR), objective type, in English. Selection is on written marks only",
+  "Document verification"
+ ],
+ "physical": null,
+ "extras": [],
+ "weightage": null,
+ "pastCutoffs": null,
+ "lastShortlist": {
+  "held": "29 October 2026",
+  "outOf": 120,
+  "rows": [
+   [
+    "OM",
+    66.25,
+    85.0
+   ],
+   [
+    "SC",
+    44.75,
+    61.75
+   ],
+   [
+    "ST-1",
+    null,
+    null
+   ],
+   [
+    "ST-2",
+    68.0,
+    69.75
+   ],
+   [
+    "OBC",
+    null,
+    null
+   ],
+   [
+    "ALC/IB",
+    null,
+    null
+   ],
+   [
+    "RBA",
+    66.25,
+    85.0
+   ],
+   [
+    "EWS",
+    null,
+    null
+   ]
+  ]
+ },
+ "papers": [],
+ "docs": [
+  {
+   "label": "Advertisement 08 of 2026 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Advertisement_08OF2026_04082026.pdf"
+  },
+  {
+   "label": "Exam calendar 2027 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Annual_Calendar_2027_24122026.pdf"
+  }
+ ],
+ "notes": [],
+ "checked": "2026-12-27"
+}

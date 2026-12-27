@@ -45,6 +45,7 @@ export function examSeoTitle(f: ExamFacts, stage?: "before" | "held" | "key" | n
 
 export function examSeoDescription(f: ExamFacts, stage?: "before" | "held" | "key" | null) {
   const held = examDate(f).join(", ");
+  if (f.seoDescription && !stage) return f.seoDescription;
   if (stage === "key")
     return `${name(f)}: JKSSB's provisional answer key is out (exam held ${held}). Download it, check your score, then see the expected cut-off by category and predict your rank. ${fmt(f.postsTotal)} posts.`;
   if (stage === "held")
@@ -83,6 +84,9 @@ export function examFaqJsonLd(f: ExamFacts) {
   if (f.qualification?.length) qa.push([`What is the qualification for ${f.title}?`, f.qualification.map(([k, v]) => (k ? `${k}: ${v}` : v)).join(" ")]);
   if (f.age?.rows?.length) qa.push([`What is the age limit for ${f.title}?`, `As on ${f.age.asOn}: ${f.age.rows.map(([k, v]) => `maximum ${v} for ${k}`).join("; ")}${f.age.min ? `; minimum ${f.age.min}` : ""}.`]);
   if (f.fee?.length) qa.push([`What is the application fee for ${f.title}?`, f.fee.map(([k, v]) => `${v} for ${k}`).join(", ") + "."]);
+  const sl = f.lastShortlist?.rows.find((r) => r[0] === "OM");
+  if (f.lastShortlist && sl?.[1])
+    qa.push([`How many marks were needed in the last ${f.title} exam?`, `In the exam of ${f.lastShortlist.held}, the lowest open merit (OM) marks called for document verification were ${sl[1]} out of ${f.lastShortlist.outOf}. JKSSB calls about three people per post, so the final cut-off is higher.`]);
   if (f.pastCutoffs) {
     const t = f.pastCutoffs.tables[0];
     const om = t.rows.find((r) => r[0] === "OM")?.[1];

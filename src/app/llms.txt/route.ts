@@ -15,7 +15,7 @@ const stageWords = { before: "rank predictor opens after the exam", held: "rank 
 export async function GET() {
   const u = (p: string) => `${siteConfig.url}${p}`;
   const updates = (await getAllPublishedNotifications()).slice(0, 12);
-  const exams = Object.entries(liveExams).filter(([, e]) => !e.unlisted);
+  const exams = Object.entries(liveExams).filter(([, e]) => !e.unlisted || !e.parts);
 
   const lines: string[] = [
     `# ${siteConfig.name}`,

@@ -197,7 +197,7 @@ export function ExamFactsView({ facts }: { facts: ExamFacts }) {
             ))}
           </div>
           <GroupList className="mt-3">
-            <Row href={facts.expectedSyllabus.pdf} external title="2025 syllabus notice (PDF)" sub={facts.expectedSyllabus.source} />
+            <Row href={facts.expectedSyllabus.pdf} external title={facts.expectedSyllabus.pdfLabel ?? "2025 syllabus notice (PDF)"} sub={facts.expectedSyllabus.source} />
           </GroupList>
         </Section>
       )}
@@ -265,6 +265,15 @@ export function ExamFactsView({ facts }: { facts: ExamFacts }) {
               </div>
             </details>
           )}
+        </Section>
+      )}
+
+      {facts.lastShortlist && (
+        <Section title="Marks in the last exam" id="last-marks">
+          <p className="mb-2 text-[14px] text-[hsl(var(--muted))]">
+            Exam of {facts.lastShortlist.held}, out of {facts.lastShortlist.outOf}: marks of the people called for document verification, about three for each post. The final cut-off will be higher than the lowest marks here.
+          </p>
+          <CategoryTable columns={["Lowest called", "Highest"]} values={[1, 2].map((i) => facts.lastShortlist!.rows.map((r) => r[i] as number | null))} />
         </Section>
       )}
 

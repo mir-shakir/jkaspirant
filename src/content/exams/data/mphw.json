@@ -1,0 +1,274 @@
+{
+ "slug": "mphw",
+ "title": "Female & Male Multi-Purpose Health Worker (FMPHW, MMPHW)",
+ "board": "JKSSB",
+ "seoTitle": "JKSSB MPHW 2027: FMPHW & MMPHW Syllabus, Question Paper, Exam Date",
+ "seoDescription": "JKSSB Female and Male Multi-Purpose Health Worker: 65 posts (Advt 08 of 2026). Exam planned for February–March 2027. Syllabus of the last exam, the 2026 question paper with answers, posts and eligibility.",
+ "advert": {
+  "no": "08 of 2026",
+  "date": "4 Aug 2026",
+  "items": "160-178"
+ },
+ "postsTotal": 65,
+ "postsNote": "Posts are under Health Services Kashmir: 46 Female MPHW and 19 Male MPHW.",
+ "postTables": [
+  {
+   "label": "Female",
+   "counts": [
+    19,
+    3,
+    5,
+    5,
+    3,
+    4,
+    3,
+    4
+   ]
+  },
+  {
+   "label": "Male",
+   "counts": [
+    7,
+    4,
+    4,
+    3,
+    0,
+    0,
+    1,
+    0
+   ]
+  }
+ ],
+ "postList": [
+  [
+   "Kupwara",
+   10
+  ],
+  [
+   "Pulwama",
+   9
+  ],
+  [
+   "Kulgam",
+   9
+  ],
+  [
+   "Baramulla",
+   9
+  ],
+  [
+   "Anantnag",
+   7
+  ],
+  [
+   "Budgam",
+   6
+  ],
+  [
+   "Bandipora",
+   6
+  ],
+  [
+   "Srinagar",
+   4
+  ],
+  [
+   "Ganderbal",
+   3
+  ],
+  [
+   "Shopian",
+   2
+  ]
+ ],
+ "pay": "Level-2 (19900-63200)",
+ "cadre": null,
+ "qualification": [
+  [
+   "Female MPHW",
+   "Matric or above with Science and a Diploma in FMPHW"
+  ],
+  [
+   "Male MPHW",
+   "Matric or above with a Diploma in MMPHW of one year or more"
+  ]
+ ],
+ "age": {
+  "asOn": "1 Jan 2026",
+  "rows": [
+   [
+    "OM",
+    "40"
+   ],
+   [
+    "SC/ST-1/ST-2/RBA/ALC-IB/EWS/OBC",
+    "43"
+   ],
+   [
+    "PwBD",
+    "42"
+   ]
+  ],
+  "min": null,
+  "note": null
+ },
+ "fee": [
+  [
+   "general",
+   "₹600"
+  ],
+  [
+   "SC/ST-1/ST-2/EWS/PwBD",
+   "₹500"
+  ]
+ ],
+ "dates": [
+  [
+   "Applications",
+   "10 Sep 2026 – 24 Oct 2026 (closed)"
+  ],
+  [
+   "Exam date",
+   "February–March 2027 (JKSSB calendar 2027); exact date to be notified"
+  ]
+ ],
+ "status": null,
+ "pattern": null,
+ "negativeText": "One-fourth of the marks of the question for each wrong answer",
+ "syllabusNote": "To be notified",
+ "syllabus": null,
+ "expectedSyllabus": {
+  "intro": "JKSSB hasn't published the syllabus for these posts yet. This is its official syllabus for the last Female & Male Multi-Purpose Health Worker (FMPHW, MMPHW) exam, held on 11 October 2026.",
+  "source": "JKSSB syllabus for Advertisement 07 of 2025, 30 August 2025",
+  "pdf": "https://jkssb.nic.in/Pdf/Syllabi_07OF2025_30082025.pdf",
+  "pdfLabel": "Syllabus notice, August 2025 (PDF)",
+  "paper": "120 marks · 2 hours",
+  "sections": [
+   {
+    "name": "Science",
+    "marks": 20,
+    "topics": [
+     "Anatomy and physiology",
+     "Microbiology",
+     "Psychology",
+     "Sociology",
+     "Hygiene",
+     "Nutrition"
+    ]
+   },
+   {
+    "name": "Fundamentals of Nursing I",
+    "marks": 20,
+    "topics": [
+     "Introduction to nursing and nursing procedures",
+     "Nursing techniques",
+     "First aid and emergency nursing"
+    ]
+   },
+   {
+    "name": "Fundamentals of Nursing II",
+    "marks": 20,
+    "topics": [
+     "Child health",
+     "Maternal health",
+     "Family and community health"
+    ]
+   },
+   {
+    "name": "Community Health Nursing I",
+    "marks": 20,
+    "topics": [
+     "Domiciliary midwifery",
+     "Midwifery and maternity nursing",
+     "Family planning and family welfare"
+    ]
+   },
+   {
+    "name": "Community Health Nursing II",
+    "marks": 20,
+    "topics": [
+     "Nutrition education",
+     "Health education",
+     "Communication skills and audio-visual aids"
+    ]
+   },
+   {
+    "name": "Community Health Nursing III",
+    "marks": 20,
+    "topics": [
+     "Basic medicine and pharmacology",
+     "Health problems and plans",
+     "Communicable diseases",
+     "Mental diseases"
+    ]
+   }
+  ]
+ },
+ "selection": [
+  "Written test (OMR), objective type, in English. Selection is on written marks only",
+  "Document verification"
+ ],
+ "physical": null,
+ "extras": [],
+ "weightage": null,
+ "pastCutoffs": null,
+ "lastShortlist": {
+  "held": "11 October 2026",
+  "outOf": 120,
+  "rows": [
+   [
+    "OM",
+    54.0,
+    93.25
+   ],
+   [
+    "SC",
+    41.0,
+    78.75
+   ],
+   [
+    "ST-1",
+    32.5,
+    80.0
+   ],
+   [
+    "ST-2",
+    32.5,
+    75.5
+   ],
+   [
+    "OBC",
+    32.5,
+    84.0
+   ],
+   [
+    "ALC/IB",
+    18.5,
+    80.25
+   ],
+   [
+    "RBA",
+    50.75,
+    93.25
+   ],
+   [
+    "EWS",
+    18.0,
+    66.25
+   ]
+  ]
+ },
+ "papers": [],
+ "docs": [
+  {
+   "label": "Advertisement 08 of 2026 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Advertisement_08OF2026_04082026.pdf"
+  },
+  {
+   "label": "Exam calendar 2027 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Annual_Calendar_2027_24122026.pdf"
+  }
+ ],
+ "notes": [],
+ "checked": "2026-12-27"
+}

@@ -195,6 +195,7 @@ export const contentNotifications: ContentNotification[] = [
     title: "JKSSB Warder Recruitment 2026: 288 posts, apply online 24 December to 22 January",
     category: "notification",
     published_at: "2026-12-23T17:00:00+05:30",
+    updated_at: "2026-12-27T14:30:00+05:30",
     summary:
       "JKSSB has opened online applications for 288 Warder posts in the Home Department (Advertisement 05 of 2026). Apply and pay the fee at jkssb.nic.in from 24 December 2026 to 22 January 2027, 11:59 PM.",
     body: `
@@ -203,8 +204,9 @@ export const contentNotifications: ContentNotification[] = [
 <ul>
   <li><strong>Apply online:</strong> 24.12.2026 (12:00 AM) to 22.01.2027 (11:59 PM)</li>
   <li><strong>Pay the fee online:</strong> same window, by 22.01.2027 (11:59 PM)</li>
-  <li><strong>Exam date:</strong> not announced yet</li>
+  <li><strong>Exam:</strong> planned for February–March 2027 in JKSSB's calendar; exact date to be notified</li>
 </ul>
+<p>Posts by category, age limit, physical test and the closest official syllabus: <a href="/exams/warder">JKSSB Warder exam page</a>.</p>
 <h2>How to apply</h2>
 <ul>
   <li>Online only, at jkssb.nic.in: "Log-in (Apply on Various Posts)", then "New User / Sign Up" with a valid email and mobile number.</li>
@@ -219,6 +221,7 @@ export const contentNotifications: ContentNotification[] = [
 <p><a href="${PDF}/Online_Applications_Warder_23122026.pdf">Dates notice (PDF)</a> · <a href="${PDF}/Instructions_Notice_Warder_23122026.pdf">Instructions (PDF)</a></p>
 <p>Notice No. JKSSB-PLAN/15/2024-03 (E-7597568), dated 23.12.2026.</p>`,
     source_url: `${PDF}/Online_Applications_Warder_23122026.pdf`,
+    exam: { slug: "warder", title: "Warder (Prisons)" },
   },
   {
     slug: "jkssb-junior-engineer-mechanical-last-date-extended-2027",
@@ -233,7 +236,7 @@ export const contentNotifications: ContentNotification[] = [
 <ul>
   <li><strong>Posts:</strong> 127, Junior Engineer (Mechanical), PWD (R&amp;B), UT cadre</li>
   <li><strong>Apply:</strong> online at jkssb.nic.in, until 1 January 2027</li>
-  <li><strong>Exam date:</strong> not announced yet</li>
+  <li><strong>Exam:</strong> planned for May–June 2027 in JKSSB's calendar; exact date to be notified</li>
 </ul>
 <p>Apply well before the last day. JKSSB warns that the site slows down under heavy load in the closing days.</p>
 <p><a href="${PDF}/Extension_Notice_10OF2026_22122026.pdf">Extension notice (PDF)</a> · <a href="${PDF}/Advt_notification_10OF2026_21102026.pdf">Full advertisement (PDF)</a></p>

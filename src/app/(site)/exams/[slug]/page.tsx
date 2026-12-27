@@ -84,7 +84,10 @@ export default async function ExamOverviewPage({ params }: PageProps) {
   const oneListPage = rankTools.length > 1 && rankTools.every((t) => toolHref(t).startsWith(`/exams/${exam.slug}/expected-cut-off`));
   // Practice papers for this exam, or for any of its parts (the Constable page covers four exams).
   const covered = [exam.slug, ...(liveExams[exam.slug]?.parts ?? [])];
-  const practice = practicePapers.filter((pp) => pp.forExams.some((s) => covered.includes(s)));
+  // The post's own paper first, then papers of close exams (forExams lists the closest exam first).
+  const practice = practicePapers
+    .filter((pp) => pp.forExams.some((s) => covered.includes(s)))
+    .sort((a, b) => Number(b.forExams[0] === exam.slug) - Number(a.forExams[0] === exam.slug));
   // Before the exam the papers sit near the top; once it is over they move to "Prepare".
   const examAhead = !!liveExams[exam.slug]?.awaited || upcomingEvents().some((e) => e.kind === "exam" && e.examSlug && covered.includes(e.examSlug));
   const nextEvent = nextEventForExam(exam.slug);
@@ -181,7 +184,7 @@ export default async function ExamOverviewPage({ params }: PageProps) {
         </p>
       )}
 
-      {examAhead && practice.length > 0 && (
+      {examAhead && practice.length > 0 && !(practice.length > 4 && liveExams[exam.slug]?.parts) && (
         <section className="mt-6" aria-labelledby="practise">
           <h2 id="practise" className="text-[19px]">
             Practise before the exam
@@ -202,7 +205,7 @@ export default async function ExamOverviewPage({ params }: PageProps) {
       {facts && <AtAGlance facts={facts} />}
 
       {liveExams[exam.slug]?.parts && (
-        <Section title="Choose your exam" className="!mt-6">
+        <Section title={facts ? "Choose your post" : "Choose your exam"} className="!mt-6">
           <GroupList>
             {liveExams[exam.slug].parts!.map((slug) => (
               <Row
