@@ -81,7 +81,9 @@
     "Photographer"
    ],
    "update": "jkp-constable-photographer-admit-card-2026",
-   "status": "open"
+   "status": "escalated",
+   "lastCheck": "2026-12-27 21:02 IST: waiting",
+   "escalatedAt": "2026-12-27 21:02"
   }
  ]
 }
