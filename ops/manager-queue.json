@@ -1,4 +1,11 @@
 {
  "_note": "Things the hourly sync found but must not do itself: new exam pages, judgement calls, anything uncertain. The sync adds an item in the same branch as its change; the daily site manager does it and removes it. Fields: added (YYYY-MM-DD), what (one plain sentence), source (official PDF URL), why.",
- "items": []
+ "items": [
+  {
+   "added": "2026-12-28",
+   "what": "New JK Police Constable advertisements 15, 16 and 17 of 2026 (Executive 1346, Armed & SDRF 1111, Telecom & Photographer 187): build their exam pages, set `next` on the 2025 constable exams, link the updates via `exam`, and name these advertisements in the NEW_POLICE groups of src/content/annual-calendar.ts.",
+   "source": "https://jkssb.nic.in/Pdf/Advertisement_15OF2026_28122026.pdf",
+   "why": "New exam pages and calendar wall edits are the site manager's work; applications open 30 Jan to 15 Feb 2027."
+  }
+ ]
 }

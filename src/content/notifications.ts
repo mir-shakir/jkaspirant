@@ -34,6 +34,127 @@ const HOME_EXAMS_NOTICE = `${PDF}/notice_01082026.pdf`;
 
 export const contentNotifications: ContentNotification[] = [
   {
+    slug: "jkp-constable-executive-recruitment-2026",
+    title: "JKP Constable Executive Recruitment 2026: 1346 Posts, Apply from 8 February",
+    category: "notification",
+    published_at: "2026-12-28T22:45:00+05:30",
+    summary:
+      "JKSSB has advertised 1346 JK Police Constable (Executive) posts: 1204 in Jammu division and 142 in Kashmir division (Advertisement 15 of 2026). Apply online from 8 February to 9 March 2027. Matric, age 18 to 28.",
+    body: `
+<p>JKSSB has advertised <strong>1346 posts of Constable (Executive Police)</strong> in the Home Department, divisional cadre, Pay Level-2 (19900–63200) (Advertisement Notification No. 15 of 2026, dated 28.12.2026): <strong>1204 in Jammu division</strong> (Item 345) and <strong>142 in Kashmir division</strong> (Item 346).</p>
+<h2>Key dates</h2>
+<ul>
+  <li><strong>Apply online:</strong> 08.02.2027 to 09.03.2027</li>
+  <li><strong>Exam:</strong> date to be notified. JKSSB's 2027 calendar puts the written exam for the new police posts in August–September 2027 and PET/PST in October–November 2027.</li>
+</ul>
+<h2>Posts by category</h2>
+<ul>
+  <li><strong>Jammu division (1204):</strong> OM 482 · SC 97 · ST-1 121 · ST-2 120 · OBC 96 · ALC/IB 48 · RBA 120 · EWS 120</li>
+  <li><strong>Kashmir division (142):</strong> OM 57 · SC 12 · ST-1 14 · ST-2 14 · OBC 11 · ALC/IB 6 · RBA 14 · EWS 14</li>
+</ul>
+<p>Horizontal reservation: 15% of the vacancies for women, 15% for SPOs and 4% for Volunteer Home Guards with at least three years of engagement, and 10% for Ex-Agniveers. Persons with benchmark disabilities are not eligible for these posts.</p>
+<h2>Who can apply</h2>
+<ul>
+  <li><strong>Qualification:</strong> Matriculation.</li>
+  <li><strong>Age on 01.01.2026:</strong> 18 to 28 years for all categories (born between 01.01.1998 and 01.01.2008); up to 30 for in-service police personnel; up to 40 for SPOs and Volunteer Home Guards. Ex-Agniveers get 3 more years. Ex-servicemen deduct their service period from their age; the result may be up to 3 years over the limit.</li>
+  <li><strong>Domicile:</strong> a valid J&amp;K domicile certificate by the last date, 09.03.2027.</li>
+  <li><strong>Fee:</strong> ₹700; ₹600 for SC, ST-1, ST-2 and EWS. Online only.</li>
+</ul>
+<h2>Selection</h2>
+<ul>
+  <li><strong>Written exam:</strong> objective questions in English, one-fourth mark cut for each wrong answer. Merit is decided by this exam. NCC bonus: 5% of the maximum marks for a "C" certificate, 3% for "B", 2% for "A".</li>
+  <li><strong>Physical Standard Test:</strong> six times the vacancies in each category are called, on written merit. Men: height 5'6", chest 32" (33½" expanded). Women: height 5'2". Gorkha and Bot candidates get 2" off the height.</li>
+  <li><strong>Physical Endurance Test:</strong> men run 1600 m in 6½ minutes and do 20 push-ups; women run 1000 m in 6½ minutes and put a 4 kg shot 14½ feet in three attempts. PST and PET are qualifying only.</li>
+  <li>The syllabus and the online application steps will be notified separately.</li>
+</ul>
+<p>The last Constable (Executive) exam (Advt 12 of 2025, held 13 December 2026), its answer key and cut-offs: <a href="/exams/constable-executive">JK Police Constable (Executive)</a>.</p>
+<p>Other exams and their months: <a href="/calendar">JKSSB exam calendar 2027</a>.</p>
+<p><a href="${PDF}/Advertisement_15OF2026_28122026.pdf">Official advertisement (PDF, 16 pages)</a></p>
+<p>Notice No. JKSSB-PLAN/17/2025-06 (E-7817791), dated 28.12.2026.</p>`,
+    source_url: `${PDF}/Advertisement_15OF2026_28122026.pdf`,
+  },
+  {
+    slug: "jkp-constable-armed-sdrf-recruitment-2026",
+    title: "JKP Constable Armed & SDRF Recruitment 2026: 1111 Posts, Apply from 15 February",
+    category: "notification",
+    published_at: "2026-12-28T22:44:00+05:30",
+    summary:
+      "JKSSB has advertised 1111 JK Police posts: 998 Constable (Armed) and 113 Constable (SDRF), UT cadre (Advertisement 16 of 2026). Apply online from 15 February to 16 March 2027. Matric, age 18 to 28.",
+    body: `
+<p>JKSSB has advertised <strong>1111 UT cadre posts in the Home Department</strong>: <strong>998 Constable (Armed)</strong> (Item 347) and <strong>113 Constable (SDRF)</strong> (Item 348), both Pay Level-2 (19900–63200) (Advertisement Notification No. 16 of 2026, dated 28.12.2026).</p>
+<h2>Key dates</h2>
+<ul>
+  <li><strong>Apply online:</strong> 15.02.2027 to 16.03.2027</li>
+  <li><strong>Exam:</strong> date to be notified. JKSSB's 2027 calendar puts the written exam for the new police posts in August–September 2027 and PET/PST in October–November 2027.</li>
+</ul>
+<h2>Posts by category</h2>
+<ul>
+  <li><strong>Constable (Armed) (998):</strong> OM 399 · SC 80 · ST-1 100 · ST-2 100 · OBC 80 · ALC/IB 40 · RBA 100 · EWS 99</li>
+  <li><strong>Constable (SDRF) (113):</strong> OM 46 · SC 9 · ST-1 11 · ST-2 11 · OBC 9 · ALC/IB 5 · RBA 11 · EWS 11</li>
+</ul>
+<p>Horizontal reservation: 15% of the vacancies for women, 15% for SPOs and 4% for Volunteer Home Guards with at least three years of engagement, and 10% for Ex-Agniveers. Persons with benchmark disabilities are not eligible for these posts.</p>
+<h2>Who can apply</h2>
+<ul>
+  <li><strong>Qualification:</strong> Matriculation.</li>
+  <li><strong>Age on 01.01.2026:</strong> 18 to 28 years for all categories (born between 01.01.1998 and 01.01.2008); up to 30 for in-service police personnel; up to 40 for SPOs and Volunteer Home Guards. Ex-Agniveers get 3 more years. Ex-servicemen deduct their service period from their age; the result may be up to 3 years over the limit.</li>
+  <li><strong>Domicile:</strong> a valid J&amp;K domicile certificate by the last date, 16.03.2027.</li>
+  <li><strong>Fee:</strong> ₹700; ₹600 for SC, ST-1, ST-2 and EWS. Online only.</li>
+</ul>
+<h2>Selection</h2>
+<ul>
+  <li><strong>Written exam:</strong> objective questions in English, one-fourth mark cut for each wrong answer. Merit is decided by this exam. NCC bonus: 5% of the maximum marks for a "C" certificate, 3% for "B", 2% for "A".</li>
+  <li><strong>Physical Standard Test:</strong> six times the vacancies in each category are called, on written merit. Men: height 5'6", chest 32" (33½" expanded). Women: height 5'2". Gorkha and Bot candidates get 2" off the height.</li>
+  <li><strong>Physical Endurance Test:</strong> men run 1600 m in 6½ minutes and do 20 push-ups; women run 1000 m in 6½ minutes and put a 4 kg shot 14½ feet in three attempts. PST and PET are qualifying only.</li>
+  <li>The syllabus and the online application steps will be notified separately.</li>
+</ul>
+<p>The last Constable (Armed/IRP &amp; SDRF) exam (Advt 14 of 2025, held 20 December 2026), its answer key and cut-offs: <a href="/exams/constable-armed-irp-sdrf">JK Police Constable (Armed/IRP &amp; SDRF)</a>.</p>
+<p>Other exams and their months: <a href="/calendar">JKSSB exam calendar 2027</a>.</p>
+<p><a href="${PDF}/Advertisement_16OF2026_28122026.pdf">Official advertisement (PDF, 16 pages)</a></p>
+<p>Notice No. JKSSB-PLAN/17/2025-06 (E-7817791), dated 28.12.2026.</p>`,
+    source_url: `${PDF}/Advertisement_16OF2026_28122026.pdf`,
+  },
+  {
+    slug: "jkp-constable-telecom-photographer-recruitment-2026",
+    title: "JKP Constable Telecom & Photographer Recruitment 2026: 187 Posts, Apply from 30 January",
+    category: "notification",
+    published_at: "2026-12-28T22:43:00+05:30",
+    summary:
+      "JKSSB has advertised 187 JK Police posts: 179 Constable (Telecommunication) and 8 Constable (Photographer), UT cadre (Advertisement 17 of 2026). Apply online from 30 January to 28 February 2027. 10+2 with Science, age 18 to 28.",
+    body: `
+<p>JKSSB has advertised <strong>187 UT cadre posts in the Home Department</strong>: <strong>179 Constable (Telecommunication)</strong> (Item 349) and <strong>8 Constable (Photographer)</strong> (Item 350), both Pay Level-2 (19900–63200) (Advertisement Notification No. 17 of 2026, dated 28.12.2026).</p>
+<h2>Key dates</h2>
+<ul>
+  <li><strong>Apply online:</strong> 30.01.2027 to 28.02.2027</li>
+  <li><strong>Exam:</strong> date to be notified. JKSSB's 2027 calendar puts the written exam for the new police posts in August–September 2027 and PET/PST in October–November 2027.</li>
+</ul>
+<h2>Posts by category</h2>
+<ul>
+  <li><strong>Constable (Telecommunication) (179):</strong> OM 71 · SC 14 · ST-1 18 · ST-2 18 · OBC 15 · ALC/IB 7 · RBA 18 · EWS 18</li>
+  <li><strong>Constable (Photographer) (8):</strong> OM 3 · SC 1 · ST-1 1 · ST-2 1 · OBC 1 · ALC/IB 0 · RBA 1 · EWS 0</li>
+</ul>
+<p>Horizontal reservation: 15% of the vacancies for women, 15% for SPOs and 4% for Volunteer Home Guards with at least three years of engagement, and 10% for Ex-Agniveers. Persons with benchmark disabilities are not eligible for these posts.</p>
+<h2>Who can apply</h2>
+<ul>
+  <li><strong>Constable (Telecommunication):</strong> 10+2 with Science.</li>
+  <li><strong>Constable (Photographer):</strong> 10+2 with Science, a six-month computer course from an institute registered or recognised by the UT or Central Government, and two years of experience in photography/videography and handling a digital camera from an institute recognised by the UT or Central Government.</li>
+  <li><strong>Age on 01.01.2026:</strong> 18 to 28 years for all categories (born between 01.01.1998 and 01.01.2008); up to 30 for in-service police personnel; up to 40 for SPOs and Volunteer Home Guards. Ex-Agniveers get 3 more years. Ex-servicemen deduct their service period from their age; the result may be up to 3 years over the limit.</li>
+  <li><strong>Domicile:</strong> a valid J&amp;K domicile certificate by the last date, 28.02.2027.</li>
+  <li><strong>Fee:</strong> ₹700; ₹600 for SC, ST-1, ST-2 and EWS. Online only.</li>
+</ul>
+<h2>Selection</h2>
+<ul>
+  <li><strong>Written exam:</strong> objective questions in English, one-fourth mark cut for each wrong answer. Merit is decided by this exam. NCC bonus: 5% of the maximum marks for a "C" certificate, 3% for "B", 2% for "A".</li>
+  <li><strong>Physical Standard Test:</strong> six times the vacancies in each category are called, on written merit. Men: height 5'6", chest 32" (33½" expanded). Women: height 5'2". Gorkha and Bot candidates get 2" off the height.</li>
+  <li><strong>Physical Endurance Test:</strong> men run 1600 m in 6½ minutes and do 20 push-ups; women run 1000 m in 6½ minutes and put a 4 kg shot 14½ feet in three attempts. PST and PET are qualifying only.</li>
+  <li>The syllabus and the online application steps will be notified separately.</li>
+</ul>
+<p>The current Constable (Telecom &amp; Photographer) exams (Advt 15 of 2025, 30 and 31 December 2026): <a href="/exams/constable-telecom-photographer">JK Police Constable (Telecom &amp; Photographer)</a>.</p>
+<p>Other exams and their months: <a href="/calendar">JKSSB exam calendar 2027</a>.</p>
+<p><a href="${PDF}/Advertisement_17OF2026_28122026.pdf">Official advertisement (PDF, 17 pages)</a></p>
+<p>Notice No. JKSSB-PLAN/17/2025-06 (E-7817791), dated 28.12.2026.</p>`,
+    source_url: `${PDF}/Advertisement_17OF2026_28122026.pdf`,
+  },
+  {
     slug: "jkssb-junior-engineer-civil-last-date-extended-2027",
     title: "JKSSB Junior Engineer (Civil): last date to apply extended to 8 January 2027",
     category: "notification",
@@ -339,13 +460,20 @@ export const contentNotifications: ContentNotification[] = [
   },
   {
     slug: "jkp-constable-telecom-admit-card-2026",
-    title: "JKP Constable Telecom Admit Card 2026: Release Date, Download Link",
+    title: "JKP Constable Telecom Admit Card 2026 Out: Download Link, Exam 31 December",
     category: "admit_card",
     published_at: "2026-12-18T17:15:00+05:30",
-    updated_at: "2026-12-24T17:30:00+05:30",
+    updated_at: "2026-12-28T22:50:00+05:30",
     summary:
-      "JKSSB will release admit cards for the JK Police Constable (Telecommunication) written exam from 28 December 2026. The OMR-based exam is postponed to 31 December 2026.",
+      "JKP Constable (Telecommunication) admit card 2026 is out. Direct link to JKSSB's admit card login, how to download it and exam-day rules. Exam on 31 December 2026.",
+    // Live since 28 Dec: JKSSB's homepage "Download AdmitCard" menu lists Constable (Telecommunication)(15 of 2025).
+    action: {
+      href: "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx",
+      label: "Download admit card",
+      note: "JKSSB's login page. Use the username and password from your application.",
+    },
     body: `
+<p><strong>Admit cards are out (28 December).</strong> Use the button above to go straight to JKSSB's admit card login.</p>
 <p><strong>Update, 24 December:</strong> JKSSB has postponed this exam from 27.12.2026 to <strong>31.12.2026 (Thursday)</strong>. Admit cards will now be available from <strong>28.12.2026</strong> (<a href="/notifications/jkp-constable-telecom-exam-postponed-2026">details</a>, <a href="${PDF}/POSTPONEMENT_NOTICE_CONSTABLE_TELECOM_24122026.pdf">official notice</a>).</p>
 <p>JKSSB has issued a notice on admit cards for the OMR-based written exam for <strong>Constable (Telecommunication), Home Department</strong> (Advertisement Notification 15 of 2025, Item 325).</p>
 <h2>Key dates</h2>
@@ -355,7 +483,7 @@ export const contentNotifications: ContentNotification[] = [
 </ul>
 <h2>How to download</h2>
 <ul>
-  <li>On jkssb.nic.in, open Download AdmitCard and choose Constable (Telecommunication) once it is listed. On a phone, tap Menu, then the + beside Download AdmitCard.</li>
+  <li>Open JKSSB's admit card login (the button at the top of this page), or on jkssb.nic.in choose Download AdmitCard → Constable (Telecommunication)(15 of 2025). On a phone, tap Menu, then the + beside Download AdmitCard.</li>
   <li>Log in with your username and password, then enter the OTP sent to your registered email ID and mobile number.</li>
   <li>Download and print the admit card. Bring a clear printed copy to the exam.</li>
 </ul>

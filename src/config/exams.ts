@@ -71,7 +71,7 @@ export const liveExams: Record<string, LiveExam> = {
     title: "JK Police Constable (Telecom & Photographer)",
     board: "JKSSB",
     posts: 182,
-    status: "Telecom exam moved to 31 Dec (admit card 28 Dec) · Photographer 30 Dec (admit card out)",
+    status: "Admit cards out · Photographer exam 30 Dec · Telecom exam 31 Dec",
   },
   "police-constable": {
     title: "JK Police Constable",
