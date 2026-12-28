@@ -218,9 +218,9 @@ export default function CalendarPage() {
           search={<PlanSearch autoFocus entries={[...confirmedEntries(upcoming), ...planEntries()]} />}
           footer={
             <div className="grid grid-cols-2 divide-x border-t text-[14.5px] font-semibold">
-              <a href={calendarPdf.file} target="_blank" rel="noopener" data-event="calendar_pdf_save" className="flex min-h-[52px] flex-col items-center justify-center leading-tight">
-                Save as PDF
-                <span className="text-[12px] font-normal text-[hsl(var(--muted))]">{`${calendarPdf.pages} pages, to print or share`}</span>
+              <a href={`${calendarPdf.file}?download=1`} download={`JKSSB-Exam-Calendar-${year}-jkaspirant.in.pdf`} data-event="calendar_pdf_save" className="flex min-h-[52px] flex-col items-center justify-center leading-tight">
+                Download PDF
+                <span className="text-[12px] font-normal text-[hsl(var(--muted))]">{`${calendarPdf.pages} pages · ${(calendarPdf.kb / 1024).toFixed(1)} MB`}</span>
               </a>
               <a href={share} target="_blank" rel="noopener noreferrer" data-event="share" data-event-label="calendar:whatsapp" className="flex min-h-[52px] items-center justify-center text-center">
                 Share on WhatsApp
