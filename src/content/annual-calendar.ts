@@ -28,6 +28,16 @@ export interface PlanPeriod {
   id: string;
   when: string;
   stage: string;
+  /** Place on the year wall: first month ("2027-02") and how many months. */
+  from: string;
+  span: number;
+  /** Words on the wall's block: a short name and what else is in it. */
+  short: string;
+  shortSub?: string;
+  /** Words for the big poster page of the PDF, when `short` and `main` don't fit it. */
+  poster?: { title: string; text: string };
+  /** Written exams and physical or skill tests have their own colour. */
+  kind: "written" | "physical";
   /** The posts most people look for, shown before the month is opened. */
   main: string;
   groups: PlanGroup[];
@@ -68,6 +78,12 @@ export const annualCalendar: {
   periods: [
     {
       id: "feb-mar",
+      from: "2027-02",
+      span: 2,
+      short: "Health",
+      shortSub: "Warder, Steno",
+      poster: { title: "Health posts, Warder", text: "Staff Nurse, Pharmacist, MPHW, Lab Technician, Stenographer" },
+      kind: "written",
       when: "February–March 2027",
       stage: "Written exams",
       main: "Staff Nurse, Junior Pharmacist, Lab Technician, MPHW, Stenographer, Warder",
@@ -124,6 +140,12 @@ export const annualCalendar: {
     },
     {
       id: "march-pet",
+      from: "2027-03",
+      span: 1,
+      short: "PET",
+      shortSub: "Police",
+      poster: { title: "Police, Warder", text: "Physical test" },
+      kind: "physical",
       when: "March 2027",
       stage: "Physical tests (PET/PST)",
       main: "JK Police Sub-Inspector and Constable (2026 exams), Warder",
@@ -145,6 +167,12 @@ export const annualCalendar: {
     },
     {
       id: "apr-may",
+      from: "2027-04",
+      span: 2,
+      short: "Supervisor",
+      shortSub: "Fisheries, Stock",
+      poster: { title: "Supervisor, Stock Assistant", text: "Fisheries, Transport, Veterinary Pharmacist" },
+      kind: "written",
       when: "April–May 2027",
       stage: "Written exams",
       main: "Stock Assistant, Veterinary Pharmacist, Supervisor, Fisheries and Transport posts",
@@ -177,6 +205,12 @@ export const annualCalendar: {
     },
     {
       id: "may-june",
+      from: "2027-05",
+      span: 2,
+      short: "Class-IV, JE",
+      shortSub: "MTS 2,863 posts",
+      poster: { title: "Class-IV (MTS), Junior Engineer", text: "2,863 Class-IV posts. JE Civil and Mechanical" },
+      kind: "written",
       when: "May–June 2027",
       stage: "Written exams",
       main: "Class-IV (MTS), Junior Engineer (Civil and Mechanical), Horticulture Technician",
@@ -213,6 +247,12 @@ export const annualCalendar: {
     },
     {
       id: "jul-aug",
+      from: "2027-07",
+      span: 2,
+      short: "Library, Computer Asst",
+      shortSub: "Electrician",
+      poster: { title: "Library and Computer Assistant", text: "Electrician, Plumber, Machineman, Weaver" },
+      kind: "written",
       when: "July–August 2027",
       stage: "Written exams",
       main: "Computer Assistant, Library Assistant, Electrician, Plumber, Machineman and more",
@@ -264,6 +304,12 @@ export const annualCalendar: {
     },
     {
       id: "aug-sep",
+      from: "2027-08",
+      span: 2,
+      short: "New SI and Constable",
+      shortSub: "X-Ray Tech, Driver",
+      poster: { title: "New JK Police SI and Constable", text: "X-Ray Technician, Driver and Warder Driver too" },
+      kind: "written",
       when: "August–September 2027",
       stage: "Written exams",
       main: "New JK Police Sub-Inspector and Constable posts, Advt 12 (X-Ray Technician, Driver and more)",
@@ -278,6 +324,12 @@ export const annualCalendar: {
     },
     {
       id: "oct-nov",
+      from: "2027-10",
+      span: 2,
+      short: "PET",
+      shortSub: "New police posts",
+      poster: { title: "New police posts", text: "SI and Constable physical test" },
+      kind: "physical",
       when: "October–November 2027",
       stage: "Physical tests (PET/PST)",
       main: "New JK Police Sub-Inspector and Constable posts",
@@ -285,6 +337,12 @@ export const annualCalendar: {
     },
     {
       id: "nov-dec",
+      from: "2027-11",
+      span: 2,
+      short: "Junior Assistant",
+      shortSub: "409 posts",
+      poster: { title: "Junior Assistant", text: "409 posts in 11 departments" },
+      kind: "written",
       when: "November–December 2027",
       stage: "Written exam",
       main: "Junior Assistant (skill test in January 2028)",
@@ -292,6 +350,11 @@ export const annualCalendar: {
     },
     {
       id: "jan-2028",
+      from: "2028-01",
+      span: 1,
+      short: "JA skill test",
+      poster: { title: "Skill test", text: "Junior Assistant" },
+      kind: "physical",
       when: "January 2028",
       stage: "Skill test",
       main: "Junior Assistant",

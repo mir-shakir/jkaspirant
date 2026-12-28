@@ -46,7 +46,7 @@ export default function PrivacyPage() {
           </Item>
           <Item title="On your phone only">
             Your category on the cut-offs page and your date of birth on the age checker are remembered in your own browser so you don&apos;t retype them. So is a count of your visits, used only to offer &ldquo;Add to home
-            screen&rdquo; from your second visit (and to stop offering it if you say not now). Practice tests keep your answers and last result in your browser too. We don&apos;t receive any of this.
+            screen&rdquo; from your second visit (and to stop offering it if you say not now). Practice tests keep your answers and last result in your browser too, and the calendar keeps the exam you save there and the day of your last visit. We don&apos;t receive any of this.
           </Item>
         </div>
         <p className="mt-3 text-[14px] leading-6 text-[hsl(var(--muted))]">

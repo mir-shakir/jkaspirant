@@ -13,6 +13,7 @@
 // When a new kind of mistake reaches the site, add a rule here so that it can't happen twice.
 
 import { readFileSync, readdirSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { createRequire } from "node:module";
 
 const ts = createRequire(import.meta.url)("typescript");
@@ -120,6 +121,19 @@ for (const p of annualCalendar.periods) for (const g of p.groups) {
   checkLink(`annual calendar ${p.id}`, g.link?.href);
   for (const x of g.posts) checkLink(`annual calendar ${p.id} ${x.name}`, x.href);
 }
+
+// --- The calendar page's list of changes and its PDF -------------------------------------------------
+// People come back to see what moved: a date JKSSB moved or extended needs a line in calendar-changes.ts.
+const { calendarChanges } = await load("src/content/calendar-changes.ts");
+for (const c of calendarChanges) checkLink(`calendar change "${c.text}"`, c.href);
+if (calendarChanges.some((c, i) => i && c.date > calendarChanges[i - 1].date)) say("ERROR", "src/content/calendar-changes.ts", "newest change must come first");
+for (const e of calendarEvents) {
+  if (days(e.date) < 0 || !/postponed|extended|moved from/i.test(e.note ?? "")) continue;
+  if (!calendarChanges.some((c) => c.examSlug === e.examSlug || (c.href && c.href === e.href))) say("ERROR", `calendar ${e.date} ${e.title}`, `"${e.note}" is not in src/content/calendar-changes.ts: add it at the top`);
+}
+const pdf = JSON.parse(readFileSync("src/content/calendar-pdf.json", "utf8"));
+const plan = createHash("sha256").update(JSON.stringify([annualCalendar.year, annualCalendar.published, annualCalendar.periods])).digest("hex").slice(0, 16);
+if (plan !== pdf.plan) say("TODO", "calendar PDF", "the calendar changed after the PDF was made: run node scripts/calendar-pdf.mjs on the Mac, look at every page, commit the new file");
 
 // --- Exam pages ------------------------------------------------------------------------------------
 const MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ");

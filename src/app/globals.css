@@ -288,3 +288,46 @@
     }
   }
 }
+
+/* Year calendar (/calendar). The three colours pass the colour-blind and contrast checks in both themes. */
+:root {
+  --cal-written: 8 68% 46%;
+  --cal-physical: 38 100% 33%;
+  --cal-forms: 211 59% 41%;
+  --cal-tint: 0.13;
+  --cal-row: 48px;
+}
+@media (min-width: 640px) {
+  :root {
+    --cal-row: 60px;
+  }
+}
+.dark {
+  --cal-written: 8 68% 63%;
+  --cal-physical: 38 74% 45%;
+  --cal-forms: 211 65% 62%;
+  --cal-tint: 0.2;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .cal-in {
+    animation: cal-in 0.25s ease;
+  }
+  .cal-sheet[open] {
+    animation: cal-up 0.22s ease;
+  }
+}
+.cal-sheet::backdrop {
+  background: hsl(220 35% 8% / 0.55);
+}
+@keyframes cal-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+@keyframes cal-up {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+}

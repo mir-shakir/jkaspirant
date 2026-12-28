@@ -1,16 +1,21 @@
 import { Metadata } from "next";
+import Link from "next/link";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { EventRow } from "@/components/EventRow";
-import { EmptyState, GroupList, PageHeader, Row, Section } from "@/components/ui";
-import { TelegramNudge } from "@/components/TelegramNudge";
+import { EmptyState, GroupList, Row, Section } from "@/components/ui";
 import { buildMetadata, buildBreadcrumbJsonLd } from "@/lib/seo";
-import { PlanMonths } from "@/components/PlanMonths";
+import { ChangesSinceVisit, YearCalendar } from "@/components/calendar/YearCalendar";
+import { examPicks } from "@/components/calendar/exam-picks";
+import { PlanGroupList, PlanMonths } from "@/components/PlanMonths";
 import { PlanSearch } from "@/components/PlanSearch";
 import { annualCalendar, planEntries, type PlanEntry } from "@/content/annual-calendar";
-import { calendarEvents, relativeDay, todayIST, upcomingEvents } from "@/content/calendar";
+import { calendarChanges } from "@/content/calendar-changes";
+import calendarPdf from "@/content/calendar-pdf.json";
+import { daysUntil, relativeDay, todayIST, upcomingEvents } from "@/content/calendar";
 import { resultName, resultSheets, resultState } from "@/content/results";
 import { liveExams } from "@/config/exams";
 import { siteConfig } from "@/config/site";
+import { formWindows, yearWall } from "@/lib/calendar-wall";
 
 export const revalidate = 1800;
 
@@ -23,6 +28,7 @@ export const metadata: Metadata = buildMetadata({
     ? `JKSSB's official ${year} exam calendar, published ${published}: exam-wise schedule and PDF, with confirmed exam dates, admit cards, last dates to apply and results awaited.`
     : `JKSSB upcoming exams ${year}: confirmed exam dates, admit cards, last dates to apply, exams awaiting a date and results awaited. JKSSB's own ${year} calendar is not out yet.`,
   canonicalPath: "/calendar",
+  ogImage: out ? `/jkssb-exam-calendar-${year}.png` : undefined,
   keywords: [`JKSSB exam calendar ${year}`, `JKSSB calendar ${year}`, `JKSSB upcoming exams ${year}`, "JKSSB exam date", "JKSSB next exam date"],
 });
 
@@ -55,16 +61,9 @@ export default function CalendarPage() {
   const breadcrumbItems = [{ name: "Calendar", path: "/calendar" }];
   const upcoming = upcomingEvents();
   const today = todayIST();
-  const past = calendarEvents.filter((e) => e.date < today).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 5);
   const awaitingDate = Object.entries(liveExams).filter(([, e]) => e.awaited);
   const awaitingResult = resultSheets().filter((s) => resultState(s) === "awaited");
   const long = (iso: string) => new Date(iso).toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Kolkata" });
-
-  const months = new Map<string, typeof upcoming>();
-  for (const event of upcoming) {
-    const key = new Date(event.date).toLocaleDateString("en-IN", { month: "long", year: "numeric", timeZone: "Asia/Kolkata" });
-    months.set(key, [...(months.get(key) ?? []), event]);
-  }
 
   const eventsJsonLd = upcoming
     .filter((e) => e.kind === "exam")
@@ -111,57 +110,194 @@ export default function CalendarPage() {
     mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
   };
 
+  const wall = yearWall(today);
+  const forms = formWindows(today);
+  const lead = nextExams[0] ?? upcoming[0];
+  const beside = upcoming.filter((e) => e !== lead).slice(0, 2);
+  const updated = calendarChanges[0]?.date;
+  const short = (iso: string) => new Date(iso).toLocaleDateString("en-IN", { day: "numeric", month: "long", timeZone: "Asia/Kolkata" });
+  /** "Tomorrow", "Thursday" within the week, else "5 January". */
+  const near = (iso: string) => (daysUntil(iso, today) < 2 ? relativeDay(iso) : daysUntil(iso, today) < 7 ? new Date(iso).toLocaleDateString("en-IN", { weekday: "long", timeZone: "Asia/Kolkata" }) : short(iso));
+  /** Names as people say them, for the small card. */
+  const brief = (t: string) => t.replace("(Telecommunication)", "Telecom").replace("(Photographer)", "Photographer").replace(/Junior Engineer \((Civil|Mechanical)\)/, "JE $1").replace("last date to apply", "last date").replace("applications open", "forms open");
+  const planned = out ? periods.find((p) => p.from >= today.slice(0, 7)) : undefined;
+  const leadHref = lead && (lead.kind === "exam" && lead.examSlug ? `/exams/${lead.examSlug}` : lead.href);
+  const share = `https://wa.me/?text=${encodeURIComponent(`JKSSB exam calendar ${year}: every exam, month by month\n${siteConfig.url}/calendar?utm_source=whatsapp&utm_medium=share`)}`;
+
+  // What opens when a block of the year is tapped.
+  const sheets: Record<string, React.ReactNode> = Object.fromEntries(
+    periods.map((p) => [
+      p.id,
+      <div key={p.id}>
+        <h3 className="text-[23px] leading-tight">{p.when}</h3>
+        <p className="mb-3 mt-0.5 text-[14px] text-[hsl(var(--muted))]">{p.stage}</p>
+        <div className="-mx-4 border-t">
+          {p.groups.map((g, i) => (
+            <PlanGroupList key={i} group={g} />
+          ))}
+        </div>
+      </div>,
+    ]),
+  );
+  if (forms.length > 0)
+    sheets.forms = (
+      <div>
+        <h3 className="text-[23px] leading-tight">Forms to fill</h3>
+        <p className="mb-3 mt-0.5 text-[14px] text-[hsl(var(--muted))]">Last dates from JKSSB&apos;s notices</p>
+        <div className="-mx-4 divide-y border-t">
+          {forms.map((f) => (
+            <Row key={f.name + f.closes} href={f.examSlug ? `/exams/${f.examSlug}` : f.href ?? "/notifications"} title={f.name} sub={f.opens && f.opens > today ? `${short(f.opens)} to ${short(f.closes)}` : `Open until ${short(f.closes)}`} />
+          ))}
+        </div>
+      </div>
+    );
+
   return (
-    <div className="page-shell py-4 sm:py-8">
+    <div className="page-shell max-w-2xl py-3 sm:py-8">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(buildBreadcrumbJsonLd(breadcrumbItems)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       {eventsJsonLd.length > 0 && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(eventsJsonLd) }} />}
-      <Breadcrumb items={breadcrumbItems} />
-      <PageHeader title={`JKSSB exam calendar ${year}`} lede={out ? "When each exam is planned, and every confirmed exam date, admit card and last date." : "Every confirmed exam date, admit card and last date, from official notices."} />
+      <div className="hidden sm:block">
+        <Breadcrumb items={breadcrumbItems} />
+      </div>
+      <h1 className="text-[27px] leading-[1.12] sm:text-[40px]">{`JKSSB exam calendar ${year}`}</h1>
+      <p className="mt-1 text-[13.5px] text-[hsl(var(--muted))] sm:text-[15px]">
+        {out ? `JKSSB's plan of ${published!.replace(/ 20\d\d$/, "")}` : `JKSSB's ${year} plan isn't out yet`}
+        {updated && ` · updated ${short(updated)}`}
+      </p>
+      <ChangesSinceVisit dates={calendarChanges.map((c) => c.date)} today={today} />
 
-      {out ? (
-        <p className="mt-2 text-[14px] leading-6 text-[hsl(var(--muted))]">Published by JKSSB on {published}. Months are tentative; exact dates come in separate notices.</p>
-      ) : (
-        <section className="mt-5 rounded-3xl bg-[hsl(var(--focus))] p-5 text-[hsl(var(--focus-fg))]" aria-label={`Official ${year} calendar`}>
-          <p className="text-[19px] font-semibold leading-snug">{`JKSSB's own ${year} calendar isn't out yet`}</p>
-          <p className="mt-1.5 text-[14.5px] leading-6 opacity-85">{`The ${previous.year} one came out on ${previous.published}, so it's due around now. You'll find it here the day it's published.`}</p>
-        </section>
-      )}
-
-      {out && periods.length > 0 && (
-        <Section title="Month by month" className="!mt-7">
-          <PlanSearch entries={[...confirmedEntries(upcoming), ...planEntries()]}>
-            <PlanMonths periods={periods} />
-          </PlanSearch>
-          {pdf && (
-            <p className="mt-3 text-[13.5px] text-[hsl(var(--muted))]">
-              Source:{" "}
-              <a href={pdf} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4" data-event="pdf_open">
-                JKSSB exam calendar {year} (PDF)
-              </a>
-            </p>
+      {lead ? (
+        <section className="mt-3 overflow-hidden rounded-[22px] bg-[hsl(var(--focus))] text-[hsl(var(--focus-fg))]" aria-label="Coming up next">
+          <Link href={leadHref ?? "#dates"} className="flex items-center gap-3.5 px-4 py-3.5" data-event="calendar_next_open">
+            <span className="w-[60px] shrink-0 overflow-hidden rounded-xl bg-[#FDFCF9] text-center text-[#161F2D]">
+              <span className="block bg-[#C53A26] font-mono-num text-[11px] font-semibold uppercase leading-[19px] tracking-[0.1em] text-white">{new Date(lead.date).toLocaleDateString("en-IN", { month: "short", timeZone: "Asia/Kolkata" })}</span>
+              <span className="font-display block text-[29px] font-semibold leading-[37px]">{Number(lead.date.slice(8))}</span>
+            </span>
+            <span className="min-w-0 flex-1">
+              <span className="block text-[13px] font-semibold text-[#F2B25C]">{`${lead.kind === "exam" ? "Next exam" : "Next date"} · ${relativeDay(lead.date).toLowerCase()}`}</span>
+              <span className="mt-0.5 block text-[17px] font-semibold leading-snug">{brief(lead.title).replace(/ exam$/, "")}</span>
+              <span className="mt-0.5 block text-[13.5px] opacity-75">{new Date(lead.date).toLocaleDateString("en-IN", { weekday: "long", day: "numeric", month: "long", timeZone: "Asia/Kolkata" })}</span>
+            </span>
+            <span aria-hidden className="text-[22px] opacity-60">›</span>
+          </Link>
+          {beside.length > 0 && (
+            <div className="grid grid-cols-2 border-t border-white/15">
+              {beside.map((e, i) => (
+                <Link key={e.date + e.title} href={e.href ?? "#dates"} className={`px-4 py-2.5 text-[13.5px] leading-snug ${i ? "border-l border-white/15" : ""}`}>
+                  <span className="block text-[12.5px] font-semibold text-[#F2B25C]">{near(e.date)}</span>
+                  {brief(e.title)}
+                </Link>
+              ))}
+            </div>
           )}
-        </Section>
-      )}
-
-      {upcoming.length === 0 && (
-        <div className="mt-5">
+        </section>
+      ) : planned ? (
+        // No date fixed right now: what JKSSB planned next.
+        <a href={`#${planned.id}`} className="mt-3 flex items-center gap-3.5 rounded-[22px] bg-[hsl(var(--focus))] px-4 py-4 text-[hsl(var(--focus-fg))]" data-event="calendar_next_open">
+          <span className="min-w-0 flex-1">
+            <span className="block text-[13px] font-semibold text-[#F2B25C]">Next in JKSSB&apos;s plan</span>
+            <span className="mt-0.5 block text-[19px] font-semibold leading-snug">{planned.when}</span>
+            <span className="mt-0.5 block text-[14px] opacity-80">{planned.main}</span>
+          </span>
+          <span aria-hidden className="text-[22px] opacity-60">›</span>
+        </a>
+      ) : (
+        <div className="mt-4">
           <EmptyState>No upcoming dates announced right now.</EmptyState>
         </div>
       )}
 
-      {months.size > 0 && (
-        <Section title="Confirmed dates">
-          {Array.from(months.entries()).map(([month, events]) => (
-            <div key={month} className="mt-5 first:mt-0">
-              <h3 className="mb-2 font-sans text-[14px] font-semibold tracking-normal text-[hsl(var(--muted))]">{month}</h3>
-              <GroupList>
-                {events.map((event) => (
-                  <EventRow key={`${event.date}-${event.title}`} event={event} />
-                ))}
-              </GroupList>
+      {out && periods.length > 0 && (
+        <YearCalendar
+          exams={examPicks(today)}
+          blocks={wall.blocks}
+          months={wall.months}
+          now={wall.now}
+          sheets={sheets}
+          search={<PlanSearch autoFocus entries={[...confirmedEntries(upcoming), ...planEntries()]} />}
+          footer={
+            <div className="grid grid-cols-2 divide-x border-t text-[14.5px] font-semibold">
+              <a href={calendarPdf.file} target="_blank" rel="noopener" data-event="calendar_pdf_save" className="flex min-h-[52px] flex-col items-center justify-center leading-tight">
+                Save as PDF
+                <span className="text-[12px] font-normal text-[hsl(var(--muted))]">{`${calendarPdf.pages} pages, to print or share`}</span>
+              </a>
+              <a href={share} target="_blank" rel="noopener noreferrer" data-event="share" data-event-label="calendar:whatsapp" className="flex min-h-[52px] items-center justify-center text-center">
+                Share on WhatsApp
+              </a>
+            </div>
+          }
+        />
+      )}
+
+      <section className="mt-6 rounded-[22px] bg-[hsl(var(--panel-soft))] p-4 sm:p-5" aria-labelledby="move">
+        <h2 id="move" className="text-[21px] leading-tight">These months can change</h2>
+        <p className="mt-1 text-[14.5px] leading-6">{`What JKSSB planned in its ${previous.year} calendar, and the exam date it finally set:`}</p>
+        <dl className="mt-2.5 space-y-2 text-[14px]">
+          {previous.rows.filter((r) => r.actual).map((r) => (
+            <div key={r.exam} className="flex items-baseline justify-between gap-3">
+              <dt>{r.exam}</dt>
+              <dd className="shrink-0 font-semibold">{`${r.planned.replace(/ 20\d\d/, "")} → ${r.actual!.replace(/ 20\d\d/, "")}`}</dd>
             </div>
           ))}
+        </dl>
+        <a href={siteConfig.telegramUrl} target="_blank" rel="noopener noreferrer" data-event="telegram_join_click" data-event-label="calendar" className="mt-4 flex min-h-[50px] items-center justify-center gap-2.5 rounded-2xl bg-[#1B7FB0] px-4 text-[15.5px] font-semibold text-white">
+          <svg viewBox="0 0 24 24" className="h-5 w-5" fill="currentColor" aria-hidden>
+            <path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.7c.9-.3 1.7.2 1.4 1.6Z" />
+          </svg>
+          Get the real dates on Telegram
+        </a>
+        <p className="mt-2 text-center text-[12.5px] text-[hsl(var(--muted))]">JKSSB updates only</p>
+      </section>
+
+      {upcoming.length > 0 && (
+        <Section title="Dates that are fixed" id="dates">
+          <GroupList>
+            {upcoming.slice(0, 6).map((event) => (
+              <EventRow key={`${event.date}-${event.title}`} event={event} />
+            ))}
+            {upcoming.length > 6 && (
+              <details className="group">
+                <summary className="flex min-h-[50px] cursor-pointer list-none items-center justify-center text-[14.5px] font-semibold text-[hsl(var(--accent-strong))] group-open:hidden dark:text-[hsl(var(--accent))] [&::-webkit-details-marker]:hidden">{`Show ${upcoming.length - 6} more dates`}</summary>
+                <div className="divide-y">
+                  {upcoming.slice(6).map((event) => (
+                    <EventRow key={`${event.date}-${event.title}`} event={event} />
+                  ))}
+                </div>
+              </details>
+            )}
+          </GroupList>
+        </Section>
+      )}
+
+      <Section title="What changed" id="changed">
+        <ol className="ml-1.5 border-l-2">
+          {calendarChanges.slice(0, 6).map((c) => (
+            <li key={c.date + c.text} className="relative pb-3.5 pl-4 text-[15px] leading-snug last:pb-0">
+              <span aria-hidden className="absolute -left-[7px] top-1 h-3 w-3 rounded-full border-2 border-[hsl(var(--accent))] bg-[hsl(var(--background))]" />
+              {c.href ? (
+                <Link href={c.href} className="inline-block py-1 underline decoration-[hsl(var(--muted)/0.45)] underline-offset-4">
+                  {c.text}
+                </Link>
+              ) : (
+                c.text
+              )}
+              <span className="mt-0.5 block text-[13px] text-[hsl(var(--muted))]">{short(c.date)}</span>
+            </li>
+          ))}
+        </ol>
+      </Section>
+
+      {awaitingResult.length > 0 && (
+        <Section title="Waiting for results">
+          <div className="no-scrollbar -mx-4 flex gap-2.5 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:px-0">
+            {awaitingResult.map((s) => (
+              <Link key={s.slug} href={`/results/${s.slug}`} className="surface-card w-[164px] shrink-0 p-3.5">
+                <span className="block text-[15px] font-semibold leading-snug">{`${resultName(s)} result`}</span>
+                <span className="mt-1.5 block text-[13px] leading-5 text-[hsl(var(--muted))]">{`Exam ${s.examDate.replace(/ 20\d\d$/, "")}`}<br />Not declared yet</span>
+              </Link>
+            ))}
+          </div>
         </Section>
       )}
 
@@ -175,33 +311,20 @@ export default function CalendarPage() {
         </Section>
       )}
 
-      {awaitingResult.length > 0 && (
-        <Section title="Results awaited">
-          <GroupList>
-            {awaitingResult.map((s) => (
-              <Row key={s.slug} href={`/results/${s.slug}`} title={`${resultName(s)} result ${s.examDate.slice(-4)}`} sub={`Exam held ${s.examDate} · not declared yet`} />
-            ))}
-          </GroupList>
-        </Section>
-      )}
-
-      <TelegramNudge className="mt-6" title="Get exam dates the day they're announced" sub="JKSSB updates on Telegram" />
-
-      <Section title={`How the ${previous.year} calendar went`}>
-        <p className="mb-3 text-[14.5px] leading-6 text-[hsl(var(--muted))]">What JKSSB planned in its {previous.year} calendar, and the date each exam finally got.</p>
-        <PlanTable rows={previous.rows} />
-        <GroupList className="mt-3">
-          <Row href={previous.pdf} external title={`JKSSB exam calendar ${previous.year} (PDF)`} sub={`Published ${previous.published} · jkssb.nic.in`} />
-        </GroupList>
-      </Section>
-
-      {past.length > 0 && (
-        <Section title="Recently held">
-          <GroupList>
-            {past.map((event) => (
-              <EventRow key={`${event.date}-${event.title}`} event={event} />
-            ))}
-          </GroupList>
+      {out && (
+        <Section title="Every post, month by month">
+          <PlanMonths periods={periods} />
+          <p className="mt-3 text-[13.5px] leading-6 text-[hsl(var(--muted))]">
+            Published by JKSSB on {published}. Months are tentative; exact dates come in separate notices. Source:{" "}
+            <a href={pdf!} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4" data-event="pdf_open">
+              JKSSB&apos;s notice (PDF)
+            </a>
+            , and its{" "}
+            <a href={previous.pdf} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4" data-event="pdf_open">
+              {previous.year} calendar (PDF)
+            </a>
+            .
+          </p>
         </Section>
       )}
 
@@ -223,28 +346,3 @@ export default function CalendarPage() {
   );
 }
 
-function PlanTable({ rows }: { rows: { exam: string; planned: string; actual?: string }[] }) {
-  const withActual = rows.some((r) => r.actual);
-  return (
-    <div className="surface-card overflow-x-auto">
-      <table className="w-full text-[14px]">
-        <thead>
-          <tr className="border-b text-left text-[12px] text-[hsl(var(--muted))]">
-            <th className="px-4 py-2 font-medium">Exam</th>
-            <th className="px-4 py-2 font-medium">Planned</th>
-            {withActual && <th className="px-4 py-2 font-medium">Exam date</th>}
-          </tr>
-        </thead>
-        <tbody className="divide-y">
-          {rows.map((r) => (
-            <tr key={r.exam}>
-              <td className="px-4 py-2.5 font-medium">{r.exam}</td>
-              <td className="px-4 py-2.5 text-[hsl(var(--muted))]">{r.planned}</td>
-              {withActual && <td className="px-4 py-2.5">{r.actual ?? "–"}</td>}
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
-  );
-}
