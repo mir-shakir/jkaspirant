@@ -41,7 +41,7 @@ export default function CalendarPage() {
   const today = todayIST();
   const past = calendarEvents.filter((e) => e.date < today).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 5);
   const awaitingDate = Object.entries(liveExams).filter(([, e]) => e.awaited);
-  const awaitingResult = resultSheets.filter((s) => resultState(s) === "awaited");
+  const awaitingResult = resultSheets().filter((s) => resultState(s) === "awaited");
   const long = (iso: string) => new Date(iso).toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Kolkata" });
 
   const months = new Map<string, typeof upcoming>();

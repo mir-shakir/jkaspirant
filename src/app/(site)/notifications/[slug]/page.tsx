@@ -7,7 +7,7 @@ import { GroupList, Row, categoryLabels, formatLongDate } from "@/components/ui"
 import { buildMetadata, buildBreadcrumbJsonLd } from "@/lib/seo";
 import { getNotificationBySlug, getNotificationSlugs } from "@/lib/queries/notifications";
 import { cutoffPageLists, examOgImage, examStage, getToolsForExamSlug, toolHref } from "@/config/rank-predictor";
-import { getResultForExam, resultName, resultState } from "@/content/results";
+import { getResultsForExam, resultName, resultState } from "@/content/results";
 import { getExamFacts } from "@/content/exams";
 import { calendarEvents, todayIST, upcomingEvents } from "@/content/calendar";
 import { papers as practicePapers, paperLabel, type Paper } from "@/practice/papers";
@@ -61,13 +61,16 @@ export default async function NotificationDetailPage({ params }: PageProps) {
   }
   for (const slug of recruitment ? [] : covered) {
     // After the predictor closes, the reader's next move is the result page (same URL before and after).
-    const res = getResultForExam(slug);
-    if (res && !getToolsForExamSlug(slug).some((t) => !t.closedOn)) {
-      const st = resultState(res);
-      next.push({
-        href: `/results/${res.slug}`,
-        label: st === "out" ? "Search your result by roll number or name" : st === "declared" ? "Result declared: open it here" : `${resultName(res)} result ${res.examDate.slice(-4)}: where it stands`,
-      });
+    const results = getResultsForExam(slug);
+    if (results.length > 0 && !getToolsForExamSlug(slug).some((t) => !t.closedOn)) {
+      for (const res of results) {
+        const st = resultState(res);
+        const name = results.length > 1 ? `${resultName(res)} result` : "";
+        next.push({
+          href: `/results/${res.slug}`,
+          label: st === "out" ? (name ? `${name}: search by roll number or name` : "Search your result by roll number or name") : st === "declared" ? `${name || "Result"} declared: open it here` : `${resultName(res)} result ${res.examDate.slice(-4)}: where it stands`,
+        });
+      }
       continue;
     }
     // Every list closed and no result page yet: the final expected cut-offs.

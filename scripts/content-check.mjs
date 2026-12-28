@@ -17,8 +17,9 @@ import { createRequire } from "node:module";
 
 const ts = createRequire(import.meta.url)("typescript");
 /** Load a content file that has only type imports. */
-async function load(path) {
-  const js = ts.transpileModule(readFileSync(path, "utf8"), { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 } }).outputText;
+const load = (path) => loadSource(readFileSync(path, "utf8"));
+async function loadSource(source) {
+  const js = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 } }).outputText;
   return import("data:text/javascript;base64," + Buffer.from(js).toString("base64"));
 }
 
@@ -30,6 +31,8 @@ const facts = readdirSync(dataDir).filter((f) => f.endsWith(".json")).map((f) =>
 const factsIndex = readFileSync("src/content/exams/index.ts", "utf8");
 const papersSrc = readFileSync("src/practice/papers.ts", "utf8");
 const resultsSrc = readFileSync("src/content/results/index.ts", "utf8");
+// The result pages without their (large) score sheets.
+const { allResultSheets } = await loadSource(resultsSrc.replace(/^import (\w+) from "\.\/[^"]+\.json";$/gm, "const $1 = [];"));
 const watch = JSON.parse(readFileSync("ops/watch.json", "utf8")).items;
 
 const today = process.env.CHECK_DATE || new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata" }).format(new Date());
@@ -162,6 +165,24 @@ if (spotlight) {
   checkLink("homepage card", spotlight.secondaryCta?.href);
 }
 for (const w of watch) if (w.status === "open" && days(w.from) < -2) say("WARN", `watch ${w.id}`, `due ${w.from}, still not live: check JKSSB by hand`);
+
+// --- Result pages: one for every exam, before exam day (owner's rule, 28 December 2026) ---------------
+// People search for the result the evening of the exam. The page goes public by itself at 4 PM that day.
+const dayOf = (text) => { const [d, m, y] = text.split(" "); return isoOf(d, m, y); };
+for (const e of calendarEvents) {
+  if (e.kind !== "exam" || !e.examSlug || days(e.date) > 30) continue;
+  const sheets = allResultSheets.filter((r) => r.examSlug === e.examSlug);
+  if (sheets.some((r) => dayOf(r.examDate) === e.date)) continue;
+  say(days(e.date) <= 7 ? "ERROR" : "TODO", `exam ${e.examSlug}`, sheets.length ? `${e.title} is on ${e.date}, but no result page has that exam date: correct examDate, or add the page, in src/content/results/index.ts` : `${e.title} (${e.date}) has no result page: add it to src/content/results/index.ts`);
+}
+for (const r of allResultSheets) {
+  if (r.pdf || !r.examSlug) continue;
+  const at = `result page ${r.slug}`;
+  const exam = calendarEvents.find((e) => e.kind === "exam" && e.examSlug === r.examSlug && e.date === dayOf(r.examDate));
+  if (!exam) say("ERROR", at, `says the exam is on ${r.examDate}, which is not in src/content/calendar.ts: postponed?`);
+  const key = calendarEvents.some((e) => e.examSlug === r.examSlug && /objections open/i.test(e.title) && e.date >= dayOf(r.examDate));
+  if (key && !r.timeline?.done.some(([k]) => /answer key/i.test(k))) say("WARN", at, "the answer key is out: add it and the objection days to `timeline.done`");
+}
 
 // --- What the manager should prepare ---------------------------------------------------------------
 for (const e of calendarEvents) {

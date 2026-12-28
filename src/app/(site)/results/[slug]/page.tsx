@@ -4,7 +4,7 @@ import { Breadcrumb } from "@/components/Breadcrumb";
 import { GroupList, PageHeader, Row, Section } from "@/components/ui";
 import { ResultSearch } from "@/components/results/ResultSearch";
 import { buildMetadata, buildBreadcrumbJsonLd } from "@/lib/seo";
-import { getResultSheet, pastResultGaps, resultName, resultSheets, resultState, type ResultSheet } from "@/content/results";
+import { allResultSheets, getResultSheet, isPublic, pastResultGaps, resultName, resultState, type ResultSheet } from "@/content/results";
 import { getExamFacts } from "@/content/exams";
 import { rankExams, toolHref } from "@/config/rank-predictor";
 import { TelegramNudge } from "@/components/TelegramNudge";
@@ -14,9 +14,10 @@ interface PageProps {
 }
 
 export function generateStaticParams() {
-  return resultSheets.map((s) => ({ slug: s.slug }));
+  return allResultSheets.map((s) => ({ slug: s.slug }));
 }
 export const dynamicParams = false;
+export const revalidate = 3600; // "Exam on ..." becomes "Not declared yet" on the exam day by itself
 
 export function generateMetadata({ params }: PageProps): Metadata {
   const s = getResultSheet(params.slug);
@@ -36,11 +37,11 @@ export function generateMetadata({ params }: PageProps): Metadata {
     title:
       state === "declared"
         ? `${name} Result ${year} Out: Official PDF, Search by Roll Number or Name`
-        : `${name} Result ${year}: Date, Merit List, Search by Roll Number or Name`,
+        : `${name} Result ${year}: Date, Merit List${name.length > 26 ? " & Roll Number Search" : ", Search by Roll Number or Name"}`,
     description:
       state === "declared"
         ? `JKSSB has declared the ${s.title} result. Open the official PDF here; search by roll number or name is being added.`
-        : `${s.title} result is not declared yet. Exam held ${s.examDate}; final answer key next. On result day, search your marks and rank here by roll number or name, without the PDF.`,
+        : `${s.title} result is not declared yet. Exam ${isPublic(s) ? `held ${s.examDate}; final answer key next` : `on ${s.examDate}`}. On result day, search your marks and rank here by roll number or name, without the PDF.`,
     canonicalPath: `/results/${s.slug}`,
     ogImage: og,
   });
@@ -142,6 +143,7 @@ export default function ResultPage({ params }: PageProps) {
 /** Before the result (and on result day until the search is ready): same URL, so it can rank early. */
 function Awaited({ s }: { s: ResultSheet }) {
   const declared = resultState(s) === "declared";
+  const held = isPublic(s);
   const name = resultName(s);
   const year = s.examDate.slice(-4);
   const facts = s.examSlug ? getExamFacts(s.examSlug) : null;
@@ -158,7 +160,7 @@ function Awaited({ s }: { s: ResultSheet }) {
       q: `When will the ${name} result ${year} be declared?`,
       a: declared
         ? `It has been declared${s.declared ? ` on ${s.declared}` : ""}. The official PDF is linked on this page.`
-        : `JKSSB has not announced a date. The exam was held on ${s.examDate}; the final answer key usually comes first, then the result. Recent JKSSB written-exam results came ${gapRange} after the exam (${gaps}).`,
+        : `JKSSB has not announced a date. The exam ${held ? "was held" : "is"} on ${s.examDate}; the final answer key usually comes first, then the result. Recent JKSSB written-exam results came ${gapRange} after the exam (${gaps}).`,
     },
     {
       q: `How do I check the ${name} result ${year}?`,
@@ -185,7 +187,7 @@ function Awaited({ s }: { s: ResultSheet }) {
       <PageHeader kicker={`JKSSB · ${s.title.replace(/^JKSSB /, "").replace(/\s+20\d\d$/, "")}`} title={`${name} result ${year}`} />
 
       <section className="mt-5 rounded-3xl bg-[hsl(var(--focus))] p-5 text-[hsl(var(--focus-fg))]" aria-label="Result status">
-        <p className="text-[21px] font-semibold leading-snug">{declared ? `Declared${s.declared ? ` on ${s.declared}` : ""}` : "Not declared yet"}</p>
+        <p className="text-[21px] font-semibold leading-snug">{declared ? `Declared${s.declared ? ` on ${s.declared}` : ""}` : held ? "Not declared yet" : `Exam on ${s.examDate}`}</p>
         <p className="mt-1.5 text-[14.5px] leading-6 opacity-85">
           {declared
             ? "Search by roll number or name is being added to this page. Until then, the official PDF:"
@@ -201,7 +203,7 @@ function Awaited({ s }: { s: ResultSheet }) {
       {s.timeline && (
         <Section title="Where it stands">
           <ol className="surface-card divide-y p-0">
-            {s.timeline.done.map(([step, date]) => (
+            {(held ? s.timeline.done : []).map(([step, date]) => (
               <li key={step} className="flex items-center justify-between gap-3 px-4 py-3 text-[14.5px]">
                 <span>
                   <span className="mr-2 text-[hsl(var(--accent))]" aria-hidden>●</span>
@@ -210,7 +212,7 @@ function Awaited({ s }: { s: ResultSheet }) {
                 <span className="font-mono-num text-[13px] text-[hsl(var(--muted))]">{date}</span>
               </li>
             ))}
-            {s.timeline.next.map((step, i) => (
+            {[...(held ? [] : [`Exam on ${s.examDate}`]), ...s.timeline.next].map((step, i) => (
               <li key={step} className="flex items-center justify-between gap-3 px-4 py-3 text-[14.5px] text-[hsl(var(--muted))]">
                 <span>
                   <span className="mr-2" aria-hidden>○</span>

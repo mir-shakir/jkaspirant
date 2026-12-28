@@ -49,7 +49,13 @@ export const pastResultGaps: { post: string; exam: string; result: string; days:
   { post: "JKP Constable (Armed/IRP/SDRF/Executive)", exam: "1 Dec 2024", result: "15 Jan 2025", days: 45 },
 ];
 
-export const resultSheets: ResultSheet[] = [
+/**
+ * Every exam gets its page here BEFORE exam day (owner's rule, 28 Dec 2026): people search for the
+ * result the evening of the exam, and a page needs weeks to rank. It goes public by itself at 4 PM
+ * on the exam day (isPublic()). If the exam is postponed, change `examDate` here too.
+ * scripts/content-check.mjs refuses an exam without one.
+ */
+export const allResultSheets: ResultSheet[] = [
   {
     slug: "jkssb-je-civil-2025",
     title: "JKSSB Junior Engineer (Civil) 2025",
@@ -106,13 +112,112 @@ export const resultSheets: ResultSheet[] = [
     },
     about: { posts: 669, selection: "Written exam merit (plus NCC bonus marks). Six times the posts in each category are called for the physical tests (PST/PET), which are qualifying, then document verification and medical." },
   },
+  {
+    slug: "jk-police-constable-executive-2026",
+    title: "JK Police Constable (Executive) 2026",
+    searchName: "JKP Constable (Executive)",
+    examDate: "13 Dec 2026",
+    outOf: 100,
+    pdf: "",
+    examSlug: "constable-executive",
+    rows: [],
+    timeline: {
+      done: [
+        ["Exam held", "13 Dec 2026"],
+        ["Provisional answer key", "13 Dec 2026"],
+        ["Objections", "14 to 16 Dec 2026"],
+      ],
+      next: ["Final answer key", "Written exam result", "PST/PET for shortlisted candidates (March 2027 in JKSSB's calendar)", "Document verification and medical"],
+    },
+    about: { posts: 1815, selection: "Written exam merit (plus NCC bonus marks). Six times the posts in each category are called for the physical tests (PST/PET), which are qualifying, then document verification and medical." },
+  },
+  {
+    slug: "jk-police-constable-armed-irp-sdrf-2026",
+    title: "JK Police Constable (Armed/IRP & SDRF) 2026",
+    searchName: "JKP Constable Armed/IRP & SDRF",
+    examDate: "20 Dec 2026",
+    outOf: 100,
+    pdf: "",
+    examSlug: "constable-armed-irp-sdrf",
+    rows: [],
+    timeline: {
+      done: [
+        ["Exam held", "20 Dec 2026"],
+        ["Provisional answer key", "20 Dec 2026"],
+        ["Objections", "21 to 23 Dec 2026"],
+      ],
+      next: ["Final answer key", "Written exam result", "PST/PET for shortlisted candidates (March 2027 in JKSSB's calendar)", "Document verification and medical"],
+    },
+    about: { posts: 487, selection: "Written exam merit (plus NCC bonus marks). Six times the posts in each category are called for the physical tests (PST/PET), which are qualifying, then document verification and medical." },
+  },
+  {
+    slug: "jk-police-si-telecom-2026",
+    title: "JK Police Sub-Inspector (Telecommunication) 2026",
+    searchName: "JKP SI Telecom",
+    examDate: "23 Dec 2026",
+    outOf: 200,
+    pdf: "",
+    examSlug: "sub-inspector-telecom",
+    rows: [],
+    timeline: {
+      done: [
+        ["Exam held", "23 Dec 2026"],
+        ["Provisional answer key", "23 Dec 2026"],
+        ["Objections", "From 24 Dec 2026"],
+      ],
+      next: ["Final answer key", "Written exam result", "PST/PET for shortlisted candidates (March 2027 in JKSSB's calendar)", "Document verification and medical"],
+    },
+    about: { posts: 104, selection: "Written exam merit (plus NCC bonus marks). Six times the posts in each category are called for the physical tests (PST/PET), which are qualifying, then document verification and medical." },
+  },
+  {
+    slug: "jk-police-constable-telecom-2026",
+    title: "JK Police Constable (Telecommunication) 2026",
+    searchName: "JKP Constable Telecom",
+    examDate: "31 Dec 2026",
+    outOf: 100,
+    pdf: "",
+    examSlug: "constable-telecom-photographer",
+    rows: [],
+    timeline: {
+      done: [
+        ["Exam held", "31 Dec 2026"],
+      ],
+      next: ["Final answer key", "Written exam result", "PST/PET for shortlisted candidates (March 2027 in JKSSB's calendar)", "Document verification and medical"],
+    },
+    about: { posts: 174, selection: "Written exam merit (plus NCC bonus marks). Six times the posts in each category are called for the physical tests (PST/PET), which are qualifying, then document verification and medical." },
+  },
+  {
+    slug: "jk-police-constable-photographer-2026",
+    title: "JK Police Constable (Photographer) 2026",
+    searchName: "JKP Constable Photographer",
+    examDate: "30 Dec 2026",
+    outOf: 100,
+    pdf: "",
+    examSlug: "constable-telecom-photographer",
+    rows: [],
+    timeline: {
+      done: [
+        ["Exam held", "30 Dec 2026"],
+      ],
+      next: ["Final answer key", "Written exam result", "PST/PET for shortlisted candidates (March 2027 in JKSSB's calendar)", "Document verification and medical"],
+    },
+    about: { posts: 8, selection: "Written exam merit (plus NCC bonus marks). Six times the posts in each category are called for the physical tests (PST/PET), which are qualifying, then document verification and medical." },
+  },
 ];
 
+/** Listed and linked from 4 PM IST on the exam day, when the paper is over. Until then the address works and says when the exam is. */
+export const isPublic = (s: ResultSheet, now = Date.now()) => now >= Date.parse(`${s.examDate} 16:00 GMT+0530`);
+/** The result pages people can open now. Call it while rendering, so a new page appears without a deploy. */
+export const resultSheets = () => allResultSheets.filter((s) => isPublic(s));
+
 export function getResultSheet(slug: string) {
-  return resultSheets.find((s) => s.slug === slug) ?? null;
+  return allResultSheets.find((s) => s.slug === slug) ?? null;
 }
 
-/** The result page for an exam, if we have one. */
+/** All result pages of an exam: two when its posts sit separate papers (Telecom and Photographer). */
+export const getResultsForExam = (examSlug: string) => resultSheets().filter((s) => s.examSlug === examSlug);
+
+/** The main result page for an exam, if we have one. */
 export function getResultForExam(examSlug: string) {
-  return resultSheets.find((s) => s.examSlug === examSlug) ?? null;
+  return getResultsForExam(examSlug)[0] ?? null;
 }
