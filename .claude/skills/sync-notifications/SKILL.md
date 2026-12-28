@@ -42,6 +42,8 @@ Add more sources here (JKBOSE, KU, JU, JKP) only after a script exists for them.
 8. Merges that change only `ops/`, `.claude/`, `scripts/` or `*.md` start no deployment (Vercel shows it as canceled or skipped: that is right, don't wait). Branches have no preview. Put state changes in the same pull request as a site change when there is one. After any merge that changed the site, once the deploy is live: `node scripts/seo-check.mjs` (must exit 0; report any problem to the owner) and `node scripts/indexnow.mjs <each changed or new page path>` (e.g. the new update, its exam page, the expected cut-off page).
 9. Report: what was new, what was published, any source that failed, each watch item checked (state and reason), and the site check result.
 
+**Every date that moves:** when JKSSB postpones, extends or sets a date, or an admit card opens, add one plain line at the top of `src/content/calendar-changes.ts` in the same change (`date`, `text`, `href` to our update, `examSlug`). `content-check.mjs` refuses a moved date without it. If JKSSB revises its yearly calendar, also leave a `manager-queue` item: "run scripts/calendar-pdf.mjs".
+
 ## What each kind of notice needs
 The page templates do the rest by themselves: next-step buttons, practice paper buttons on admit card pages, "due / not on JKSSB yet" box, links between cut-off pages, share images, sitemap. Don't hand-write those into the body. Never edit anything outside content and state files to make a page look right: add an item to `ops/manager-queue.json` instead.
 

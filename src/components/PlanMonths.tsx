@@ -8,7 +8,7 @@ export function PlanMonths({ periods }: { periods: PlanPeriod[] }) {
   return (
     <GroupList>
       {periods.map((p) => (
-        <details key={p.id} id={p.id} className="group scroll-mt-20">
+        <details key={p.id} id={`list-${p.id}`} className="group scroll-mt-20">
           <summary className="row cursor-pointer list-none [&::-webkit-details-marker]:hidden">
             <span className="min-w-0 flex-1">
               <span className="block text-[16px] font-semibold leading-snug">{p.when}</span>
@@ -24,7 +24,7 @@ export function PlanMonths({ periods }: { periods: PlanPeriod[] }) {
           </summary>
           <div className="border-t">
             {p.groups.map((g, i) => (
-              <Group key={i} group={g} />
+              <PlanGroupList key={i} group={g} />
             ))}
           </div>
         </details>
@@ -33,7 +33,7 @@ export function PlanMonths({ periods }: { periods: PlanPeriod[] }) {
   );
 }
 
-function Group({ group: g }: { group: PlanGroup }) {
+export function PlanGroupList({ group: g }: { group: PlanGroup }) {
   return (
     <div className="border-b last:border-b-0">
       <h3 className="bg-[hsl(var(--panel-soft)/0.55)] px-4 py-2 font-sans text-[13px] font-semibold tracking-normal text-[hsl(var(--muted))]">

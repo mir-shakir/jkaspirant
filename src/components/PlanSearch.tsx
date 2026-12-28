@@ -5,7 +5,7 @@ import { GroupList, Row } from "@/components/ui";
 import type { PlanEntry } from "@/content/annual-calendar";
 
 /** Search box over JKSSB's yearly calendar. The month list (children) shows until someone types. */
-export function PlanSearch({ entries, children }: { entries: PlanEntry[]; children: React.ReactNode }) {
+export function PlanSearch({ entries, children, autoFocus = false }: { entries: PlanEntry[]; children?: React.ReactNode; autoFocus?: boolean }) {
   const [query, setQuery] = useState("");
   const id = useId();
   const words = query.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim().split(" ").filter(Boolean);
@@ -28,6 +28,7 @@ export function PlanSearch({ entries, children }: { entries: PlanEntry[]; childr
       <input
         id={id}
         type="search"
+        autoFocus={autoFocus}
         value={query}
         onChange={(e) => setQuery(e.target.value)}
         placeholder="Find your post, e.g. MTS or Staff Nurse"

@@ -39,6 +39,8 @@ const nextConfig = {
   },
   async headers() {
     return [
+      // The calendar PDF is a copy of /calendar: search engines should show the page.
+      { source: "/jkssb-exam-calendar-:year.pdf", headers: [{ key: "Link", value: '<https://jkaspirant.in/calendar>; rel="canonical"' }] },
       {
         source: "/(.*)",
         headers: [
