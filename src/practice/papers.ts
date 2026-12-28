@@ -318,7 +318,7 @@ export const papers: Paper[] = [
       { label: "Provisional answer key (01.12.2024)", url: "https://jkssb.nic.in/Pdf/Provisional_Answer_Key_01122024.pdf" },
       { label: "Final answer key (15.01.2025)", url: "https://jkssb.nic.in/Pdf/Answer_Key_Constable_15012025.pdf" },
     ],
-    forExams: ["constable-executive", "constable-armed-irp-sdrf", "warder"],
+    forExams: ["constable-executive", "constable-armed-irp-sdrf", "jkp-constable-2027", "warder"],
     cutoffs: [
       { examSlug: "constable-executive", name: "Executive" },
       { examSlug: "constable-armed-irp-sdrf", name: "" },
@@ -339,7 +339,7 @@ export const papers: Paper[] = [
       { label: "Provisional answer key (08.12.2024)", url: "https://jkssb.nic.in/Pdf/Provisional_Answer_Key_08122024.pdf" },
       { label: "Final answer key (20.01.2025)", url: "https://jkssb.nic.in/Pdf/FAk_Telecommunications_20012025.pdf" },
     ],
-    forExams: ["constable-telecom-photographer"],
+    forExams: ["constable-telecom-photographer", "jkp-constable-2027"],
     cutoffs: [{ examSlug: "constable-telecom-photographer", name: "", tables: ["Constable (Telecommunication)"] }],
     questions: telecom2024.questions as Question[],
   },
@@ -357,7 +357,7 @@ export const papers: Paper[] = [
       { label: "Provisional answer key (22.12.2024)", url: "https://jkssb.nic.in/Pdf/Provisional_Answer_Key_22122024.pdf" },
       { label: "Final answer key (20.01.2025)", url: "https://jkssb.nic.in/Pdf/FAK_Photographer_20012025.pdf" },
     ],
-    forExams: ["constable-telecom-photographer"],
+    forExams: ["constable-telecom-photographer", "jkp-constable-2027"],
     cutoffs: [],
     questions: photographer2024.questions as Question[],
   },
@@ -634,7 +634,7 @@ const GROUPS: { title: string; exams: string[] }[] = [
   { title: "Class-IV (MTS)", exams: ["class-iv-mts"] },
   { title: "Junior Assistant and Stenographer", exams: ["junior-assistant", "junior-stenographer"] },
   { title: "Health department", exams: ["junior-staff-nurse", "staff-nurse-grade-2", "mphw", "junior-lab-technician", "sanitary-inspector", "health-educator", "junior-ophthalmic-technician", "junior-theatre-technician", "advt-08-2026", "advt-01-2026"] },
-  { title: "JK Police and Warder", exams: ["warder", "constable-executive", "constable-armed-irp-sdrf", "constable-telecom-photographer", "sub-inspector", "sub-inspector-telecom"] },
+  { title: "JK Police and Warder", exams: ["warder", "jkp-constable-2027", "constable-executive", "constable-armed-irp-sdrf", "constable-telecom-photographer", "sub-inspector", "sub-inspector-telecom"] },
   { title: "Junior Engineer", exams: ["junior-engineer-civil", "junior-engineer-mechanical"] },
 ];
 export function paperGroups() {

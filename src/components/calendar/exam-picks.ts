@@ -13,7 +13,7 @@ import type { ExamPick } from "./YearCalendar";
 const PICKS: { key: string; name: string; slug: string; blocks: string[]; extra?: string; noCount?: true }[] = [
   { key: "mts", name: "Class-IV (MTS)", slug: "class-iv-mts", blocks: ["may-june"] },
   { key: "si", name: "JK Police SI", slug: "jkp-si-2027", blocks: ["aug-sep", "oct-nov"], extra: "Physical test in October–November." },
-  { key: "constable", name: "Constable", slug: "police-constable", blocks: ["aug-sep", "oct-nov", "march-pet"] },
+  { key: "constable", name: "Constable", slug: "jkp-constable-2027", blocks: ["aug-sep", "oct-nov", "march-pet"] },
   { key: "ja", name: "Junior Assistant", slug: "junior-assistant", blocks: ["nov-dec", "jan-2028"], extra: "Skill test in January 2028." },
   { key: "warder", name: "Warder", slug: "warder", blocks: ["feb-mar", "march-pet"], extra: "Physical test in March." },
   { key: "je-civil", name: "JE Civil", slug: "junior-engineer-civil", blocks: ["may-june"] },
@@ -39,13 +39,17 @@ export function examPicks(today = todayIST()): ExamPick[] {
           key: p.key,
           name: p.name,
           when: `New posts: ${period.when}`,
-          lines: ["JKSSB has yet to issue the new advertisement.", "Sat the December 2026 exam? The physical test is planned for March 2027, for those called."],
-          blocks: p.blocks,
+          lines: [
+            `${live.posts?.toLocaleString("en-IN")} new posts.`,
+            ...forms.filter((f) => f.examSlug === p.slug).map((f) => `${f.name.replace(/^Constable \((.+)\)$/, "$1")}: ${f.opens && f.opens > today ? `forms open ${day(f.opens)}, until ${day(f.closes)}.` : `forms are open until ${day(f.closes)}.`}`),
+            "Sat the December 2026 exam? The physical test is planned for March 2027, for those called.",
+          ],
+          blocks: forms.some((f) => f.examSlug === p.slug) ? [...p.blocks, "forms"] : p.blocks,
           actions: [
             { label: "2024 paper as a test", href: "/practice/jkp-constable-2024" },
-            { label: "Physical test rules", href: "/exams/constable-executive" },
-            { label: "Expected cut-off", href: "/exams/constable-executive/expected-cut-off" },
-            { label: "Result: where it stands", href: `/results/${getResultForExam("constable-executive")?.slug ?? ""}` },
+            { label: "New posts and dates", href: `/exams/${p.slug}` },
+            { label: "December exam: cut-off", href: "/exams/constable-executive/expected-cut-off" },
+            { label: "December exam: result", href: `/results/${getResultForExam("constable-executive")?.slug ?? ""}` },
           ],
         },
       ];

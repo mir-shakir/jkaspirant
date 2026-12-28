@@ -67,13 +67,14 @@ export function CategoryTable({
   );
 }
 
-/** True when a "29 Nov 2026 ..." style value is today or later (IST). Undated text counts as current. */
+/** True when a "29 Nov 2026 ..." style value is today or later (IST). Undated text counts as current.
+ *  Several dates ("28 Feb 2027 (Telecom), 9 Mar 2027 (Executive)") count until the last one; brackets are history. */
 function upcoming(value: string) {
-  const m = value.match(/^(\d{1,2} [A-Z][a-z]{2} \d{4})/);
-  if (!m) return true;
+  if (!/^\d{1,2} [A-Z][a-z]{2} \d{4}/.test(value)) return true;
+  const m = value.replace(/\([^)]*\)/g, "").match(/\d{1,2} [A-Z][a-z]{2} \d{4}/g)!;
   const today = new Date(new Date().toLocaleString("en-US", { timeZone: "Asia/Kolkata" }));
   today.setHours(0, 0, 0, 0);
-  return new Date(m[1]) >= today;
+  return new Date(m[m.length - 1]) >= today;
 }
 
 export function AtAGlance({ facts }: { facts: ExamFacts }) {
@@ -125,7 +126,12 @@ export function ExamFactsView({ facts }: { facts: ExamFacts }) {
           </Card>
         )}
         {facts.postTables.length > 0 && (
-          <CategoryTable columns={facts.postTables.map((t) => t.label)} values={facts.postTables.map((t) => t.counts)} />
+          // More than four columns don't fit a phone: three to a table.
+          <div className="space-y-3">
+            {(facts.postTables.length > 4 ? [facts.postTables.slice(0, 3), facts.postTables.slice(3)] : [facts.postTables]).map((tables, i) => (
+              <CategoryTable key={i} columns={tables.map((t) => t.label)} values={tables.map((t) => t.counts)} />
+            ))}
+          </div>
         )}
       </Section>
 

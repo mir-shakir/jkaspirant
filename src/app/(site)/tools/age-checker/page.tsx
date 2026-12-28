@@ -30,15 +30,17 @@ export default function AgeCheckerPage() {
       const opens = f.dates.find(([k]) => k === "Applications open")?.[1] ?? "";
       const closeDate = lastDate(close);
       const openDate = lastDate(opens);
+      // Several forms on one page ("28 Feb 2027 (Telecom), 9 Mar 2027 (Executive)"): show them all, never only the last.
+      const several = /\d{4} \([^)]*\), \d/.test(close);
       let applyStatus: AgeRule["applyStatus"] = "closed";
       let applyText = "Applications closed";
       if (closeDate && closeDate >= today) {
         if (openDate && openDate > today) {
           applyStatus = "soon";
-          applyText = `Applications open ${opens}, close ${closeDate.toLocaleDateString("en-IN", { day: "numeric", month: "short" })}`;
+          applyText = several ? `Applications open ${opens}` : `Applications open ${opens}, close ${closeDate.toLocaleDateString("en-IN", { day: "numeric", month: "short" })}`;
         } else {
           applyStatus = "open";
-          applyText = `Apply by ${closeDate.toLocaleDateString("en-IN", { day: "numeric", month: "short" })}`;
+          applyText = several ? `Apply by ${close}` : `Apply by ${closeDate.toLocaleDateString("en-IN", { day: "numeric", month: "short" })}`;
         }
       } else if (/postponed|awaited/i.test(opens + close)) {
         applyStatus = "soon";

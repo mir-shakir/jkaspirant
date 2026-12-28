@@ -92,6 +92,8 @@ export default async function ExamOverviewPage({ params }: PageProps) {
   // Before the exam the papers sit near the top; once it is over they move to "Prepare".
   const examAhead = !!liveExams[exam.slug]?.awaited || upcomingEvents().some((e) => e.kind === "exam" && e.examSlug && covered.includes(e.examSlug));
   const nextEvent = nextEventForExam(exam.slug);
+  // A new recruitment has no cut-off of its own yet: link those of the last exams for the same posts.
+  const lastExams = facts?.pastCutoffs ? [] : Object.entries(liveExams).filter(([s, e]) => e.next === exam.slug && getExamFacts(s)?.pastCutoffs);
   const latestCutoffYear = cutoffs.length > 0 ? Math.max(...cutoffs.map((c) => c.year)) : null;
   const hasPrepare = sections.syllabus + sections.papers + sections.cutoffs + sections.dates > 0 || (!examAhead && practice.length > 0);
 
@@ -175,7 +177,7 @@ export default async function ExamOverviewPage({ params }: PageProps) {
 
       {liveExams[exam.slug]?.next && (
         <GroupList className="mt-5">
-          <Row href={`/exams/${liveExams[exam.slug].next}`} title={liveExams[liveExams[exam.slug].next!].title} sub={`${liveExams[liveExams[exam.slug].next!].posts} posts · ${liveExams[liveExams[exam.slug].next!].status}`} />
+          <Row href={`/exams/${liveExams[exam.slug].next}`} title={liveExams[liveExams[exam.slug].next!].title} sub={`${liveExams[liveExams[exam.slug].next!].posts?.toLocaleString("en-IN")} posts · ${liveExams[liveExams[exam.slug].next!].status}`} />
         </GroupList>
       )}
 
@@ -213,6 +215,16 @@ export default async function ExamOverviewPage({ params }: PageProps) {
       )}
 
       {facts && <AtAGlance facts={facts} />}
+
+      {lastExams.length > 0 && (
+        <Section title="Cut-offs of the last recruitment" className="!mt-6">
+          <GroupList>
+            {lastExams.map(([s, e]) => (
+              <Row key={s} href={`/exams/${s}/previous-cut-off`} title={e.title.replace("JK Police ", "")} sub="Previous cut-off, category-wise" />
+            ))}
+          </GroupList>
+        </Section>
+      )}
 
       {liveExams[exam.slug]?.parts && (
         <Section title={facts ? "Choose your post" : "Choose your exam"} className="!mt-6">

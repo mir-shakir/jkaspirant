@@ -18,7 +18,7 @@ import { CATEGORIES, getExamFacts } from "@/content/exams";
 import { AwaitedResultRows } from "@/components/results/AwaitedResultRows";
 import { GroupList, PageHeader, Row } from "@/components/ui";
 import { buildMetadata, buildBreadcrumbJsonLd } from "@/lib/seo";
-import { getRankExam, rankExams, toolHref } from "@/config/rank-predictor";
+import { getRankExam, getToolsForExamSlug, rankExams, toolHref } from "@/config/rank-predictor";
 
 interface PageProps {
   params: { tool: string };
@@ -461,7 +461,7 @@ function Closed({ exam, year, snap }: { exam: NonNullable<ReturnType<typeof getR
 
       {next && (
         <GroupList className="mt-5">
-          <Row href={`/exams/${next}/expected-cut-off`} title={`${liveExams[next].title}: expected cut-off`} sub={`${liveExams[next].posts} posts · ${liveExams[next].status}`} />
+          <Row href={getToolsForExamSlug(next).length > 0 ? `/exams/${next}/expected-cut-off` : `/exams/${next}`} title={getToolsForExamSlug(next).length > 0 ? `${liveExams[next].title}: expected cut-off` : liveExams[next].title} sub={`${liveExams[next].posts?.toLocaleString("en-IN")} posts · ${liveExams[next].status}`} />
         </GroupList>
       )}
 

@@ -1,0 +1,355 @@
+{
+ "slug": "jkp-constable-2027",
+ "title": "JK Police Constable (new recruitment)",
+ "board": "JKSSB",
+ "seoTitle": "JKP Constable New Recruitment 2027: 2644 Posts, Exam Date, Syllabus",
+ "seoDescription": "JK Police Constable new recruitment: 2,644 posts. Executive 1,346, Armed 998, SDRF 113, Telecom 179, Photographer 8. Forms from 30 January 2027, exam August–September 2027. Age, syllabus, physical test.",
+ "advert": {
+  "no": "15, 16 and 17 of 2026",
+  "date": "28 Dec 2026",
+  "items": "345 to 350"
+ },
+ "postsTotal": 2644,
+ "postsNote": "Three advertisements, each with its own form dates: Executive (Advt 15, divisional cadre), Armed and SDRF (Advt 16, UT cadre), Telecommunication and Photographer (Advt 17, UT cadre).",
+ "postTables": [
+  {
+   "label": "Executive, Jammu division",
+   "counts": [
+    482,
+    97,
+    121,
+    120,
+    96,
+    48,
+    120,
+    120
+   ]
+  },
+  {
+   "label": "Executive, Kashmir division",
+   "counts": [
+    57,
+    12,
+    14,
+    14,
+    11,
+    6,
+    14,
+    14
+   ]
+  },
+  {
+   "label": "Armed",
+   "counts": [
+    399,
+    80,
+    100,
+    100,
+    80,
+    40,
+    100,
+    99
+   ]
+  },
+  {
+   "label": "SDRF",
+   "counts": [
+    46,
+    9,
+    11,
+    11,
+    9,
+    5,
+    11,
+    11
+   ]
+  },
+  {
+   "label": "Telecom",
+   "counts": [
+    71,
+    14,
+    18,
+    18,
+    15,
+    7,
+    18,
+    18
+   ]
+  },
+  {
+   "label": "Photographer",
+   "counts": [
+    3,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0
+   ]
+  }
+ ],
+ "postList": [
+  [
+   "Executive, Jammu division",
+   1204
+  ],
+  [
+   "Executive, Kashmir division",
+   142
+  ],
+  [
+   "Armed",
+   998
+  ],
+  [
+   "SDRF",
+   113
+  ],
+  [
+   "Telecom",
+   179
+  ],
+  [
+   "Photographer",
+   8
+  ]
+ ],
+ "pay": "Level-2 (19900-63200)",
+ "cadre": "Divisional (Executive), UT (others)",
+ "qualification": [
+  [
+   "Executive, Armed, SDRF",
+   "Matriculation"
+  ],
+  [
+   "Telecommunication",
+   "10+2 with Science"
+  ],
+  [
+   "Photographer",
+   "10+2 with Science, a six-month computer course, and two years of experience in photography or videography, both from a recognised institute"
+  ]
+ ],
+ "age": {
+  "asOn": "1 Jan 2026",
+  "rows": [
+   [
+    "all categories",
+    "28"
+   ],
+   [
+    "in-service police",
+    "30"
+   ],
+   [
+    "SPOs and VHGs",
+    "40"
+   ]
+  ],
+  "min": 18,
+  "note": "Born between 1 January 1998 and 1 January 2008. Ex-Agniveers get 3 more years. Ex-servicemen may deduct their service; the result may be up to 3 years over the limit. Persons with benchmark disabilities are not eligible for these posts."
+ },
+ "fee": [
+  [
+   "general",
+   "₹700"
+  ],
+  [
+   "SC/ST-1/ST-2/EWS",
+   "₹600"
+  ]
+ ],
+ "dates": [
+  [
+   "Applications open",
+   "30 Jan 2027 (Telecom, Photographer), 8 Feb (Executive), 15 Feb (Armed, SDRF)"
+  ],
+  [
+   "Last date to apply",
+   "28 Feb 2027 (Telecom, Photographer), 9 Mar 2027 (Executive), 16 Mar 2027 (Armed, SDRF)"
+  ],
+  [
+   "Exam date",
+   "August–September 2027 (JKSSB calendar 2027); exact date to be notified"
+  ],
+  [
+   "Physical test (PET/PST)",
+   "October–November 2027 (JKSSB calendar 2027); exact dates to be notified"
+  ]
+ ],
+ "status": null,
+ "pattern": null,
+ "negativeText": "One-fourth of the marks of the question for each wrong answer",
+ "syllabusNote": "To be notified",
+ "syllabus": null,
+ "expectedSyllabus": {
+  "intro": "JKSSB hasn't published the syllabus for this recruitment yet. This is its official syllabus for the last Constable exams (Executive, Armed and SDRF), held in December 2026. Telecommunication and Photographer had the same five subjects for 60 marks, plus 40 marks of technical questions.",
+  "source": "JKSSB syllabus for Constable (Executive), notice of 21 October 2026",
+  "pdf": "https://jkssb.nic.in/Pdf/Syllabus_Constable_Executive_21102026.pdf",
+  "paper": "100 marks · 2 hours",
+  "sections": [
+   {
+    "name": "General English",
+    "marks": 25,
+    "topics": [
+     "Articles",
+     "Clauses",
+     "Pronouns",
+     "Homonyms and homophones",
+     "Tenses",
+     "Punctuation",
+     "Synonyms and antonyms",
+     "Analogies",
+     "Idioms and phrases",
+     "Prepositions"
+    ]
+   },
+   {
+    "name": "General Knowledge and Current Affairs (India)",
+    "marks": 25,
+    "topics": [
+     "Indian history and freedom struggle",
+     "Firsts in the world and in India",
+     "Personalities, books and authors",
+     "Newspapers, famous places, languages",
+     "Capitals and currencies",
+     "United Nations, SAARC, ASEAN",
+     "Everyday science",
+     "Awards and sports",
+     "Climate, crops, rivers and lakes",
+     "Constitution and forms of government",
+     "Economy, schemes and foreign trade",
+     "Current events"
+    ]
+   },
+   {
+    "name": "General Knowledge of J&K",
+    "marks": 10,
+    "topics": [
+     "Personalities and important dates",
+     "Weather, climate, crops and transport",
+     "Power projects",
+     "Rivers and lakes",
+     "Tourist destinations",
+     "History and historical places",
+     "RTI Act",
+     "Indus Water Treaty",
+     "Current events"
+    ]
+   },
+   {
+    "name": "Numerical and Reasoning Ability",
+    "marks": 25,
+    "topics": [
+     "Number system, percentage, average",
+     "Profit and loss, ratio, interest",
+     "Speed, distance and time",
+     "Algebra, mensuration, trigonometry",
+     "Number and letter series",
+     "Coding-decoding",
+     "Direction sense and blood relations",
+     "Statements, assertions and reasons"
+    ]
+   },
+   {
+    "name": "Basic Concepts of Computers",
+    "marks": 15,
+    "topics": [
+     "Computer terminology",
+     "Hardware and software",
+     "Input and output devices",
+     "MS Word and Excel",
+     "Storage and operating systems",
+     "Safety and security",
+     "Email, internet and search engines"
+    ]
+   }
+  ],
+  "pdfLabel": "Last Constable syllabus notice (PDF)"
+ },
+ "selection": [
+  "Written test (merit) + NCC bonus marks",
+  "Physical Standard Test: six times the posts in each category are called, qualifying",
+  "Physical Endurance Test: qualifying",
+  "Document verification, medical"
+ ],
+ "physical": [
+  [
+   "PST_male",
+   "Height 5'6\" min; chest 32\" unexpanded, 33.5\" expanded"
+  ],
+  [
+   "PST_female",
+   "Height 5'2\" min"
+  ],
+  [
+   "relaxation",
+   "Height relaxed by 2\" for Gorkha community / Bot tribe"
+  ],
+  [
+   "PET_male",
+   "1600 m in 6.5 min; 20 push-ups"
+  ],
+  [
+   "PET_female",
+   "1000 m in 6.5 min; shot put (4 kg) 14.5 ft in three attempts"
+  ],
+  [
+   "ex_servicemen",
+   "Same up to 30 years. Above 30 to 40: men 1600 m in 7.5 min and 16 push-ups; women 1000 m in 7.5 min and shot put 12.5 ft. Above 40: men 8.5 min and 12 push-ups; women 8.5 min and 10.5 ft"
+  ]
+ ],
+ "extras": [
+  [
+   "NCC bonus",
+   "5% of maximum marks (C certificate), 3% (B), 2% (A)"
+  ],
+  [
+   "Women",
+   "15% of posts"
+  ],
+  [
+   "SPOs",
+   "15% of posts, with at least three years of engagement"
+  ],
+  [
+   "Volunteer Home Guards",
+   "4% of posts, with at least three years of engagement"
+  ],
+  [
+   "Ex-Agniveers",
+   "10% of posts"
+  ]
+ ],
+ "weightage": null,
+ "pastCutoffs": null,
+ "papers": [],
+ "docs": [
+  {
+   "label": "Advertisement 15 of 2026: Executive (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Advertisement_15OF2026_28122026.pdf"
+  },
+  {
+   "label": "Advertisement 16 of 2026: Armed and SDRF (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Advertisement_16OF2026_28122026.pdf"
+  },
+  {
+   "label": "Advertisement 17 of 2026: Telecom and Photographer (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Advertisement_17OF2026_28122026.pdf"
+  },
+  {
+   "label": "Last Telecom and Photographer syllabus (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Syllabus_Constable_Telecommunication_photographer_21102026.pdf"
+  },
+  {
+   "label": "Exam calendar 2027 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Annual_Calendar_2027_24122026.pdf"
+  }
+ ],
+ "notes": [],
+ "checked": "2026-12-29",
+ "womenQuota": "15%"
+}
