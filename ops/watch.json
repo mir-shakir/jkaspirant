@@ -68,8 +68,9 @@
     "Telecom"
    ],
    "update": "jkp-constable-telecom-admit-card-2026",
-   "status": "open",
-   "lastCheck": "2026-12-28 18:32 IST: waiting"
+   "status": "escalated",
+   "lastCheck": "2026-12-28 21:02 IST: waiting",
+   "escalatedAt": "2026-12-28 21:02"
   },
   {
    "id": "admit-constable-photographer-2026",
