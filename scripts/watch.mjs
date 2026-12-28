@@ -89,13 +89,17 @@ function check(item, home) {
   return { state: "live", reason: `menu lists "${entry.text}" and its login page loads`, link: entry.href };
 }
 
-async function tg(chat, text) {
+// From 10 PM to 8 AM (IST) channel posts arrive without a sound (owner, 28 Dec 2026).
+const hour = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Kolkata", hour: "2-digit", hourCycle: "h23" }).format(new Date()));
+const night = hour >= 22 || hour < 8;
+
+async function tg(chat, text, silent = false) {
   const token = process.env.TELEGRAM_BOT_TOKEN;
   if (!token) throw new Error("TELEGRAM_BOT_TOKEN missing");
   const r = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
     method: "POST",
     headers: { "content-type": "application/json" },
-    body: JSON.stringify({ chat_id: chat, text, parse_mode: "HTML" }),
+    body: JSON.stringify({ chat_id: chat, text, parse_mode: "HTML", ...(silent ? { disable_notification: true } : {}) }),
   });
   const j = await r.json();
   if (!j.ok) throw new Error(j.description);
@@ -124,7 +128,7 @@ if (arg("--post")) {
       continue;
     }
     try {
-      sent[ch] = await tg(ch, text);
+      sent[ch] = await tg(ch, text, night);
       console.log(`${ch}: sent, message ${sent[ch]}`);
     } catch (e) {
       console.log(`${ch}: FAILED ${e.message}`);

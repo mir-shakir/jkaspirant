@@ -4,9 +4,13 @@
 // before it is merged and deployed.
 //
 //   node --env-file=.env.local scripts/telegram-post.mjs                  # dry run: show what would be posted
-//   node --env-file=.env.local scripts/telegram-post.mjs --send           # post new updates (max 3 per channel per run)
+//   node --env-file=.env.local scripts/telegram-post.mjs --send           # post new updates (one message per channel per run)
 //   node --env-file=.env.local scripts/telegram-post.mjs --init --channel @name   # mark everything live as already posted in one channel
 //   ... --only <slug> [--force] [--channel @name]                         # limit to one update / one channel (--force re-posts)
+//
+// Few messages (owner, 28 Dec 2026): updates that are new together go out as ONE message with a
+// line for each, and none are sent from 10 PM to 8 AM (IST); they wait for the morning run.
+// Admit cards going live are sent by scripts/watch.mjs, at once, without a sound at night.
 //
 // It also sends timed announcements the owner has approved, from ops/announcements.json
 // (e.g. "check your expected rank", 6 PM on exam day): once per channel, from `at` for
@@ -30,7 +34,7 @@ const repo = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const site = (process.env.NEXT_PUBLIC_SITE_URL || "https://jkaspirant.in").replace(/\/$/, "");
 const stateFile = process.env.TELEGRAM_STATE_FILE || resolve(repo, "ops", "telegram-posted.json");
 const channelsFile = resolve(repo, "ops", "telegram-channels.json");
-const MAX_PER_RUN = 3;
+const MAX_PER_RUN = 6; // updates in one message
 const announcementsFile = process.env.TELEGRAM_ANNOUNCEMENTS_FILE || resolve(repo, "ops", "announcements.json");
 const WINDOW_MIN = 90; // two hourly runs: the due one and one retry
 
@@ -186,6 +190,14 @@ if (!wanted.length) {
 const tagged = (url, channel) => `${url}?utm_source=telegram&utm_medium=social&utm_campaign=${encodeURIComponent(channel.replace(/^@/, "").toLowerCase())}`;
 const textFor = (p, channel) => `<b>${escapeHtml(p.title)}</b>\n\n${escapeHtml(p.summary)}\n\nFull details and the official notice:\n<a href="${tagged(p.url, channel)}">${escapeHtml(p.url.replace(/^https:\/\//, ""))}</a>`;
 
+// Several new updates share one message: a title link for each.
+const messageFor = (list, channel) =>
+  list.length === 1
+    ? textFor(posts.get(list[0]), channel)
+    : `<b>JKSSB: ${list.length} new updates</b>\n\n${list.map((s) => `• <a href="${tagged(posts.get(s).url, channel)}">${escapeHtml(posts.get(s).title)}</a>`).join("\n\n")}`;
+const hour = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Kolkata", hour: "2-digit", hourCycle: "h23" }).format(new Date()));
+const quiet = hour >= 22 || hour < 8;
+
 // 2. Build each post from the live page
 const posts = new Map();
 for (const slug of wanted) {
@@ -206,9 +218,16 @@ for (const slug of wanted) {
 }
 
 if (!send) {
-  for (const c of channels) for (const s of freshFor(c).slice(0, MAX_PER_RUN)) if (posts.has(s)) console.log(`--- would post to ${c}: ${s}\n${textFor(posts.get(s), c)}\n`);
-  console.log("dry run. add --send to post.");
+  for (const c of channels) {
+    const list = freshFor(c).slice(0, MAX_PER_RUN).filter((s) => posts.has(s));
+    if (list.length) console.log(`--- would post to ${c}: ${list.join(", ")}\n${messageFor(list, c)}\n`);
+  }
+  console.log(`dry run. add --send to post.${quiet && !only ? " (Now is quiet time: --send would hold these until 8 AM.)" : ""}`);
   process.exit(0);
+}
+if (quiet && !only) {
+  console.log(`held until 8 AM: ${[...posts.keys()].join(", ")}`);
+  process.exit();
 }
 
 // 3. Send
@@ -220,23 +239,20 @@ if (!token) {
 for (const c of channels) {
   const list = freshFor(c);
   if (list.length > MAX_PER_RUN) console.log(`${c}: ${list.length - MAX_PER_RUN} more waiting for the next run`);
-  for (const slug of list.slice(0, MAX_PER_RUN)) {
-    const post = posts.get(slug);
-    if (!post) continue;
-    const text = textFor(post, c);
-    const res = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
-      method: "POST",
-      headers: { "content-type": "application/json" },
-      body: JSON.stringify({ chat_id: c, text, parse_mode: "HTML" }),
-    });
-    const body = await res.json();
-    if (!body.ok) {
-      console.error(`${c}: failed ${slug}: ${body.description}`);
-      process.exitCode = 1;
-      continue;
-    }
-    state.channels[c].posted[slug] = { at: new Date().toISOString(), sent: true, message_id: body.result.message_id };
-    saveState();
-    console.log(`${c}: posted ${slug} (message ${body.result.message_id})`);
+  const batch = list.slice(0, MAX_PER_RUN).filter((slug) => posts.has(slug));
+  if (!batch.length) continue;
+  const res = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({ chat_id: c, text: messageFor(batch, c), parse_mode: "HTML", ...(batch.length > 1 ? { link_preview_options: { is_disabled: true } } : {}) }),
+  });
+  const body = await res.json();
+  if (!body.ok) {
+    console.error(`${c}: failed ${batch.join(", ")}: ${body.description}`);
+    process.exitCode = 1;
+    continue;
   }
+  for (const slug of batch) state.channels[c].posted[slug] = { at: new Date().toISOString(), sent: true, message_id: body.result.message_id };
+  saveState();
+  console.log(`${c}: posted ${batch.join(", ")} (message ${body.result.message_id})`);
 }
