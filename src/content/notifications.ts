@@ -34,6 +34,27 @@ const HOME_EXAMS_NOTICE = `${PDF}/notice_01082026.pdf`;
 
 export const contentNotifications: ContentNotification[] = [
   {
+    slug: "jkssb-junior-engineer-civil-last-date-extended-2027",
+    title: "JKSSB Junior Engineer (Civil): last date to apply extended to 8 January 2027",
+    category: "notification",
+    published_at: "2026-12-28T18:35:00+05:30",
+    summary:
+      "JKSSB has extended the last date to apply for the 458 Junior Engineer (Civil) posts in Jal Shakti and PWD (R&B) under Advertisement 11 of 2026 to 8 January 2027, instead of 29 December 2026.",
+    body: `
+<p>The last date to apply for the <strong>458 posts of Junior Engineer (Civil)</strong> in the Public Works (R&amp;B) and Jal Shakti Departments (Advertisement Notification No. 11 of 2026, dated 27.10.2026, UT cadre) is now <strong>8 January 2027</strong>, instead of 29 December 2026. JKSSB extended it after requests from candidates.</p>
+<h2>At a glance</h2>
+<ul>
+  <li><strong>Posts:</strong> 458, Junior Engineer (Civil): 282 in Jal Shakti, 176 in PWD (R&amp;B), UT cadre</li>
+  <li><strong>Apply:</strong> online at jkssb.nic.in, until 8 January 2027</li>
+  <li><strong>Exam:</strong> planned for May–June 2027 in JKSSB's calendar; exact date to be notified</li>
+</ul>
+<p>Apply well before the last day. JKSSB warns that the site slows down under heavy load in the closing days. See <a href="/notifications/jkssb-junior-engineer-civil-how-to-apply-2026">how to apply (live face capture)</a>.</p>
+<p><a href="${PDF}/Extension_Notice_11OF2026_28122026.pdf">Extension notice (PDF)</a> · <a href="${PDF}/Advertisement_11OF2026_27102026.pdf">Full advertisement (PDF)</a></p>
+<p>Notice No. JKSSB-PLAN/16/2022-03 (E-7047427), dated 28.12.2026.</p>`,
+    source_url: `${PDF}/Extension_Notice_11OF2026_28122026.pdf`,
+    exam: { slug: "junior-engineer-civil", title: "Junior Engineer (Civil)" },
+  },
+  {
     slug: "jkp-si-recruitment-2026",
     title: "JKP SI Recruitment 2026: 274 Sub-Inspector & SI Telecom Posts, Apply from 22 January",
     category: "notification",
@@ -632,17 +653,17 @@ export const contentNotifications: ContentNotification[] = [
   },
   {
     slug: "jkssb-junior-engineer-civil-how-to-apply-2026",
-    title: "JKSSB Junior Engineer (Civil): 458 posts, apply 30 November to 29 December with live face capture",
+    title: "JKSSB Junior Engineer (Civil): 458 posts, apply 30 November to 8 January with live face capture",
     category: "notification",
     published_at: "2026-11-30T00:10:00+05:30",
     summary:
-      "Online forms for the 458 Junior Engineer (Civil) posts in Jal Shakti and PWD (R&B) open on 30 November and close on 29 December 2026 at 11:59 PM. Your photo is taken live with your device camera; uploaded photos are not accepted.",
+      "Online forms for the 458 Junior Engineer (Civil) posts in Jal Shakti and PWD (R&B) open on 30 November and now close on 8 January 2027 (extended from 29 December 2026). Your photo is taken live with your device camera; uploaded photos are not accepted.",
     body: `
 <p>JKSSB has issued instructions for applying to the <strong>458 Junior Engineer (Civil) posts</strong> in the Public Works (R&amp;B) and Jal Shakti Departments (Advertisement Notification No. 11 of 2026, dated 27.10.2026).</p>
 <h2>Key dates</h2>
 <ul>
-  <li><strong>Apply online:</strong> 30.11.2026 (12:00 AM) to 29.12.2026 (11:59 PM)</li>
-  <li><strong>Fee online:</strong> same window, last date 29.12.2026 (11:59 PM)</li>
+  <li><strong>Apply online:</strong> 30.11.2026 (12:00 AM) to 08.01.2027 (extended from 29.12.2026; <a href="/notifications/jkssb-junior-engineer-civil-last-date-extended-2027">extension notice</a>)</li>
+  <li><strong>Fee online:</strong> within the same window</li>
   <li><strong>Exam date:</strong> not announced yet</li>
 </ul>
 <h2>Photo: live face capture</h2>
@@ -1053,13 +1074,13 @@ export const contentNotifications: ContentNotification[] = [
     category: "notification",
     published_at: "2026-11-16T12:00:00+05:30",
     summary:
-      "JKSSB has advertised 458 Junior Engineer (Civil) posts in Jal Shakti and PWD (R&B). Online applications run from 30 November to 29 December 2026.",
+      "JKSSB has advertised 458 Junior Engineer (Civil) posts in Jal Shakti and PWD (R&B). Online applications run from 30 November 2026 to 8 January 2027 (extended from 29 December).",
     body: `
 <p>JKSSB advertised <strong>458 posts of Junior Engineer (Civil)</strong> under Advertisement Notification No. 11 of 2026, dated 27.10.2026.</p>
 <h2>Dates</h2>
 <ul>
   <li><strong>Applications open:</strong> 30 November 2026</li>
-  <li><strong>Last date:</strong> 29 December 2026</li>
+  <li><strong>Last date:</strong> 8 January 2027 (extended from 29 December 2026)</li>
 </ul>
 <h2>Posts</h2>
 <ul>

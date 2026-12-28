@@ -210,7 +210,7 @@ export const liveExams: Record<string, LiveExam> = {
     title: "Junior Engineer (Civil)",
     board: "JKSSB",
     posts: 458,
-    status: "Applications open · last date 29 Dec · exam May–June 2027",
+    status: "Applications open · last date 8 Jan · exam May–June 2027",
     awaited: true,
   },
   "junior-engineer-mechanical": {
