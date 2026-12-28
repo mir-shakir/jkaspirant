@@ -11,6 +11,7 @@ export interface CalendarChange {
 }
 
 export const calendarChanges: CalendarChange[] = [
+  { date: "2026-12-28", text: "Junior Engineer (Civil): last date moved from 29 December to 8 January", href: "/notifications/jkssb-junior-engineer-civil-last-date-extended-2027", examSlug: "junior-engineer-civil" },
   { date: "2026-12-28", text: "Constable Photographer admit card is out", href: "/notifications/jkp-constable-photographer-admit-card-2026", examSlug: "constable-telecom-photographer" },
   { date: "2026-12-26", text: "New SI and SI Telecom posts: forms open 22 January", href: "/notifications/jkp-si-recruitment-2026", examSlug: "jkp-si-2027" },
   { date: "2026-12-24", text: "Constable Telecom exam moved from 27 to 31 December", href: "/notifications/jkp-constable-telecom-exam-postponed-2026", examSlug: "constable-telecom-photographer" },
