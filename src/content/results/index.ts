@@ -106,6 +106,25 @@ export const resultSheets: ResultSheet[] = [
     },
     about: { posts: 669, selection: "Written exam merit (plus NCC bonus marks). Six times the posts in each category are called for the physical tests (PST/PET), which are qualifying, then document verification and medical." },
   },
+  {
+    slug: "jk-police-constable-executive-2026",
+    title: "JK Police Constable (Executive) 2026",
+    searchName: "JKP Constable",
+    examDate: "13 Dec 2026",
+    outOf: 100,
+    pdf: "",
+    examSlug: "constable-executive",
+    rows: [],
+    timeline: {
+      done: [
+        ["Exam held", "13 Dec 2026"],
+        ["Provisional answer key", "13 Dec 2026"],
+        ["Objections", "From 14 Dec 2026"],
+      ],
+      next: ["Final answer key", "Written exam result", "PST/PET for shortlisted candidates (March 2027 in JKSSB's calendar)", "Document verification and medical"],
+    },
+    about: { posts: 1815, selection: "Written exam merit (plus NCC bonus marks). Six times the posts in each category are called for the physical tests (PST/PET), which are qualifying, then document verification and medical." },
+  },
 ];
 
 export function getResultSheet(slug: string) {
