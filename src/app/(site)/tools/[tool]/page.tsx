@@ -15,6 +15,7 @@ import { getRankSnapshot, type RankSnapshot } from "@/content/rank-snapshots";
 import { predict } from "@/lib/rank";
 import { TelegramNudge } from "@/components/TelegramNudge";
 import { CATEGORIES, getExamFacts } from "@/content/exams";
+import { AwaitedResultRows } from "@/components/results/AwaitedResultRows";
 import { GroupList, PageHeader, Row } from "@/components/ui";
 import { buildMetadata, buildBreadcrumbJsonLd } from "@/lib/seo";
 import { getRankExam, rankExams, toolHref } from "@/config/rank-predictor";
@@ -199,6 +200,7 @@ export default async function RankToolPage({ params }: PageProps) {
           .map((t) => (
             <Row key={t.toolSlug} href={toolHref(t)} title={`${t.fullName} ${t.examDate.slice(0, 4)}: cut-offs and scores`} sub="How the last JKSSB rank predictor ended" />
           ))}
+        <AwaitedResultRows examSlug={exam.examSlug} />
       </GroupList>
 
       <section className="mt-9">

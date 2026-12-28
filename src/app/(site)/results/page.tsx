@@ -3,6 +3,8 @@ import { GroupList, PageHeader, Row } from "@/components/ui";
 import { buildMetadata, buildBreadcrumbJsonLd } from "@/lib/seo";
 import { resultName, resultSheets, resultState } from "@/content/results";
 
+export const revalidate = 3600; // a new page appears on the exam day by itself
+
 export const metadata = buildMetadata({
   title: "JKSSB Results: Search by Roll Number or Name",
   description: "Find your JKSSB marks and rank quickly without opening large result PDFs.",
@@ -18,7 +20,7 @@ export default function ResultsPage() {
       <PageHeader title="Results" lede="Search a result by roll number or name. No 300-page PDFs." />
       <GroupList className="mt-6">
         {/* Results still to come first: they are what people are looking for now. */}
-        {[...resultSheets.filter((s) => resultState(s) !== "out"), ...resultSheets.filter((s) => resultState(s) === "out")].map((s) => {
+        {[...resultSheets().filter((s) => resultState(s) !== "out"), ...resultSheets().filter((s) => resultState(s) === "out")].map((s) => {
           const state = resultState(s);
           const sub =
             state === "awaited"

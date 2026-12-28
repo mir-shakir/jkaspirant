@@ -60,7 +60,7 @@ export async function GET() {
     "## Tools",
     `- [JKSSB exam calendar 2027](${u("/calendar")}): JKSSB's official 2027 calendar (published 24 December 2026) month by month, with confirmed exam dates, admit cards and last dates`,
     `- [Age limit checker](${u("/tools/age-checker")}): which open JKSSB exams you can apply for`,
-    ...resultSheets.map((s) =>
+    ...resultSheets().map((s) =>
       resultState(s) === "out"
         ? `- [${s.title} result](${u(`/results/${s.slug}`)}): search by roll number or name`
         : `- [${resultName(s)} result ${s.examDate.slice(-4)}](${u(`/results/${s.slug}`)}): ${resultState(s) === "awaited" ? `not declared yet (exam ${s.examDate}); where it stands, past JKSSB result timings, and search by roll number or name on result day` : "declared; official PDF, search being added"}`,

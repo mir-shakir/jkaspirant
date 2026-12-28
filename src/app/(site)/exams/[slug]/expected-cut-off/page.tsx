@@ -7,6 +7,7 @@ import { MeritLists } from "@/components/rank/MeritLists";
 import { listLabel, meritListOptions } from "@/components/rank/meritListOptions";
 import { CategoryTable, PaperSection, SpreadSection, roundCut } from "@/components/rank/CutoffSections";
 import { TelegramNudge } from "@/components/TelegramNudge";
+import { AwaitedResultRows } from "@/components/results/AwaitedResultRows";
 import { GroupList, PageHeader, Row } from "@/components/ui";
 import { cutoffPageExams, cutoffPageLists, rankExams, toolHref, type RankExamConfig } from "@/config/rank-predictor";
 import { ClosedResults } from "@/components/rank/ClosedResults";
@@ -222,6 +223,7 @@ export default async function ExpectedCutoffPage({ params }: { params: { slug: s
         {closed.map((t) => (
           <Row key={t.toolSlug} href={toolHref(t)} title={`${t.fullName} ${t.examDate.slice(0, 4)}: cut-offs and scores`} sub="How the last JKSSB rank predictor ended" />
         ))}
+        <AwaitedResultRows examSlug={exam.examSlug} />
       </GroupList>
 
       <TelegramNudge className="mt-4" title="Get the answer key the day it's out" sub="Answer keys, results and cut-offs, on Telegram" />
@@ -498,6 +500,7 @@ async function OpenLists({ exam, lists }: { exam: RankExamConfig; lists: RankExa
       <GroupList className="mt-8">
         <PracticeRows slug={exam.examSlug} />
         <Row href={`/exams/${exam.examSlug}`} title={`${exam.fullName} exam page`} sub={exam.answerKeyReleased ? "Answer key, objections and what comes next" : "Answer key awaited. We'll post it the day it's out."} />
+        <AwaitedResultRows examSlug={exam.examSlug} />
       </GroupList>
 
       <TelegramNudge className="mt-4" title="Get the answer key the day it's out" sub="Answer keys, results and cut-offs, on Telegram" />

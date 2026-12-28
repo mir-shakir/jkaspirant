@@ -9,7 +9,7 @@ import { getCutoffs, getExamBySlug, getExamSlugs, getExamSections } from "@/lib/
 import { getNotificationsForExam } from "@/lib/queries/notifications";
 import { examOgImage, examStage, getToolsForExamSlug, toolHref } from "@/config/rank-predictor";
 import { nextEventForExam, relativeDay, upcomingEvents } from "@/content/calendar";
-import { getResultForExam, resultName, resultState } from "@/content/results";
+import { getResultForExam, getResultsForExam, resultName, resultState } from "@/content/results";
 import { getExamFacts } from "@/content/exams";
 import { fmtDuration, papers as practicePapers, paperLabel, paperName } from "@/practice/papers";
 import { examFaqJsonLd, examSeoDescription, examAwaitingResultSeo, examSeoTitle } from "@/content/exams/seo";
@@ -78,7 +78,8 @@ export default async function ExamOverviewPage({ params }: PageProps) {
   const rankTools = getToolsForExamSlug(exam.slug);
   const rankTool = rankTools[0] ?? null;
   const stage = examStage(exam.slug);
-  const result = getResultForExam(exam.slug);
+  const results = getResultsForExam(exam.slug);
+  const result = results[0] ?? null;
   const expectedSyllabus = facts?.syllabus ? null : facts?.expectedSyllabus;
   // Several open or upcoming merit lists share the expected cut-off page (toolHref points there).
   const oneListPage = rankTools.length > 1 && rankTools.every((t) => toolHref(t).startsWith(`/exams/${exam.slug}/expected-cut-off`));
@@ -150,13 +151,14 @@ export default async function ExamOverviewPage({ params }: PageProps) {
         <GroupList className="mt-3">
           {facts?.syllabus && examAhead && <Row href="#syllabus" title="Syllabus, topic by topic" sub={facts.syllabus.sections[0].name.startsWith("Technical") ? "With the 40-mark technical part" : "Every section with its marks"} />}
           {expectedSyllabus && <Row href="#expected-syllabus" title="Expected syllabus" sub={`${expectedSyllabus.paper} · topic by topic`} />}
-          {result && (
+          {results.map((r) => (
             <Row
-              href={`/results/${result.slug}`}
-              title={resultState(result) === "out" ? "Result: search by roll number or name" : `${resultName(result)} result ${result.examDate.slice(-4)}`}
-              sub={resultState(result) === "awaited" ? "Not declared yet · where it stands" : resultState(result) === "declared" ? "Declared · official PDF" : `${result.title.replace(/^JKSSB /, "")} exam · your marks and rank`}
+              key={r.slug}
+              href={`/results/${r.slug}`}
+              title={resultState(r) === "out" ? (results.length > 1 ? `${resultName(r)} result: search by roll number or name` : "Result: search by roll number or name") : `${resultName(r)} result ${r.examDate.slice(-4)}`}
+              sub={resultState(r) === "awaited" ? "Not declared yet · where it stands" : resultState(r) === "declared" ? "Declared · official PDF" : `${r.title.replace(/^JKSSB /, "")} exam · your marks and rank`}
             />
-          )}
+          ))}
           {stage === "key" && rankTool?.answerKeyUrl && (
             <Row href={rankTool.answerKeyUrl} external title="Official answer key (PDF)" sub="Check your answers, then your rank" />
           )}
