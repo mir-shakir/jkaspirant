@@ -41,6 +41,13 @@ const nextConfig = {
     return [
       // The calendar PDF is a copy of /calendar: search engines should show the page.
       { source: "/jkssb-exam-calendar-:year.pdf", headers: [{ key: "Link", value: '<https://jkaspirant.in/calendar>; rel="canonical"' }] },
+      // The Download button adds ?download=1: phones then save the file in one tap instead of opening a viewer
+      // or the print screen. The plain address still opens it.
+      {
+        source: "/jkssb-exam-calendar-:year.pdf",
+        has: [{ type: "query", key: "download" }],
+        headers: [{ key: "Content-Disposition", value: 'attachment; filename="JKSSB-Exam-Calendar-:year-jkaspirant.in.pdf"' }],
+      },
       {
         source: "/(.*)",
         headers: [
