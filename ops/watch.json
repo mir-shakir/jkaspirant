@@ -68,10 +68,11 @@
     "Telecom"
    ],
    "update": "jkp-constable-telecom-admit-card-2026",
-   "status": "live",
+   "status": "done",
    "lastCheck": "2026-12-28 22:47 IST: live",
    "escalatedAt": "2026-12-28 21:02",
-   "link": "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx"
+   "link": "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx",
+   "note": "Owner, 28 Dec 22:55 IST: no Telegram post for this one; marked done without posting."
   },
   {
    "id": "admit-constable-photographer-2026",
