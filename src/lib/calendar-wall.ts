@@ -31,7 +31,8 @@ const at = (ym: string) => (Number(ym.slice(0, 4)) - annualCalendar.year) * 12 +
 
 /** Application windows still open or coming, from the "applications open" and "last date to apply" events. */
 export function formWindows(today = todayIST()): FormWindow[] {
-  const base = (t: string) => t.split(":")[0].replace(/\s*\(\d+ posts\)/, "").trim();
+  // "Warder (288 posts)" and "Constable (Executive, 1346 posts)" both lose the count, to match their last date.
+  const base = (t: string) => t.split(":")[0].replace(/\s*\(\d+ posts\)/, "").replace(/, \d+ posts\)/, ")").trim();
   const opens = new Map(calendarEvents.filter((e) => /applications open/i.test(e.title)).map((e) => [base(e.title), e.date]));
   return calendarEvents
     .filter((e) => /last date to apply/i.test(e.title) && e.date >= today)
@@ -62,7 +63,7 @@ export function yearWall(today = todayIST()) {
     const lane = [1, 0, 2].find((l) => start + span - 1 <= last && fits(l, start, span));
     if (lane !== undefined) {
       // The big ones people know, in two or three letters where that is what they say.
-      const names = forms.filter((f) => f.examSlug).map((f) => f.name.split(/[,&]/)[0].trim().replace("Junior Assistant", "JA").replace("Sub-Inspector", "SI").replace(/^Junior Engineer.*/, "JE"));
+      const names = forms.filter((f) => f.examSlug).map((f) => f.name.split(/[,&]/)[0].trim().replace("Junior Assistant", "JA").replace("Sub-Inspector", "SI").replace(/^Junior Engineer.*/, "JE").replace(/^Constable.*/, "Constable"));
       blocks.push({ id: "forms", kind: "forms", title: "Forms", sub: Array.from(new Set(names)).slice(-3).join(", "), more: forms.map((f) => f.name).join(", "), count: `${forms.length} to fill`, start, span, lane });
     }
   }

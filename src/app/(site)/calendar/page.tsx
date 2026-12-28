@@ -36,7 +36,7 @@ export const metadata: Metadata = buildMetadata({
 const CALENDAR_2027_FAQS = [
   { q: "When is the JKSSB Class-IV (MTS) exam?", a: "May–June 2027 in JKSSB's calendar, for the 2,863 posts of Advertisement 09 of 2026. The exact date will come in a separate notice." },
   { q: "When are the JK Police SI and Constable physical tests (PET/PST)?", a: "March 2027, for the Sub-Inspector and Constable posts whose written exams were set for November and December 2026. JKSSB will announce the exact dates separately." },
-  { q: "Will JKSSB advertise new JK Police SI and Constable posts?", a: "Yes. The calendar says a new advertisement will be issued shortly for Sub-Inspector and Constable posts, with the written exam in August–September 2027 and PET/PST in October–November 2027." },
+  { q: "Has JKSSB advertised new JK Police SI and Constable posts?", a: "Yes. 274 Sub-Inspector posts (Advertisement 14 of 2026, apply 22 January to 20 February 2027) and 2,644 Constable posts (Advertisements 15, 16 and 17 of 2026): Telecom and Photographer from 30 January to 28 February, Executive from 8 February to 9 March, Armed and SDRF from 15 February to 16 March 2027. The written exam is planned for August–September 2027 and PET/PST for October–November 2027." },
   { q: "When is the JKSSB Junior Assistant exam?", a: "The written exam is planned for November–December 2027 and the skill test for January 2028. Applications for the 409 posts (Advertisement 13 of 2026) are open from 5 January to 3 February 2027." },
   { q: "When are the Junior Engineer (Civil) and (Mechanical) exams?", a: "Both are planned for May–June 2027." },
 ];

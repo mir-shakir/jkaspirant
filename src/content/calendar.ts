@@ -78,12 +78,13 @@ export const calendarEvents: CalendarEvent[] = [
   { date: "2027-01-22", title: "Warder: last date to apply", board: "JKSSB", kind: "deadline", note: "Advt 05 of 2026 · 11:59 PM", examSlug: "warder", href: WARDER_APPLY },
   { date: "2027-02-03", title: "Junior Assistant: last date to apply", board: "JKSSB", kind: "deadline", note: "Advt 13 of 2026", examSlug: "junior-assistant", href: JA_ADVT13 },
   { date: "2027-02-17", title: "X-Ray Technician, Driver, Warder Driver & more: last date to apply", board: "JKSSB", kind: "deadline", note: "Advt 12 of 2026", href: ADVT12_UPDATE },
-  { date: "2027-02-20", title: "Sub-Inspector & SI Telecom: last date to apply", board: "JKSSB", kind: "deadline", note: "Advt 14 of 2026", examSlug: "jkp-si-2027", href: SI_ADVT14 },  { date: "2027-01-30", title: "Constable (Telecom & Photographer, 187 posts): applications open", board: "JKSSB", kind: "deadline", note: "Advt 17 of 2026", href: CONST_TELECOM_ADVT17 },
-  { date: "2027-02-08", title: "Constable (Executive, 1346 posts): applications open", board: "JKSSB", kind: "deadline", note: "Advt 15 of 2026", href: CONST_EXEC_ADVT15 },
-  { date: "2027-02-15", title: "Constable (Armed & SDRF, 1111 posts): applications open", board: "JKSSB", kind: "deadline", note: "Advt 16 of 2026", href: CONST_ARMED_ADVT16 },
-  { date: "2027-02-28", title: "Constable (Telecom & Photographer): last date to apply", board: "JKSSB", kind: "deadline", note: "Advt 17 of 2026", href: CONST_TELECOM_ADVT17 },
-  { date: "2027-03-09", title: "Constable (Executive): last date to apply", board: "JKSSB", kind: "deadline", note: "Advt 15 of 2026", href: CONST_EXEC_ADVT15 },
-  { date: "2027-03-16", title: "Constable (Armed & SDRF): last date to apply", board: "JKSSB", kind: "deadline", note: "Advt 16 of 2026", href: CONST_ARMED_ADVT16 },
+  { date: "2027-02-20", title: "Sub-Inspector & SI Telecom: last date to apply", board: "JKSSB", kind: "deadline", note: "Advt 14 of 2026", examSlug: "jkp-si-2027", href: SI_ADVT14 },
+  { date: "2027-01-30", title: "Constable (Telecom & Photographer, 187 posts): applications open", board: "JKSSB", kind: "deadline", note: "Advt 17 of 2026", examSlug: "jkp-constable-2027", href: CONST_TELECOM_ADVT17 },
+  { date: "2027-02-08", title: "Constable (Executive, 1346 posts): applications open", board: "JKSSB", kind: "deadline", note: "Advt 15 of 2026", examSlug: "jkp-constable-2027", href: CONST_EXEC_ADVT15 },
+  { date: "2027-02-15", title: "Constable (Armed & SDRF, 1111 posts): applications open", board: "JKSSB", kind: "deadline", note: "Advt 16 of 2026", examSlug: "jkp-constable-2027", href: CONST_ARMED_ADVT16 },
+  { date: "2027-02-28", title: "Constable (Telecom & Photographer): last date to apply", board: "JKSSB", kind: "deadline", note: "Advt 17 of 2026", examSlug: "jkp-constable-2027", href: CONST_TELECOM_ADVT17 },
+  { date: "2027-03-09", title: "Constable (Executive): last date to apply", board: "JKSSB", kind: "deadline", note: "Advt 15 of 2026", examSlug: "jkp-constable-2027", href: CONST_EXEC_ADVT15 },
+  { date: "2027-03-16", title: "Constable (Armed & SDRF): last date to apply", board: "JKSSB", kind: "deadline", note: "Advt 16 of 2026", examSlug: "jkp-constable-2027", href: CONST_ARMED_ADVT16 },
 ];
 
 /** Today's date in IST as YYYY-MM-DD. */

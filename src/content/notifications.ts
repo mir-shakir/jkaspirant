@@ -69,9 +69,11 @@ export const contentNotifications: ContentNotification[] = [
 </ul>
 <p>The last Constable (Executive) exam (Advt 12 of 2025, held 13 December 2026), its answer key and cut-offs: <a href="/exams/constable-executive">JK Police Constable (Executive)</a>.</p>
 <p>Other exams and their months: <a href="/calendar">JKSSB exam calendar 2027</a>.</p>
+<p>All 2,644 new Constable posts together, the expected syllabus and the 2024 paper as a free test: <a href="/exams/jkp-constable-2027">JK Police Constable: new recruitment</a>.</p>
 <p><a href="${PDF}/Advertisement_15OF2026_28122026.pdf">Official advertisement (PDF, 16 pages)</a></p>
 <p>Notice No. JKSSB-PLAN/17/2025-06 (E-7817791), dated 28.12.2026.</p>`,
     source_url: `${PDF}/Advertisement_15OF2026_28122026.pdf`,
+    exam: { slug: "jkp-constable-2027", title: "JK Police Constable: new recruitment" },
   },
   {
     slug: "jkp-constable-armed-sdrf-recruitment-2026",
@@ -109,9 +111,11 @@ export const contentNotifications: ContentNotification[] = [
 </ul>
 <p>The last Constable (Armed/IRP &amp; SDRF) exam (Advt 14 of 2025, held 20 December 2026), its answer key and cut-offs: <a href="/exams/constable-armed-irp-sdrf">JK Police Constable (Armed/IRP &amp; SDRF)</a>.</p>
 <p>Other exams and their months: <a href="/calendar">JKSSB exam calendar 2027</a>.</p>
+<p>All 2,644 new Constable posts together, the expected syllabus and the 2024 paper as a free test: <a href="/exams/jkp-constable-2027">JK Police Constable: new recruitment</a>.</p>
 <p><a href="${PDF}/Advertisement_16OF2026_28122026.pdf">Official advertisement (PDF, 16 pages)</a></p>
 <p>Notice No. JKSSB-PLAN/17/2025-06 (E-7817791), dated 28.12.2026.</p>`,
     source_url: `${PDF}/Advertisement_16OF2026_28122026.pdf`,
+    exam: { slug: "jkp-constable-2027", title: "JK Police Constable: new recruitment" },
   },
   {
     slug: "jkp-constable-telecom-photographer-recruitment-2026",
@@ -150,9 +154,11 @@ export const contentNotifications: ContentNotification[] = [
 </ul>
 <p>The current Constable (Telecom &amp; Photographer) exams (Advt 15 of 2025, 30 and 31 December 2026): <a href="/exams/constable-telecom-photographer">JK Police Constable (Telecom &amp; Photographer)</a>.</p>
 <p>Other exams and their months: <a href="/calendar">JKSSB exam calendar 2027</a>.</p>
+<p>All 2,644 new Constable posts together, the expected syllabus and the 2024 papers as free tests: <a href="/exams/jkp-constable-2027">JK Police Constable: new recruitment</a>.</p>
 <p><a href="${PDF}/Advertisement_17OF2026_28122026.pdf">Official advertisement (PDF, 17 pages)</a></p>
 <p>Notice No. JKSSB-PLAN/17/2025-06 (E-7817791), dated 28.12.2026.</p>`,
     source_url: `${PDF}/Advertisement_17OF2026_28122026.pdf`,
+    exam: { slug: "jkp-constable-2027", title: "JK Police Constable: new recruitment" },
   },
   {
     slug: "jkssb-junior-engineer-civil-last-date-extended-2027",
@@ -235,7 +241,7 @@ export const contentNotifications: ContentNotification[] = [
   <li><strong>May–June 2027:</strong> Class-IV (MTS) and Sanitation Worker, Junior Engineer (Civil), Junior Engineer (Mechanical), DMRRR posts, Horticulture Technician Grade-IV</li>
   <li><strong>July–August 2027:</strong> the posts of Advt 04 of 2026 (Machineman, Binder, Head Weaver, Computer Assistant and more)</li>
   <li><strong>August–September 2027:</strong> Advt 12 of 2026 (multiple posts)</li>
-  <li><strong>New police advertisements, to be issued:</strong> Sub-Inspector (Home), Sub-Inspector (Telecommunication) and Constable (Armed/IRP/SDRF, Executive, Telecommunication, Photographer): written exam August–September 2027, PET/PST October–November 2027</li>
+  <li><strong>New police posts, advertised since:</strong> <a href="/exams/jkp-si-2027">Sub-Inspector and SI Telecom</a> (274), <a href="/exams/jkp-constable-2027">Constable, all branches</a> (2,644): written exam August–September 2027, PET/PST October–November 2027</li>
   <li><strong>Junior Assistant (Advt 13 of 2026):</strong> written exam November–December 2027, skill test January 2028</li>
 </ul>
 <p>The full table, all 121 lines: <a href="/calendar">JKSSB exam calendar 2027</a>.</p>

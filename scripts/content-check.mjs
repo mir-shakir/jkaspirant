@@ -62,7 +62,9 @@ function checkLink(where, href) {
 
 // --- Updates ---------------------------------------------------------------------------------------
 const advertOf = (text) => [...text.matchAll(/\b(\d{2}) of (20\d\d)\b/g)].map((m) => `${m[1]} of ${m[2]}`);
-const hubFor = (advert) => facts.find((f) => f.advert?.no === advert && !liveExams[f.slug]?.unlisted) ?? facts.find((f) => f.advert?.no === advert);
+/** "15, 16 and 17 of 2026" is three advertisements on one page. */
+const advertsOf = (f) => { const [nos, year] = (f.advert?.no ?? "").split(" of "); return year ? nos.match(/\d{2}/g).map((n) => `${n} of ${year}`) : []; };
+const hubFor = (advert) => facts.find((f) => advertsOf(f).includes(advert) && !liveExams[f.slug]?.unlisted) ?? facts.find((f) => advertsOf(f).includes(advert));
 const WORDS = [
   [/Jammu (and|or|&|&amp;) Kashmir (division|list|merit)/i, 'says "Jammu and Kashmir" for the merit lists: write "Jammu division" and "Kashmir division"'],
   [/not (an )?official|unofficial|the notice always wins|please note that/i, "has a caveat we don't use"],
@@ -119,7 +121,19 @@ for (const e of calendarEvents) {
 }
 for (const p of annualCalendar.periods) for (const g of p.groups) {
   checkLink(`annual calendar ${p.id}`, g.link?.href);
-  for (const x of g.posts) checkLink(`annual calendar ${p.id} ${x.name}`, x.href);
+  for (const x of g.posts) {
+    checkLink(`annual calendar ${p.id} ${x.name}`, x.href);
+    // On 28 December 2026 the calendar still said "to be issued" for posts JKSSB had advertised.
+    const f = facts.find((y) => x.href === `/exams/${y.slug}`);
+    if (f && /to be issued/i.test(g.dept)) say("ERROR", `annual calendar ${p.id} ${x.name}`, `says the advertisement is "to be issued", but Advt ${f.advert.no} is out: name it`);
+  }
+}
+if (/will be issued shortly/.test(readFileSync("src/app/(site)/calendar/page.tsx", "utf8")) && !annualCalendar.periods.some((p) => p.groups.some((g) => /to be issued/i.test(g.dept)))) say("ERROR", "calendar page questions", 'an answer still says an advertisement "will be issued shortly"');
+// A form's opening and last date are paired by name: without the pair, /calendar shows a form as open before it opens.
+const { formWindows } = await loadSource(readFileSync("src/lib/calendar-wall.ts", "utf8").replace(/^import .*$/gm, "").replace(/^/, `const annualCalendar = ${JSON.stringify({ year: annualCalendar.year })}; const calendarEvents = ${JSON.stringify(calendarEvents)}; const todayIST = () => "${today}";\n`));
+for (const w of formWindows(today)) {
+  const opens = calendarEvents.find((e) => /applications open/i.test(e.title) && e.href === w.href && e.date > today);
+  if (!w.opens && opens) say("ERROR", `calendar ${w.closes} ${w.name}`, `shows as open now, but opens ${opens.date}: give "${opens.title}" and its last date the same name`);
 }
 
 // --- The calendar page's list of changes and its PDF -------------------------------------------------

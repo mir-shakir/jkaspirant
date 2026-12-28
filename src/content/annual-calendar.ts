@@ -53,12 +53,12 @@ const ARI = "ARI & Trainings";
 const HEALTH = "Health & Medical Education";
 
 const NEW_POLICE: PlanPost[] = [
-  { name: "Sub-Inspector (Home)", aka: "jkpsi si police", href: "/exams/jkp-si-2027" },
-  { name: "Sub-Inspector (Telecommunication)", aka: "jkpsi si police telecom", href: "/exams/jkp-si-2027" },
-  { name: "Constable (Executive Police)", aka: "jkp police" },
-  { name: "Constable (Armed/IRP/SDRF)", aka: "jkp police" },
-  { name: "Constable (Telecommunication)", aka: "jkp police telecom" },
-  { name: "Constable (Photographer)", aka: "jkp police" },
+  { name: "Sub-Inspector (Home)", advt: "14 of 2026", aka: "jkpsi si police", href: "/exams/jkp-si-2027" },
+  { name: "Sub-Inspector (Telecommunication)", advt: "14 of 2026", aka: "jkpsi si police telecom", href: "/exams/jkp-si-2027" },
+  { name: "Constable (Executive Police)", advt: "15 of 2026", aka: "jkp police", href: "/exams/jkp-constable-2027" },
+  { name: "Constable (Armed/IRP/SDRF)", advt: "16 of 2026", aka: "jkp police", href: "/exams/jkp-constable-2027" },
+  { name: "Constable (Telecommunication)", advt: "17 of 2026", aka: "jkp police telecom", href: "/exams/jkp-constable-2027" },
+  { name: "Constable (Photographer)", advt: "17 of 2026", aka: "jkp police", href: "/exams/jkp-constable-2027" },
 ];
 
 const JUNIOR_ASSISTANT: PlanPost = { name: "Junior Assistant", aka: "ja jr assistant typist", href: "/exams/junior-assistant" };
@@ -314,7 +314,7 @@ export const annualCalendar: {
       stage: "Written exams",
       main: "New JK Police Sub-Inspector and Constable posts, Advt 12 (X-Ray Technician, Driver and more)",
       groups: [
-        { advt: null, dept: "Home Department · new advertisement, to be issued", posts: NEW_POLICE },
+        { advt: null, dept: "Home Department · new posts", posts: NEW_POLICE },
         {
           advt: "12 of 2026",
           dept: "Various departments",
@@ -333,7 +333,7 @@ export const annualCalendar: {
       when: "October–November 2027",
       stage: "Physical tests (PET/PST)",
       main: "New JK Police Sub-Inspector and Constable posts",
-      groups: [{ advt: null, dept: "Home Department · new advertisement, to be issued", posts: NEW_POLICE }],
+      groups: [{ advt: null, dept: "Home Department · new posts", posts: NEW_POLICE }],
     },
     {
       id: "nov-dec",

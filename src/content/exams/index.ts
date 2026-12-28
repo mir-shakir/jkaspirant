@@ -30,6 +30,7 @@ import advt012026 from "./data/advt-01-2026.json";
 import warder from "./data/warder.json";
 import juniorStenographer from "./data/junior-stenographer.json";
 import jkpSi2027 from "./data/jkp-si-2027.json";
+import jkpConstable2027 from "./data/jkp-constable-2027.json";
 
 /** Category order used in every table. */
 export const CATEGORIES = ["OM", "SC", "ST-1", "ST-2", "OBC", "ALC/IB", "RBA", "EWS"] as const;
@@ -110,7 +111,7 @@ export interface ExamFacts {
   checked: string;
 }
 
-const all = [subInspector, subInspectorTelecom, constableExecutive, constableArmed, constableTelecom, faa, mts, advt08, jeCivil, jeMech, juniorAssistant, juniorPharmacist, juniorStaffNurse, staffNurseGrade2, mphw, juniorLabTechnician, nursingAid, juniorOphthalmicTechnician, healthEducator, sanitaryInspector, juniorTheatreTechnician, advt012026, warder, juniorStenographer, jkpSi2027] as unknown as ExamFacts[];
+const all = [subInspector, subInspectorTelecom, constableExecutive, constableArmed, constableTelecom, faa, mts, advt08, jeCivil, jeMech, juniorAssistant, juniorPharmacist, juniorStaffNurse, staffNurseGrade2, mphw, juniorLabTechnician, nursingAid, juniorOphthalmicTechnician, healthEducator, sanitaryInspector, juniorTheatreTechnician, advt012026, warder, juniorStenographer, jkpSi2027, jkpConstable2027] as unknown as ExamFacts[];
 
 export const examFacts: Record<string, ExamFacts> = Object.fromEntries(all.map((e) => [e.slug, e]));
 
