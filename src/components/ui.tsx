@@ -72,7 +72,7 @@ export function Section({ title, action, children, className = "", id }: Section
   return (
     <section className={`mt-9 ${className}`} aria-labelledby={id}>
       <div className="mb-2 flex items-center justify-between gap-3">
-        <h2 id={id} className="text-[21px] leading-tight">
+        <h2 id={id} className="scroll-mt-24 text-[21px] leading-tight">
           {title}
         </h2>
         {action && (
