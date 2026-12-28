@@ -16,7 +16,8 @@ import { getRankSnapshot, type RankSnapshot } from "@/content/rank-snapshots";
 import { getResultForExam, resultName, resultState } from "@/content/results";
 import { CATEGORIES, getExamFacts } from "@/content/exams";
 import { CategoryTable as FactsTable } from "@/components/exam/ExamFactsView";
-import { WomenCutoffs, womenAnswer } from "@/components/exam/WomenCutoffs";
+import { WomenCutoffs, womenAnswer, type WomenExpected } from "@/components/exam/WomenCutoffs";
+import { expectedWomen } from "@/lib/women-cutoff";
 import { OpensIn } from "@/components/rank/OpensIn";
 import { EarlyCheck } from "@/components/rank/EarlyCheck";
 import { getCutoffStats } from "@/lib/queries/rank";
@@ -65,9 +66,9 @@ function PracticeRows({ slug }: { slug: string }) {
 }
 
 /** "What about girls?" is a common follow-up in search: answer it as a question of its own. */
-function addWomenFaq(faqs: { q: string; a: string }[], examSlug: string) {
+function addWomenFaq(faqs: { q: string; a: string }[], examSlug: string, expected: WomenExpected = []) {
   const f = getExamFacts(examSlug);
-  const a = f && womenAnswer(f);
+  const a = f && womenAnswer(f, expected);
   if (a) faqs.splice(1, 0, { q: "What is the cut-off for women (girls)?", a });
 }
 
@@ -169,7 +170,10 @@ export default async function ExpectedCutoffPage({ params }: { params: { slug: s
       a: "From the scores aspirants enter in our rank predictor, the posts in each category, and how scores have spread in past JKSSB papers. The more people share, the closer it gets.",
     },
   ];
-  addWomenFaq(faqs, exam.examSlug);
+  const womenOm = cutoffs.find((c) => c.category === "OM")?.cutoff;
+  const women = expectedWomen(exam, womenOm === undefined ? undefined : roundCut(womenOm));
+  const womenExpected: WomenExpected = women ? [{ range: women }] : [];
+  addWomenFaq(faqs, exam.examSlug, womenExpected);
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -193,7 +197,7 @@ export default async function ExpectedCutoffPage({ params }: { params: { slug: s
       <BiggerExamRow exam={exam} />
 
       <div className="mt-5">
-        <CutoffCard examLabel={name} cutoffs={cutoffs.map((c) => ({ ...c, cutoff: roundCut(c.cutoff) }))} shared={shared} updatedAt={new Date()} outOf={max} />
+        <CutoffCard examLabel={name} cutoffs={cutoffs.map((c) => ({ ...c, cutoff: roundCut(c.cutoff) }))} shared={shared} updatedAt={new Date()} outOf={max} women={women} />
         <p className="mt-2 text-[13px] leading-5 text-[hsl(var(--muted))]">
           Updated {updated} IST{shared > 0 ? ` from ${shared.toLocaleString("en-IN")} shared scores` : ""}. It sharpens as more aspirants share.
         </p>
@@ -212,7 +216,7 @@ export default async function ExpectedCutoffPage({ params }: { params: { slug: s
 
       <CategoryTable exam={exam} data={data} cutoffs={cutoffs} headingId="table" />
       <SpreadSection exam={exam} data={data} cutoffs={cutoffs} />
-      <WomenCutoffs facts={getExamFacts(exam.examSlug)} />
+      <WomenCutoffs facts={getExamFacts(exam.examSlug)} expected={womenExpected} />
 
       <PaperSection exam={exam} />
 
@@ -464,7 +468,8 @@ async function OpenLists({ exam, lists }: { exam: RankExamConfig; lists: RankExa
       a: "From the scores aspirants enter in our rank predictor for their list, the posts in each category, and how scores have spread in past JKSSB papers. The more people share, the closer it gets.",
     },
   ];
-  addWomenFaq(faqs, exam.examSlug);
+  const womenExpected: WomenExpected = omByList.flatMap((l) => (l.women ? [{ name: l.label, range: l.women }] : []));
+  addWomenFaq(faqs, exam.examSlug, womenExpected);
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -493,7 +498,7 @@ async function OpenLists({ exam, lists }: { exam: RankExamConfig; lists: RankExa
         </GroupList>
       )}
 
-      <WomenCutoffs facts={getExamFacts(exam.examSlug)} />
+      <WomenCutoffs facts={getExamFacts(exam.examSlug)} expected={womenExpected} />
 
       <PaperSection exam={exam} />
 
@@ -562,7 +567,11 @@ function ClosedLists({ exam, lists }: { exam: RankExamConfig; lists: RankExamCon
       a: `Aspirants entered their right and wrong answers. We combined how the scores in each list spread with its posts by category, allowing for the fact that people who share scores tend to have done well.${fakes > 0 ? ` ${fakes} obviously fake scores were left out.` : ""}`,
     },
   ];
-  addWomenFaq(faqs, exam.examSlug);
+  const womenExpected: WomenExpected = closed.flatMap(({ t, cutoffs }) => {
+    const range = expectedWomen(t, cutoffs.find((c) => c.category === "OM")?.cutoff);
+    return range ? [{ name: listLabel(t), range }] : [];
+  });
+  addWomenFaq(faqs, exam.examSlug, womenExpected);
   const jsonLd = [
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
     {
@@ -590,7 +599,7 @@ function ClosedLists({ exam, lists }: { exam: RankExamConfig; lists: RankExamCon
 
       <ListSwitch panels={closed.map(({ t, snap }) => ({ key: t.list ?? t.examKey, label: listLabel(t), examKey: t.examKey, content: <ClosedResults exam={t} snap={snap} /> }))} />
 
-      <WomenCutoffs facts={facts} />
+      <WomenCutoffs facts={facts} expected={womenExpected} />
 
       <GroupList className="mt-8">
         {result && <Row href={`/results/${result.slug}`} title={`${resultName(result)} result ${year}`} sub={resultState(result) === "out" ? "Search by roll number or name" : resultState(result) === "declared" ? "Declared · official PDF" : "Not declared yet · where it stands"} />}

@@ -1,4 +1,5 @@
 import type { ExpectedCutoff } from "@/lib/rank";
+import type { WomenRange } from "@/lib/women-cutoff";
 
 /**
  * Expected cut-off for every category, shown under the calculator, above the
@@ -11,12 +12,15 @@ export function CutoffCard({
   shared,
   updatedAt,
   outOf,
+  women,
 }: {
   examLabel: string;
   cutoffs: ExpectedCutoff[];
   shared: number;
   updatedAt: Date;
   outOf: number;
+  /** Expected open merit range for women; opens the women's section of the page. */
+  women?: WomenRange | null;
 }) {
   const when = new Intl.DateTimeFormat("en-IN", {
     timeZone: "Asia/Kolkata",
@@ -51,6 +55,19 @@ export function CutoffCard({
           );
         })}
       </dl>
+
+      {women && (
+        <a href="#women" data-event="women_cutoff_open" className="mt-1.5 flex min-h-[48px] items-center gap-3 rounded-xl bg-[hsl(var(--accent)/0.12)] px-3.5 py-2">
+          <span className="min-w-0 flex-1">
+            <span className="block text-[14px] font-semibold leading-snug">Women, open merit</span>
+            <span className="block text-[12.5px] leading-snug text-[hsl(var(--muted))]">Last time {women.last} · every category</span>
+          </span>
+          <span className="shrink-0 font-mono-num text-[17px] font-semibold text-[hsl(var(--accent-strong))] dark:text-[hsl(var(--accent))]">
+            {women.low}–{women.high}
+          </span>
+          <span aria-hidden className="text-[hsl(var(--muted))]">↓</span>
+        </a>
+      )}
 
       <p className="mt-2.5 text-[11.5px] leading-4 text-[hsl(var(--muted))]">
         Out of {outOf} · {shared > 0 ? `${shared.toLocaleString("en-IN")} scores · ` : ""}

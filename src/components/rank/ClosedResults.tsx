@@ -4,6 +4,7 @@ import { SavedRank } from "@/components/rank/SavedRank";
 import type { RankExamConfig } from "@/config/rank-predictor";
 import type { RankSnapshot } from "@/content/rank-snapshots";
 import { expectedCutoffs, predict } from "@/lib/rank";
+import { expectedWomen } from "@/lib/women-cutoff";
 
 /**
  * The frozen results of one closed predictor list: the visitor's saved score, final expected
@@ -36,7 +37,7 @@ export function ClosedResults({ exam, snap }: { exam: RankExamConfig; snap: Rank
       />
 
       <div className="mt-4">
-        <CutoffCard examLabel={exam.list ? `${exam.searchName ?? exam.name} ${year}` : `${exam.board} ${exam.name} ${year}`} cutoffs={cutoffs} shared={snap.total} updatedAt={new Date(snap.lastScoreAt)} outOf={max} />
+        <CutoffCard examLabel={exam.list ? `${exam.searchName ?? exam.name} ${year}` : `${exam.board} ${exam.name} ${year}`} cutoffs={cutoffs} shared={snap.total} updatedAt={new Date(snap.lastScoreAt)} outOf={max} women={expectedWomen(exam, om)} />
         <p className="mt-2 text-[13px] leading-5 text-[hsl(var(--muted))]">
           Open merit most likely between {omPred.cutoff.low} and {omPred.cutoff.high}.
         </p>

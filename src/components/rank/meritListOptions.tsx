@@ -1,4 +1,5 @@
 import { CutoffCard } from "@/components/rank/CutoffCard";
+import { expectedWomen } from "@/lib/women-cutoff";
 import { CategoryTable, roundCut } from "@/components/rank/CutoffSections";
 import type { MeritListOption } from "@/components/rank/MeritLists";
 import type { RankExamConfig } from "@/config/rank-predictor";
@@ -19,10 +20,11 @@ export async function meritListOptions(lists: RankExamConfig[]) {
       return { t, data, cutoffs: expectedCutoffs(t, data?.stats ?? null, data?.catCounts ?? {}) };
     })
   );
-  const omOf = (r: (typeof results)[number]) => {
+  const omNumber = (r: (typeof results)[number]) => {
     const v = r.cutoffs.find((c) => c.category === "OM")?.cutoff;
-    return v === undefined ? "–" : String(roundCut(v));
+    return v === undefined ? undefined : roundCut(v);
   };
+  const omOf = (r: (typeof results)[number]) => String(omNumber(r) ?? "–");
   const options: MeritListOption[] = results.map((r) => {
     const max = r.t.totalQuestions * r.t.marksPerCorrect;
     return {
@@ -55,11 +57,12 @@ export async function meritListOptions(lists: RankExamConfig[]) {
             shared={r.data?.stats.total ?? 0}
             updatedAt={new Date()}
             outOf={max}
+            women={expectedWomen(r.t, omNumber(r))}
           />
           <CategoryTable exam={r.t} data={r.data} cutoffs={r.cutoffs} headingId={`table-${r.t.examKey}`} />
         </>
       ),
     };
   });
-  return { options, omByList: results.map((r) => ({ label: listLabel(r.t), om: omOf(r), shared: r.data?.stats.total ?? 0 })) };
+  return { options, omByList: results.map((r) => ({ label: listLabel(r.t), om: omOf(r), shared: r.data?.stats.total ?? 0, women: expectedWomen(r.t, omNumber(r)) })) };
 }
