@@ -1,0 +1,1404 @@
+{
+ "questions": [
+  {
+   "n": 1,
+   "section": "General English",
+   "topic": "Articles and Determiners",
+   "text": "Fill in the blanks with suitable articles.\nShe is — MLA from Kupwara and studied in — university town.",
+   "options": [
+    "a / a",
+    "an / an",
+    "a / an",
+    "an / a"
+   ],
+   "answer": 3,
+   "note": "The sound decides, not the letter: MLA starts with the sound \"em\" (an), university with \"yoo\" (a)."
+  },
+  {
+   "n": 2,
+   "section": "General English",
+   "topic": "Articles and Determiners",
+   "text": "Fill in the blanks with suitable articles. Choose \"no article\" where none is needed.\nMy brother plays — cricket well, but he can't play — guitar.",
+   "options": [
+    "the / no article",
+    "no article / the",
+    "a / no article",
+    "the / a"
+   ],
+   "answer": 1,
+   "note": "Games take no article (play cricket). Musical instruments take \"the\" (play the guitar)."
+  },
+  {
+   "n": 3,
+   "section": "General English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Identify the type of the underlined clause.\nI know [u]that he will pass the test[/u].",
+   "options": [
+    "Adverb clause",
+    "Adjective clause",
+    "Main clause",
+    "Noun clause"
+   ],
+   "answer": 3,
+   "note": "The clause answers \"I know what?\", so it is the object of the verb and works as a noun."
+  },
+  {
+   "n": 4,
+   "section": "General English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Which of the following sentences has an adjective clause?",
+   "options": [
+    "She left early because she was ill.",
+    "He said that he was tired.",
+    "We waited until the rain stopped.",
+    "The boy who won the race is my cousin."
+   ],
+   "answer": 3,
+   "note": "\"Who won the race\" describes the noun \"boy\". The other clauses are of reason, object and time."
+  },
+  {
+   "n": 5,
+   "section": "General English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Fill in the blank with the correct pronoun.\nThis is a secret between you and —.",
+   "options": [
+    "I",
+    "me",
+    "mine",
+    "myself"
+   ],
+   "answer": 1,
+   "note": "\"Between\" is a preposition, so it takes the object form: between you and me."
+  },
+  {
+   "n": 6,
+   "section": "General English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "What type of pronoun is the underlined word?\n[u]Somebody[/u] has left a bag at the gate.",
+   "options": [
+    "Demonstrative pronoun",
+    "Reflexive pronoun",
+    "Relative pronoun",
+    "Indefinite pronoun"
+   ],
+   "answer": 3,
+   "note": "\"Somebody\" does not say which person, so it is indefinite, like anyone, nobody and everyone."
+  },
+  {
+   "n": 7,
+   "section": "General English",
+   "topic": "Spelling and Vocabulary",
+   "text": "Choose the correct pair of words to complete the sentence.\nThe — of our school never gave up a single —.",
+   "options": [
+    "principal / principle",
+    "principle / principle",
+    "principal / principal",
+    "principle / principal"
+   ],
+   "answer": 0,
+   "note": "Principal is the head of a school. Principle is a rule or belief."
+  },
+  {
+   "n": 8,
+   "section": "General English",
+   "topic": "Spelling and Vocabulary",
+   "text": "Choose the correct pair of words to complete the sentence.\nThe guard locked the — at night, and the shopkeeper went home after he could — nothing more.",
+   "options": [
+    "cell / cell",
+    "sell / cell",
+    "sell / sell",
+    "cell / sell"
+   ],
+   "answer": 3,
+   "note": "A cell is a small room in a prison. To sell is to give something for money."
+  },
+  {
+   "n": 9,
+   "section": "General English",
+   "topic": "Spelling and Vocabulary",
+   "text": "Which one word fits both sentences?\ni. Please — the door behind you.\nii. Our house is — to the bus stop.",
+   "options": [
+    "shut",
+    "near",
+    "lock",
+    "close"
+   ],
+   "answer": 3,
+   "note": "\"Close\" is a homonym: as a verb it means shut, as an adjective it means near."
+  },
+  {
+   "n": 10,
+   "section": "General English",
+   "topic": "Tenses",
+   "text": "Fill in the blank with the correct form of the verb.\nBy the time we reached the station, the train —.",
+   "options": [
+    "will leave",
+    "has left",
+    "had left",
+    "leaves"
+   ],
+   "answer": 2,
+   "note": "Of two past actions, the earlier one takes the past perfect: the train had left before we reached."
+  },
+  {
+   "n": 11,
+   "section": "General English",
+   "topic": "Tenses",
+   "text": "Fill in the blank with the correct form of the verb.\nShe — in this school since 2019.",
+   "options": [
+    "is teaching",
+    "has been teaching",
+    "teaches",
+    "was teaching"
+   ],
+   "answer": 1,
+   "note": "An action that began in the past and still goes on takes the present perfect continuous with \"since\"."
+  },
+  {
+   "n": 12,
+   "section": "General English",
+   "topic": "Tenses",
+   "text": "The sentence is broken into four parts. Find the part with an error.\n(A) If it will rain tomorrow, / (B) the match / (C) will be played / (D) on Monday.",
+   "options": [
+    "Part A",
+    "Part B",
+    "Part C",
+    "Part D"
+   ],
+   "answer": 0,
+   "note": "After \"if\", the future is shown by the simple present: If it rains tomorrow."
+  },
+  {
+   "n": 13,
+   "section": "General English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Identify the sentence with correct punctuation.",
+   "options": [
+    "\"Where are you going\"? asked the guard.",
+    "\"Where are you going\" asked the guard.",
+    "\"Where are you going,\" asked the guard?",
+    "\"Where are you going?\" asked the guard."
+   ],
+   "answer": 3,
+   "note": "The question mark belongs to the spoken words, so it stays inside the quotation marks."
+  },
+  {
+   "n": 14,
+   "section": "General English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Which sentence uses the apostrophe (') correctly?",
+   "options": [
+    "The boys' hostel has sixty beds, and it's gate closes at ten.",
+    "The boys' hostel has sixty beds, and its gate closes at ten.",
+    "The boys hostel has sixty beds, and it's gate closes at ten.",
+    "The boys hostel' has sixty beds, and its gate closes at ten."
+   ],
+   "answer": 1,
+   "note": "Many boys own the hostel: boys'. \"Its\" shows belonging; \"it's\" means \"it is\"."
+  },
+  {
+   "n": 15,
+   "section": "General English",
+   "topic": "Synonyms and Antonyms",
+   "text": "Select the synonym of the word:\nReluctant",
+   "options": [
+    "Regular",
+    "Fearless",
+    "Unwilling",
+    "Eager"
+   ],
+   "answer": 2,
+   "note": "Reluctant means not wanting to do something. Eager is its opposite."
+  },
+  {
+   "n": 16,
+   "section": "General English",
+   "topic": "Synonyms and Antonyms",
+   "text": "Select the synonym of the word:\nVigilant",
+   "options": [
+    "Watchful",
+    "Tired",
+    "Violent",
+    "Noisy"
+   ],
+   "answer": 0,
+   "note": "A vigilant guard stays alert and watches for danger."
+  },
+  {
+   "n": 17,
+   "section": "General English",
+   "topic": "Synonyms and Antonyms",
+   "text": "Select the antonym of the word:\nScarce",
+   "options": [
+    "Plentiful",
+    "Rare",
+    "Costly",
+    "Frightened"
+   ],
+   "answer": 0,
+   "note": "Scarce means in short supply, so its opposite is plentiful. Rare is close to a synonym."
+  },
+  {
+   "n": 18,
+   "section": "General English",
+   "topic": "Synonyms and Antonyms",
+   "text": "Select the antonym of the word:\nConceal",
+   "options": [
+    "Protect",
+    "Reveal",
+    "Hide",
+    "Cancel"
+   ],
+   "answer": 1,
+   "note": "To conceal is to hide; to reveal is to show or make known."
+  },
+  {
+   "n": 19,
+   "section": "General English",
+   "topic": "Analogy and Classification",
+   "text": "Select the related word from the given options:\nPrisoner : Jail :: Patient : ?",
+   "options": [
+    "Doctor",
+    "Disease",
+    "Medicine",
+    "Hospital"
+   ],
+   "answer": 3,
+   "note": "The second word is the place where the first person is kept."
+  },
+  {
+   "n": 20,
+   "section": "General English",
+   "topic": "Analogy and Classification",
+   "text": "Select the related word from the given options:\nAuthor : Book :: Sculptor : ?",
+   "options": [
+    "Museum",
+    "Statue",
+    "Painting",
+    "Chisel"
+   ],
+   "answer": 1,
+   "note": "The second word is what the first person makes. A chisel is only the sculptor's tool."
+  },
+  {
+   "n": 21,
+   "section": "General English",
+   "topic": "Idioms, Phrases and One-word Substitution",
+   "text": "Choose the meaning of the given idiom:\nTo turn a deaf ear",
+   "options": [
+    "To listen carefully",
+    "To speak loudly",
+    "To lose one's hearing",
+    "To refuse to listen"
+   ],
+   "answer": 3,
+   "note": "Example: He turned a deaf ear to every warning."
+  },
+  {
+   "n": 22,
+   "section": "General English",
+   "topic": "Idioms, Phrases and One-word Substitution",
+   "text": "Choose the meaning of the given idiom:\nOnce in a blue moon",
+   "options": [
+    "All of a sudden",
+    "Very rarely",
+    "Every month",
+    "Late at night"
+   ],
+   "answer": 1,
+   "note": "A \"blue moon\", a second full moon in one month, comes only once in two or three years."
+  },
+  {
+   "n": 23,
+   "section": "General English",
+   "topic": "Idioms, Phrases and One-word Substitution",
+   "text": "Fill in the blank with a suitable phrasal verb.\nThe match was — because of heavy snow.",
+   "options": [
+    "called up",
+    "called off",
+    "called for",
+    "called on"
+   ],
+   "answer": 1,
+   "note": "To call off is to cancel. To call on is to visit, and to call for is to demand."
+  },
+  {
+   "n": 24,
+   "section": "General English",
+   "topic": "Prepositions and Conjunctions",
+   "text": "Fill in the blank with a suitable preposition.\nThe accused was found guilty — theft.",
+   "options": [
+    "for",
+    "with",
+    "of",
+    "at"
+   ],
+   "answer": 2,
+   "note": "The fixed phrase is \"guilty of\" something."
+  },
+  {
+   "n": 25,
+   "section": "General English",
+   "topic": "Prepositions and Conjunctions",
+   "text": "Fill in the blanks with suitable prepositions.\nHe has been absent — Monday, and the teacher is angry — him.",
+   "options": [
+    "since / with",
+    "since / on",
+    "for / with",
+    "for / on"
+   ],
+   "answer": 0,
+   "note": "\"Since\" goes with a point of time (Monday), \"for\" with a length of time. We are angry with a person."
+  },
+  {
+   "n": 26,
+   "section": "General Knowledge and Current Affairs (India)",
+   "topic": "Indian History",
+   "text": "In which year was the Quit India Movement launched?",
+   "options": [
+    "1930",
+    "1940",
+    "1942",
+    "1945"
+   ],
+   "answer": 2,
+   "note": "Gandhiji launched it in Bombay on 8 August 1942 with the call \"Do or Die\"."
+  },
+  {
+   "n": 27,
+   "section": "General Knowledge and Current Affairs (India)",
+   "topic": "Indian History",
+   "text": "Who gave the slogan \"Jai Jawan, Jai Kisan\"?",
+   "options": [
+    "Lal Bahadur Shastri",
+    "Jawaharlal Nehru",
+    "Sardar Patel",
+    "Subhas Chandra Bose"
+   ],
+   "answer": 0,
+   "note": "Prime Minister Shastri gave it in 1965, during the war with Pakistan and a food shortage."
+  },
+  {
+   "n": 28,
+   "section": "General Knowledge and Current Affairs (India)",
+   "topic": "Indian History",
+   "text": "In which city did the Jallianwala Bagh massacre take place on 13 April 1919?",
+   "options": [
+    "Amritsar",
+    "Lahore",
+    "Delhi",
+    "Ludhiana"
+   ],
+   "answer": 0,
+   "note": "General Dyer's troops fired on a peaceful crowd on Baisakhi day."
+  },
+  {
+   "n": 29,
+   "section": "General Knowledge and Current Affairs (India)",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Who was the first person to walk on the Moon?",
+   "options": [
+    "Yuri Gagarin",
+    "Neil Armstrong",
+    "Rakesh Sharma",
+    "Buzz Aldrin"
+   ],
+   "answer": 1,
+   "note": "Armstrong stepped out in July 1969; Aldrin followed him. Gagarin was the first person in space."
+  },
+  {
+   "n": 30,
+   "section": "General Knowledge and Current Affairs (India)",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "Which team did India beat in the final of the ICC Women's Cricket World Cup 2025?",
+   "options": [
+    "Australia",
+    "South Africa",
+    "New Zealand",
+    "England"
+   ],
+   "answer": 1,
+   "note": "India won its first Women's World Cup in Navi Mumbai on 2 November 2025."
+  },
+  {
+   "n": 31,
+   "section": "General Knowledge and Current Affairs (India)",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Who wrote \"The Discovery of India\"?",
+   "options": [
+    "Maulana Abul Kalam Azad",
+    "Jawaharlal Nehru",
+    "Mahatma Gandhi",
+    "Rabindranath Tagore"
+   ],
+   "answer": 1,
+   "note": "Nehru wrote it in Ahmednagar Fort jail between 1942 and 1945."
+  },
+  {
+   "n": 32,
+   "section": "General Knowledge and Current Affairs (India)",
+   "topic": "Static GK and Miscellaneous",
+   "text": "\"Wings of Fire\" is the autobiography of",
+   "options": [
+    "C.V. Raman",
+    "Homi J. Bhabha",
+    "A.P.J. Abdul Kalam",
+    "Vikram Sarabhai"
+   ],
+   "answer": 2,
+   "note": "Kalam, a rocket scientist, became President of India in 2002."
+  },
+  {
+   "n": 33,
+   "section": "General Knowledge and Current Affairs (India)",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Who started the Marathi newspaper \"Kesari\"?",
+   "options": [
+    "Bal Gangadhar Tilak",
+    "Lala Lajpat Rai",
+    "Raja Ram Mohan Roy",
+    "Gopal Krishna Gokhale"
+   ],
+   "answer": 0,
+   "note": "Tilak started Kesari in 1881. He also ran the English paper \"The Mahratta\"."
+  },
+  {
+   "n": 34,
+   "section": "General Knowledge and Current Affairs (India)",
+   "topic": "Static GK and Miscellaneous",
+   "text": "In which state is the Konark Sun Temple?",
+   "options": [
+    "Odisha",
+    "Tamil Nadu",
+    "Madhya Pradesh",
+    "Gujarat"
+   ],
+   "answer": 0,
+   "note": "The 13th-century temple is built like a huge chariot of the Sun and is a World Heritage Site."
+  },
+  {
+   "n": 35,
+   "section": "General Knowledge and Current Affairs (India)",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Konkani is the official language of which state?",
+   "options": [
+    "Goa",
+    "Kerala",
+    "Sikkim",
+    "Assam"
+   ],
+   "answer": 0,
+   "note": "Konkani became Goa's official language in 1987."
+  },
+  {
+   "n": 36,
+   "section": "General Knowledge and Current Affairs (India)",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Which of the following pairs of country and currency is correct?",
+   "options": [
+    "Thailand – Yuan",
+    "Nepal – Ringgit",
+    "Bhutan – Dinar",
+    "Bangladesh – Taka"
+   ],
+   "answer": 3,
+   "note": "Nepal uses the rupee, Thailand the baht and Bhutan the ngultrum."
+  },
+  {
+   "n": 37,
+   "section": "General Knowledge and Current Affairs (India)",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Where is the headquarters of the World Health Organization (WHO)?",
+   "options": [
+    "Paris",
+    "New York",
+    "Vienna",
+    "Geneva"
+   ],
+   "answer": 3,
+   "note": "WHO is in Geneva, Switzerland. New York has the main UN headquarters and Paris has UNESCO."
+  },
+  {
+   "n": 38,
+   "section": "General Knowledge and Current Affairs (India)",
+   "topic": "Static GK and Miscellaneous",
+   "text": "In which city is the SAARC Secretariat?",
+   "options": [
+    "Dhaka",
+    "Colombo",
+    "New Delhi",
+    "Kathmandu"
+   ],
+   "answer": 3,
+   "note": "The secretariat has been in Kathmandu, Nepal, since 1987. SAARC itself was founded in Dhaka in 1985."
+  },
+  {
+   "n": 39,
+   "section": "General Knowledge and Current Affairs (India)",
+   "topic": "Static GK and Miscellaneous",
+   "text": "In which city is the ASEAN Secretariat?",
+   "options": [
+    "Manila",
+    "Jakarta",
+    "Bangkok",
+    "Kuala Lumpur"
+   ],
+   "answer": 1,
+   "note": "ASEAN was founded in Bangkok in 1967, but its secretariat is in Jakarta, Indonesia."
+  },
+  {
+   "n": 40,
+   "section": "General Knowledge and Current Affairs (India)",
+   "topic": "General Science",
+   "text": "Night blindness is caused by the lack of which vitamin?",
+   "options": [
+    "Vitamin A",
+    "Vitamin B12",
+    "Vitamin C",
+    "Vitamin D"
+   ],
+   "answer": 0,
+   "note": "Lack of vitamin C causes scurvy and lack of vitamin D causes rickets."
+  },
+  {
+   "n": 41,
+   "section": "General Knowledge and Current Affairs (India)",
+   "topic": "General Science",
+   "text": "What does iron need in order to rust?",
+   "options": [
+    "Only oxygen",
+    "Only water",
+    "Oxygen and water",
+    "Nitrogen and water"
+   ],
+   "answer": 2,
+   "note": "Rust forms only when both are present, so paint and oil stop it by keeping them away."
+  },
+  {
+   "n": 42,
+   "section": "General Knowledge and Current Affairs (India)",
+   "topic": "General Science",
+   "text": "Through which of the following does sound travel fastest?",
+   "options": [
+    "Steel",
+    "Water",
+    "Vacuum",
+    "Air"
+   ],
+   "answer": 0,
+   "note": "Sound is fastest in solids, slower in liquids and slowest in gases. It can't travel through a vacuum."
+  },
+  {
+   "n": 43,
+   "section": "General Knowledge and Current Affairs (India)",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "Which is India's highest gallantry award given in wartime?",
+   "options": [
+    "Maha Vir Chakra",
+    "Ashok Chakra",
+    "Param Vir Chakra",
+    "Kirti Chakra"
+   ],
+   "answer": 2,
+   "note": "The Ashok Chakra is the highest award for bravery in peacetime."
+  },
+  {
+   "n": 44,
+   "section": "General Knowledge and Current Affairs (India)",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "In which event did Neeraj Chopra win the gold medal at the Tokyo Olympics?",
+   "options": [
+    "Shot put",
+    "Javelin throw",
+    "Long jump",
+    "Wrestling"
+   ],
+   "answer": 1,
+   "note": "It was India's first Olympic gold in athletics, won on 7 August 2021."
+  },
+  {
+   "n": 45,
+   "section": "General Knowledge and Current Affairs (India)",
+   "topic": "Indian Geography",
+   "text": "Black soil is best suited for which crop?",
+   "options": [
+    "Coffee",
+    "Jute",
+    "Cotton",
+    "Tea"
+   ],
+   "answer": 2,
+   "note": "Black soil holds water well. It is also called regur or black cotton soil."
+  },
+  {
+   "n": 46,
+   "section": "General Knowledge and Current Affairs (India)",
+   "topic": "Indian Geography",
+   "text": "Which river is known as the \"Dakshin Ganga\"?",
+   "options": [
+    "Krishna",
+    "Kaveri",
+    "Godavari",
+    "Narmada"
+   ],
+   "answer": 2,
+   "note": "The Godavari is the longest river of peninsular India. It rises near Nashik in Maharashtra."
+  },
+  {
+   "n": 47,
+   "section": "General Knowledge and Current Affairs (India)",
+   "topic": "Indian Polity and Constitution",
+   "text": "Which Article of the Constitution lists the Fundamental Duties?",
+   "options": [
+    "Article 14",
+    "Article 21",
+    "Article 32",
+    "Article 51A"
+   ],
+   "answer": 3,
+   "note": "They were added by the 42nd Amendment in 1976. There are 11 duties now."
+  },
+  {
+   "n": 48,
+   "section": "General Knowledge and Current Affairs (India)",
+   "topic": "Indian Polity and Constitution",
+   "text": "What is the minimum age to become a member of the Lok Sabha?",
+   "options": [
+    "18 years",
+    "21 years",
+    "25 years",
+    "30 years"
+   ],
+   "answer": 2,
+   "note": "It is 25 for the Lok Sabha and 30 for the Rajya Sabha. The age to vote is 18."
+  },
+  {
+   "n": 49,
+   "section": "General Knowledge and Current Affairs (India)",
+   "topic": "Indian Economy",
+   "text": "From which date did the Goods and Services Tax (GST) come into force in India?",
+   "options": [
+    "1 April 2016",
+    "8 November 2016",
+    "1 July 2017",
+    "1 April 2018"
+   ],
+   "answer": 2,
+   "note": "GST replaced many central and state taxes. 8 November 2016 was the day of demonetisation."
+  },
+  {
+   "n": 50,
+   "section": "General Knowledge and Current Affairs (India)",
+   "topic": "Indian Economy",
+   "text": "What is the main aim of the Pradhan Mantri Jan Dhan Yojana?",
+   "options": [
+    "A gas connection for poor families",
+    "Crop insurance for farmers",
+    "A bank account for every household",
+    "Houses for the homeless"
+   ],
+   "answer": 2,
+   "note": "It began in August 2014. Gas connections come under the Ujjwala Yojana and crops under the Fasal Bima Yojana."
+  },
+  {
+   "n": 51,
+   "section": "General Knowledge of J&K",
+   "topic": "History and Culture of J&K",
+   "text": "Under the Treaty of Amritsar of 1846, the British handed over Kashmir to",
+   "options": [
+    "Ranjit Singh",
+    "Gulab Singh",
+    "Hari Singh",
+    "Pratap Singh"
+   ],
+   "answer": 1,
+   "note": "Gulab Singh paid 75 lakh Nanakshahi rupees and became the first Dogra Maharaja of Jammu and Kashmir."
+  },
+  {
+   "n": 52,
+   "section": "General Knowledge of J&K",
+   "topic": "History and Culture of J&K",
+   "text": "On which date did Maharaja Hari Singh sign the Instrument of Accession to India?",
+   "options": [
+    "15 August 1947",
+    "26 October 1947",
+    "26 January 1950",
+    "17 November 1956"
+   ],
+   "answer": 1,
+   "note": "Indian troops landed in Srinagar the next day, 27 October. 17 November 1956 is when the J&K Constitution was adopted."
+  },
+  {
+   "n": 53,
+   "section": "General Knowledge of J&K",
+   "topic": "Geography and Economy of J&K",
+   "text": "Which of the following power projects is NOT on the Chenab?",
+   "options": [
+    "Uri",
+    "Dulhasti",
+    "Salal",
+    "Baglihar"
+   ],
+   "answer": 0,
+   "note": "Uri is on the Jhelum in Baramulla district. The other three are on the Chenab."
+  },
+  {
+   "n": 54,
+   "section": "General Knowledge of J&K",
+   "topic": "Rivers of J&K",
+   "text": "The Jhelum rises from a spring at",
+   "options": [
+    "Verinag",
+    "Sheshnag",
+    "Mansar",
+    "Kokernag"
+   ],
+   "answer": 0,
+   "note": "Verinag is in Anantnag district, at the foot of the Pir Panjal."
+  },
+  {
+   "n": 55,
+   "section": "General Knowledge of J&K",
+   "topic": "Geography and Economy of J&K",
+   "text": "Pampore, famous for its saffron fields, is in which district?",
+   "options": [
+    "Anantnag",
+    "Pulwama",
+    "Budgam",
+    "Baramulla"
+   ],
+   "answer": 1,
+   "note": "Saffron grows on the dry raised fields called karewas. The flowers are picked in October and November."
+  },
+  {
+   "n": 56,
+   "section": "General Knowledge of J&K",
+   "topic": "Geography and Economy of J&K",
+   "text": "The Tulip Garden in Srinagar lies at the foot of which hills?",
+   "options": [
+    "Shivalik",
+    "Shamsabari",
+    "Karakoram",
+    "Zabarwan"
+   ],
+   "answer": 3,
+   "note": "The Indira Gandhi Memorial Tulip Garden looks over Dal Lake. It opened in 2007."
+  },
+  {
+   "n": 57,
+   "section": "General Knowledge of J&K",
+   "topic": "History and Culture of J&K",
+   "text": "The Martand Sun Temple near Mattan was built by",
+   "options": [
+    "Ashoka",
+    "Avantivarman",
+    "Zain-ul-Abidin",
+    "Lalitaditya Muktapida"
+   ],
+   "answer": 3,
+   "note": "Lalitaditya of the Karkota dynasty built it in the 8th century. Avantivarman built the temples at Awantipora."
+  },
+  {
+   "n": 58,
+   "section": "General Knowledge of J&K",
+   "topic": "J&K Polity and Reorganisation",
+   "text": "Under the RTI Act, 2005, within how many days must an ordinary request be answered?",
+   "options": [
+    "15 days",
+    "30 days",
+    "45 days",
+    "60 days"
+   ],
+   "answer": 1,
+   "note": "The limit is 48 hours when it concerns a person's life or liberty. The central Act has applied in J&K since 31 October 2019."
+  },
+  {
+   "n": 59,
+   "section": "General Knowledge of J&K",
+   "topic": "Rivers of J&K",
+   "text": "Which body helped India and Pakistan reach the Indus Waters Treaty of 1960?",
+   "options": [
+    "SAARC",
+    "International Monetary Fund",
+    "World Bank",
+    "International Court of Justice"
+   ],
+   "answer": 2,
+   "note": "Nehru and Ayub Khan signed it in Karachi on 19 September 1960. SAARC did not exist until 1985."
+  },
+  {
+   "n": 60,
+   "section": "General Knowledge of J&K",
+   "topic": "Geography and Economy of J&K",
+   "text": "The Chenab Rail Bridge, opened in June 2025, is in which district?",
+   "options": [
+    "Kishtwar",
+    "Ramban",
+    "Doda",
+    "Reasi"
+   ],
+   "answer": 3,
+   "note": "It stands 359 metres above the river, the highest railway arch bridge in the world."
+  },
+  {
+   "n": 61,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "LCM and HCF",
+   "text": "Three bells ring every 12, 15 and 18 minutes. They ring together at 9 a.m. When will they next ring together?",
+   "options": [
+    "11 a.m.",
+    "11.30 a.m.",
+    "12 noon",
+    "1 p.m."
+   ],
+   "answer": 2,
+   "note": "The LCM of 12, 15 and 18 is 180 minutes, which is 3 hours."
+  },
+  {
+   "n": 62,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Percentage",
+   "text": "A village has 4,500 voters. 60% of them voted, and 40% of those who voted were women. How many women voted?",
+   "options": [
+    "1,080",
+    "1,200",
+    "1,620",
+    "1,800"
+   ],
+   "answer": 0,
+   "note": "60% of 4,500 = 2,700. 40% of 2,700 = 1,080."
+  },
+  {
+   "n": 63,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Percentage",
+   "text": "The price of cooking oil rises by 25%. By what per cent must a family cut its use to spend the same as before?",
+   "options": [
+    "15%",
+    "20%",
+    "25%",
+    "30%"
+   ],
+   "answer": 1,
+   "note": "Take a price of 100, now 125. The cut is 25 out of 125, which is 20%."
+  },
+  {
+   "n": 64,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Average",
+   "text": "The average of five numbers is 36. When one number is removed, the average of the rest is 34. Which number was removed?",
+   "options": [
+    "36",
+    "38",
+    "40",
+    "44"
+   ],
+   "answer": 3,
+   "note": "5 × 36 = 180 and 4 × 34 = 136. The difference is 44."
+  },
+  {
+   "n": 65,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Average",
+   "text": "The average weight of 10 recruits rises by 1.5 kg when a new recruit replaces one who weighs 58 kg. What is the weight of the new recruit?",
+   "options": [
+    "68 kg",
+    "70 kg",
+    "73 kg",
+    "75 kg"
+   ],
+   "answer": 2,
+   "note": "The total rises by 10 × 1.5 = 15 kg, so the new recruit weighs 58 + 15 = 73 kg."
+  },
+  {
+   "n": 66,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Profit, Loss and Discount",
+   "text": "A shopkeeper sells a heater for Rs. 1,740 and gains 16%. What was the cost price?",
+   "options": [
+    "Rs. 1,380",
+    "Rs. 1,420",
+    "Rs. 1,460",
+    "Rs. 1,500"
+   ],
+   "answer": 3,
+   "note": "1,740 is 116% of the cost. 1,740 ÷ 1.16 = 1,500."
+  },
+  {
+   "n": 67,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Profit, Loss and Discount",
+   "text": "A jacket marked at Rs. 2,000 is sold with two discounts, 10% and then 5%. What is the selling price?",
+   "options": [
+    "Rs. 1,690",
+    "Rs. 1,700",
+    "Rs. 1,710",
+    "Rs. 1,750"
+   ],
+   "answer": 2,
+   "note": "2,000 less 10% is 1,800. 1,800 less 5% is 1,710. Two discounts are never simply added."
+  },
+  {
+   "n": 68,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Ratio and Proportion",
+   "text": "Rs. 1,260 is divided among A, B and C in the ratio 2 : 3 : 4. What is C's share?",
+   "options": [
+    "Rs. 280",
+    "Rs. 420",
+    "Rs. 560",
+    "Rs. 630"
+   ],
+   "answer": 2,
+   "note": "There are 9 parts of Rs. 140 each. C gets 4 × 140 = 560."
+  },
+  {
+   "n": 69,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Arithmetic and Word Problems",
+   "text": "At what rate of simple interest per year does a sum of money double in 8 years?",
+   "options": [
+    "12.5%",
+    "14%",
+    "15%",
+    "16%"
+   ],
+   "answer": 0,
+   "note": "The interest must equal the sum, so it earns 100% in 8 years: 100 ÷ 8 = 12.5."
+  },
+  {
+   "n": 70,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Time, Speed and Distance",
+   "text": "A train 150 metres long runs at 54 km/h. How long does it take to pass a pole?",
+   "options": [
+    "8 seconds",
+    "10 seconds",
+    "12 seconds",
+    "15 seconds"
+   ],
+   "answer": 1,
+   "note": "54 km/h = 54 × 5/18 = 15 m/s. 150 ÷ 15 = 10 seconds."
+  },
+  {
+   "n": 71,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Time, Speed and Distance",
+   "text": "A driver goes from Jammu to a town at 40 km/h and comes back by the same road at 60 km/h. What is the average speed for the whole journey?",
+   "options": [
+    "48 km/h",
+    "50 km/h",
+    "52 km/h",
+    "54 km/h"
+   ],
+   "answer": 0,
+   "note": "Take 120 km each way: 3 hours + 2 hours for 240 km, so 240 ÷ 5 = 48. It is not simply the middle, 50."
+  },
+  {
+   "n": 72,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Algebra and Equations",
+   "text": "If x + 1/x = 3, what is the value of x² + 1/x²?",
+   "options": [
+    "6",
+    "7",
+    "9",
+    "11"
+   ],
+   "answer": 1,
+   "note": "Square both sides: x² + 2 + 1/x² = 9, so the answer is 9 − 2 = 7."
+  },
+  {
+   "n": 73,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Algebra and Equations",
+   "text": "3 pens and 2 notebooks cost Rs. 95. 1 pen and 2 notebooks cost Rs. 65. What is the price of one pen?",
+   "options": [
+    "Rs. 10",
+    "Rs. 15",
+    "Rs. 20",
+    "Rs. 25"
+   ],
+   "answer": 1,
+   "note": "Subtract: 2 pens cost 95 − 65 = 30, so one pen costs Rs. 15."
+  },
+  {
+   "n": 74,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Mensuration and Geometry",
+   "text": "A rectangular field is 40 m long and 30 m wide. How much wire is needed to fence it with 3 rounds?",
+   "options": [
+    "140 m",
+    "280 m",
+    "420 m",
+    "1,200 m"
+   ],
+   "answer": 2,
+   "note": "One round is 2 × (40 + 30) = 140 m. Three rounds take 420 m. 1,200 is the area."
+  },
+  {
+   "n": 75,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Mensuration and Geometry",
+   "text": "The circumference of a circle is 44 cm. What is its area? (Take π = 22/7)",
+   "options": [
+    "77 sq cm",
+    "132 sq cm",
+    "144 sq cm",
+    "154 sq cm"
+   ],
+   "answer": 3,
+   "note": "2 × 22/7 × r = 44 gives r = 7. Area = 22/7 × 7 × 7 = 154."
+  },
+  {
+   "n": 76,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Mensuration and Geometry",
+   "text": "A pole 10√3 metres high casts a shadow 10 metres long. What is the angle of elevation of the Sun?",
+   "options": [
+    "30°",
+    "45°",
+    "60°",
+    "75°"
+   ],
+   "answer": 2,
+   "note": "tan of the angle = 10√3 ÷ 10 = √3, and tan 60° = √3."
+  },
+  {
+   "n": 77,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Number and Letter Series",
+   "text": "Which number will replace the question mark (?) in the series?\n4, 9, 19, 39, ?",
+   "options": [
+    "69",
+    "74",
+    "78",
+    "79"
+   ],
+   "answer": 3,
+   "note": "Each number is double the last one plus 1: 39 × 2 + 1 = 79."
+  },
+  {
+   "n": 78,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Number and Letter Series",
+   "text": "Which letter will replace the question mark (?) in the series?\nB, E, I, N, ?",
+   "options": [
+    "R",
+    "S",
+    "T",
+    "U"
+   ],
+   "answer": 2,
+   "note": "The jumps grow by one: +3, +4, +5, +6. N + 6 letters = T."
+  },
+  {
+   "n": 79,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Coding-decoding",
+   "text": "In a certain code, GUARD is written as HVBSE. How is WATCH written in that code?",
+   "options": [
+    "XBUDI",
+    "XBVDI",
+    "XBUCI",
+    "VZSBG"
+   ],
+   "answer": 0,
+   "note": "Each letter moves one step forward: W→X, A→B, T→U, C→D, H→I."
+  },
+  {
+   "n": 80,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Coding-decoding",
+   "text": "In a certain code, CAT is written as 24 and BAG as 10. How is DOG written in that code?",
+   "options": [
+    "22",
+    "24",
+    "26",
+    "28"
+   ],
+   "answer": 2,
+   "note": "Add the places in the alphabet: C3 + A1 + T20 = 24, B2 + A1 + G7 = 10, so D4 + O15 + G7 = 26."
+  },
+  {
+   "n": 81,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Direction Sense",
+   "text": "Bilal walks 6 km north, turns right and walks 8 km. How far is he from where he started, in a straight line?",
+   "options": [
+    "2 km",
+    "10 km",
+    "12 km",
+    "14 km"
+   ],
+   "answer": 1,
+   "note": "The two walks make a right angle: √(36 + 64) = √100 = 10."
+  },
+  {
+   "n": 82,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Direction Sense",
+   "text": "Sunita is facing east. She turns 90° clockwise and then 180°. Which direction is she facing now?",
+   "options": [
+    "North",
+    "East",
+    "South",
+    "West"
+   ],
+   "answer": 0,
+   "note": "East to south is 90° clockwise. A half turn from south is north."
+  },
+  {
+   "n": 83,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Blood Relations",
+   "text": "Pointing to a woman, Imran said, \"She is the only daughter of my mother's father.\" How is the woman related to Imran?",
+   "options": [
+    "Sister",
+    "Grandmother",
+    "Aunt",
+    "Mother"
+   ],
+   "answer": 3,
+   "note": "His mother's father has only one daughter, so she must be his mother herself."
+  },
+  {
+   "n": 84,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Logical and Analytical Reasoning",
+   "text": "Statements: All guards are trained. Some trained people are swimmers.\nConclusions: I. Some guards are swimmers. II. Some swimmers are trained.\nWhich conclusion follows?",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "answer": 1,
+   "note": "The trained swimmers may all be people who aren't guards, so I is not certain. II is the second statement read the other way."
+  },
+  {
+   "n": 85,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Logical and Analytical Reasoning",
+   "text": "Assertion (A): In December, nights are longer than days in Kashmir.\nReason (R): In December, the northern half of the Earth is tilted away from the Sun.",
+   "options": [
+    "Both A and R are true, and R explains A",
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "answer": 0,
+   "note": "The tilt away from the Sun gives the northern half shorter days in winter. The longest night is about 21 December."
+  },
+  {
+   "n": 86,
+   "section": "Basic Concepts of Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Which of the following loses its contents when the computer is switched off?",
+   "options": [
+    "Pen drive",
+    "Hard disk",
+    "ROM",
+    "RAM"
+   ],
+   "answer": 3,
+   "note": "RAM is volatile, or temporary, memory. The other three keep their data without power."
+  },
+  {
+   "n": 87,
+   "section": "Basic Concepts of Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Which of the following is the largest unit of storage?",
+   "options": [
+    "Megabyte",
+    "Kilobyte",
+    "Gigabyte",
+    "Terabyte"
+   ],
+   "answer": 3,
+   "note": "Going up: kilobyte, megabyte, gigabyte, terabyte."
+  },
+  {
+   "n": 88,
+   "section": "Basic Concepts of Computers",
+   "topic": "Cyber Security and Software",
+   "text": "Which of the following is system software?",
+   "options": [
+    "Windows 11",
+    "Google Chrome",
+    "MS Excel",
+    "MS Word"
+   ],
+   "answer": 0,
+   "note": "An operating system runs the computer itself. The other three are application software."
+  },
+  {
+   "n": 89,
+   "section": "Basic Concepts of Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Which of the following is an input device?",
+   "options": [
+    "Speaker",
+    "Printer",
+    "Scanner",
+    "Monitor"
+   ],
+   "answer": 2,
+   "note": "A scanner sends a page into the computer. The other three give output."
+  },
+  {
+   "n": 90,
+   "section": "Basic Concepts of Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Which of the following is an output device that draws large maps and building plans on paper?",
+   "options": [
+    "Plotter",
+    "Joystick",
+    "Light pen",
+    "Webcam"
+   ],
+   "answer": 0,
+   "note": "A plotter gives output on paper. The other three are input devices."
+  },
+  {
+   "n": 91,
+   "section": "Basic Concepts of Computers",
+   "topic": "Office Software and Shortcuts",
+   "text": "Which keyboard shortcut undoes the last action in MS Word?",
+   "options": [
+    "Ctrl + Z",
+    "Ctrl + Y",
+    "Ctrl + X",
+    "Ctrl + U"
+   ],
+   "answer": 0,
+   "note": "Ctrl + Y does the action again, Ctrl + X cuts and Ctrl + U underlines."
+  },
+  {
+   "n": 92,
+   "section": "Basic Concepts of Computers",
+   "topic": "Office Software and Shortcuts",
+   "text": "With which sign does a formula in MS Excel normally begin?",
+   "options": [
+    "=",
+    "&",
+    "#",
+    "%"
+   ],
+   "answer": 0,
+   "note": "Example: =A1+B1. Without the equals sign, Excel shows it as plain text."
+  },
+  {
+   "n": 93,
+   "section": "Basic Concepts of Computers",
+   "topic": "Office Software and Shortcuts",
+   "text": "In MS Excel, cells A1, A2 and A3 have the numbers 6, 12 and 15. What will =AVERAGE(A1:A3) show?",
+   "options": [
+    "6",
+    "11",
+    "12",
+    "33"
+   ],
+   "answer": 1,
+   "note": "(6 + 12 + 15) ÷ 3 = 33 ÷ 3 = 11. 33 is what SUM would show."
+  },
+  {
+   "n": 94,
+   "section": "Basic Concepts of Computers",
+   "topic": "Office Software and Shortcuts",
+   "text": "Which feature of MS Word prepares the same letter for many people, each with their own name and address?",
+   "options": [
+    "Track Changes",
+    "Mail Merge",
+    "Page Break",
+    "WordArt"
+   ],
+   "answer": 1,
+   "note": "Mail Merge joins one letter with a list of names and addresses."
+  },
+  {
+   "n": 95,
+   "section": "Basic Concepts of Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Which of the following stores data in flash memory?",
+   "options": [
+    "DVD",
+    "CD",
+    "Magnetic tape",
+    "Pen drive"
+   ],
+   "answer": 3,
+   "note": "CDs and DVDs are read with a laser, and tape stores data by magnetism."
+  },
+  {
+   "n": 96,
+   "section": "Basic Concepts of Computers",
+   "topic": "Cyber Security and Software",
+   "text": "Which of the following is NOT an operating system?",
+   "options": [
+    "Linux",
+    "Android",
+    "Firefox",
+    "macOS"
+   ],
+   "answer": 2,
+   "note": "Firefox is a web browser. It runs on top of an operating system."
+  },
+  {
+   "n": 97,
+   "section": "Basic Concepts of Computers",
+   "topic": "Cyber Security and Software",
+   "text": "An email that looks like it is from your bank asks for your password. What is this kind of fraud called?",
+   "options": [
+    "Phishing",
+    "Debugging",
+    "Buffering",
+    "Formatting"
+   ],
+   "answer": 0,
+   "note": "Banks never ask for a password, PIN or OTP by email, call or message."
+  },
+  {
+   "n": 98,
+   "section": "Basic Concepts of Computers",
+   "topic": "Cyber Security and Software",
+   "text": "Which of the following is the strongest password?",
+   "options": [
+    "qwertyuiop",
+    "1234567890",
+    "k7#Lm!92vQ",
+    "password123"
+   ],
+   "answer": 2,
+   "note": "A strong password is long and mixes letters, numbers and signs. The other three are among the first guesses."
+  },
+  {
+   "n": 99,
+   "section": "Basic Concepts of Computers",
+   "topic": "Internet and Networking",
+   "text": "In which box of an email do you put an address that the other receivers should not see?",
+   "options": [
+    "Subject",
+    "Cc",
+    "Bcc",
+    "To"
+   ],
+   "answer": 2,
+   "note": "Bcc means blind carbon copy. Everyone can see the addresses in To and Cc."
+  },
+  {
+   "n": 100,
+   "section": "Basic Concepts of Computers",
+   "topic": "Internet and Networking",
+   "text": "What does ISP stand for?",
+   "options": [
+    "Internal Service Protocol",
+    "Internet Security Program",
+    "Information Search Page",
+    "Internet Service Provider"
+   ],
+   "answer": 3,
+   "note": "An ISP is the company that gives you the internet connection, such as BSNL, Jio or Airtel."
+  }
+ ]
+}

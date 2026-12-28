@@ -116,7 +116,7 @@ export const liveExams: Record<string, LiveExam> = {
     title: "Warder (Prisons)",
     board: "JKSSB",
     posts: 288,
-    status: "Apply until 22 Jan 2027 · exam February–March 2027",
+    status: "Matric to 10+2 only, not graduates · apply until 22 Jan 2027 · exam February–March 2027",
     awaited: true,
   },
   "junior-stenographer": {

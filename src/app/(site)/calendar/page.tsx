@@ -6,8 +6,8 @@ import { TelegramNudge } from "@/components/TelegramNudge";
 import { buildMetadata, buildBreadcrumbJsonLd } from "@/lib/seo";
 import { PlanMonths } from "@/components/PlanMonths";
 import { PlanSearch } from "@/components/PlanSearch";
-import { annualCalendar, planEntries } from "@/content/annual-calendar";
-import { calendarEvents, todayIST, upcomingEvents } from "@/content/calendar";
+import { annualCalendar, planEntries, type PlanEntry } from "@/content/annual-calendar";
+import { calendarEvents, relativeDay, todayIST, upcomingEvents } from "@/content/calendar";
 import { resultName, resultSheets, resultState } from "@/content/results";
 import { liveExams } from "@/config/exams";
 import { siteConfig } from "@/config/site";
@@ -34,6 +34,22 @@ const CALENDAR_2027_FAQS = [
   { q: "When is the JKSSB Junior Assistant exam?", a: "The written exam is planned for November–December 2027 and the skill test for January 2028. Applications for the 409 posts (Advertisement 13 of 2026) are open from 5 January to 3 February 2027." },
   { q: "When are the Junior Engineer (Civil) and (Mechanical) exams?", a: "Both are planned for May–June 2027." },
 ];
+
+/** Dated events for the search box, ahead of JKSSB's yearly plan: the exam three days away comes first. */
+function confirmedEntries(events: ReturnType<typeof upcomingEvents>): PlanEntry[] {
+  return events.map((e) => {
+    const police = /constable|sub-inspector/i.test(e.title) ? "jkp jk police home department" : "";
+    const short = `${/sub-inspector/i.test(e.title) ? "si jkpsi" : ""} ${/junior engineer/i.test(e.title) ? "je" : ""} ${/junior assistant/i.test(e.title) ? "ja" : ""}`;
+    return {
+      name: e.title,
+      when: new Date(e.date).toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Kolkata" }),
+      stage: relativeDay(e.date),
+      detail: e.note ?? "",
+      href: e.href,
+      text: `${e.title} ${e.note ?? ""} jkssb ${police} ${short}`.toLowerCase(),
+    };
+  });
+}
 
 export default function CalendarPage() {
   const breadcrumbItems = [{ name: "Calendar", path: "/calendar" }];
@@ -114,7 +130,7 @@ export default function CalendarPage() {
 
       {out && periods.length > 0 && (
         <Section title="Month by month" className="!mt-7">
-          <PlanSearch entries={planEntries()}>
+          <PlanSearch entries={[...confirmedEntries(upcoming), ...planEntries()]}>
             <PlanMonths periods={periods} />
           </PlanSearch>
           {pdf && (

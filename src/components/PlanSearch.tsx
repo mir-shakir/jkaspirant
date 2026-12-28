@@ -16,6 +16,8 @@ export function PlanSearch({ entries, children }: { entries: PlanEntry[]; childr
         const text = ` ${e.text.replace(/[^a-z0-9]+/g, " ")}`;
         return words.every((w) => text.includes(` ${w}`));
       })
+        // "warder": the Warder rows before "X-Ray Technician, Driver, Warder Driver". The rest keep their order.
+        .sort((a, b) => Number(b.name.toLowerCase().startsWith(words[0])) - Number(a.name.toLowerCase().startsWith(words[0])))
     : [];
 
   return (

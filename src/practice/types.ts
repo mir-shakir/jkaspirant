@@ -58,6 +58,14 @@ export type Paper = {
   note?: string;
   /** A test put together from questions of other official papers (scripts/practice-mocks.mjs), not a paper itself. */
   mock?: boolean;
+  /** A mock test of new questions written by us, on a published syllabus. Words for its page. */
+  written?: {
+    /** What the questions follow, e.g. "JKSSB's JK Police Constable syllabus". */
+    syllabus: string;
+    /** For "Which exam is this useful for?". */
+    why: string;
+    keywords: string[];
+  };
   cutoffs: CutoffSource[];
   questions: Question[];
 };
