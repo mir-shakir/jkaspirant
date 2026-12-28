@@ -245,7 +245,7 @@ export default async function ExamOverviewPage({ params }: PageProps) {
             {sections.dates > 0 && <Row href={`/exams/${exam.slug}/important-dates`} title="Important dates" sub={plural(sections.dates, "date")} />}
             {!examAhead &&
               practice.map((pp) => (
-                <Row key={pp.slug} href={`/practice/${pp.slug}`} title={`Practice test: ${paperName(pp)}`} sub="The official paper as a timed test, with answers" />
+                <Row key={pp.slug} href={`/practice/${pp.slug}`} title={`Practice test: ${paperName(pp)}`} sub={pp.mock ? "Timed test with answers" : "The official paper as a timed test, with answers"} />
               ))}
           </GroupList>
         </Section>

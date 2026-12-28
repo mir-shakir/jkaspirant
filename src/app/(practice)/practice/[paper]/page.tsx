@@ -40,6 +40,13 @@ const heldLong = (iso: string) => new Date(iso).toLocaleDateString("en-IN", { da
 export function generateMetadata({ params }: { params: { paper: string } }): Metadata {
   const p = getPaper(params.paper);
   if (!p) return {};
+  if (p.written)
+    return buildMetadata({
+      title: `${p.title}: ${p.questions.length} Questions with Answers, Free`,
+      description: `Free ${p.title.replace(/^JKSSB /, "")}: ${p.questions.length} new questions, ${fmtDuration(p.durationMin)}, −${p.negative} for a wrong answer, on ${p.written.syllabus}. Every answer explained. Pause any time, detailed report at the end.`,
+      canonicalPath: `/practice/${p.slug}`,
+      keywords: p.written.keywords,
+    });
   if (p.mock)
     return buildMetadata({
       title: `${p.title}: 120 Questions with Answers, Free`,
@@ -82,7 +89,7 @@ export default function PaperPage({ params }: { params: { paper: string } }) {
   const faqs = [
     {
       q: `Where are the answers from?`,
-      a: p.mock ? `Every question was asked by JKSSB in ${fromPapers.join(", ")}, and the answers follow JKSSB's final keys. The source is shown under each question.` : `From JKSSB's provisional answer key (${heldLong(p.heldOn)}) with the changes made in the final answer key after objections. Both are linked below.${
+      a: p.written ? "The questions are new, written for this test. Each answer was worked out or checked twice, and has a short explanation." : p.mock ? `Every question was asked by JKSSB in ${fromPapers.join(", ")}, and the answers follow JKSSB's final keys. The source is shown under each question.` : `From JKSSB's provisional answer key (${heldLong(p.heldOn)}) with the changes made in the final answer key after objections. Both are linked below.${
         corrected.length
           ? ` Where JKSSB's key is plainly wrong we give the correct answer instead (question${corrected.length > 1 ? "s" : ""} ${corrected.join(", ")}), so your score here can differ by a mark or two from the official marking.`
           : ""
@@ -94,7 +101,7 @@ export default function PaperPage({ params }: { params: { paper: string } }) {
     },
     ...(omLine ? [{ q: `What was the ${p.year} cut-off?`, a: `Open merit: ${omLine}, out of ${p.questions.length}. Your score card compares your marks with every category.` }] : []),
   ];
-  if (exams.length) faqs.splice(1, 0, { q: "Which exam is this paper useful for?", a: `${exams.map((e) => e.title).join(", ")}. ${p.mock ? "It follows the syllabus JKSSB used for its 2025 MTS exam; the Class-IV syllabus isn't published yet." : p.forExams.includes("class-iv-mts") ? "JKSSB hasn't published the Class-IV syllabus yet; this is an official paper of a similar level." : "It is an official JKSSB paper for the same kind of post."}` });
+  if (exams.length) faqs.splice(1, 0, { q: "Which exam is this paper useful for?", a: `${exams.map((e) => e.title).join(", ")}. ${p.written ? p.written.why : p.mock ? "It follows the syllabus JKSSB used for its 2025 MTS exam; the Class-IV syllabus isn't published yet." : p.forExams.includes("class-iv-mts") ? "JKSSB hasn't published the Class-IV syllabus yet; this is an official paper of a similar level." : "It is an official JKSSB paper for the same kind of post."}` });
   const jsonLd = [
     buildBreadcrumbJsonLd(breadcrumbItems),
     {
@@ -131,7 +138,7 @@ export default function PaperPage({ params }: { params: { paper: string } }) {
       <PageHeader
         kicker={p.mock ? "JKSSB · mock test" : `JKSSB · held ${heldLong(p.heldOn)}`}
         title={p.mock ? p.title : `${paperName(p)} question paper with answers`}
-        lede={p.mock ? `${p.questions.length} questions in the pattern of JKSSB's latest MTS syllabus: ${p.sections.map(([n, c]) => `${n} ${c}`).join(", ")}. All of them were asked in real JKSSB papers, none in our other Class-IV tests.` : `${p.post}. ${p.note ? `${p.questions.length}` : `All ${p.questions.length}`} questions (Series ${p.series}), answers checked against JKSSB's final answer key.${p.note ? ` ${p.note}` : ""}`}
+        lede={p.written ? `${p.questions.length} new questions on ${p.written.syllabus}: ${p.sections.map(([n, c]) => `${n.replace("General Knowledge", "GK")} ${c}`).join(", ")}. Every answer comes with a short explanation.` : p.mock ? `${p.questions.length} questions in the pattern of JKSSB's latest MTS syllabus: ${p.sections.map(([n, c]) => `${n} ${c}`).join(", ")}. All of them were asked in real JKSSB papers, none in our other Class-IV tests.` : `${p.post}. ${p.note ? `${p.questions.length}` : `All ${p.questions.length}`} questions (Series ${p.series}), answers checked against JKSSB's final answer key.${p.note ? ` ${p.note}` : ""}`}
       />
 
       <TestBar slug={p.slug} watch="start-test" />

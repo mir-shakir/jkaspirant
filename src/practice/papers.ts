@@ -18,6 +18,7 @@ import fieldForest2026 from "./data/jkssb-field-assistant-forest-2026.json";
 import driver2026 from "./data/jkssb-driver-2026.json";
 import classIvMock1 from "./data/jkssb-class-iv-mock-1.json";
 import classIvMock2 from "./data/jkssb-class-iv-mock-2.json";
+import warderMock1 from "./data/jkssb-warder-mock-1.json";
 import matric2023 from "./data/jkssb-matric-level-2023.json";
 import matric19May2024 from "./data/jkssb-matric-level-19-may-2024.json";
 import matric23May2024 from "./data/jkssb-matric-level-23-may-2024.json";
@@ -272,6 +273,27 @@ export const papers: Paper[] = [
     group: "Driver",
     cutoffs: [],
     questions: driver2026.questions as Question[],
+  },
+  {
+    slug: "jkssb-warder-mock-test-1",
+    searchName: "JKSSB Warder Mock Test 1",
+    title: "JKSSB Warder Mock Test 1",
+    post: "Warder (Prisons)",
+    year: 2027,
+    heldOn: "2026-12-28",
+    mock: true,
+    written: {
+      syllabus: "JKSSB's JK Police Constable syllabus",
+      why: "JKSSB hasn't published the Warder syllabus yet. This test follows its syllabus for JK Police Constable, the closest Home Department exam at Matric level.",
+      keywords: ["JKSSB Warder mock test", "JKSSB Warder mock test free", "Warder practice test JKSSB", "JK Prisons Warder question paper"],
+    },
+    ...constableCommon,
+    sections: sectionsOf(warderMock1.questions as Question[]),
+    questionPdf: "",
+    answerKeys: [],
+    forExams: ["warder"],
+    cutoffs: [],
+    questions: warderMock1.questions as Question[],
   },
   {
     slug: "jkp-constable-2024",
@@ -612,7 +634,7 @@ const GROUPS: { title: string; exams: string[] }[] = [
   { title: "Class-IV (MTS)", exams: ["class-iv-mts"] },
   { title: "Junior Assistant and Stenographer", exams: ["junior-assistant", "junior-stenographer"] },
   { title: "Health department", exams: ["junior-staff-nurse", "staff-nurse-grade-2", "mphw", "junior-lab-technician", "sanitary-inspector", "health-educator", "junior-ophthalmic-technician", "junior-theatre-technician", "advt-08-2026", "advt-01-2026"] },
-  { title: "JK Police", exams: ["constable-executive", "constable-armed-irp-sdrf", "constable-telecom-photographer", "sub-inspector", "sub-inspector-telecom"] },
+  { title: "JK Police and Warder", exams: ["warder", "constable-executive", "constable-armed-irp-sdrf", "constable-telecom-photographer", "sub-inspector", "sub-inspector-telecom"] },
   { title: "Junior Engineer", exams: ["junior-engineer-civil", "junior-engineer-mechanical"] },
 ];
 export function paperGroups() {

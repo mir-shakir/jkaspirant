@@ -44,7 +44,7 @@ export default function PracticeHome() {
                 key={p.slug}
                 href={`/practice/${p.slug}`}
                 title={`${paperLabel(p)}`}
-                sub={`${p.questions.length} questions · ${fmtDuration(p.durationMin)}${p.mock ? " · from real JKSSB papers" : ` · held ${new Date(p.heldOn).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" })}`}`}
+                sub={`${p.questions.length} questions · ${fmtDuration(p.durationMin)}${p.written ? " · new questions, answers explained" : p.mock ? " · from real JKSSB papers" : ` · held ${new Date(p.heldOn).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" })}`}`}
               />
             ))}
           </GroupList>

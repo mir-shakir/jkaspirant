@@ -156,6 +156,7 @@ export const contentNotifications: ContentNotification[] = [
 <ul>
   <li><strong>Exam:</strong> 31.12.2026 (Thursday), was 27.12.2026</li>
   <li><strong>Admit card available from:</strong> 28.12.2026, on jkssb.nic.in</li>
+  <li><strong>Start time:</strong> not in JKSSB's notices. Check your admit card, and reach the centre two hours before.</li>
 </ul>
 <p>The notice covers only Constable (Telecommunication). Constable (Photographer) is not mentioned in it, so that exam stays on 30.12.2026 with admit cards from 27.12.2026, as notified earlier.</p>
 <p>How to download the admit card and the exam-day rules: <a href="/notifications/jkp-constable-telecom-admit-card-2026">Constable Telecom admit card</a>.</p>
@@ -339,6 +340,7 @@ export const contentNotifications: ContentNotification[] = [
 </ul>
 <h2>On exam day</h2>
 <ul>
+  <li><strong>Start time:</strong> not in JKSSB's notices. Check your admit card.</li>
   <li>Reach your centre at least <strong>two hours</strong> before the exam time for biometric/facial checks.</li>
   <li>After the exam, hand the admit card back to the invigilator, signed by you and the invigilator.</li>
 </ul>
@@ -380,6 +382,7 @@ export const contentNotifications: ContentNotification[] = [
 </ul>
 <h2>On exam day</h2>
 <ul>
+  <li><strong>Start time:</strong> not in JKSSB's notices. Check your admit card.</li>
   <li>Reach your centre at least <strong>two hours</strong> before the exam time for biometric/facial checks.</li>
   <li>After the exam, hand the admit card back to the invigilator, signed by you and the invigilator.</li>
 </ul>

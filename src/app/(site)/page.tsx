@@ -10,7 +10,7 @@ import { getLatestNotifications } from "@/lib/queries/notifications";
 import { spotlight } from "@/config/spotlight";
 import { QuizCard } from "@/components/QuizCard";
 import { dailyQuiz } from "@/practice/bank";
-import { todayIST, upcomingEvents } from "@/content/calendar";
+import { daysUntil, todayIST, upcomingEvents } from "@/content/calendar";
 import { siteConfig } from "@/config/site";
 import { papersForExam, paperLabel } from "@/practice/papers";
 
@@ -29,14 +29,19 @@ export const metadata = buildMetadata({
 export default async function HomePage() {
   const [exams, notifications] = await Promise.all([getAllExams(), getLatestNotifications(4)]);
   const events = upcomingEvents(4);
-  // The next exam that has a practice paper; an exam with several papers gets the one named after the post.
-  const nextPaper = upcomingEvents()
+  // Practice papers for the coming exams: one per exam in the next seven days (two at most), else the next exam's.
+  // An exam with several papers gets the one named after the post.
+  const examPapers = upcomingEvents()
     .filter((e) => e.kind === "exam" && e.examSlug)
-    .map((e) => {
+    .flatMap((e) => {
       const list = papersForExam(e.examSlug!);
-      return list.find((p) => e.title.includes(p.searchName.split(" ").pop()!)) ?? list[0];
+      const paper = list.find((p) => e.title.includes(p.searchName.split(" ").pop()!)) ?? list[0];
+      return paper ? [{ paper, e }] : [];
     })
-    .find(Boolean);
+    .filter((x, i, all) => all.findIndex((y) => y.paper.slug === x.paper.slug) === i);
+  const soon = examPapers.filter((x) => daysUntil(x.e.date) <= 7);
+  const nextPapers = (soon.length > 0 ? soon : examPapers).slice(0, soon.length > 0 ? 2 : 1);
+  const warderTests = papersForExam("warder");
 
   // Site name and logo for search results.
   const websiteJsonLd = [
@@ -82,7 +87,10 @@ export default async function HomePage() {
       <Section title="Mock tests" action={{ href: "/practice", label: "All papers" }} id="mock-tests">
         <GroupList>
           {/* The next exam with a paper of its own, then the biggest exam still waiting for a date. */}
-          {nextPaper && <Row href={`/practice/${nextPaper.slug}`} title={`${paperLabel(nextPaper)}`} sub="For the next exam · detailed report at the end" />}
+          {nextPapers.map(({ paper, e }) => (
+            <Row key={paper.slug} href={`/practice/${paper.slug}`} title={paperLabel(paper)} sub={`Exam on ${new Date(e.date).toLocaleDateString("en-IN", { day: "numeric", month: "long", timeZone: "Asia/Kolkata" })} · detailed report at the end`} />
+          ))}
+          {nextPapers.length === 0 && liveExams["warder"]?.awaited && <Row href={`/practice/${warderTests[0].slug}`} title={paperLabel(warderTests[0])} sub={`${liveExams["warder"].posts} posts · ${warderTests[0].questions.length} questions, answers explained`} />}
           <Row href="/exams/class-iv-mts" title="Class-IV (MTS): syllabus and mock tests" sub={`${liveExams["class-iv-mts"].posts?.toLocaleString("en-IN")} posts · ${papersForExam("class-iv-mts").length} tests`} />
         </GroupList>
       </Section>
