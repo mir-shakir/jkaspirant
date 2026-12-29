@@ -64,8 +64,8 @@ export function generateMetadata({ params }: PageProps): Metadata {
         keywords: [`${exam.searchName} rank predictor ${year}`, `${exam.searchName} score calculator`, `${exam.fullName} rank predictor`],
       });
     return buildMetadata({
-      title: `${exam.fullName} Rank Predictor ${year} (Opens ${opens})`,
-      description: `The ${exam.name} ${year} rank predictor opens on ${opens}, after the exam. Enter your right and wrong answers to get your score out of ${exam.totalQuestions * exam.marksPerCorrect} and expected rank for the ${exam.posts} posts, category-wise.`,
+      title: `${exam.fullName} Rank Predictor ${year}${exam.postponed ? ": Opens After the Exam" : ` (Opens ${opens})`}`,
+      description: `The ${exam.name} ${year} rank predictor opens ${exam.postponed ? "after the exam, which JKSSB has postponed" : `on ${opens}, after the exam`}. Enter your right and wrong answers to get your score out of ${exam.totalQuestions * exam.marksPerCorrect} and expected rank for the ${exam.posts} posts, category-wise.`,
       canonicalPath: `/tools/${exam.toolSlug}`,
       keywords: [`${exam.fullName} rank predictor ${year}`, `${exam.fullName} expected cut off ${year}`, `${exam.fullName} answer key ${year}`],
     });
@@ -240,6 +240,8 @@ function NotOpenYet({ exam, year }: { exam: NonNullable<ReturnType<typeof getRan
       q: `When does the ${exam.name} rank predictor open?`,
       a: exam.examWhen
         ? `With real scores, after the exam, which JKSSB plans for ${exam.examWhen}. Until then you can compare a score from the last paper or a mock test with the early estimate.`
+        : exam.postponed
+        ? "After the exam. JKSSB has postponed it and will notify the new date. Until then there is nothing to enter, because the answer key isn't out."
         : `On ${opens}, after the exam ends. Until then there is nothing to enter, because the answer key isn't out.`,
     },
     {
@@ -274,14 +276,14 @@ function NotOpenYet({ exam, year }: { exam: NonNullable<ReturnType<typeof getRan
           {exam.board} {exam.name} {year}{exam.early?.byCategory ? "" : " · locked"}
         </p>
         <h1 id="locked-title" className="mt-3 text-[30px] leading-[1.1] sm:text-[36px]">
-          {exam.early?.byCategory ? `${exam.searchName ?? exam.name} rank predictor ${year}` : `Rank predictor opens ${opens}`}
+          {exam.early?.byCategory ? `${exam.searchName ?? exam.name} rank predictor ${year}` : exam.postponed ? "Rank predictor opens after the exam" : `Rank predictor opens ${opens}`}
         </h1>
         <p className="mt-2 text-[14.5px] opacity-80">
-          {exam.early?.byCategory ? `Try a score now against our early estimate. Ranks from real scores come after the exam${exam.examWhen ? `, planned for ${exam.examWhen}` : ""}.` : <>After the exam ends. There&apos;s nothing to enter until then.</>}
+          {exam.early?.byCategory ? `Try a score now against our early estimate. Ranks from real scores come after the exam${exam.examWhen ? `, planned for ${exam.examWhen}` : ""}.` : exam.postponed ? "JKSSB has postponed the exam and will notify the new date." : <>After the exam ends. There&apos;s nothing to enter until then.</>}
         </p>
         {!exam.examWhen && (
           <p className="mt-4 inline-flex rounded-full bg-[hsl(var(--focus-fg)/0.12)] px-3 py-1.5 text-[13.5px] font-semibold">
-            <OpensIn iso={exam.examDate} />
+            {exam.postponed ? "Exam postponed · new date awaited" : <OpensIn iso={exam.examDate} />}
           </p>
         )}
       </section>
@@ -313,7 +315,7 @@ function NotOpenYet({ exam, year }: { exam: NonNullable<ReturnType<typeof getRan
         <dl className="mt-3 divide-y text-[14.5px]">
           {(
             [
-              ["Exam", exam.examWhen ?? new Date(exam.examDate).toLocaleDateString("en-IN", { weekday: "short", day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Kolkata" })],
+              ["Exam", exam.postponed ? "Postponed, new date awaited" : exam.examWhen ?? new Date(exam.examDate).toLocaleDateString("en-IN", { weekday: "short", day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Kolkata" })],
               ...(admit ? [["Admit card", admit]] : []),
               ["Marking", `+${exam.marksPerCorrect} right · −${exam.negativePerWrong} wrong · out of ${max} (${exam.totalQuestions} questions)`],
             ] as [string, string][]
@@ -342,7 +344,7 @@ function NotOpenYet({ exam, year }: { exam: NonNullable<ReturnType<typeof getRan
       <TelegramNudge className="mt-4" title="Get a message when it opens" sub="Exam updates, the answer key and this predictor, on Telegram" />
 
       <GroupList className="mt-6">
-        <Row href={`/exams/${exam.examSlug}/expected-cut-off`} title={`${exam.name} expected cut-off ${year}`} sub={exam.early?.byCategory ? "Our early estimate, category-wise" : `From ${exam.opensOn ?? "exam day"}`} />
+        <Row href={`/exams/${exam.examSlug}/expected-cut-off`} title={`${exam.name} expected cut-off ${year}`} sub={exam.early?.byCategory ? "Our early estimate, category-wise" : exam.postponed ? "After the exam" : `From ${exam.opensOn ?? "exam day"}`} />
         {facts?.pastCutoffs && <Row href={`/exams/${exam.examSlug}/previous-cut-off`} title={`${exam.name} previous year cut-off`} sub="Category-wise, from the last final selection list" />}
         <Row href={`/exams/${exam.examSlug}`} title={`${exam.fullName} exam page`} sub="Pattern, syllabus, selection steps and official notices" />
       </GroupList>

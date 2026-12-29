@@ -168,7 +168,7 @@ export default async function ExamOverviewPage({ params }: PageProps) {
             <Row
               href={`/exams/${rankTool.examSlug}/expected-cut-off`}
               title={`Expected cut-off ${rankTool.examDate.slice(0, 4)}`}
-              sub={rankTool.isOpen ? "Category-wise, updated through the day" : `From ${rankTool.opensOn ?? "exam day"}`}
+              sub={rankTool.isOpen ? "Category-wise, updated through the day" : rankTool.postponed ? "Our early estimate, new exam date awaited" : `From ${rankTool.opensOn ?? "exam day"}`}
             />
           )}
           {facts?.pastCutoffs && <Row href={`/exams/${exam.slug}/previous-cut-off`} title="Previous year cut-off" sub="Category-wise, from the last final selection list" />}

@@ -81,7 +81,7 @@ function BiggerExamRow({ exam }: { exam: RankExamConfig }) {
   const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata" }).format(new Date());
   const own = liveExams[exam.examSlug]?.posts ?? 0;
   const slug = group
-    .filter((s) => s !== exam.examSlug && (liveExams[s]?.posts ?? 0) > own && cutoffPageLists(s).some((t) => t.examDate <= today))
+    .filter((s) => s !== exam.examSlug && (liveExams[s]?.posts ?? 0) > own && cutoffPageLists(s).some((t) => !t.postponed && t.examDate <= today))
     .sort((a, b) => (liveExams[b].posts ?? 0) - (liveExams[a].posts ?? 0))[0];
   if (!slug) return null;
   const lists = cutoffPageLists(slug);
@@ -262,7 +262,7 @@ function Locked({ exam, lists }: { exam: RankExamConfig; lists: RankExamConfig[]
   const pastYear = pc?.source.match(/of (20\d\d)/)?.[1] ?? "";
   const opens = new Date(exam.examDate).toLocaleDateString("en-IN", { day: "numeric", month: "long", timeZone: "Asia/Kolkata" });
   // Only months known so far: no day to count down to.
-  const when = exam.examWhen ? `after the exam (${exam.examWhen})` : `from ${opens}, after the exam`;
+  const when = exam.postponed ? "after the exam" : exam.examWhen ? `after the exam (${exam.examWhen})` : `from ${opens}, after the exam`;
   const byCat = exam.early?.byCategory;
   const seatsOf = (t: RankExamConfig) => CATEGORIES.map((c) => (c === "OM" ? t.openSeats : t.reserved[c]?.posts ?? null));
   const multi = lists.length > 1;
@@ -287,7 +287,7 @@ function Locked({ exam, lists }: { exam: RankExamConfig; lists: RankExamConfig[]
     ...(byCat ? [{ q: `What is the category-wise ${shortName(exam)} expected cut-off ${year}?`, a: `Early ranges out of ${max}: ${CATEGORIES.map((c) => `${c} ${byCat[c][0]} to ${byCat[c][1]}`).join(", ")}. ${exam.early!.basis ?? ""}` }] : []),
     {
       q: `When will the ${shortName(exam)} expected cut-off ${year} be out?`,
-      a: `${exam.examWhen ? `After the exam, which JKSSB plans for ${exam.examWhen}` : `On ${opens}, after the exam`}. Enter your right and wrong answers in the rank predictor and the expected cut-off for every category appears here, updated through the day.`,
+      a: `${exam.postponed ? "After the exam. JKSSB has postponed it and will notify the new date" : exam.examWhen ? `After the exam, which JKSSB plans for ${exam.examWhen}` : `On ${opens}, after the exam`}. Enter your right and wrong answers in the rank predictor and the expected cut-off for every category appears here, updated through the day.`,
     },
     ...(omPast ? [{ q: `What was the ${shortName(exam)} cut-off last time?`, a: `In the ${pastYear || "last"} recruitment the lowest open merit (OM) marks selected were ${omPast}, out of ${pc!.outOf}.` }] : []),
     {
@@ -335,7 +335,7 @@ function Locked({ exam, lists }: { exam: RankExamConfig; lists: RankExamConfig[]
         </p>
         {!exam.examWhen && (
           <p className="mt-3 inline-flex rounded-full bg-[hsl(var(--focus-fg)/0.12)] px-3 py-1.5 text-[13.5px] font-semibold">
-            <OpensIn iso={exam.examDate} />
+            {exam.postponed ? "Exam postponed · new date awaited" : <OpensIn iso={exam.examDate} />}
           </p>
         )}
       </section>
