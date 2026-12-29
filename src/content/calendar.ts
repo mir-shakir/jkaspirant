@@ -32,7 +32,6 @@ const CONSTABLE_KEY_UPDATE = "/notifications/jkp-constable-executive-provisional
 const ARMED_KEY_UPDATE = "/notifications/jkp-constable-armed-irp-sdrf-provisional-answer-key-2026";
 const SI_TELECOM_KEY_UPDATE = "/notifications/jkp-si-telecom-provisional-answer-key-2026";
 const ADVT12_UPDATE = "/notifications/jkssb-advt-12-2026-notification";
-const TELECOM_POSTPONED = "/notifications/jkp-constable-telecom-exam-postponed-2026";
 const WARDER_APPLY = "/notifications/jkssb-warder-apply-online-2026";
 const JA_ADVT13 = "/notifications/jkssb-junior-assistant-recruitment-2026";
 const SI_ADVT14 = "/notifications/jkp-si-recruitment-2026";
@@ -67,8 +66,7 @@ export const calendarEvents: CalendarEvent[] = [
   { date: "2026-12-24", title: "Warder (288 posts): applications open", board: "JKSSB", kind: "deadline", note: "Advt 05 of 2026", examSlug: "warder", href: WARDER_APPLY },
   { date: "2026-12-27", title: "Constable (Photographer) admit card", board: "JKSSB", kind: "admit_card", note: "On jkssb.nic.in", examSlug: "constable-telecom-photographer", href: "/notifications/jkp-constable-photographer-admit-card-2026" },
   { date: "2026-12-28", title: "Constable (Telecommunication) admit card", board: "JKSSB", kind: "admit_card", note: "On jkssb.nic.in · moved from 24 Dec", examSlug: "constable-telecom-photographer", href: "/notifications/jkp-constable-telecom-admit-card-2026" },
-  { date: "2026-12-30", title: "Constable (Photographer) exam", board: "JKSSB", kind: "exam", examSlug: "constable-telecom-photographer", href: CONSTABLE_UPDATE },
-  { date: "2026-12-31", title: "Constable (Telecommunication) exam", board: "JKSSB", kind: "exam", note: "Postponed from 27 Dec", examSlug: "constable-telecom-photographer", href: TELECOM_POSTPONED },
+  // Constable (Photographer) 30 Dec and Constable (Telecommunication) 31 Dec: postponed by the notice of 29.12.2026, no new date yet.
   { date: "2027-01-01", title: "Junior Engineer (Mechanical): last date to apply", board: "JKSSB", kind: "deadline", note: "Extended from 22 Dec", examSlug: "junior-engineer-mechanical", href: JE_MECH_EXTENDED },
   { date: "2027-01-08", title: "Junior Engineer (Civil): last date to apply", board: "JKSSB", kind: "deadline", note: "Extended from 29 Dec", examSlug: "junior-engineer-civil", href: JE_CIVIL_EXTENDED },
   { date: "2027-01-05", title: "Junior Assistant (409 posts): applications open", board: "JKSSB", kind: "deadline", note: "Advt 13 of 2026", examSlug: "junior-assistant", href: JA_ADVT13 },
