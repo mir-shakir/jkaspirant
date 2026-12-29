@@ -3,12 +3,6 @@
  "items": [
   {
    "added": "2026-12-29",
-   "what": "ops/announcements.json: predictor-constable-telecom-2026 is timed for 31 December 6 PM. Ask the owner to remove or re-time it, along with any X post scheduled for that evening.",
-   "source": "https://jkssb.nic.in/Pdf/POSTPONEMENT_NOTICE_COSNTABLE_29122026.pdf",
-   "why": "There is no Telecom exam on 31 December. The Telegram post won't go out while the page is locked, but the item is wrong."
-  },
-  {
-   "added": "2026-12-29",
    "what": "When JKSSB gives new dates for Constable (Telecommunication) and (Photographer): move the two entries in postponedResultSheets back into allResultSheets with the new examDate (src/content/results/index.ts), and remove `awaited` in src/config/exams.ts; set examDate and opensOn and remove `postponed` for the Telecom predictor in src/config/rank-predictor.ts. The cloud job that was to open that predictor on 31 December is paused: tell the owner it needs a new time, and that the Telegram and X posts need a new yes.",
    "source": "https://jkssb.nic.in/Pdf/POSTPONEMENT_NOTICE_COSNTABLE_29122026.pdf",
    "why": "Result pages go public on their exam date, so both were parked while there is no date."
