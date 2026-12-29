@@ -36,7 +36,7 @@ const stateFile = process.env.TELEGRAM_STATE_FILE || resolve(repo, "ops", "teleg
 const channelsFile = resolve(repo, "ops", "telegram-channels.json");
 const MAX_PER_RUN = 3; // messages per channel
 const announcementsFile = process.env.TELEGRAM_ANNOUNCEMENTS_FILE || resolve(repo, "ops", "announcements.json");
-const WINDOW_MIN = 90; // two hourly runs: the due one and one retry
+const WINDOW_MIN = 150; // two runs of the 2-hourly job: the due one and one retry
 
 const args = process.argv.slice(2);
 const send = args.includes("--send");
