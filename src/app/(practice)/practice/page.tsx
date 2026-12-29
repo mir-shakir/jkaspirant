@@ -1,7 +1,8 @@
 import { GroupList, PageHeader, Row, Section } from "@/components/ui";
 import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
+import { ContinueRow } from "@/practice/components/ContinueTest";
 import { siteConfig } from "@/config/site";
-import { fmtDuration, paperGroups, papers, paperLabel, paperName } from "@/practice/papers";
+import { fmtDuration, paperBriefs, paperGroups, papers, paperLabel, paperName } from "@/practice/papers";
 
 export const metadata = buildMetadata({
   title: "JKSSB Mock Tests: Free Previous Year Papers with Answers",
@@ -31,6 +32,7 @@ export default function PracticeHome() {
         title="Practise with real JKSSB papers"
         lede="Official previous-year papers as timed tests. Pause any time, and get a detailed report at the end: strong and weak areas, marks lost to wrong answers, and how you compare with the last cut-offs."
       />
+      <ContinueRow papers={paperBriefs} className="mt-6" />
       <GroupList className="mt-6">
         <Row href="/daily-quiz" title="Daily quiz" sub="Ten quick questions, new every day" />
         <Row href="/practice/topics" title="Practise by topic" sub="Percentage, reasoning, J&K history and more" />

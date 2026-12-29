@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { siteConfig } from "@/config/site";
+import { StartTest } from "@/practice/components/ContinueTest";
 import { TestBar } from "@/practice/components/TestBar";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
@@ -141,16 +142,14 @@ export default function PaperPage({ params }: { params: { paper: string } }) {
         lede={p.written ? `${p.questions.length} new questions on ${p.written.syllabus}: ${p.sections.map(([n, c]) => `${n.replace("General Knowledge", "GK")} ${c}`).join(", ")}. Every answer comes with a short explanation.` : p.mock ? `${p.questions.length} questions in the pattern of JKSSB's latest MTS syllabus: ${p.sections.map(([n, c]) => `${n} ${c}`).join(", ")}. All of them were asked in real JKSSB papers, none in our other Class-IV tests.` : `${p.post}. ${p.note ? `${p.questions.length}` : `All ${p.questions.length}`} questions (Series ${p.series}), answers checked against JKSSB's final answer key.${p.note ? ` ${p.note}` : ""}`}
       />
 
-      <TestBar slug={p.slug} watch="start-test" />
+      <TestBar slug={p.slug} durationMin={p.durationMin} watch="start-test" />
 
       <div id="start-test" className="surface-card mt-5 p-4">
         <p className="text-[15px] font-medium">Attempt it like the real exam</p>
         <p className="mt-1 text-[14px] leading-6 text-[hsl(var(--muted))]">
           {fmtDuration(p.durationMin)} · +{p.marksPerCorrect} right, −{p.negative} wrong · pause any time. You get a detailed report at the end: strong and weak areas, marks lost to wrong answers{p.cutoffs.length ? `, and how you compare with the ${p.year} cut-offs` : ""}. Free, no sign-up.
         </p>
-        <Link href={`/practice/${p.slug}/attempt`} className="btn-primary mt-3 w-full" data-event="practice_start_click" data-event-label={p.slug}>
-          Take the test, get a detailed report
-        </Link>
+        <StartTest slug={p.slug} questions={p.questions.length} durationMin={p.durationMin} />
       </div>
 
       <nav aria-label="Sections" className="no-scrollbar -mx-4 mt-6 flex gap-2 overflow-x-auto px-4">

@@ -7,6 +7,8 @@ export type StageStatus = "done" | "current" | "upcoming";
 export interface Spotlight {
   /** Short label for the exam, e.g. "JKSSB FAA 2026" */
   exam: string;
+  /** Key of liveExams. The checker uses it to tell when the card has gone stale. */
+  examSlug?: string;
   /** What is true right now, in a few words. This is the headline. */
   headline: string;
   /** One line of context under the headline. */
@@ -17,16 +19,17 @@ export interface Spotlight {
 }
 
 export const spotlight: Spotlight | null = {
-  exam: "JKP SI Telecom 2026",
-  headline: "SI Telecom answer key out. Check your expected rank.",
-  detail: "Armed/IRP & SDRF: answer key out · Constable Photographer 30 Dec · Telecom 31 Dec: admit cards out",
+  exam: "JKP Constable Telecom 2026",
+  examSlug: "constable-telecom-photographer",
+  headline: "Constable Telecom exam on 31 December. Admit card is out.",
+  detail: "174 posts · Photographer exam 30 Dec: admit card out",
   stages: [
     { label: "Applied", status: "done" },
-    { label: "Admit card", status: "done" },
-    { label: "Exam", status: "done" },
-    { label: "Answer key", status: "done" },
-    { label: "Result", status: "current" },
+    { label: "Admit card", status: "current" },
+    { label: "Exam", status: "upcoming" },
+    { label: "Answer key", status: "upcoming" },
+    { label: "Result", status: "upcoming" },
   ],
-  primaryCta: { href: "/exams/sub-inspector-telecom/expected-cut-off", label: "Check your rank" },
-  secondaryCta: { href: "/exams/constable-armed-irp-sdrf/expected-cut-off", label: "Armed/IRP & SDRF rank predictor" },
+  primaryCta: { href: "/notifications/jkp-constable-telecom-admit-card-2026", label: "Get the admit card" },
+  secondaryCta: { href: "/practice/jkp-constable-telecom-2024", label: "Practise the 2024 paper" },
 };

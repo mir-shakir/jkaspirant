@@ -34,7 +34,7 @@ export function FocusCard({ spotlight }: { spotlight: Spotlight }) {
               }`}
             />
             <span
-              className={`mt-1.5 block truncate text-[11.5px] ${
+              className={`mt-1.5 block truncate text-[10.5px] tracking-[-0.01em] min-[400px]:text-[11.5px] ${
                 stage.status === "current" ? "font-semibold text-[hsl(var(--warm))]" : stage.status === "done" ? "opacity-90" : "opacity-50"
               }`}
             >

@@ -34,7 +34,7 @@ import paramedical2026 from "./data/jkssb-paramedical-assistant-2026.json";
 import stenographer2024 from "./data/jkssb-junior-stenographer-2024.json";
 import storeClerk2026 from "./data/jkssb-junior-store-clerk-2026.json";
 
-import type { Paper, Question } from "./types";
+import { paperLabel, type Paper, type Question } from "./types";
 
 export type { CutoffSource, Paper, Question } from "./types";
 export { LETTERS, accepted, fmtDuration, isDropped, paperLabel, paperName } from "./types";
@@ -624,6 +624,8 @@ export const papers: Paper[] = [
 export const practiceUpdated = new Date("2026-12-28");
 
 export const getPaper = (slug: string) => papers.find((p) => p.slug === slug) ?? null;
+/** What the "continue your test" row needs to know about each paper. */
+export const paperBriefs = papers.map((p) => ({ slug: p.slug, title: paperLabel(p), questions: p.questions.length, durationMin: p.durationMin }));
 export const papersForExam = (examSlug: string) => papers.filter((p) => p.forExams.includes(examSlug));
 
 /** Papers for the same exams as this one, closest first in the registry's order. */

@@ -191,6 +191,16 @@ if (spotlight) {
   stale("homepage card", spotlight.detail);
   checkLink("homepage card", spotlight.primaryCta.href);
   checkLink("homepage card", spotlight.secondaryCta?.href);
+  // The card is about the exam people come for today: one in the next three days, else the latest news.
+  const about = spotlight.examSlug ?? spotlight.primaryCta.href.match(/^\/exams\/([^/?#]+)/)?.[1];
+  const near = calendarEvents.filter((e) => e.kind === "exam" && e.examSlug && days(e.date) >= 0 && days(e.date) <= 3).sort((a, b) => a.date.localeCompare(b.date));
+  if (near.length > 0 && !near.some((e) => e.examSlug === about)) say("WARN", "homepage card", `is about ${about ?? spotlight.exam}, but ${near[0].title} is on ${near[0].date}: put that exam on the card (src/config/spotlight.ts)`);
+  const news = contentNotifications.filter((n) => ["admit_card", "answer_key", "result"].includes(n.category) && n.exam);
+  const lastFor = (list) => list.map((n) => (n.updated_at ?? n.published_at).slice(0, 10)).sort().pop();
+  const heldOn = calendarEvents.filter((e) => e.kind === "exam" && e.examSlug === about && days(e.date) < 0).map((e) => e.date);
+  const own = [lastFor(news.filter((n) => n.exam.slug === about)), ...heldOn].filter(Boolean).sort().pop();
+  const other = lastFor(news.filter((n) => n.exam.slug !== about));
+  if (near.length === 0 && own && days(own) < -7) say(other > own ? "WARN" : "TODO", "homepage card", `has had no news since ${own}: ${other > own ? "another exam has newer news" : "choose what people need now, or set it to null"} (src/config/spotlight.ts)`);
 }
 for (const w of watch) if (w.status === "open" && days(w.from) < -2) say("WARN", `watch ${w.id}`, `due ${w.from}, still not live: check JKSSB by hand`);
 

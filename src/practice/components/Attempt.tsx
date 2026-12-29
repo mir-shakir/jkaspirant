@@ -5,7 +5,8 @@ import { useCallback, useEffect, useState } from "react";
 import { track } from "@/lib/analytics";
 import { OptionContent, QuestionBody } from "./QuestionText";
 import { LETTERS, fmtDuration, type Paper, paperName } from "../types";
-import { type Answers, type CutoffList, scorePaper } from "../score";
+import { clock, elapsed, loadRun, pause, resumeAt, saveRun, type Run } from "../run";
+import { type CutoffList, scorePaper } from "../score";
 import { addToHistory } from "../report";
 import { Analysing, Report, type MorePaper } from "./Report";
 
@@ -13,57 +14,7 @@ import { Analysing, Report, type MorePaper } from "./Report";
 // an attempt in progress survives a reload, and the last result stays until
 // the person starts again. Nothing is sent anywhere.
 
-export type Run = {
-  startedAt: number;
-  answers: Answers;
-  review: number[];
-  submittedAt?: number;
-  /** "exam" (or missing): the clock runs from start to end, whatever happens. "practice": it can be paused. */
-  mode?: "exam" | "practice";
-  /** Practice mode: time used before the current stretch. */
-  usedMs?: number;
-  /** Practice mode: start of the current stretch; null while paused. */
-  since?: number | null;
-  /** Practice mode: last moment the page was seen running, in case the phone kills it. */
-  seen?: number;
-  finishedBy?: "submit" | "time_up";
-};
-
-/** Time used so far, or in all once submitted. */
-export function elapsed(run: Run, now: number) {
-  if (run.mode !== "practice") return (run.submittedAt ?? now) - run.startedAt;
-  return (run.usedMs ?? 0) + (run.since ? Math.max(0, (run.submittedAt ?? now) - run.since) : 0);
-}
-
-const pause = (run: Run, at: number): Run => ({ ...run, usedMs: elapsed(run, at), since: null });
-
-const storeKey = (slug: string) => `practice:v1:${slug}`;
-
-function load(slug: string): Run | null {
-  try {
-    const raw = localStorage.getItem(storeKey(slug));
-    return raw ? (JSON.parse(raw) as Run) : null;
-  } catch {
-    return null;
-  }
-}
-
-function save(slug: string, run: Run | null) {
-  try {
-    if (run) localStorage.setItem(storeKey(slug), JSON.stringify(run));
-    else localStorage.removeItem(storeKey(slug));
-  } catch {
-    /* private mode: the attempt still works, it just won't survive a reload */
-  }
-}
-
-export const clock = (ms: number) => {
-  const s = Math.max(0, Math.ceil(ms / 1000));
-  const h = Math.floor(s / 3600);
-  const m = Math.floor((s % 3600) / 60);
-  const sec = s % 60;
-  return `${h}:${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
-};
+const toTop = () => window.scrollTo({ top: 0, behavior: "instant" });
 
 export function Attempt({ paper, lists, more }: { paper: Paper; lists: CutoffList[]; more: MorePaper[] }) {
   const [run, setRun] = useState<Run | null>(null);
@@ -76,17 +27,17 @@ export function Attempt({ paper, lists, more }: { paper: Paper; lists: CutoffLis
   const limit = paper.durationMin * 60_000;
 
   useEffect(() => {
-    let saved = load(paper.slug);
-    // A paused-mode test the phone closed mid-way: count only the time the page was open.
-    if (saved?.mode === "practice" && saved.since && !saved.submittedAt) saved = pause(saved, Math.max(saved.since, saved.seen ?? saved.since));
+    const saved = loadRun(paper.slug);
     setRun(saved);
+    if (saved) setI(resumeAt(saved, paper.questions));
+    setNow(Date.now());
     setReady(true);
-  }, [paper.slug]);
+  }, [paper.slug, paper.questions]);
 
   const update = useCallback(
     (next: Run | null) => {
       setRun(next);
-      save(paper.slug, next);
+      saveRun(paper.slug, next);
     },
     [paper.slug],
   );
@@ -109,7 +60,7 @@ export function Attempt({ paper, lists, more }: { paper: Paper; lists: CutoffLis
         minutes_taken: Math.round(used / 60_000),
         mode: r.mode ?? "exam",
       });
-      window.scrollTo({ top: 0 });
+      toTop();
     },
     [paper, update],
   );
@@ -127,7 +78,7 @@ export function Attempt({ paper, lists, more }: { paper: Paper; lists: CutoffLis
       const n = Date.now();
       setNow(n);
       if (n >= end) submit(run, end, "time_up");
-      else if (run.mode === "practice" && Math.round(n / 1000) % 5 === 0) save(paper.slug, { ...run, seen: n });
+      else if (run.mode === "practice" && Math.round(n / 1000) % 5 === 0) saveRun(paper.slug, { ...run, seen: n });
     }, 1000);
     return () => clearInterval(t);
   }, [run, limit, submit, paper.slug]);
@@ -199,6 +150,29 @@ export function Attempt({ paper, lists, more }: { paper: Paper; lists: CutoffLis
   if (run.submittedAt && analysing) return <Analysing questions={paper.questions.length} cutoffs={lists.length > 0} onDone={() => setAnalysing(false)} />;
   if (run.submittedAt) return <Report paper={paper} run={run} lists={lists} more={more} onRestart={() => update(null)} />;
 
+  const blank = paper.questions.length - Object.keys(run.answers).length;
+  /** Ask before handing in. Shown at the top of the page, so go there. */
+  const askSubmit = () => {
+    setConfirming(true);
+    toTop();
+  };
+  const submitBox = confirming && (
+    <div className="surface-card mt-4 p-4" role="alertdialog" aria-label="Submit the test?">
+      <p className="text-[15px] font-medium">Submit the test?</p>
+      <p className="mt-1 text-[14px] text-[hsl(var(--muted))]">
+        {blank > 0 ? `${blank} ${blank === 1 ? "question is" : "questions are"} still blank. ` : ""}You can&apos;t change answers after this.
+      </p>
+      <div className="mt-3 grid grid-cols-2 gap-2">
+        <button type="button" className="btn-secondary" onClick={() => setConfirming(false)}>
+          Keep going
+        </button>
+        <button type="button" className="btn-primary" onClick={() => submit(run, Date.now(), "submit")}>
+          Submit
+        </button>
+      </div>
+    </div>
+  );
+
   if (run.mode === "practice" && !run.since) {
     const done = Object.keys(run.answers).length;
     return (
@@ -211,20 +185,25 @@ export function Attempt({ paper, lists, more }: { paper: Paper; lists: CutoffLis
           <span className="font-mono-num text-[22px] font-semibold">{clock(limit - elapsed(run, now))}</span> left · {done} of {paper.questions.length} answered
         </p>
         <p className="mt-2 text-[14px] leading-6 text-[hsl(var(--muted))]">It&apos;s saved on this phone. Come back to this page whenever you&apos;re ready.</p>
-        <button
-          type="button"
-          className="btn-primary mt-6 w-full"
-          onClick={() => {
-            const at = Date.now();
-            setNow(at);
-            update({ ...run, since: at, seen: at });
-          }}
-        >
-          Continue the test
-        </button>
-        <button type="button" className="btn-secondary mt-3 w-full" onClick={() => submit(run, Date.now(), "submit")}>
-          Finish now and see the report
-        </button>
+        {submitBox || (
+          <>
+            <button
+              type="button"
+              className="btn-primary mt-6 w-full"
+              onClick={() => {
+                const at = Date.now();
+                setNow(at);
+                update({ ...run, at: i, since: at, seen: at });
+                toTop();
+              }}
+            >
+              {i > 0 ? `Continue from question ${paper.questions[i].n}` : "Continue the test"}
+            </button>
+            <button type="button" className="btn-secondary mt-3 w-full" onClick={askSubmit}>
+              Finish now and see the report
+            </button>
+          </>
+        )}
       </div>
     );
   }
@@ -232,6 +211,12 @@ export function Attempt({ paper, lists, more }: { paper: Paper; lists: CutoffLis
   const q = paper.questions[i];
   const answered = Object.keys(run.answers).length;
   const left = limit - elapsed(run, now);
+  /** Every change of question starts at its first line. */
+  const go = (k: number) => {
+    setI(k);
+    update({ ...run, at: k });
+    toTop();
+  };
   const choose = (k: number) => {
     const answers = { ...run.answers };
     if (answers[q.n] === k) delete answers[q.n];
@@ -258,36 +243,22 @@ export function Attempt({ paper, lists, more }: { paper: Paper; lists: CutoffLis
               type="button"
               className="btn-secondary h-11 px-4"
               onClick={() => {
+                setConfirming(false);
                 update(pause(run, Date.now()));
                 track("practice_paused", { paper: paper.slug });
-                window.scrollTo({ top: 0 });
+                toTop();
               }}
             >
               Pause
             </button>
           )}
-          <button type="button" className="btn-secondary h-11 px-4" onClick={() => setConfirming(true)}>
+          <button type="button" className="btn-secondary h-11 px-4" onClick={askSubmit}>
             Submit
           </button>
         </div>
       </div>
 
-      {confirming && (
-        <div className="surface-card mt-4 p-4" role="alertdialog" aria-label="Submit the test?">
-          <p className="text-[15px] font-medium">Submit the test?</p>
-          <p className="mt-1 text-[14px] text-[hsl(var(--muted))]">
-            {paper.questions.length - answered > 0 ? `${paper.questions.length - answered} questions are still blank. ` : ""}You can&apos;t change answers after this.
-          </p>
-          <div className="mt-3 grid grid-cols-2 gap-2">
-            <button type="button" className="btn-secondary" onClick={() => setConfirming(false)}>
-              Keep going
-            </button>
-            <button type="button" className="btn-primary" onClick={() => submit(run, Date.now(), "submit")}>
-              Submit
-            </button>
-          </div>
-        </div>
-      )}
+      {submitBox}
 
       <div className="mt-4">
         <p className="text-[13px] text-[hsl(var(--muted))]">
@@ -327,15 +298,15 @@ export function Attempt({ paper, lists, more }: { paper: Paper; lists: CutoffLis
       </div>
 
       <div className="mt-5 grid grid-cols-2 gap-2">
-        <button type="button" className="btn-secondary" disabled={i === 0} onClick={() => setI(i - 1)}>
+        <button type="button" className="btn-secondary" disabled={i === 0} onClick={() => go(i - 1)}>
           Previous
         </button>
         {i < paper.questions.length - 1 ? (
-          <button type="button" className="btn-primary" onClick={() => setI(i + 1)}>
+          <button type="button" className="btn-primary" onClick={() => go(i + 1)}>
             Next
           </button>
         ) : (
-          <button type="button" className="btn-primary" onClick={() => setConfirming(true)}>
+          <button type="button" className="btn-primary" onClick={askSubmit}>
             Finish
           </button>
         )}
@@ -352,7 +323,7 @@ export function Attempt({ paper, lists, more }: { paper: Paper; lists: CutoffLis
               <button
                 key={x.n}
                 type="button"
-                onClick={() => setI(k)}
+                onClick={() => go(k)}
                 aria-label={`Question ${x.n}${done ? ", answered" : ""}${rev ? ", marked to review" : ""}`}
                 aria-current={k === i ? "true" : undefined}
                 className={`h-10 rounded-lg font-mono-num text-[13px] ${done ? "bg-[hsl(var(--accent-strong))] text-white" : "border bg-[hsl(var(--panel))]"} ${

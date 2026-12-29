@@ -46,14 +46,14 @@ export function advice({ paper, s, stats, lists, tookMs, timeUp }: { paper: Pape
   const attempted = s.correct + s.wrong;
   if (attempted === 0) return [{ title: "Nothing was answered", text: "Take the test again and answer what you can. The report needs your answers to work with." }];
 
-  // The weakest section, by share of its marks.
+  // The section with the most marks still to gain: a big half-done one before a small weak one.
   const sections = s.sections.filter((x) => x.of > 0);
-  const most = [...sections].sort((a, b) => a.marks / a.of - b.marks / b.of)[0];
-  if (most && sections.length > 1) {
+  const most = [...sections].sort((a, b) => b.of - b.marks - (a.of - a.marks) || a.marks / a.of - b.marks / b.of)[0];
+  if (most && most.marks < most.of && sections.length > 1) {
     const { weak } = strongAndWeak(stats.filter((t) => t.section === most.name));
     out.push({
       title: `Start with ${most.name}`,
-      text: `It was your weakest section: ${fmtMarks(most.marks)} of ${most.of} marks.${weak.length ? ` Begin with ${weak.slice(0, 3).map((t) => t.topic).join(", ")}.` : ""}`,
+      text: `You got ${fmtMarks(most.marks)} of ${most.of} marks, so the most marks to gain are here.${weak.length ? ` Begin with ${weak.slice(0, 3).map((t) => t.topic).join(", ")}.` : ""}`,
     });
   }
 
