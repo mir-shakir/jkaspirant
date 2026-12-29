@@ -19,17 +19,17 @@ export interface Spotlight {
 }
 
 export const spotlight: Spotlight | null = {
-  exam: "JKP Constable Telecom 2026",
+  exam: "JKP Constable Telecom & Photographer 2026",
   examSlug: "constable-telecom-photographer",
-  headline: "Constable Telecom exam on 31 December. Admit card is out.",
-  detail: "174 posts · Photographer exam 30 Dec: admit card out",
+  headline: "Constable Telecom and Photographer exams are postponed.",
+  detail: "No exam on 30 or 31 December · new dates awaited",
   stages: [
-    { label: "Applied", status: "done" },
-    { label: "Admit card", status: "current" },
+    { label: "Admit card", status: "done" },
+    { label: "New date", status: "current" },
     { label: "Exam", status: "upcoming" },
     { label: "Answer key", status: "upcoming" },
     { label: "Result", status: "upcoming" },
   ],
-  primaryCta: { href: "/notifications/jkp-constable-telecom-admit-card-2026", label: "Get the admit card" },
+  primaryCta: { href: "/notifications/jkp-constable-telecom-photographer-exam-postponed-2026", label: "Read the notice" },
   secondaryCta: { href: "/practice/jkp-constable-telecom-2024", label: "Practise the 2024 paper" },
 };

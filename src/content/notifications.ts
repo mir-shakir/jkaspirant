@@ -34,6 +34,28 @@ const HOME_EXAMS_NOTICE = `${PDF}/notice_01082026.pdf`;
 
 export const contentNotifications: ContentNotification[] = [
   {
+    slug: "jkp-constable-telecom-photographer-exam-postponed-2026",
+    title: "JKP Constable Telecom & Photographer Exam 2026 Postponed: New Date Awaited",
+    category: "notification",
+    published_at: "2026-12-29T15:05:00+05:30",
+    summary:
+      "JKSSB has postponed the JK Police Constable (Photographer) exam of 30 December and the Constable (Telecommunication) exam of 31 December 2026. New dates will come in a separate notice.",
+    body: `
+<p>JKSSB has postponed both OMR-based written exams under Advertisement Notification 15 of 2025, Home Department. <strong>There is no exam on 30 or 31 December.</strong></p>
+<h2>What changed</h2>
+<ul>
+  <li><strong>Constable (Photographer):</strong> was 30.12.2026, now postponed</li>
+  <li><strong>Constable (Telecommunication):</strong> was 31.12.2026 (first set for 27.12.2026), now postponed</li>
+  <li><strong>New dates:</strong> to be notified separately by JKSSB</li>
+</ul>
+<p>The notice gives no reason for the postponement. It also doesn't say whether admit cards already downloaded will be valid for the new dates, so keep yours until JKSSB's next notice.</p>
+<p>Use the extra time: <a href="/practice/jkp-constable-telecom-2024">2024 Telecom paper as a timed test</a> · <a href="/practice/jkp-constable-photographer-2024">2024 Photographer paper as a timed test</a>.</p>
+<p><a href="${PDF}/POSTPONEMENT_NOTICE_COSNTABLE_29122026.pdf">Official notice (PDF)</a></p>
+<p>Notice No. JKSSB-COE0EXAM/UT/06/2026-03 (7990247), dated 29.12.2026.</p>`,
+    source_url: `${PDF}/POSTPONEMENT_NOTICE_COSNTABLE_29122026.pdf`,
+    exam: { slug: "constable-telecom-photographer", title: "JK Police Constable (Telecom & Photographer)" },
+  },
+  {
     slug: "jkp-constable-executive-recruitment-2026",
     title: "JKP Constable Executive Recruitment 2026: 1346 Posts, Apply from 8 February",
     category: "notification",
@@ -152,7 +174,7 @@ export const contentNotifications: ContentNotification[] = [
   <li><strong>Physical Endurance Test:</strong> men run 1600 m in 6½ minutes and do 20 push-ups; women run 1000 m in 6½ minutes and put a 4 kg shot 14½ feet in three attempts. PST and PET are qualifying only.</li>
   <li>The syllabus and the online application steps will be notified separately.</li>
 </ul>
-<p>The current Constable (Telecom &amp; Photographer) exams (Advt 15 of 2025, 30 and 31 December 2026): <a href="/exams/constable-telecom-photographer">JK Police Constable (Telecom &amp; Photographer)</a>.</p>
+<p>The current Constable (Telecom &amp; Photographer) exams (Advt 15 of 2025) are postponed, new dates awaited: <a href="/exams/constable-telecom-photographer">JK Police Constable (Telecom &amp; Photographer)</a>.</p>
 <p>Other exams and their months: <a href="/calendar">JKSSB exam calendar 2027</a>.</p>
 <p>All 2,644 new Constable posts together, the expected syllabus and the 2024 papers as free tests: <a href="/exams/jkp-constable-2027">JK Police Constable: new recruitment</a>.</p>
 <p><a href="${PDF}/Advertisement_17OF2026_28122026.pdf">Official advertisement (PDF, 17 pages)</a></p>
@@ -293,20 +315,20 @@ export const contentNotifications: ContentNotification[] = [
   },
   {
     slug: "jkp-constable-telecom-exam-postponed-2026",
-    title: "JKP Constable Telecom Exam Date 2026 Postponed to 31 December",
+    title: "JKP Constable Telecom Exam Date 2026: 27 and 31 December Both Postponed",
     category: "notification",
     published_at: "2026-12-24T17:30:00+05:30",
+    updated_at: "2026-12-29T15:05:00+05:30",
     summary:
-      "JKSSB has postponed the JK Police Constable (Telecommunication) written exam from 27 December to 31 December 2026 (Thursday) after a weather advisory. Admit cards will be on jkssb.nic.in from 28 December 2026.",
+      "The JK Police Constable (Telecommunication) exam was moved from 27 to 31 December 2026 after a weather advisory, and is now postponed again. JKSSB will notify the new date.",
     body: `
-<p>JKSSB has postponed the OMR-based written exam for <strong>Constable (Telecommunication), Home Department</strong> (Advertisement Notification 15 of 2025, Item 325), citing the weather advisory issued by the India Meteorological Department, Srinagar, on 23.12.2026.</p>
-<h2>New dates</h2>
+<p><strong>Update, 29 December: the 31 December exam is postponed too.</strong> JKSSB will notify the new date separately. Constable (Photographer), set for 30 December, is also postponed (<a href="/notifications/jkp-constable-telecom-photographer-exam-postponed-2026">details</a>).</p>
+<h2>The notice of 24 December</h2>
+<p>JKSSB first postponed the OMR-based written exam for <strong>Constable (Telecommunication), Home Department</strong> (Advertisement Notification 15 of 2025, Item 325) from 27 to 31 December, citing the weather advisory issued by the India Meteorological Department, Srinagar, on 23.12.2026.</p>
 <ul>
-  <li><strong>Exam:</strong> 31.12.2026 (Thursday), was 27.12.2026</li>
+  <li><strong>Exam:</strong> 31.12.2026 (since postponed), was 27.12.2026</li>
   <li><strong>Admit card available from:</strong> 28.12.2026, on jkssb.nic.in</li>
-  <li><strong>Start time:</strong> not in JKSSB's notices. Check your admit card, and reach the centre two hours before.</li>
 </ul>
-<p>The notice covers only Constable (Telecommunication). Constable (Photographer) is not mentioned in it, so that exam stays on 30.12.2026 with admit cards from 27.12.2026, as notified earlier.</p>
 <p>How to download the admit card and the exam-day rules: <a href="/notifications/jkp-constable-telecom-admit-card-2026">Constable Telecom admit card</a>.</p>
 <p><a href="${PDF}/POSTPONEMENT_NOTICE_CONSTABLE_TELECOM_24122026.pdf">Official notice (PDF)</a></p>
 <p>Notice No. JKSSB-COE0EXAM(UT)/06/2026-03 (7990247), dated 24.12.2026.</p>`,
@@ -458,7 +480,7 @@ export const contentNotifications: ContentNotification[] = [
 </ul>
 <h2>Can't download it?</h2>
 <p>Email <strong>ssbjk-grievance@jk.gov.in</strong> with your name, father's name, mother's name, date of birth, application number, post name and advertisement number, or visit the Board two days before the exam with proof that you applied and paid the fee. The same applies if the photo on the admit card is wrong. No claims are taken on exam day.</p>
-<p>The same notice covers Sub-Inspector (Telecommunication), exam 23.12.2026; Constable (Telecommunication), exam 27.12.2026 (since postponed to 31.12.2026); and Constable (Photographer), exam 30.12.2026.</p>
+<p>The same notice covers Sub-Inspector (Telecommunication), exam 23.12.2026; Constable (Telecommunication), exam 27.12.2026 (since postponed); and Constable (Photographer), exam 30.12.2026 (since postponed).</p>
 <p><a href="${PDF}/ADMIT_CARD_NOTICE_18122026.pdf">Official notice (PDF)</a></p>
 <p>Notice No. JKSSB-COE0EXAM (UT)/6/2026-03 (7990247), dated 18.12.2026.</p>`,
     source_url: `${PDF}/ADMIT_CARD_NOTICE_18122026.pdf`,
@@ -466,30 +488,25 @@ export const contentNotifications: ContentNotification[] = [
   },
   {
     slug: "jkp-constable-telecom-admit-card-2026",
-    title: "JKP Constable Telecom Admit Card 2026 Out: Download Link, Exam 31 December",
+    title: "JKP Constable Telecom Admit Card 2026: Exam Postponed, New Date Awaited",
     category: "admit_card",
     published_at: "2026-12-18T17:15:00+05:30",
-    updated_at: "2026-12-28T22:50:00+05:30",
+    updated_at: "2026-12-29T15:05:00+05:30",
     summary:
-      "JKP Constable (Telecommunication) admit card 2026 is out. Direct link to JKSSB's admit card login, how to download it and exam-day rules. Exam on 31 December 2026.",
-    // Live since 28 Dec: JKSSB's homepage "Download AdmitCard" menu lists Constable (Telecommunication)(15 of 2025).
-    action: {
-      href: "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx",
-      label: "Download admit card",
-      note: "JKSSB's login page. Use the username and password from your application.",
-    },
+      "The JKP Constable (Telecommunication) exam of 31 December 2026 is postponed and JKSSB will notify a new date. How to download the admit card, and the exam-day rules.",
+    // The download button (JKSSB's login page) was removed on 29 Dec: the exam it was for is postponed.
     body: `
-<p><strong>Admit cards are out (28 December).</strong> Use the button above to go straight to JKSSB's admit card login.</p>
-<p><strong>Update, 24 December:</strong> JKSSB has postponed this exam from 27.12.2026 to <strong>31.12.2026 (Thursday)</strong>. Admit cards will now be available from <strong>28.12.2026</strong> (<a href="/notifications/jkp-constable-telecom-exam-postponed-2026">details</a>, <a href="${PDF}/POSTPONEMENT_NOTICE_CONSTABLE_TELECOM_24122026.pdf">official notice</a>).</p>
+<p><strong>Update, 29 December: this exam is postponed.</strong> It will not be held on 31 December. JKSSB will notify the new date separately (<a href="/notifications/jkp-constable-telecom-photographer-exam-postponed-2026">details</a>, <a href="${PDF}/POSTPONEMENT_NOTICE_COSNTABLE_29122026.pdf">official notice</a>).</p>
+<p>JKSSB opened admit card downloads on 28 December for the earlier date. Its notice doesn't say whether those cards will be valid for the new one, so keep yours.</p>
 <p>JKSSB has issued a notice on admit cards for the OMR-based written exam for <strong>Constable (Telecommunication), Home Department</strong> (Advertisement Notification 15 of 2025, Item 325).</p>
 <h2>Key dates</h2>
 <ul>
-  <li><strong>Admit card available from:</strong> 28.12.2026 (was 24.12.2026)</li>
-  <li><strong>Exam date:</strong> 31.12.2026 (postponed from 27.12.2026)</li>
+  <li><strong>Admit card available from:</strong> 28.12.2026, for the earlier exam date</li>
+  <li><strong>Exam date:</strong> to be notified (was 27.12.2026, then 31.12.2026)</li>
 </ul>
 <h2>How to download</h2>
 <ul>
-  <li>Open JKSSB's admit card login (the button at the top of this page), or on jkssb.nic.in choose Download AdmitCard → Constable (Telecommunication)(15 of 2025). On a phone, tap Menu, then the + beside Download AdmitCard.</li>
+  <li>On jkssb.nic.in, choose Download AdmitCard → Constable (Telecommunication)(15 of 2025). On a phone, tap Menu, then the + beside Download AdmitCard.</li>
   <li>Log in with your username and password, then enter the OTP sent to your registered email ID and mobile number.</li>
   <li>Download and print the admit card. Bring a clear printed copy to the exam.</li>
 </ul>
@@ -500,38 +517,34 @@ export const contentNotifications: ContentNotification[] = [
   <li>After the exam, hand the admit card back to the invigilator, signed by you and the invigilator.</li>
 </ul>
 <h2>Can't download it?</h2>
-<p>Email <strong>ssbjk-grievance@jk.gov.in</strong> with your name, father's name, mother's name, date of birth, application number, post name and advertisement number, or visit the Board on <strong>29 December</strong> (two days before the exam) with proof that you applied and paid the fee. The same applies if the photo on the admit card is wrong. No claims are taken on exam day.</p>
-<p>The same notice covers Sub-Inspector (Telecommunication), exam 23.12.2026; Constable (Telecommunication), exam 27.12.2026 (since postponed to 31.12.2026); and Constable (Photographer), exam 30.12.2026.</p>
+<p>Email <strong>ssbjk-grievance@jk.gov.in</strong> with your name, father's name, mother's name, date of birth, application number, post name and advertisement number, or visit the Board two days before the exam with proof that you applied and paid the fee. The same applies if the photo on the admit card is wrong. No claims are taken on exam day.</p>
+<p>The same notice covers Sub-Inspector (Telecommunication), exam 23.12.2026; Constable (Telecommunication), exam 27.12.2026 (since postponed); and Constable (Photographer), exam 30.12.2026 (since postponed).</p>
 <p><a href="${PDF}/ADMIT_CARD_NOTICE_18122026.pdf">Official notice (PDF)</a></p>
 <p>Notice No. JKSSB-COE0EXAM (UT)/6/2026-03 (7990247), dated 18.12.2026.</p>`,
-    source_url: `${PDF}/POSTPONEMENT_NOTICE_CONSTABLE_TELECOM_24122026.pdf`,
+    source_url: `${PDF}/POSTPONEMENT_NOTICE_COSNTABLE_29122026.pdf`,
     exam: { slug: "constable-telecom-photographer", title: "JK Police Constable (Telecom & Photographer)" },
   },
   {
     slug: "jkp-constable-photographer-admit-card-2026",
-    title: "JKP Constable Photographer Admit Card 2026 Out: Download Link, Exam 30 December",
+    title: "JKP Constable Photographer Admit Card 2026: Exam Postponed, New Date Awaited",
     category: "admit_card",
     published_at: "2026-12-18T17:15:00+05:30",
-    updated_at: "2026-12-28T03:05:00+05:30",
+    updated_at: "2026-12-29T15:05:00+05:30",
     summary:
-      "JKP Constable (Photographer) admit card 2026 is out. Direct link to JKSSB's admit card login, how to download it and exam-day rules. Exam on 30 December 2026.",
-    // Live since 28 Dec: JKSSB's homepage "Download AdmitCard" menu lists Constable (Photographer)(15 of 2025).
-    action: {
-      href: "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx",
-      label: "Download admit card",
-      note: "JKSSB's login page. Use the username and password from your application.",
-    },
+      "The JKP Constable (Photographer) exam of 30 December 2026 is postponed and JKSSB will notify a new date. How to download the admit card, and the exam-day rules.",
+    // The download button (JKSSB's login page) was removed on 29 Dec: the exam it was for is postponed.
     body: `
-<p><strong>Admit cards are out (28 December).</strong> Use the button above to go straight to JKSSB's admit card login.</p>
+<p><strong>Update, 29 December: this exam is postponed.</strong> It will not be held on 30 December. JKSSB will notify the new date separately (<a href="/notifications/jkp-constable-telecom-photographer-exam-postponed-2026">details</a>, <a href="${PDF}/POSTPONEMENT_NOTICE_COSNTABLE_29122026.pdf">official notice</a>).</p>
+<p>JKSSB opened admit card downloads on 28 December for the earlier date. Its notice doesn't say whether those cards will be valid for the new one, so keep yours.</p>
 <p>JKSSB has issued a notice on admit cards for the OMR-based written exam for <strong>Constable (Photographer), Home Department</strong> (Advertisement Notification 15 of 2025, Item 326).</p>
 <h2>Key dates</h2>
 <ul>
-  <li><strong>Admit card available from:</strong> 27.12.2026</li>
-  <li><strong>Exam date:</strong> 30.12.2026</li>
+  <li><strong>Admit card available from:</strong> 27.12.2026, for the earlier exam date</li>
+  <li><strong>Exam date:</strong> to be notified (was 30.12.2026)</li>
 </ul>
 <h2>How to download</h2>
 <ul>
-  <li>Open JKSSB's admit card login (the button at the top of this page), or on jkssb.nic.in choose Download AdmitCard → Constable (Photographer)(15 of 2025). On a phone, tap Menu, then the + beside Download AdmitCard.</li>
+  <li>On jkssb.nic.in, choose Download AdmitCard → Constable (Photographer)(15 of 2025). On a phone, tap Menu, then the + beside Download AdmitCard.</li>
   <li>Log in with your username and password, then enter the OTP sent to your registered email ID and mobile number.</li>
   <li>Download and print the admit card. Bring a clear printed copy to the exam.</li>
 </ul>
@@ -542,11 +555,11 @@ export const contentNotifications: ContentNotification[] = [
   <li>After the exam, hand the admit card back to the invigilator, signed by you and the invigilator.</li>
 </ul>
 <h2>Can't download it?</h2>
-<p>Email <strong>ssbjk-grievance@jk.gov.in</strong> with your name, father's name, mother's name, date of birth, application number, post name and advertisement number, or visit the Board on <strong>28 December</strong> (two days before the exam) with proof that you applied and paid the fee. The same applies if the photo on the admit card is wrong. No claims are taken on exam day.</p>
-<p>The same notice covers Sub-Inspector (Telecommunication), exam 23.12.2026; Constable (Telecommunication), exam 27.12.2026 (since postponed to 31.12.2026); and Constable (Photographer), exam 30.12.2026.</p>
+<p>Email <strong>ssbjk-grievance@jk.gov.in</strong> with your name, father's name, mother's name, date of birth, application number, post name and advertisement number, or visit the Board two days before the exam with proof that you applied and paid the fee. The same applies if the photo on the admit card is wrong. No claims are taken on exam day.</p>
+<p>The same notice covers Sub-Inspector (Telecommunication), exam 23.12.2026; Constable (Telecommunication), exam 27.12.2026 (since postponed); and Constable (Photographer), exam 30.12.2026 (since postponed).</p>
 <p><a href="${PDF}/ADMIT_CARD_NOTICE_18122026.pdf">Official notice (PDF)</a></p>
 <p>Notice No. JKSSB-COE0EXAM (UT)/6/2026-03 (7990247), dated 18.12.2026.</p>`,
-    source_url: `${PDF}/ADMIT_CARD_NOTICE_18122026.pdf`,
+    source_url: `${PDF}/POSTPONEMENT_NOTICE_COSNTABLE_29122026.pdf`,
     exam: { slug: "constable-telecom-photographer", title: "JK Police Constable (Telecom & Photographer)" },
   },
   {
@@ -1257,22 +1270,23 @@ export const contentNotifications: ContentNotification[] = [
   },
   {
     slug: "jkssb-police-constable-exam-dates-2026",
-    title: "JKP Constable Exam Date 2026: 13, 20, 30 and 31 December (full schedule)",
-    updated_at: "2026-12-24T17:30:00+05:30",
+    title: "JKP Constable Exam Date 2026: Full Schedule, Telecom & Photographer Postponed",
+    updated_at: "2026-12-29T15:05:00+05:30",
     category: "notification",
     published_at: "2026-11-15T16:00:00+05:30",
     summary:
-      "JKSSB has scheduled the JK Police Constable written exams for 13, 20, 30 and 31 December 2026 (Telecommunication moved from 27 to 31 December), and Sub-Inspector (Telecommunication) for 23 December.",
+      "JK Police Constable exams: Executive was on 13 December 2026 and Armed/IRP/SDRF on 20 December. Photographer (30 December) and Telecommunication (31 December) are postponed, new dates awaited.",
     body: `
 <p>JKSSB announced these Home Department exam dates in its advance notice of 1 August 2026. All are OMR-based written exams. Admit cards can be downloaded 3 days before each exam (JKSSB cut this from 7 days in its notice of 25.11.2026). Dates can change, so confirm on the official site before you travel.</p>
 <p>Update, 7 December: Constable (Executive) admit cards are available from <strong>9 December 2026</strong> (<a href="/notifications/jkp-constable-executive-admit-card-2026">details</a>).</p>
+<p><strong>Update, 29 December:</strong> the Constable (Photographer) and Constable (Telecommunication) exams are postponed. JKSSB will notify new dates (<a href="/notifications/jkp-constable-telecom-photographer-exam-postponed-2026">details</a>).</p>
 <h2>Exam dates</h2>
 <ul>
   <li><strong>13 December 2026:</strong> Constable (Executive), Notification 12 of 2025, Items 273–274</li>
   <li><strong>20 December 2026:</strong> Constable (Armed / IRP / SDRF), Notification 14 of 2025, Items 323–324</li>
   <li><strong>23 December 2026:</strong> Sub-Inspector (Telecommunication), Notification 11 of 2025, Item 272 (104 posts after the addendum of 31.12.2025)</li>
-  <li><strong>30 December 2026:</strong> Constable (Photographer), Notification 15 of 2025, Item 326</li>
-  <li><strong>31 December 2026:</strong> Constable (Telecommunication), Notification 15 of 2025, Item 325 (postponed from 27 December by notice of 24.12.2026, <a href="/notifications/jkp-constable-telecom-exam-postponed-2026">details</a>)</li>
+  <li><strong>New date awaited:</strong> Constable (Photographer), Notification 15 of 2025, Item 326 (was 30 December)</li>
+  <li><strong>New date awaited:</strong> Constable (Telecommunication), Notification 15 of 2025, Item 325 (was 27 December, then 31 December)</li>
 </ul>
 <h2>Syllabus</h2>
 <ul>

@@ -169,6 +169,14 @@ export const allResultSheets: ResultSheet[] = [
     },
     about: { posts: 104, selection: "Written exam merit (plus NCC bonus marks). Six times the posts in each category are called for the physical tests (PST/PET), which are qualifying, then document verification and medical." },
   },
+];
+
+/**
+ * Exams JKSSB postponed without a new date. Kept out of allResultSheets, because a page goes public on its
+ * examDate and would say "Exam held". When the new date comes, set it in `examDate` and `timeline.done`
+ * and move the entry back up.
+ */
+export const postponedResultSheets: ResultSheet[] = [
   {
     slug: "jk-police-constable-telecom-2026",
     title: "JK Police Constable (Telecommunication) 2026",
