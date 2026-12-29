@@ -1,0 +1,443 @@
+{
+  "channels": {
+    "@jkaspirant_in": {
+      "posted": {
+        "jkssb-sub-inspector-exam-date-2026": {
+          "at": "2026-11-18T09:33:21.934Z",
+          "sent": true,
+          "message_id": 3
+        },
+        "jkssb-class-iv-mts-last-date-extended-2026": {
+          "at": "2026-11-18T09:33:22.378Z",
+          "sent": false
+        },
+        "jkssb-advt-08-2026-edit-option": {
+          "at": "2026-11-18T09:33:22.378Z",
+          "sent": false
+        },
+        "jkssb-junior-engineer-mechanical-notification-2026": {
+          "at": "2026-11-18T09:33:22.378Z",
+          "sent": false
+        },
+        "jkssb-junior-engineer-civil-notification-2026": {
+          "at": "2026-11-18T09:33:22.378Z",
+          "sent": false
+        },
+        "jkssb-faa-provisional-answer-key-2026": {
+          "at": "2026-11-18T09:33:22.378Z",
+          "sent": false
+        },
+        "jkssb-police-constable-exam-dates-2026": {
+          "at": "2026-11-18T09:33:22.378Z",
+          "sent": false
+        },
+        "jkssb-faa-exam-held-answer-key-awaited-2026": {
+          "at": "2026-11-18T09:33:22.378Z",
+          "sent": false
+        },
+        "jkssb-sub-inspector-admit-card-2026": {
+          "at": "2026-11-20T14:36:54.112Z",
+          "sent": true,
+          "message_id": 8
+        },
+        "jkssb-junior-engineer-mechanical-apply-dates-2026": {
+          "at": "2026-11-20T14:36:54.590Z",
+          "sent": true,
+          "message_id": 9
+        },
+        "jkssb-faa-exam-integrity-press-note-2026": {
+          "at": "2026-11-20T14:36:55.147Z",
+          "sent": true,
+          "message_id": 10
+        },
+        "jkssb-advt-04-2026-apply-dates": {
+          "at": "2026-11-25T14:36:29.601Z",
+          "sent": true,
+          "message_id": 11
+        },
+        "jkssb-admit-card-3-days-exam-centre-rules-2026": {
+          "at": "2026-11-26T08:37:11.052Z",
+          "sent": true,
+          "message_id": 12
+        },
+        "jk-police-si-exam-29-november-cat-no-stay-2026": {
+          "at": "2026-11-27T14:38:52.077Z",
+          "sent": true,
+          "message_id": 13
+        },
+        "jkssb-class-iv-mts-last-date-extended-december-2026": {
+          "at": "2026-11-27T18:09:53.220Z",
+          "sent": true,
+          "message_id": 14
+        },
+        "jk-police-si-exam-day-instructions-2026": {
+          "at": "2026-11-27T18:09:53.783Z",
+          "sent": true,
+          "message_id": 15
+        },
+        "jk-police-si-rank-predictor-open-2026": {
+          "at": "2026-11-29T05:32:27.207Z",
+          "sent": true,
+          "message_id": 16
+        },
+        "jk-police-si-provisional-answer-key-2026": {
+          "at": "2026-11-29T18:44:23.233Z",
+          "sent": true,
+          "message_id": 18
+        },
+        "jkssb-junior-engineer-civil-how-to-apply-2026": {
+          "at": "2026-11-29T18:44:23.868Z",
+          "sent": true,
+          "message_id": 19
+        },
+        "jkssb-advt-12-2026-notification": {
+          "at": "2026-12-02T16:44:33.292Z",
+          "sent": true,
+          "message_id": 20
+        },
+        "jkp-constable-executive-admit-card-2026": {
+          "at": "2026-12-07T13:50:04.023Z",
+          "sent": true,
+          "message_id": 22
+        },
+        "jkp-constable-executive-exam-day-instructions-2026": {
+          "at": "2026-12-11T14:37:06.226Z",
+          "sent": true,
+          "message_id": 24
+        },
+        "jkp-constable-exam-centres-arrangements-2026": {
+          "at": "2026-12-12T11:37:58.455Z",
+          "sent": true,
+          "message_id": 25
+        },
+        "jkp-constable-executive-provisional-answer-key-2026": {
+          "at": "2026-12-13T18:37:47.092Z",
+          "sent": true,
+          "message_id": 27
+        },
+        "jkp-constable-armed-irp-sdrf-admit-card-2026": {
+          "at": "2026-12-15T17:25:05.425Z",
+          "sent": true,
+          "message_id": 28
+        },
+        "jkp-si-telecom-admit-card-2026": {
+          "at": "2026-12-18T11:41:46.945Z",
+          "sent": true,
+          "message_id": 30
+        },
+        "jkp-constable-telecom-admit-card-2026": {
+          "at": "2026-12-18T11:41:47.594Z",
+          "sent": true,
+          "message_id": 31
+        },
+        "jkp-constable-photographer-admit-card-2026": {
+          "at": "2026-12-18T11:41:48.013Z",
+          "sent": true,
+          "message_id": 32
+        },
+        "jkp-constable-armed-irp-sdrf-provisional-answer-key-2026": {
+          "at": "2026-12-20T15:25:57.281Z",
+          "sent": true,
+          "message_id": 35
+        },
+        "jkssb-junior-engineer-mechanical-last-date-extended-2027": {
+          "at": "2026-12-22T14:37:58.630Z",
+          "sent": true,
+          "message_id": 36
+        },
+        "jkssb-warder-apply-online-2026": {
+          "at": "2026-12-23T11:38:18.030Z",
+          "sent": true,
+          "message_id": 37
+        },
+        "jkp-si-telecom-provisional-answer-key-2026": {
+          "at": "2026-12-23T13:40:44.106Z",
+          "sent": true,
+          "message_id": 39
+        },
+        "jkp-constable-telecom-exam-postponed-2026": {
+          "at": "2026-12-24T11:40:01.917Z",
+          "sent": true,
+          "message_id": 41
+        },
+        "jkssb-exam-calendar-2027": {
+          "at": "2026-12-24T14:57:20.444Z",
+          "sent": true,
+          "message_id": 43
+        },
+        "jkssb-junior-assistant-recruitment-2026": {
+          "at": "2026-12-24T14:57:21.049Z",
+          "sent": true,
+          "message_id": 44
+        },
+        "jkp-si-recruitment-2026": {
+          "at": "2026-12-26T15:39:29.166Z",
+          "sent": true,
+          "message_id": 46
+        },
+        "jkssb-junior-engineer-civil-last-date-extended-2027": {
+          "at": "2026-12-28T13:07:21.191Z",
+          "sent": true,
+          "message_id": 50
+        },
+        "jkp-constable-executive-recruitment-2026": {
+          "at": "2026-12-28T17:27:46.051Z",
+          "sent": true,
+          "message_id": 51
+        },
+        "jkp-constable-armed-sdrf-recruitment-2026": {
+          "at": "2026-12-28T17:27:46.051Z",
+          "sent": true,
+          "message_id": 51
+        },
+        "jkp-constable-telecom-photographer-recruitment-2026": {
+          "at": "2026-12-28T17:27:46.051Z",
+          "sent": true,
+          "message_id": 51
+        },
+        "jkp-constable-telecom-photographer-exam-postponed-2026": {
+          "at": "2026-12-29T09:39:29.787Z",
+          "sent": true,
+          "message_id": 53
+        }
+      },
+      "announced": {
+        "predictor-constable-armed-irp-sdrf-2026": {
+          "at": "2026-12-20T12:33:48.485Z",
+          "message_id": 34
+        },
+        "predictor-si-telecom-2026": {
+          "at": "2026-12-23T13:17:18.648Z",
+          "message_id": 38
+        },
+        "daily-quiz-launch-2026": {
+          "at": "2026-12-24T02:34:06.114Z",
+          "message_id": 40
+        },
+        "mts-mock-tests-2026": {
+          "at": "2026-12-24T13:33:44.662Z",
+          "message_id": 42
+        }
+      },
+      "quiz": {
+        "last": "2026-12-29",
+        "message_id": 52
+      }
+    },
+    "@JkExamSpark_jkssb": {
+      "posted": {
+        "jkssb-class-iv-mts-last-date-extended-december-2026": {
+          "at": "2026-11-27T18:26:26.130Z",
+          "sent": false
+        },
+        "jk-police-si-exam-day-instructions-2026": {
+          "at": "2026-11-27T18:26:26.130Z",
+          "sent": false
+        },
+        "jk-police-si-exam-29-november-cat-no-stay-2026": {
+          "at": "2026-11-27T18:26:26.130Z",
+          "sent": false
+        },
+        "jkssb-admit-card-3-days-exam-centre-rules-2026": {
+          "at": "2026-11-27T18:26:26.130Z",
+          "sent": false
+        },
+        "jkssb-advt-04-2026-apply-dates": {
+          "at": "2026-11-27T18:26:26.130Z",
+          "sent": false
+        },
+        "jkssb-sub-inspector-admit-card-2026": {
+          "at": "2026-11-27T18:26:26.130Z",
+          "sent": false
+        },
+        "jkssb-junior-engineer-mechanical-apply-dates-2026": {
+          "at": "2026-11-27T18:26:26.130Z",
+          "sent": false
+        },
+        "jkssb-faa-exam-integrity-press-note-2026": {
+          "at": "2026-11-27T18:26:26.130Z",
+          "sent": false
+        },
+        "jkssb-class-iv-mts-last-date-extended-2026": {
+          "at": "2026-11-27T18:26:26.130Z",
+          "sent": false
+        },
+        "jkssb-advt-08-2026-edit-option": {
+          "at": "2026-11-27T18:26:26.130Z",
+          "sent": false
+        },
+        "jkssb-junior-engineer-mechanical-notification-2026": {
+          "at": "2026-11-27T18:26:26.130Z",
+          "sent": false
+        },
+        "jkssb-junior-engineer-civil-notification-2026": {
+          "at": "2026-11-27T18:26:26.130Z",
+          "sent": false
+        },
+        "jkssb-faa-provisional-answer-key-2026": {
+          "at": "2026-11-27T18:26:26.130Z",
+          "sent": false
+        },
+        "jkssb-sub-inspector-exam-date-2026": {
+          "at": "2026-11-27T18:26:26.130Z",
+          "sent": false
+        },
+        "jkssb-police-constable-exam-dates-2026": {
+          "at": "2026-11-27T18:26:26.130Z",
+          "sent": false
+        },
+        "jkssb-faa-exam-held-answer-key-awaited-2026": {
+          "at": "2026-11-27T18:26:26.130Z",
+          "sent": false
+        },
+        "jk-police-si-rank-predictor-open-2026": {
+          "at": "2026-11-29T05:32:27.918Z",
+          "sent": true,
+          "message_id": 1669
+        },
+        "jk-police-si-provisional-answer-key-2026": {
+          "at": "2026-11-29T18:44:24.214Z",
+          "sent": true,
+          "message_id": 1678
+        },
+        "jkssb-junior-engineer-civil-how-to-apply-2026": {
+          "at": "2026-11-29T18:44:24.552Z",
+          "sent": true,
+          "message_id": 1679
+        },
+        "jkssb-advt-12-2026-notification": {
+          "at": "2026-12-02T16:44:34.574Z",
+          "sent": true,
+          "message_id": 1798
+        },
+        "jkp-constable-executive-admit-card-2026": {
+          "at": "2026-12-07T13:50:04.757Z",
+          "sent": true,
+          "message_id": 1919
+        },
+        "jkp-constable-executive-exam-day-instructions-2026": {
+          "at": "2026-12-11T14:37:06.776Z",
+          "sent": true,
+          "message_id": 1984
+        },
+        "jkp-constable-exam-centres-arrangements-2026": {
+          "at": "2026-12-12T11:37:59.038Z",
+          "sent": true,
+          "message_id": 1995
+        },
+        "jkp-constable-executive-provisional-answer-key-2026": {
+          "at": "2026-12-13T18:37:47.684Z",
+          "sent": true,
+          "message_id": 2057
+        },
+        "jkp-constable-armed-irp-sdrf-admit-card-2026": {
+          "at": "2026-12-15T17:25:06.051Z",
+          "sent": true,
+          "message_id": 2083
+        },
+        "jkp-si-telecom-admit-card-2026": {
+          "at": "2026-12-18T11:41:48.439Z",
+          "sent": true,
+          "message_id": 2126
+        },
+        "jkp-constable-telecom-admit-card-2026": {
+          "at": "2026-12-18T11:41:48.870Z",
+          "sent": true,
+          "message_id": 2127
+        },
+        "jkp-constable-photographer-admit-card-2026": {
+          "at": "2026-12-18T11:41:49.302Z",
+          "sent": true,
+          "message_id": 2128
+        },
+        "jkp-constable-armed-irp-sdrf-provisional-answer-key-2026": {
+          "at": "2026-12-20T15:25:58.043Z",
+          "sent": true,
+          "message_id": 2157
+        },
+        "jkssb-junior-engineer-mechanical-last-date-extended-2027": {
+          "at": "2026-12-22T14:37:59.265Z",
+          "sent": true,
+          "message_id": 2173
+        },
+        "jkssb-warder-apply-online-2026": {
+          "at": "2026-12-23T11:38:18.744Z",
+          "sent": true,
+          "message_id": 2184
+        },
+        "jkp-si-telecom-provisional-answer-key-2026": {
+          "at": "2026-12-23T13:40:45.057Z",
+          "sent": true,
+          "message_id": 2187
+        },
+        "jkp-constable-telecom-exam-postponed-2026": {
+          "at": "2026-12-24T11:40:02.545Z",
+          "sent": true,
+          "message_id": 2191
+        },
+        "jkssb-exam-calendar-2027": {
+          "at": "2026-12-24T14:57:21.461Z",
+          "sent": true,
+          "message_id": 2197
+        },
+        "jkssb-junior-assistant-recruitment-2026": {
+          "at": "2026-12-24T14:57:21.828Z",
+          "sent": true,
+          "message_id": 2198
+        },
+        "jkp-si-recruitment-2026": {
+          "at": "2026-12-26T15:39:29.708Z",
+          "sent": true,
+          "message_id": 2228
+        },
+        "jkssb-junior-engineer-civil-last-date-extended-2027": {
+          "at": "2026-12-28T13:07:21.948Z",
+          "sent": true,
+          "message_id": 2251
+        },
+        "jkp-constable-executive-recruitment-2026": {
+          "at": "2026-12-28T17:27:46.795Z",
+          "sent": true,
+          "message_id": 2257
+        },
+        "jkp-constable-armed-sdrf-recruitment-2026": {
+          "at": "2026-12-28T17:27:46.795Z",
+          "sent": true,
+          "message_id": 2257
+        },
+        "jkp-constable-telecom-photographer-recruitment-2026": {
+          "at": "2026-12-28T17:27:46.795Z",
+          "sent": true,
+          "message_id": 2257
+        },
+        "jkp-constable-telecom-photographer-exam-postponed-2026": {
+          "at": "2026-12-29T09:39:30.391Z",
+          "sent": true,
+          "message_id": 2265
+        }
+      },
+      "announced": {
+        "predictor-constable-armed-irp-sdrf-2026": {
+          "at": "2026-12-20T12:33:49.104Z",
+          "message_id": 2153
+        },
+        "predictor-si-telecom-2026": {
+          "at": "2026-12-23T13:17:19.147Z",
+          "message_id": 2185
+        },
+        "daily-quiz-launch-2026": {
+          "at": "2026-12-24T02:34:06.677Z",
+          "message_id": 2188
+        },
+        "mts-mock-tests-2026": {
+          "at": "2026-12-24T13:33:45.257Z",
+          "message_id": 2193
+        }
+      },
+      "quiz": {
+        "last": "2026-12-29",
+        "message_id": 2258
+      }
+    }
+  }
+}

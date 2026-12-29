@@ -1,0 +1,341 @@
+"use client";
+
+import Link from "next/link";
+import { useCallback, useEffect, useState } from "react";
+import { track } from "@/lib/analytics";
+import { OptionContent, QuestionBody } from "./QuestionText";
+import { LETTERS, fmtDuration, type Paper, paperName } from "../types";
+import { clock, elapsed, loadRun, pause, resumeAt, saveRun, type Run } from "../run";
+import { type CutoffList, scorePaper } from "../score";
+import { addToHistory } from "../report";
+import { Analysing, Report, type MorePaper } from "./Report";
+
+// A timed attempt of one paper. Everything stays on this phone (localStorage):
+// an attempt in progress survives a reload, and the last result stays until
+// the person starts again. Nothing is sent anywhere.
+
+const toTop = () => window.scrollTo({ top: 0, behavior: "instant" });
+
+export function Attempt({ paper, lists, more }: { paper: Paper; lists: CutoffList[]; more: MorePaper[] }) {
+  const [run, setRun] = useState<Run | null>(null);
+  const [ready, setReady] = useState(false);
+  const [now, setNow] = useState(() => Date.now());
+  const [i, setI] = useState(0);
+  const [confirming, setConfirming] = useState(false);
+  const [mode, setMode] = useState<"practice" | "exam">("practice");
+  const [analysing, setAnalysing] = useState(false);
+  const limit = paper.durationMin * 60_000;
+
+  useEffect(() => {
+    const saved = loadRun(paper.slug);
+    setRun(saved);
+    if (saved) setI(resumeAt(saved, paper.questions));
+    setNow(Date.now());
+    setReady(true);
+  }, [paper.slug, paper.questions]);
+
+  const update = useCallback(
+    (next: Run | null) => {
+      setRun(next);
+      saveRun(paper.slug, next);
+    },
+    [paper.slug],
+  );
+
+  const submit = useCallback(
+    (r: Run, at: number, finishedBy: "submit" | "time_up") => {
+      const used = elapsed(r, at);
+      const done: Run = { ...(r.mode === "practice" ? pause(r, at) : r), submittedAt: at, finishedBy };
+      update(done);
+      const score = scorePaper(paper, r.answers);
+      if (score.correct + score.wrong > 0) addToHistory(paper.slug, { at, total: score.total, max: score.max });
+      setAnalysing(true);
+      setConfirming(false);
+      // How the test went, for Analytics: no score and nothing about the person.
+      track("practice_submitted", {
+        paper: paper.slug,
+        finished_by: finishedBy,
+        answered: Object.keys(r.answers).length,
+        total_questions: paper.questions.length,
+        minutes_taken: Math.round(used / 60_000),
+        mode: r.mode ?? "exam",
+      });
+      toTop();
+    },
+    [paper, update],
+  );
+
+  // Tick while running; hand the paper in when time is up (also on a return visit).
+  useEffect(() => {
+    if (!run || run.submittedAt) return;
+    if (run.mode === "practice" && !run.since) return; // paused
+    const end = Date.now() + limit - elapsed(run, Date.now());
+    if (Date.now() >= end) {
+      submit(run, end, "time_up");
+      return;
+    }
+    const t = setInterval(() => {
+      const n = Date.now();
+      setNow(n);
+      if (n >= end) submit(run, end, "time_up");
+      else if (run.mode === "practice" && Math.round(n / 1000) % 5 === 0) saveRun(paper.slug, { ...run, seen: n });
+    }, 1000);
+    return () => clearInterval(t);
+  }, [run, limit, submit, paper.slug]);
+
+  // Practice mode pauses by itself when the page is left (another app, a call, screen off).
+  useEffect(() => {
+    if (!run || run.submittedAt || run.mode !== "practice" || !run.since) return;
+    const onHide = () => {
+      if (document.visibilityState === "hidden") update(pause(run, Date.now()));
+    };
+    document.addEventListener("visibilitychange", onHide);
+    return () => document.removeEventListener("visibilitychange", onHide);
+  }, [run, update]);
+
+  if (!ready) return <div className="page-shell max-w-xl py-10" />;
+
+  if (!run) {
+    return (
+      <div className="page-shell max-w-xl py-6 sm:py-10">
+        <h1 className="text-[28px] leading-tight">{paperName(paper)}: timed test</h1>
+        <ul className="mt-4 space-y-2 text-[15px] leading-6">
+          <li>{paper.questions.length} questions, {fmtDuration(paper.durationMin)}.</li>
+          <li>+{paper.marksPerCorrect} for a right answer, −{paper.negative} for a wrong one, 0 if you leave it blank.</li>
+          <li>At the end you get a detailed report: strong and weak areas, marks lost to wrong answers{lists.length ? `, how you compare with the ${paper.year} cut-offs` : ""} and what to work on next.</li>
+        </ul>
+        <fieldset className="mt-5">
+          <legend className="text-[15px] font-medium">How do you want to take it?</legend>
+          <div className="mt-2 grid gap-2">
+            {(
+              [
+                ["practice", "Practice mode", "Pause any time and continue later on this phone. Leaving the page pauses it."],
+                ["exam", "Exam mode", `${fmtDuration(paper.durationMin)} in one go, like the real exam. The clock never stops.`],
+              ] as const
+            ).map(([k, title, sub]) => (
+              <button
+                key={k}
+                type="button"
+                role="radio"
+                aria-checked={mode === k}
+                onClick={() => setMode(k)}
+                className={`min-h-[60px] rounded-xl border px-4 py-3 text-left transition-colors ${mode === k ? "border-[hsl(var(--accent))] bg-[hsl(var(--accent)/0.1)] ring-1 ring-[hsl(var(--accent))]" : "bg-[hsl(var(--panel))]"}`}
+              >
+                <span className="block text-[15px] font-semibold">{mode === k ? "✓ " : ""}{title}</span>
+                <span className="mt-0.5 block text-[13px] leading-5 text-[hsl(var(--muted))]">{sub}</span>
+              </button>
+            ))}
+          </div>
+        </fieldset>
+        <button
+          type="button"
+          className="btn-primary mt-6 w-full"
+          onClick={() => {
+            const at = Date.now();
+            update({ startedAt: at, answers: {}, review: [], mode, ...(mode === "practice" ? { usedMs: 0, since: at } : {}) });
+            setI(0);
+            setNow(Date.now());
+            track("practice_started", { paper: paper.slug, mode });
+          }}
+        >
+          Start now
+        </button>
+        <Link href={`/practice/${paper.slug}`} className="btn-secondary mt-3 w-full">
+          Read the paper with answers instead
+        </Link>
+      </div>
+    );
+  }
+
+  if (run.submittedAt && analysing) return <Analysing questions={paper.questions.length} cutoffs={lists.length > 0} onDone={() => setAnalysing(false)} />;
+  if (run.submittedAt) return <Report paper={paper} run={run} lists={lists} more={more} onRestart={() => update(null)} />;
+
+  const blank = paper.questions.length - Object.keys(run.answers).length;
+  /** Ask before handing in. Shown at the top of the page, so go there. */
+  const askSubmit = () => {
+    setConfirming(true);
+    toTop();
+  };
+  const submitBox = confirming && (
+    <div className="surface-card mt-4 p-4" role="alertdialog" aria-label="Submit the test?">
+      <p className="text-[15px] font-medium">Submit the test?</p>
+      <p className="mt-1 text-[14px] text-[hsl(var(--muted))]">
+        {blank > 0 ? `${blank} ${blank === 1 ? "question is" : "questions are"} still blank. ` : ""}You can&apos;t change answers after this.
+      </p>
+      <div className="mt-3 grid grid-cols-2 gap-2">
+        <button type="button" className="btn-secondary" onClick={() => setConfirming(false)}>
+          Keep going
+        </button>
+        <button type="button" className="btn-primary" onClick={() => submit(run, Date.now(), "submit")}>
+          Submit
+        </button>
+      </div>
+    </div>
+  );
+
+  if (run.mode === "practice" && !run.since) {
+    const done = Object.keys(run.answers).length;
+    return (
+      <div className="page-shell max-w-xl py-6 sm:py-10">
+        <p className="text-[13px] text-[hsl(var(--muted))]">
+          {paperName(paper)}
+        </p>
+        <h1 className="mt-1 text-[28px] leading-tight">Test paused</h1>
+        <p className="mt-3 text-[15px] leading-6">
+          <span className="font-mono-num text-[22px] font-semibold">{clock(limit - elapsed(run, now))}</span> left · {done} of {paper.questions.length} answered
+        </p>
+        <p className="mt-2 text-[14px] leading-6 text-[hsl(var(--muted))]">It&apos;s saved on this phone. Come back to this page whenever you&apos;re ready.</p>
+        {submitBox || (
+          <>
+            <button
+              type="button"
+              className="btn-primary mt-6 w-full"
+              onClick={() => {
+                const at = Date.now();
+                setNow(at);
+                update({ ...run, at: i, since: at, seen: at });
+                toTop();
+              }}
+            >
+              {i > 0 ? `Continue from question ${paper.questions[i].n}` : "Continue the test"}
+            </button>
+            <button type="button" className="btn-secondary mt-3 w-full" onClick={askSubmit}>
+              Finish now and see the report
+            </button>
+          </>
+        )}
+      </div>
+    );
+  }
+
+  const q = paper.questions[i];
+  const answered = Object.keys(run.answers).length;
+  const left = limit - elapsed(run, now);
+  /** Every change of question starts at its first line. */
+  const go = (k: number) => {
+    setI(k);
+    update({ ...run, at: k });
+    toTop();
+  };
+  const choose = (k: number) => {
+    const answers = { ...run.answers };
+    if (answers[q.n] === k) delete answers[q.n];
+    else answers[q.n] = k;
+    update({ ...run, answers });
+  };
+  const toggleReview = () =>
+    update({ ...run, review: run.review.includes(q.n) ? run.review.filter((n) => n !== q.n) : [...run.review, q.n] });
+
+  return (
+    <div className="page-shell max-w-xl pb-10">
+      <div className="sticky top-14 z-40 -mx-4 flex items-center justify-between gap-3 border-b bg-[hsl(var(--background)/0.95)] px-4 py-2 backdrop-blur-md">
+        <div>
+          <p className={`font-mono-num text-[20px] font-semibold leading-tight ${left < 5 * 60_000 ? "text-red-600 dark:text-red-400" : ""}`} aria-label="Time left">
+            {clock(left)}
+          </p>
+          <p className="text-[12.5px] text-[hsl(var(--muted))]">
+            {answered} of {paper.questions.length} answered
+          </p>
+        </div>
+        <div className="flex gap-2">
+          {run.mode === "practice" && (
+            <button
+              type="button"
+              className="btn-secondary h-11 px-4"
+              onClick={() => {
+                setConfirming(false);
+                update(pause(run, Date.now()));
+                track("practice_paused", { paper: paper.slug });
+                toTop();
+              }}
+            >
+              Pause
+            </button>
+          )}
+          <button type="button" className="btn-secondary h-11 px-4" onClick={askSubmit}>
+            Submit
+          </button>
+        </div>
+      </div>
+
+      {submitBox}
+
+      <div className="mt-4">
+        <p className="text-[13px] text-[hsl(var(--muted))]">
+          Question {q.n} of {paper.questions.length} · {q.section}
+        </p>
+        <div className="mt-2">
+          <QuestionBody q={q} className="text-[16px] leading-7" />
+        </div>
+        <div className="mt-4 space-y-2" role="radiogroup" aria-label={`Options for question ${q.n}`}>
+          {q.options.map((_, k) => {
+            const on = run.answers[q.n] === k;
+            return (
+              <button
+                key={k}
+                type="button"
+                role="radio"
+                aria-checked={on}
+                onClick={() => choose(k)}
+                className={`flex min-h-[52px] w-full items-center gap-3 rounded-xl border px-4 py-2.5 text-left text-[15px] leading-6 transition ${
+                  on ? "border-[hsl(var(--accent-strong))] bg-[hsl(var(--accent)/0.12)]" : "bg-[hsl(var(--panel))] hover:border-[hsl(var(--foreground)/0.35)]"
+                }`}
+              >
+                <span className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full border font-mono-num text-[13px] font-semibold ${on ? "border-transparent bg-[hsl(var(--accent-strong))] text-white" : ""}`}>
+                  {LETTERS[k]}
+                </span>
+                <span>
+                  <OptionContent q={q} k={k} />
+                </span>
+              </button>
+            );
+          })}
+        </div>
+        <p className="mt-2 text-[12.5px] text-[hsl(var(--muted))]">Tap a chosen option again to leave the question blank.</p>
+        <button type="button" className="chip mt-3" aria-pressed={run.review.includes(q.n)} onClick={toggleReview}>
+          {run.review.includes(q.n) ? "Marked to review" : "Mark to review"}
+        </button>
+      </div>
+
+      <div className="mt-5 grid grid-cols-2 gap-2">
+        <button type="button" className="btn-secondary" disabled={i === 0} onClick={() => go(i - 1)}>
+          Previous
+        </button>
+        {i < paper.questions.length - 1 ? (
+          <button type="button" className="btn-primary" onClick={() => go(i + 1)}>
+            Next
+          </button>
+        ) : (
+          <button type="button" className="btn-primary" onClick={askSubmit}>
+            Finish
+          </button>
+        )}
+      </div>
+
+      <details className="surface-card mt-6 p-4" open>
+        <summary className="cursor-pointer text-[15px] font-medium">All questions</summary>
+        <p className="mt-1 text-[12.5px] text-[hsl(var(--muted))]">Filled: answered · ring: marked to review</p>
+        <div className="mt-3 grid grid-cols-8 gap-1.5 sm:grid-cols-10">
+          {paper.questions.map((x, k) => {
+            const done = run.answers[x.n] !== undefined;
+            const rev = run.review.includes(x.n);
+            return (
+              <button
+                key={x.n}
+                type="button"
+                onClick={() => go(k)}
+                aria-label={`Question ${x.n}${done ? ", answered" : ""}${rev ? ", marked to review" : ""}`}
+                aria-current={k === i ? "true" : undefined}
+                className={`h-10 rounded-lg font-mono-num text-[13px] ${done ? "bg-[hsl(var(--accent-strong))] text-white" : "border bg-[hsl(var(--panel))]"} ${
+                  rev ? "ring-2 ring-amber-500" : ""
+                } ${k === i ? "outline outline-2 outline-offset-1 outline-[hsl(var(--foreground))]" : ""}`}
+              >
+                {x.n}
+              </button>
+            );
+          })}
+        </div>
+      </details>
+    </div>
+  );
+}

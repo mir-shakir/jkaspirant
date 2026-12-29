@@ -1,0 +1,1595 @@
+{
+ "questions": [
+  {
+   "n": 1,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Rules and Road Safety",
+   "text": "According to the Indian Motor Vehicles rules, what is the general maximum speed limit for heavy goods vehicles (trucks) on National Highways and Expressways?",
+   "options": [
+    "60 km/h",
+    "80 km/h",
+    "90 km/h",
+    "120 km/h"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 2,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Rules and Road Safety",
+   "text": "When driving on a multi-lane highway in India, which lane should a heavy commercial vehicle (like a truck) primarily use?",
+   "options": [
+    "The extreme right lane",
+    "The middle lane",
+    "The extreme left lane",
+    "Any lane depending on the driver's choice"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 3,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Arithmetic and Word Problems",
+   "text": "You are driving the car at the speed of 96 km per hour. How far you can travel in 25 minutes (in same constant speed) ?",
+   "options": [
+    "45 km",
+    "35 km",
+    "30 km",
+    "40 km"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 4,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "What is the legally permissible limit of alcohol in the blood for driving in India under the Motor Vehicles Act?",
+   "options": [
+    "50 mg per 100 ml of blood",
+    "30 mg per 100 ml of blood",
+    "15 mg per 100 ml of blood",
+    "10 mg per 100 ml of blood"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 5,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Rules and Road Safety",
+   "text": "As a general rule of the road in India, from which side should you overtake another moving vehicle?",
+   "options": [
+    "Always from the left side.",
+    "Always from the right side.",
+    "From either side depending on which side has more space.",
+    "Overtaking is not allowed on two-way roads."
+   ],
+   "answer": 1
+  },
+  {
+   "n": 6,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Rules and Road Safety",
+   "text": "When should a driver use the hazard warning lights (all four indicators blinking)?",
+   "options": [
+    "When driving in heavy rain or fog.",
+    "When the vehicle is parked in a no-parking zone for a few minutes.",
+    "When the vehicle has broken down and is causing an obstruction to traffic.",
+    "When moving straight at an intersection."
+   ],
+   "answer": 2
+  },
+  {
+   "n": 7,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Rules and Road Safety",
+   "text": "You are parking a heavy loaded truck on a steep downhill gradient. Besides applying the handbrake, what should you do?",
+   "options": [
+    "Leave the gear in neutral and turn the steering wheel straight.",
+    "Engage reverse gear and turn the front wheels towards the edge of the road/curb (left).",
+    "Engage first gear and turn the front wheels towards the center of the road (right).",
+    "Place a stone behind the rear wheels only."
+   ],
+   "answer": 1
+  },
+  {
+   "n": 8,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Rules and Road Safety",
+   "text": "What does ‘Tailgating’ mean in driving terminology, and why is it dangerous?",
+   "options": [
+    "Driving too close behind another vehicle; it reduces braking distance and can cause rear-end collisions",
+    "Following a VIP vehicle closely to pass through tolls; it is illegal",
+    "Driving with the tailgate of the truck open; cargo might fall",
+    "Driving a truck without a cleaner; it causes fatigue."
+   ],
+   "answer": 0
+  },
+  {
+   "n": 9,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Signs and Hand Signals",
+   "text": "Most mandatory traffic signs (like Speed Limit, No Entry) are enclosed in which shape?",
+   "options": [
+    "Triangle",
+    "Rectangle",
+    "Circle",
+    "Octagon"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 10,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Signs and Hand Signals",
+   "text": "What does a continuous solid white line in the middle of the road indicate ?",
+   "options": [
+    "You are not allowed to cross the line or overtake",
+    "You can overtake, only if the road is clear",
+    "Parking is allowed in the side",
+    "None above"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 11,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Signs and Hand Signals",
+   "text": "What is the significance of the above sign ?",
+   "options": [
+    "School is ahead",
+    "Court is ahead",
+    "Road work is going on",
+    "None of the above"
+   ],
+   "answer": 2,
+   "figure": "/practice/jkssb-driver-2026/q11.png",
+   "figureNote": "Black-and-white diagonal-striped road barrier / barricade with two lamps on top (cropped to figures/q11.png)."
+  },
+  {
+   "n": 12,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Signs and Hand Signals",
+   "text": "What does the driver indicates from the above movement of hand?",
+   "options": [
+    "The driver indents to go quick",
+    "The driver intends to Move in to the Left or Turn Left",
+    "The driver indents to take a “U” turn",
+    "The driver indents to Reverse the Car."
+   ],
+   "answer": 1,
+   "figure": "/practice/jkssb-driver-2026/q12.png",
+   "figureNote": "Rear view of a car (CH 03 A 0001) showing the driver's right arm extended out of the window rotating in an anti-clockwise circular motion (cropped to figures/q12.png)."
+  },
+  {
+   "n": 13,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Signs and Hand Signals",
+   "text": "What does the above sign indicate?",
+   "options": [
+    "To stop vehicles approaching from front and behind simultaneously",
+    "To stop vehicles approaching from front only",
+    "To stop vehicles approaching from back only",
+    "Go to left only"
+   ],
+   "answer": 0,
+   "figure": "/practice/jkssb-driver-2026/q13.png",
+   "figureNote": "Traffic policeman standing facing forward with right arm raised vertically overhead and left arm extended horizontally to the side (cropped to figures/q13.png)."
+  },
+  {
+   "n": 14,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Signs and Hand Signals",
+   "text": "What is the significance of this sign?",
+   "options": [
+    "Driver indents to stop his car",
+    "Driver Indents to allow you to overtake him",
+    "Driver indents to slow down",
+    "Driver indents to go right"
+   ],
+   "answer": 2,
+   "figure": "/practice/jkssb-driver-2026/q14.png",
+   "figureNote": "Rear view of a car (CH 03 A 0001) showing the driver's right arm extended out of the window moving up and down, indicated by vertical arrows (cropped to figures/q14.png)."
+  },
+  {
+   "n": 15,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Signs and Hand Signals",
+   "text": "What does this sign indicate?",
+   "options": [
+    "Stop unless the vehicle is too close to stop safely.",
+    "Backside cars to stop",
+    "To start vehicle approaching from left",
+    "Pedestrians to start coming from the left."
+   ],
+   "answer": 2,
+   "figure": "/practice/jkssb-driver-2026/q15.png",
+   "figureNote": "Traffic policeman standing with right arm raised straight up and left arm bent across the chest pointing toward the right (cropped to figures/q15.png)."
+  },
+  {
+   "n": 16,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Signs and Hand Signals",
+   "text": "What is indicated by a green arrow signal appearing alongside a main traffic light at an Indian intersection?",
+   "options": [
+    "Proceed only in the direction of the arrow with caution",
+    "Stop immediately if going straight",
+    "Parking is allowed in that direction",
+    "Toll booth ahead."
+   ],
+   "answer": 0
+  },
+  {
+   "n": 17,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Signs and Hand Signals",
+   "text": "While navigating using a road map, what does a thin continuous blue line typically represent?",
+   "options": [
+    "National Highway",
+    "Toll road boundary",
+    "Railway track",
+    "River, stream, or water body"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 18,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "Failure to move to the side of the road on the approach of an emergency vehicle attracts, for the first contravention under section 194E, a penalty of:",
+   "options": [
+    "Rs. 2,000",
+    "Rs. 5,000",
+    "Rs. 10,000",
+    "Rs. 20,000"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 19,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "The HSRP colour code for a commercial vehicle is:",
+   "options": [
+    "Black letters and numbers on white background",
+    "Black letters and numbers on yellow background",
+    "White letters and numbers on green background",
+    "Yellow letters and numbers on green background"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 20,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "A vehicle is taken permanently to another State. The new registration mark must be applied for (Form 27) within:",
+   "options": [
+    "3 months",
+    "6 months",
+    "12 months",
+    "24 months"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 21,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Signs and Hand Signals",
+   "text": "What does the above image signify to the traffic approaching from the front and rear?",
+   "options": [
+    "Prepare to take a U-turn",
+    "Increase your vehicle speed immediately",
+    "Stop traffic approaching from the front and rear",
+    "Overtake the vehicle ahead from the left"
+   ],
+   "answer": 2,
+   "figure": "/practice/jkssb-driver-2026/q21.png",
+   "figureNote": "Line drawing of a traffic policeman standing facing forward with both arms outstretched horizontally to the left and right (cropped to figures/q21.png)."
+  },
+  {
+   "n": 22,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "Under Section 14, the validity of a driving licence for a person aged between 30 and 50 at issue or renewal is :",
+   "options": [
+    "Up to the age of 40",
+    "Ten years",
+    "Up to the age of 60",
+    "Five years"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 23,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Rules and Road Safety",
+   "text": "In the context of traffic signal lights in India, what should a truck driver do if they encounter a malfunctioning traffic light that is completely dark (no lights glowing)?",
+   "options": [
+    "Speed through the junction without stopping",
+    "Treat it as an uncontrolled intersection and proceed with extreme caution, yielding right-of-way",
+    "Wait indefinitely for police intervention",
+    "Reverse away from the junction"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 24,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "What is the principal purpose of High Security Registration Plates (HSRP)?",
+   "options": [
+    "To provide a temporary substitute for vehicle insurance.",
+    "To authorise the vehicle to operate without a permit.",
+    "To provide a standardized and secure vehicle registration identification system.",
+    "To replace the vehicle's registration certificate with a driving licence."
+   ],
+   "answer": 2
+  },
+  {
+   "n": 25,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Signs and Hand Signals",
+   "text": "What does the above traffic sign indicate?",
+   "options": [
+    "Mandatory direction (Compulsory ahead or turn left)",
+    "Parking prohibited ahead",
+    "Dead-end road warning",
+    "Speed limit advisory"
+   ],
+   "answer": 0,
+   "figure": "/practice/jkssb-driver-2026/q25.png",
+   "figureNote": "Circular dark-background mandatory road sign with white arrow pointing straight up and branching left (cropped to figures/q25.png)."
+  },
+  {
+   "n": 26,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Signs and Hand Signals",
+   "text": "What shape and colour combination is universally used for Mandatory (Regulatory) traffic signs in India?",
+   "options": [
+    "Triangular shape with a red border and white background",
+    "Circular shape with a blue background or red border",
+    "Rectangular shape with a green background",
+    "Octagonal shape with a yellow background"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 27,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "Under the Central Motor Vehicles Rules, 1989, which authority is empowered to install and regulate traffic signals on national highways?",
+   "options": [
+    "State Government / Local Body as per jurisdiction",
+    "State Transport Authority",
+    "Ministry of Road Transport and Highways",
+    "National Highways Authority of India (NHAI)"
+   ],
+   "answer": 3,
+   "note": "Answer changed in JKSSB's final answer key."
+  },
+  {
+   "n": 28,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Signs and Hand Signals",
+   "text": "Under Indian traffic rules, what shape is used for Cautionary or Warning signboards?",
+   "options": [
+    "Circular",
+    "Rectangular",
+    "Diamond",
+    "Triangular"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 29,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Signs and Hand Signals",
+   "text": "What is the significance of blue rectangular or square signs placed along Indian highways?",
+   "options": [
+    "They indicate strict prohibitions carrying heavy penalties",
+    "They warn of immediate structural dangers",
+    "They provide informational guidance regarding facilities, directions, or destinations",
+    "They dictate temporary speed limits during monsoons"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 30,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Signs and Hand Signals",
+   "text": "Which of the following is NOT a recognized traffic signal colour under the Central Motor Vehicles Rules, 1989?",
+   "options": [
+    "Amber",
+    "Blue",
+    "Green",
+    "Red"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 31,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Signs and Hand Signals",
+   "text": "What does the following road sign indicate in the context of Indian roads?",
+   "options": [
+    "Horn testing center ahead",
+    "Silence Zone/Honking Prohibited",
+    "Musical road rumble strips ahead",
+    "Heavy trucks must honk continuously"
+   ],
+   "answer": 1,
+   "figure": "/practice/jkssb-driver-2026/q31.png",
+   "figureNote": "Circular prohibitory road sign showing a horn crossed out by a diagonal bar (cropped to figures/q31.png)."
+  },
+  {
+   "n": 32,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Signs and Hand Signals",
+   "text": "A triangular warning sign displays a curve pointing to the right. What action should a heavy vehicle driver take?",
+   "options": [
+    "Accelerate to cross the turn quickly",
+    "Slow down as a right hand dangerous curve is ahead",
+    "Stop and wait for police clearance",
+    "Shift into reverse gear"
+   ],
+   "answer": 1,
+   "figure": "/practice/jkssb-driver-2026/q32.png",
+   "figureNote": "Triangular cautionary road sign containing an arrow curving to the right (cropped to figures/q32.png)."
+  },
+  {
+   "n": 33,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Signs and Hand Signals",
+   "text": "What does the following road sign indicate in the context of Indian roads?",
+   "options": [
+    "Minimum speed limit is 50 km/h",
+    "Maximum speed limit is 50 km/h",
+    "Toll tax 50 rupees ahead",
+    "50 kilometers to the next major city"
+   ],
+   "answer": 1,
+   "figure": "/practice/jkssb-driver-2026/q33.png",
+   "figureNote": "Circular mandatory road sign displaying the number 50 inside (cropped to figures/q33.png)."
+  },
+  {
+   "n": 34,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Signs and Hand Signals",
+   "text": "What does the following road sign indicate in the context of Indian roads?",
+   "options": [
+    "Playground zone ahead with speed limit zero",
+    "Child labor prohibited checkpoint",
+    "School ahead / Pedestrian crossing for school children",
+    "Residential colony boundary"
+   ],
+   "answer": 2,
+   "figure": "/practice/jkssb-driver-2026/q34.png",
+   "figureNote": "Triangular cautionary road sign depicting two children walking/running (cropped to figures/q34.png)."
+  },
+  {
+   "n": 35,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Signs and Hand Signals",
+   "text": "What does the following road sign indicate in the context of Indian roads?",
+   "options": [
+    "Road construction zone with gravel",
+    "Falling rocks/Landslide prone area",
+    "Quarry site entrance",
+    "None of the above"
+   ],
+   "answer": 1,
+   "figure": "/practice/jkssb-driver-2026/q35.png",
+   "figureNote": "Triangular cautionary road sign depicting rocks falling down a hillside (cropped to figures/q35.png)."
+  },
+  {
+   "n": 36,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "Rule 6, CMVR, 1989",
+   "options": [
+    "Medical fitness certificate requirements for transport vehicle drivers",
+    "Absolute disqualification may not hold any driving licence",
+    "Certificate of fitness for a motor vehicle (vehicle fitness, not driver)",
+    "Mandatory medical re -examination required"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 37,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "First offence of drunken driving",
+   "options": [
+    "Section 304A IPC/BNS Section 106 applicable additionally",
+    "Penalty of Rupees 2,000 or imprisonment upto 6 months",
+    "First time warning only",
+    "None of the above"
+   ],
+   "answer": 3,
+   "note": "Answer changed in JKSSB's final answer key."
+  },
+  {
+   "n": 38,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "Prescribed BAC limit under Section 185, MV Act",
+   "options": [
+    "30 mg per 100 ml of blood.",
+    "100 mg per 100 ml blood",
+    "50 mg per 100 ml blood",
+    "10 mg per 100 ml blood"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 39,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "Active Psychosis/Schizophrenia (unmedicated)",
+   "options": [
+    "Absolute disqualification may not hold any driving licence",
+    "Certificate of fitness for a motor vehicle (vehicle fitness, not driver)",
+    "Mandatory medical re-examination required",
+    "None of the above"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 40,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "Forms and Certificates under CMVR, 1989: Form 38",
+   "options": [
+    "Medical fitness certificate requirements for transport vehicle drivers",
+    "Absolute disqualification may not hold any driving licence",
+    "Certificate of fitness for a motor vehicle (vehicle fitness, not driver)",
+    "Mandatory medical re-examination required"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 41,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "Colour vision deficiency",
+   "options": [
+    "Medical fitness certificate not required for driver.",
+    "Absolute disqualification may not hold any driving licence",
+    "Does not disqualify - must distinguish red, amber, green signals",
+    "Mandatory medical re-examination required."
+   ],
+   "answer": 2
+  },
+  {
+   "n": 42,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "Renewal of commercial vehicle licence after age 50:",
+   "options": [
+    "Fresh Medical fitness certificate required for drivers",
+    "Absolute disqualification may not hold any commercial driving licence after 50",
+    "Certificate of fitness for a motor vehicle required but a fresh driver Medical fitness certificate is not required at the time of crossing age of 50.",
+    "Mandatory medical re-examination required at the age of 50."
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "note": "JKSSB's final answer key accepts more than one option."
+  },
+  {
+   "n": 43,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "Professional Heavy Motor Vehicle (HMV) drivers",
+   "options": [
+    "Annual Medical fitness certificate mandatory after age 45.",
+    "Absolute disqualification may not hold HMV driving licence after age 45",
+    "Certificate of fitness for a motor vehicle waived off after age 45",
+    "None of the above."
+   ],
+   "answer": 3,
+   "note": "Answer changed in JKSSB's final answer key."
+  },
+  {
+   "n": 44,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "Minimum age for driving a transport vehicle (goods/passenger):",
+   "options": [
+    "18 Years",
+    "20 Years",
+    "25 Years",
+    "30 Years"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 45,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "Drunken driving resulting in grievous hurt:",
+   "options": [
+    "Section 304A IPC/BNS Section 106 applicable additionally",
+    "Penalty of Rupees 2,000 or imprisonment upto 6 months",
+    "First time warning only",
+    "None of the above"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 46,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Rules and Road Safety",
+   "text": "Who is primarily responsible for ensuring that the first-aid kit is fully stocked and available inside a commercial truck?",
+   "options": [
+    "The highway traffic police",
+    "The vehicle manufacturer only",
+    "The driver and the transport operator/owner",
+    "The freight loading contractor"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 47,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Rules and Road Safety",
+   "text": "According to Indian road safety guidelines, what is the recommended action for a heavy truck driver experiencing severe fatigue or drowsiness on a highway?",
+   "options": [
+    "Increase the vehicle speed to reach home faster",
+    "Turn on high-beam headlights and keep driving",
+    "Pull over safely at a designated rest area or designated place and take a nap",
+    "Drink strong coffee and continue without stopping"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 48,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Rules and Road Safety",
+   "text": "Which of the following physical conditions can adversely affect a driver's reaction time and road safety?",
+   "options": [
+    "Adequate sleep",
+    "High blood pressure, uncontrolled diabetes, or extreme fatigue",
+    "Eating light food before a trip",
+    "Drinking plain water"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 49,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Rules and Road Safety",
+   "text": "Prolonged continuous driving without breaks can lead to \"highway hypnosis.\" What does this mean?",
+   "options": [
+    "The engine automatically shuts down",
+    "A trance-like state where the driver operates the vehicle mechanically without fully processing road conditions",
+    "The truck shifts gears on its own",
+    "The headlights turn off automatically"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 50,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "Under which section of the Motor Vehicles Act, 1988 (amended) is driving under the influence of alcohol or drugs penalized in India?",
+   "options": [
+    "Section 112",
+    "Section 134",
+    "Section 185",
+    "Section 200"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 51,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Rules and Road Safety",
+   "text": "\"Aquaplaning\" or \"Hydroplaning\";",
+   "options": [
+    "Skidding caused by sudden braking on a dry road",
+    "Tyres lose contact with the wet road surface, resulting in loss of steering control",
+    "Reduced braking efficiency due to overheated brakes",
+    "Poor tyre grip caused by worn-out tread"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 52,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Rules and Road Safety",
+   "text": "\"Glare recovery time\";",
+   "options": [
+    "Time required for the eyes to recover after exposure to bright headlights",
+    "Time taken to stop a vehicle after applying brakes",
+    "Time required to adjust mirrors before overtaking",
+    "Time taken for the windscreen to clear after rainfall"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 53,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Rules and Road Safety",
+   "text": "\"Lane discipline\" on multi-lane highways in India;",
+   "options": [
+    "Drive continuously in the middle lane regardless of traffic",
+    "Overtake slower vehicles from either side",
+    "Keep left and overtake only from the right side",
+    "Change lanes frequently to maintain higher speed"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 54,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Rules and Road Safety",
+   "text": "Brake failure while driving;",
+   "options": [
+    "Switch off the engine immediately while moving at high speed",
+    "Apply the handbrake suddenly to stop the vehicle",
+    "Accelerate to reach a safer stopping location",
+    "Shift to a lower gear, pump the brake pedal if appropriate, apply the handbrake gradually, and steer to a safe stop"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 55,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Rules and Road Safety",
+   "text": "\"Weaving traffic\" in Indian urban conditions;",
+   "options": [
+    "Vehicles maintaining a steady position within their lanes",
+    "Two-wheelers and auto-rickshaws changing lanes unpredictably, requiring constant observation",
+    "Heavy vehicles travelling slowly in the left lane",
+    "Vehicles maintaining a safe following distance"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 56,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Rules and Road Safety",
+   "text": "\"Highway hypnosis\";",
+   "options": [
+    "Temporary loss of visibility due to headlight glare",
+    "Reduced tyre grip while driving through standing water",
+    "A trance-like state caused by monotonous driving that can lead to reduced alertness and microsleep",
+    "Loss of braking efficiency during prolonged downhill driving"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 57,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Rules and Road Safety",
+   "text": "The first 15-20 minutes of rainfall are dangerous because;",
+   "options": [
+    "Rainwater immediately causes engine overheating",
+    "Oil, dust and road contaminants mix with water, making the road slippery",
+    "Tyre pressure automatically drops below safe levels",
+    "Headlights become ineffective on all wet roads"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 58,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Rules and Road Safety",
+   "text": "Minimum tyre tread depth for safe high-speed highway driving;",
+   "options": [
+    "0.5 mm, regardless of road conditions",
+    "1.0 mm for all highway vehicles",
+    "5.0 mm as a universal legal minimum",
+    "1.6 mm is a commonly cited minimum benchmark; adequate tread is especially important on wet roads"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 59,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Rules and Road Safety",
+   "text": "\"Brake fade\" on steep descents - prevention method;",
+   "options": [
+    "Keep the clutch pressed throughout the descent",
+    "Apply the brakes continuously while travelling downhill",
+    "Use engine braking and a lower gear to control speed",
+    "Shift into neutral to allow the vehicle to roll freely"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 60,
+   "section": "Traffic Rules, Road Signs and Driving",
+   "topic": "Traffic Rules and Road Safety",
+   "text": "High-beam headlights must be switched to low beam when;",
+   "options": [
+    "Driving on an empty, unlit highway with no approaching traffic",
+    "Visibility is reduced by fog, regardless of the headlight type used",
+    "Following another vehicle closely on a well-lit road",
+    "An oncoming vehicle approaches, to avoid dazzling its driver."
+   ],
+   "answer": 3
+  },
+  {
+   "n": 61,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "If a heavy transport vehicle is found carrying goods exceeding its permissible gross vehicle weight (Overloading), what action can traffic enforcement take under the Motor Vehicles Act?",
+   "options": [
+    "Issue a warning and let it pass",
+    "Confiscate the driver's belongings",
+    "Confiscate the driver's clothes",
+    "Impose hefty compounding penalties and detain the vehicle until excess weight is off-loaded"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 62,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "What is the legal implication if a driver fails to stop after being involved in an accident resulting in injury or death (Hit and Run)?",
+   "options": [
+    "Severe imprisonment and heavy fines under Section 134/161 provisions",
+    "Small fine of Rs. 100",
+    "Only vehicle impoundment for 1 day",
+    "Automatic upgrade of driving licence"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 63,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "Under the Motor Vehicles Act, what is the validity of a Pollution Under Control (PUC) certificate for a new transport vehicle?",
+   "options": [
+    "1 year",
+    "6 months",
+    "3 months",
+    "2 years"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 64,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "Which authority is empowered to issue a National Permit for goods carriage trucks to operate across multiple states in India?",
+   "options": [
+    "State Transport Authority (STA) or Regional Transport Authority (RTA)",
+    "Traffic Police Headquarters",
+    "National Highway Authority of India (NHAI)",
+    "Local Municipal Corporation"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 65,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "What is the legal protection provided to a \"Good Samaritan\" under Section 134A of the Motor Vehicles Act in India?",
+   "options": [
+    "They are legally forced to pay the hospital bills of the accident victim",
+    "They are protected from civil and criminal liability, police harassment, and forced courtroom appearances when helping an accident victim voluntarily",
+    "They are given a permanent commercial driving licence",
+    "They are required to act as the primary eyewitness in court mandatory trials"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 66,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "As per the provisions governing transport vehicle fitness, what is the validity rule for a Certificate of Fitness for commercial vehicles older than 8 years in India?",
+   "options": [
+    "Valid for 5 years",
+    "Valid for 2 years",
+    "Valid for 1 year",
+    "Lifetime validity once issued"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 67,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "Under Section 40 of the Motor Vehicles Act, 1988, which authority ordinarily deals with the registration of a new vehicle under the administrative framework?",
+   "options": [
+    "Licensing and Registering Authority (Regional Transport Office (RTO) or Assistant Regional Transport Office (ARTO)).",
+    "State Transport Commission.",
+    "Motor Registration Tribunal",
+    "District Registration Committee"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 68,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "What is the significance of Rule 167A of the Central Motor Vehicles Rules, 1989?",
+   "options": [
+    "It establishes the minimum age for obtaining a learner's licence.",
+    "It governs the succession of a deceased vehicle owner's property.",
+    "It provides the procedure for transferring ownership of a vehicle.",
+    "It requires photographic evidence in the context of camera-based challans."
+   ],
+   "answer": 3
+  },
+  {
+   "n": 69,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "Which statement about third-party motor insurance is consistent?",
+   "options": [
+    "It is required only for government-owned vehicles.",
+    "It is optional whenever a vehicle has a valid registration certificate.",
+    "It is required only when a vehicle is used in a congested city",
+    "Driving a vehicle in a public place without valid third-party insurance is contrary to the applicable legal requirement."
+   ],
+   "answer": 3
+  },
+  {
+   "n": 70,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "What is the validity period of a learner's licence in India ?",
+   "options": [
+    "Six months",
+    "One year",
+    "Two year",
+    "It is valid till the permanent licence is obtained or one year whichever is earlier"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 71,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Pollution and Waste Management",
+   "text": "Pollutant emitted by vehicles which is due to Incomplete combustion of fuel and it is odourless, colourless, highly toxic gas causing oxygen deprivation:",
+   "options": [
+    "Carbon Monoxide (CO)",
+    "Oxygen",
+    "Methane",
+    "None of the above"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 72,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Pollution and Waste Management",
+   "text": "A strict \"DON'T\" when maintaining a heavy commercial diesel truck to prevent excessive air pollution:",
+   "options": [
+    "Using the recommended engine oil",
+    "Cleaning or replacing the air filter regularly",
+    "Using adulterated fuel or mixing kerosene with diesel",
+    "Inspecting the exhaust system periodically"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 73,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Traffic Rules and Road Safety",
+   "text": "A \"DO\", if you notice your brake is not applying while driving on a highway?",
+   "options": [
+    "Apply clutch while the engine is running",
+    "Apply parking brake and release the accelerator.",
+    "Just start inviting heavenly interventions",
+    "Continue driving at maximum speed"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 74,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Pollution and Waste Management",
+   "text": "Key improvement of BS-VI over BS-IV:",
+   "options": [
+    "Elimination of all vehicle emissions",
+    "Complete removal of particulate matter from diesel exhaust",
+    "Sulphur content in fuel reduced from 50 ppm to 10 ppm and Real Driving Emissions (RDE) testing has been introduced",
+    "Removal of the need for emission testing"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 75,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Automobile Mechanics and Maintenance",
+   "text": "Flex-Fuel Vehicles (FFVs):",
+   "options": [
+    "Run exclusively on Compressed Natural Gas (CNG)",
+    "Operate only on pure diesel",
+    "Can run on petrol, ethanol blends, or combinations - reduces petroleum dependency and CO₂ emissions",
+    "Operate exclusively on electricity"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 76,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Pollution and Waste Management",
+   "text": "Noise pollution by vehicles:",
+   "options": [
+    "Is caused only by vehicle exhaust gases",
+    "Has no impact on human health",
+    "Is unrelated to vehicle maintenance",
+    "Can be reduced by proper silencer maintenance and avoiding unnecessary honking"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 77,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Pollution and Waste Management",
+   "text": "Responsible for setting the standard limits for vehicular tailpipe emissions and formulating ambient air quality parameters:",
+   "options": [
+    "Central Pollution Control Board (CPCB)",
+    "National Green Tribunal (NGT)",
+    "Bureau of Indian Standards (BIS)",
+    "National Highways Authority of India (NHAI)"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 78,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "The truck driver fails to produce a valid PUC certificate is penalized under:",
+   "options": [
+    "Section 112 of the Motor Vehicles Act",
+    "Section 129 of the Motor Vehicles Act",
+    "Section 177 of the Motor Vehicles Act",
+    "Section 190(2) of the Motor Vehicles Act"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 79,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "Green Tax:",
+   "options": [
+    "A tax imposed on newly registered electric vehicles",
+    "A tax on vehicle insurance premiums",
+    "A fee charged for driving on national highways",
+    "Levied on older transport vehicles to curb heavy pollution and encourage scrapping"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 80,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Pollution and Waste Management",
+   "text": "The emission norm standard is currently mandatory for all new vehicles manufactured and sold across India:",
+   "options": [
+    "Bharat Stage III (BS-III)",
+    "Bharat Stage IV (BS-IV)",
+    "Bharat Stage V (BS-V)",
+    "Bharat Stage VI (BS-VI)"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 81,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "Besides a heavy fine, what maximum imprisonment term can a first-time offender face for driving under the influence under Indian law?",
+   "options": [
+    "Up to 1 month",
+    "Up to 6 months",
+    "Up to 3 years",
+    "Up to 5 years"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 82,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "Which type of motor insurance is legally compulsory under Indian law for any vehicle driven in a public place?",
+   "options": [
+    "Comprehensive Insurance",
+    "Zero Depreciation Insurance",
+    "Third-Party Liability Insurance",
+    "Fire and Theft Insurance"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 83,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "What is the penalty for driving a motor vehicle without a valid insurance policy for the first time under the updated MV Act?",
+   "options": [
+    "Rs. 1,000",
+    "Rs. 2,000 and/or imprisonment up to 3 months",
+    "Rs. 5,000",
+    "Rs. 10,000"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 84,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "Temporary registration of a new motor vehicle in India is valid for a maximum period of how many days?",
+   "options": [
+    "7 days",
+    "15 days",
+    "30 days",
+    "60 days"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 85,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "What does the acronym \"LL\" stand for in the context of driving licenses in India?",
+   "options": [
+    "Limited License",
+    "Legal Liability",
+    "Learner's License",
+    "Light License"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 86,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "A professional truck driver must carry which set of mandatory documents while driving a commercial vehicle in India?",
+   "options": [
+    "PAN Card, Aadhaar Card, Ration Card",
+    "Driving License, Registration Certificate (RC), Insurance Certificate, and PUC",
+    "Voter ID, Passport, Electric Bill",
+    "Fitness Certificate only"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 87,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "What is the validity period of a non-transport (private) driving license for an individual up to the age of 30?",
+   "options": [
+    "5 years",
+    "10 years",
+    "Until the holder attains the age of 40 years",
+    "20 years"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 88,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "If a driver is disqualified from holding a license but is caught driving anyway, what is the fine/punishment?",
+   "options": [
+    "Rs. 2,000",
+    "Rs. 5,000",
+    "Rs. 10,000 and/or imprisonment up to 3 months",
+    "Life imprisonment"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 89,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "What does a \"Fitness Certificate\" (FC) signify for a transport/commercial truck in India?",
+   "options": [
+    "The driver is physically fit to drive.",
+    "The truck complies with emission and mechanical safety standards to run legally on roads.",
+    "The truck insurance is fully paid.",
+    "The truck has passed tax clearances."
+   ],
+   "answer": 1
+  },
+  {
+   "n": 90,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "Who is legally responsible if a minor (below 18 years) is caught driving a motor vehicle?",
+   "options": [
+    "Only the minor",
+    "The guardian or owner of the vehicle",
+    "The local transport office",
+    "No one, it is a warning offence"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 91,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "What actions can traffic law enforcement take immediately if a truck driver is found heavily intoxicated behind the wheel?",
+   "options": [
+    "Issue a verbal warning and let them continue",
+    "Seize the driving license, impound the vehicle, and detain the driver for legal proceedings",
+    "Escort the truck to its destination",
+    "Cancel the truck insurance policy permanently"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 92,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "Within how many days must the owner of a motor vehicle apply for the transfer of registration (RC) after purchasing a vehicle second-hand?",
+   "options": [
+    "7 days",
+    "14 days",
+    "21 days",
+    "30 days"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 93,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "What is the penalty for a repeat offence of driving an uninsured vehicle ?",
+   "options": [
+    "Rs. 2,000 and/or imprisonment up to 3 months",
+    "Rs. 4,000 and/or imprisonment up to 3 months",
+    "Rs. 6,000 and/or imprisonment up to 3 months",
+    "Rs. 8,000 and/or imprisonment up to 3 months"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 94,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "Which section of the Motor Vehicles Act deals specifically with driving a vehicle without insurance?",
+   "options": [
+    "Section 134",
+    "Section 177",
+    "Section 181",
+    "Section 196"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 95,
+   "section": "Motor Vehicles Act and Emission Norms",
+   "topic": "Motor Vehicles Act and Licensing",
+   "text": "Driving a motor vehicle on a public road without the legally required insurance is:",
+   "options": [
+    "Permitted for the initial month following the driver's 18th birthday",
+    "A traffic offence",
+    "Permitted if the vehicle is empty",
+    "Permitted during night-time in rural areas only"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 96,
+   "section": "Automobile Mechanics and Vehicle Maintenance",
+   "topic": "Automobile Mechanics and Maintenance",
+   "text": "Which assembly houses the steering wheel, steering gear box, and linkage rods to direct the front wheels of the truck?",
+   "options": [
+    "Steering Assembly",
+    "Lubrication Assembly",
+    "Ignition Assembly",
+    "Fuel Assembly"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 97,
+   "section": "Automobile Mechanics and Vehicle Maintenance",
+   "topic": "Automobile Mechanics and Maintenance",
+   "text": "Which fluid level should be inspected daily using a dipstick before starting a heavy commercial vehicle's engine?",
+   "options": [
+    "Engine Oil Level",
+    "Windshield washer fluid only",
+    "Battery acid level",
+    "Brake fluid only"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 98,
+   "section": "Automobile Mechanics and Vehicle Maintenance",
+   "topic": "Automobile Mechanics and Maintenance",
+   "text": "Why is checking the coolant level in the radiator overflow tank part of a daily routine check?",
+   "options": [
+    "To prevent the engine from overheating",
+    "To increase the speed of the truck",
+    "To keep the cabin warm during winter",
+    "To clean the exhaust smoke"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 99,
+   "section": "Automobile Mechanics and Vehicle Maintenance",
+   "topic": "Automobile Mechanics and Maintenance",
+   "text": "What is the primary cause of \"center tread wear\" in a heavy truck tyre?",
+   "options": [
+    "Under-inflation of the tyre",
+    "Over-inflation of the tyre",
+    "Wheel misalignment",
+    "Driving on unpaved muddy roads"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 100,
+   "section": "Automobile Mechanics and Vehicle Maintenance",
+   "topic": "Automobile Mechanics and Maintenance",
+   "text": "What type of tyre wear pattern is typically caused by chronic \"under-inflation\"?",
+   "options": [
+    "Feathered edge wear",
+    "Spotty bald patches",
+    "Excessive wear only on the outer center line",
+    "Excessive wear on both outer shoulders (edges) of the tyre"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 101,
+   "section": "Automobile Mechanics and Vehicle Maintenance",
+   "topic": "Automobile Mechanics and Maintenance",
+   "text": "Which component controls the opening and closing of the intake and exhaust valves in synchronization with piston movement?",
+   "options": [
+    "Thermostat",
+    "Camshaft",
+    "Flywheel",
+    "Starter Motor"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 102,
+   "section": "Automobile Mechanics and Vehicle Maintenance",
+   "topic": "Automobile Mechanics and Maintenance",
+   "text": "The Mass Air Flow (MAF) sensor is used to perform which of the following functions?",
+   "options": [
+    "Measure engine oil pressure",
+    "Regulate coolant flow.",
+    "Measure the volume of air entering the engine .",
+    "Control the opening of exhaust valves"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 103,
+   "section": "Automobile Mechanics and Vehicle Maintenance",
+   "topic": "Automobile Mechanics and Maintenance",
+   "text": "During engine operation, which component regulates coolant flow according to the engine temperature?",
+   "options": [
+    "Thermostat",
+    "Flywheel",
+    "Piston Ring",
+    "Spark Plug"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 104,
+   "section": "Automobile Mechanics and Vehicle Maintenance",
+   "topic": "Automobile Mechanics and Maintenance",
+   "text": "Which engine component stores rotational energy and helps maintain smooth engine operation?",
+   "options": [
+    "Camshaft",
+    "Starter Motor",
+    "Mass Air Flow Sensor",
+    "Flywheel"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 105,
+   "section": "Automobile Mechanics and Vehicle Maintenance",
+   "topic": "Automobile Mechanics and Maintenance",
+   "text": "Piston rings perform several important functions in an engine. Which option correctly describes them?",
+   "options": [
+    "Ignite the air-fuel mixture and regulate coolant flow.",
+    "Seal the combustion chamber, control oil consumption, and transfer heat to the cylinder wall.",
+    "Measure incoming air and control fuel injection.",
+    "Transmit power to the drive wheels through varying angles."
+   ],
+   "answer": 1
+  },
+  {
+   "n": 106,
+   "section": "Automobile Mechanics and Vehicle Maintenance",
+   "topic": "Automobile Mechanics and Maintenance",
+   "text": "Blue Smoke coming from a vehicle’s exhaust pipe is generally a sign of which engine problem.",
+   "options": [
+    "Excessive coolant circulation",
+    "Low battery voltage",
+    "Engine oil burning inside the engine.",
+    "Insufficient tyre pressure."
+   ],
+   "answer": 2
+  },
+  {
+   "n": 107,
+   "section": "Automobile Mechanics and Vehicle Maintenance",
+   "topic": "Automobile Mechanics and Maintenance",
+   "text": "In a Petrol engine, the air-fuel mixture is ignited by which component?",
+   "options": [
+    "Spark Plug",
+    "Fuel Injector",
+    "Thermostat",
+    "Flywheel"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 108,
+   "section": "Automobile Mechanics and Vehicle Maintenance",
+   "topic": "Automobile Mechanics and Maintenance",
+   "text": "Smooth rotation of a vehicle’s wheels with minimum friction is ensured by which component?",
+   "options": [
+    "Brake Caliper",
+    "Shock Absorber",
+    "Steering Knuckle",
+    "Wheel Bearing"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 109,
+   "section": "Automobile Mechanics and Vehicle Maintenance",
+   "topic": "Automobile Mechanics and Maintenance",
+   "text": "When the Ignition key is turned to the starting position, which component cranks the engine?",
+   "options": [
+    "Alternator",
+    "Starter Motor",
+    "Radiator Fan",
+    "Fuel Pump"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 110,
+   "section": "Automobile Mechanics and Vehicle Maintenance",
+   "topic": "Automobile Mechanics and Maintenance",
+   "text": "While a vehicle turns, which component transmits power to the drive wheels at a constant rotational speed despite changes in the angle of the drive shaft?",
+   "options": [
+    "Differential Lock",
+    "Wheel Bearing",
+    "Constant Velocity (CV) Joint",
+    "Clutch Plate"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 111,
+   "section": "Automobile Mechanics and Vehicle Maintenance",
+   "topic": "Automobile Mechanics and Maintenance",
+   "text": "What is the primary function of the fuel pump in a diesel commercial truck engine?",
+   "options": [
+    "To cool down engine lubricating oil",
+    "To draw fuel from the fuel tank and supply it under pressure to the fuel injection system",
+    "To compress air for the pneumatic braking system",
+    "To mix engine coolant with fuel"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 112,
+   "section": "Automobile Mechanics and Vehicle Maintenance",
+   "topic": "Automobile Mechanics and Maintenance",
+   "text": "What safety hazard occurs if air enters the hydraulic braking system of a vehicle?",
+   "options": [
+    "The tyres burst immediately;",
+    "The fuel consumption increases;",
+    "The vehicle gains extra speed;",
+    "The brake pedal feels spongy or soft, and stopping power is reduced;"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 113,
+   "section": "Automobile Mechanics and Vehicle Maintenance",
+   "topic": "Automobile Mechanics and Maintenance",
+   "text": "In Indian commercial vehicles, what do the numbers in multi-grade engine oil designations like \"15W-40\" signify under SAE (Society of Automotive Engineers) standards?",
+   "options": [
+    "15 represents low-temperature cold-start flow/viscosity, and 40 represents high-temperature operating viscosity.",
+    "15 represents maximum truck load capacity, and 40 represents tyre pressure in PSI.",
+    "15 represents the month of oil change, and 40 represents engine horsepower.",
+    "15 represents fuel efficiency percentage, and 40 represents oil tank capacity in liters."
+   ],
+   "answer": 0
+  },
+  {
+   "n": 114,
+   "section": "Automobile Mechanics and Vehicle Maintenance",
+   "topic": "Automobile Mechanics and Maintenance",
+   "text": "In the context of commercial trucks in India, what triggers a routine periodic maintenance service interval?",
+   "options": [
+    "Only when the vehicle color fades",
+    "Reaching a specified milestone in kilometers run or operating hours (or duration of time), whichever occurs first",
+    "Only when the truck runs out of diesel completely",
+    "Whenever the truck cleaner changes the tyres"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 115,
+   "section": "Automobile Mechanics and Vehicle Maintenance",
+   "topic": "Automobile Mechanics and Maintenance",
+   "text": "Why is adhering strictly to the manufacturer's recommended service schedule crucial for a commercial heavy truck?",
+   "options": [
+    "It guarantees higher resale value, maintains vehicle warranty, ensures optimum fuel efficiency, and prevents sudden highway breakdowns.",
+    "It allows the truck to bypass toll plazas without paying tax.",
+    "It increases the maximum load limit of the truck beyond legal limits.",
+    "It reduces the required driver's license category."
+   ],
+   "answer": 0
+  },
+  {
+   "n": 116,
+   "section": "Automobile Mechanics and Vehicle Maintenance",
+   "topic": "Automobile Mechanics and Maintenance",
+   "text": "Which of the following should a truck driver check as part of the daily pre-trip inspection before starting a journey?",
+   "options": [
+    "Tyres, brakes, engine oil/coolant levels, lights, horn, mirrors, and visible leaks",
+    "Only the vehicle's paint and body colour",
+    "Only the driver's seat and cabin fan",
+    "Only the fuel level"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 117,
+   "section": "Automobile Mechanics and Vehicle Maintenance",
+   "topic": "Automobile Mechanics and Maintenance",
+   "text": "What does a dashboard warning symbol showing an \"oil can\" or oil droplet typically indicate in a commercial truck?",
+   "options": [
+    "The windshield washer fluid is empty.",
+    "Low engine oil pressure or a lubrication system failure, requiring immediate engine shutdown.",
+    "The fuel tank is full.",
+    "The tires need more air pressure."
+   ],
+   "answer": 1
+  },
+  {
+   "n": 118,
+   "section": "Automobile Mechanics and Vehicle Maintenance",
+   "topic": "Automobile Mechanics and Maintenance",
+   "text": "What does a dashboard warning light shaped like a thermometer immersed in liquid signify?",
+   "options": [
+    "The cabin air conditioning is working correctly.",
+    "High engine coolant temperature (engine overheating).",
+    "The diesel fuel filter needs cleaning.",
+    "External weather temperature is below zero."
+   ],
+   "answer": 1
+  },
+  {
+   "n": 119,
+   "section": "Automobile Mechanics and Vehicle Maintenance",
+   "topic": "Automobile Mechanics and Maintenance",
+   "text": "What does a dashboard warning symbol featuring a silhouette of a person sitting with a rounded item in front of them indicate?",
+   "options": [
+    "Airbag system fault or seatbelt unbuckled warning.",
+    "The driver is feeling sleepy.",
+    "The truck cabin door is open.",
+    "The passenger seat is adjustable."
+   ],
+   "answer": 0
+  },
+  {
+   "n": 120,
+   "section": "Automobile Mechanics and Vehicle Maintenance",
+   "topic": "Automobile Mechanics and Maintenance",
+   "text": "What does the ABS (Anti-lock Braking System) warning light staying illuminated on a truck's dashboard indicate?",
+   "options": [
+    "The ABS system has detected a fault and is disabled, though standard brakes may still function without anti-lock protection.",
+    "The truck is braking automatically on a slope.",
+    "The anti-theft alarm is activated.",
+    "The differential lock is engaged."
+   ],
+   "answer": 0
+  }
+ ]
+}

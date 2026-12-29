@@ -1,0 +1,241 @@
+// The exams the site covers right now. Anything not listed here is hidden
+// everywhere (lists, pages, search, updates), even if it exists in the database.
+//
+// An exam does not need a row in the database: without one it simply has no
+// syllabus / papers / cut-offs tabs.
+//
+// Only facts we have confirmed are shown. Text fields from the database seed
+// (pay scale, eligibility, description) are not displayed.
+// Order here is the order on the site.
+
+export interface LiveExam {
+  title: string;
+  board: "JKSSB" | "JKPSC";
+  /** Confirmed number of posts. Leave out if not confirmed. */
+  posts?: number;
+  /** Where things stand, in a few words. Update when a stage moves. */
+  status: string;
+  /** True when the advertisement is out but no exam date has been announced. */
+  awaited?: boolean;
+  /** A hub page that groups other exams (shown as rows on its page). */
+  parts?: string[];
+  /** Keep the page but leave it out of exam lists (e.g. a hub whose parts are listed). */
+  unlisted?: boolean;
+  /** The next recruitment for the same post, shown on this exam's page and its closed predictor. */
+  next?: string;
+  /** Search title in the words people use, for pages without exam facts (e.g. a hub). */
+  seoTitle?: string;
+}
+
+export const liveExams: Record<string, LiveExam> = {
+  "finance-accounts-assistant": {
+    title: "Finance Accounts Assistant",
+    board: "JKSSB",
+    posts: 600,
+    status: "Objections closed · final answer key awaited",
+  },
+  "sub-inspector": {
+    title: "JK Police Sub-Inspector",
+    board: "JKSSB",
+    posts: 669,
+    status: "Objections closed · final answer key awaited",
+    next: "jkp-si-2027",
+  },
+  "jkp-si-2027": {
+    title: "JK Police SI: new recruitment",
+    board: "JKSSB",
+    posts: 274,
+    status: "Apply 22 Jan to 20 Feb 2027 · exam August–September 2027",
+    awaited: true,
+  },
+  "jkp-constable-2027": {
+    title: "JK Police Constable: new recruitment",
+    board: "JKSSB",
+    posts: 2644,
+    status: "Forms: Telecom 30 Jan to 28 Feb, Executive 8 Feb to 9 Mar, Armed & SDRF 15 Feb to 16 Mar · exam August–September 2027",
+    awaited: true,
+  },
+  "sub-inspector-telecom": {
+    title: "JK Police Sub-Inspector (Telecommunication)",
+    board: "JKSSB",
+    posts: 104,
+    status: "Provisional answer key out · final key awaited · rank predictor open",
+    next: "jkp-si-2027",
+  },
+  "constable-executive": {
+    title: "JK Police Constable (Executive)",
+    board: "JKSSB",
+    posts: 1815,
+    status: "Objections closed · final answer key awaited",
+    next: "jkp-constable-2027",
+  },
+  "constable-armed-irp-sdrf": {
+    title: "JK Police Constable (Armed/IRP & SDRF)",
+    board: "JKSSB",
+    posts: 487,
+    status: "Objections closed · final answer key awaited · rank predictor open",
+    next: "jkp-constable-2027",
+  },
+  "constable-telecom-photographer": {
+    title: "JK Police Constable (Telecom & Photographer)",
+    board: "JKSSB",
+    posts: 182,
+    status: "Both exams postponed · new dates awaited",
+    awaited: true,
+    next: "jkp-constable-2027",
+  },
+  "police-constable": {
+    title: "JK Police Constable",
+    board: "JKSSB",
+    posts: 2484,
+    status: "Executive and Armed exams held · Telecom and Photographer postponed",
+    next: "jkp-constable-2027",
+    parts: ["constable-executive", "constable-armed-irp-sdrf", "constable-telecom-photographer"],
+    unlisted: true,
+    seoTitle: "JKP Constable Exam Date 2026: Telecom & Photographer Postponed, Previous Cut-off",
+  },
+  "class-iv-mts": {
+    title: "Class-IV (MTS) & Sanitation Worker",
+    board: "JKSSB",
+    posts: 2863,
+    status: "Applications closed 4 Dec · JKSSB calendar: exam May–June 2027",
+    awaited: true,
+  },
+  "junior-assistant": {
+    title: "Junior Assistant",
+    board: "JKSSB",
+    posts: 409,
+    status: "Apply 5 Jan to 3 Feb 2027 · exam November–December 2027",
+    awaited: true,
+  },
+  "advt-08-2026": {
+    title: "Junior Pharmacist, Staff Nurse, Lab Assistant & more",
+    board: "JKSSB",
+    posts: 518,
+    status: "Advt 08 of 2026 · JKSSB calendar: health posts Feb–March, others May–June 2027",
+    awaited: true,
+    parts: ["junior-pharmacist", "mphw", "junior-staff-nurse", "junior-lab-technician", "junior-ophthalmic-technician", "health-educator", "sanitary-inspector", "junior-theatre-technician"],
+  },
+  "advt-01-2026": {
+    title: "Staff Nurse, Nursing Aid, Technician & more (SKIMS)",
+    board: "JKSSB",
+    posts: 239,
+    status: "Advt 01 of 2026 · official syllabus out · exam February–March 2027",
+    awaited: true,
+    parts: ["staff-nurse-grade-2", "nursing-aid"],
+  },
+  "warder": {
+    title: "Warder (Prisons)",
+    board: "JKSSB",
+    posts: 288,
+    status: "Matric to 10+2 only, not graduates · apply until 22 Jan 2027 · exam February–March 2027",
+    awaited: true,
+  },
+  "junior-stenographer": {
+    title: "Junior Stenographer",
+    board: "JKSSB",
+    posts: 19,
+    status: "Written exam February–March 2027 · official syllabus and 2024 paper",
+    awaited: true,
+  },
+  "junior-pharmacist": {
+    title: "Junior Pharmacist",
+    board: "JKSSB",
+    posts: 211,
+    status: "Exam February–March 2027 · syllabus",
+    awaited: true,
+    unlisted: true,
+  },
+  "mphw": {
+    title: "Multi-Purpose Health Worker (FMPHW, MMPHW)",
+    board: "JKSSB",
+    posts: 65,
+    status: "Exam February–March 2027 · syllabus and 2026 paper",
+    awaited: true,
+    unlisted: true,
+  },
+  "junior-staff-nurse": {
+    title: "Junior Staff Nurse",
+    board: "JKSSB",
+    posts: 48,
+    status: "Exam February–March 2027 · syllabus and 2026 paper",
+    awaited: true,
+    unlisted: true,
+  },
+  "junior-lab-technician": {
+    title: "Junior Lab Technician",
+    board: "JKSSB",
+    posts: 40,
+    status: "Exam February–March 2027 · syllabus",
+    awaited: true,
+    unlisted: true,
+  },
+  "junior-ophthalmic-technician": {
+    title: "Junior Ophthalmic Technician",
+    board: "JKSSB",
+    posts: 17,
+    status: "Exam February–March 2027 · syllabus and 2026 paper",
+    awaited: true,
+    unlisted: true,
+  },
+  "health-educator": {
+    title: "Health Educator",
+    board: "JKSSB",
+    posts: 15,
+    status: "Exam February–March 2027 · syllabus and 2026 paper",
+    awaited: true,
+    unlisted: true,
+  },
+  "sanitary-inspector": {
+    title: "Sanitary Inspector",
+    board: "JKSSB",
+    posts: 14,
+    status: "Exam February–March 2027 · syllabus and 2026 paper",
+    awaited: true,
+    unlisted: true,
+  },
+  "junior-theatre-technician": {
+    title: "Junior Theatre Technician",
+    board: "JKSSB",
+    posts: 10,
+    status: "Exam February–March 2027 · syllabus and 2026 paper",
+    awaited: true,
+    unlisted: true,
+  },
+  "staff-nurse-grade-2": {
+    title: "Staff Nurse Grade-II",
+    board: "JKSSB",
+    posts: 20,
+    status: "Exam February–March 2027 · official syllabus and 2026 paper",
+    awaited: true,
+    unlisted: true,
+  },
+  "nursing-aid": {
+    title: "Nursing Aid Grade-III",
+    board: "JKSSB",
+    posts: 59,
+    status: "Exam February–March 2027 · official syllabus",
+    awaited: true,
+    unlisted: true,
+  },
+  "junior-engineer-civil": {
+    title: "Junior Engineer (Civil)",
+    board: "JKSSB",
+    posts: 458,
+    status: "Applications open · last date 8 Jan · exam May–June 2027",
+    awaited: true,
+  },
+  "junior-engineer-mechanical": {
+    title: "Junior Engineer (Mechanical)",
+    board: "JKSSB",
+    posts: 127,
+    status: "Applications open · last date 1 Jan · exam May–June 2027",
+    awaited: true,
+  },
+};
+
+export const liveExamSlugs = Object.keys(liveExams);
+
+export function isLiveExam(slug: string | null | undefined) {
+  return !!slug && slug in liveExams;
+}

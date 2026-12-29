@@ -1,0 +1,1573 @@
+{
+ "questions": [
+  {
+   "n": 1,
+   "section": "General English",
+   "topic": "Tenses",
+   "text": "Fill in the blanks with the appropriate tense forms of the verbs.\nBy the time the teacher ______ the classroom, the students ______ their homework.",
+   "options": [
+    "entered, completed",
+    "entered, had completed",
+    "had entered, completed",
+    "enters, have completed"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 2,
+   "section": "General English",
+   "topic": "Sentence Rearrangement",
+   "text": "Rearrange the following parts of the sentence in the correct order.\nI. despite facing several unexpected challenges\nII. the research team completed the project\nIII. within the stipulated deadline\nIV. through careful planning and teamwork",
+   "options": [
+    "I II III IV",
+    "II III IV I",
+    "II I III IV",
+    "II IV I III"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 3,
+   "section": "General English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Convert the below sentence from Direct Speech to Indirect Speech:\nRiya said, \"Had I known about the meeting earlier, I would have attended it.\"",
+   "options": [
+    "Riya said that if she had known about the meeting earlier, she would attend it.",
+    "Riya said that had she known about the meeting earlier, she would had attended it.",
+    "Riya said that if she had known about the meeting earlier, she would have attended it.",
+    "Riya said that if she knew about the meeting earlier, she would have attended it."
+   ],
+   "answer": 2
+  },
+  {
+   "n": 4,
+   "section": "General English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Fill in the blanks with the most suitable modals.\nYou ______ reveal confidential information to anyone unless you are officially authorised to do so.",
+   "options": [
+    "needn't",
+    "must not",
+    "ought not",
+    "would not"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 5,
+   "section": "General English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Fill in the blanks with the most suitable modals.\n\"______ I borrow your pen for a moment?\"",
+   "options": [
+    "Should",
+    "Shall",
+    "May",
+    "Would"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 6,
+   "section": "General English",
+   "topic": "Articles and Determiners",
+   "text": "Fill in the blanks with the most appropriate articles.\nAfter months of research, the team had finally developed ______ unique solution to ______ environmental problem that had troubled the region for decades.",
+   "options": [
+    "a, an",
+    "an, the",
+    "a, the",
+    "an, an"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 7,
+   "section": "General English",
+   "topic": "Articles and Determiners",
+   "text": "Fill in the blanks with the most appropriate articles.\nHe is ______ MP who studied at ______ Sorbonne before entering politics.",
+   "options": [
+    "a / a",
+    "an / an",
+    "a / the",
+    "an / the"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 8,
+   "section": "General English",
+   "topic": "Reading Comprehension",
+   "text": "Read the following passage carefully and answer questions 8 to 10.\nWhen Riya was selected to lead the science exhibition, (1) ______ felt nervous at first. However, she decided to (2) ______ and present her project confidently. Everyone admired her performance, and she was happy to (3) ______ that her team had won the competition.\nIn the above passage, fill in the blanks (1) with the most appropriate pronouns.\n....science exhibition, (1) ______ felt nervous at first.",
+   "options": [
+    "her",
+    "she",
+    "herself",
+    "hers"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 9,
+   "section": "General English",
+   "topic": "Reading Comprehension",
+   "text": "Read the following passage carefully and answer questions 8 to 10.\nWhen Riya was selected to lead the science exhibition, (1) ______ felt nervous at first. However, she decided to (2) ______ and present her project confidently. Everyone admired her performance, and she was happy to (3) ______ that her team had won the competition.\nIn the above passage, fill in blanks (2) with the proper phrases.\nHowever, she decided to (2) ______ and present her project confidently.",
+   "options": [
+    "shake off her nerves",
+    "throw in the towel",
+    "Jump the gun",
+    "let her guard down"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 10,
+   "section": "General English",
+   "topic": "Reading Comprehension",
+   "text": "Read the following passage carefully and answer questions 8 to 10.\nWhen Riya was selected to lead the science exhibition, (1) ______ felt nervous at first. However, she decided to (2) ______ and present her project confidently. Everyone admired her performance, and she was happy to (3) ______ that her team had won the competition.\nIn the above passage, fill in blanks (3) with the proper Homonyms / Homophones\n..... she was happy to (3) ______ that her team had won the competition.",
+   "options": [
+    "here",
+    "heer",
+    "Hare",
+    "hear"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 11,
+   "section": "General English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "How many clauses are in the below sentence?\nShe succeeded because she worked hard, though she faced many obstacles.",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 12,
+   "section": "General English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Identify the function of the clause (In bold): \"I don't know [b]why he left so suddenly.[/b]\"",
+   "options": [
+    "Adjective clause functioning as a modifier",
+    "Noun clause functioning as the object of the verb",
+    "Adverb clause showing reason",
+    "Independent clause"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 13,
+   "section": "General English",
+   "topic": "Synonyms and Antonyms",
+   "text": "The SYNONYM of the word \"FRUGAL\" is",
+   "options": [
+    "thrifty",
+    "spendthrift",
+    "profligate",
+    "prodigal"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 14,
+   "section": "General English",
+   "topic": "Synonyms and Antonyms",
+   "text": "The ANTONYM of the word \"VERBOSE\" is:",
+   "options": [
+    "rambling",
+    "prolix",
+    "succinct",
+    "talkative"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 15,
+   "section": "General English",
+   "topic": "Spelling and Vocabulary",
+   "text": "In the sentence below, fill in the blanks with the correct pair of words:\n\"The doctor gave his ______ on the patient's condition, while the lawyer sought his client's ______.\"",
+   "options": [
+    "advice; advice",
+    "advise; advice",
+    "advise; advise",
+    "advice; advise"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 16,
+   "section": "General English",
+   "topic": "Spelling and Vocabulary",
+   "text": "In the sentence below, fill in the blanks with the correct pair of words:\nThe board decided to ______ to the shareholders' request, but refused to ______ any further concessions on pricing.",
+   "options": [
+    "accede/concede",
+    "concede/accede",
+    "exceed/adjoin",
+    "precede/exceed"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 17,
+   "section": "General English",
+   "topic": "Idioms, Phrases and One-word Substitution",
+   "text": "In the sentence below, what does the idiom \"sweep the issue under the rug\" mean?\nThe committee refused to sweep the issue under the rug and instead addressed it openly.",
+   "options": [
+    "Exaggerate the embarrassing problem",
+    "Ignore or hide the issue",
+    "Investigate the issue thoroughly",
+    "Postpone the issue indefinitely"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 18,
+   "section": "General English",
+   "topic": "Idioms, Phrases and One-word Substitution",
+   "text": "Which idiom is correctly matched with its meaning?",
+   "options": [
+    "Bite off more than you can chew – To finish work easily",
+    "Let the cat out of the bag – To catch a thief",
+    "On cloud nine – Feeling disappointed",
+    "Throw in the towel – To admit defeat or give up"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 19,
+   "section": "General English",
+   "topic": "Prepositions and Conjunctions",
+   "text": "Choose the correct preposition to complete the sentence.\nShe was so absorbed ______ her work that she didn't notice anyone entering the room.",
+   "options": [
+    "by",
+    "with",
+    "in",
+    "over"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 20,
+   "section": "General English",
+   "topic": "Active and Passive Voice",
+   "text": "Choose the correct passive form of the sentence.\nWho wrote this remarkable novel?",
+   "options": [
+    "By whom this remarkable novel was written?",
+    "By whom was this remarkable novel written?",
+    "Whom was this remarkable novel written by?",
+    "This remarkable novel was written by whom."
+   ],
+   "answer": 1
+  },
+  {
+   "n": 21,
+   "section": "General Knowledge",
+   "topic": "Indian History",
+   "text": "Which of the following pairs of pre-independence movements/events and their years is NOT correct?",
+   "options": [
+    "Swadeshi Movement - 1905",
+    "Jallianwala Bagh Massacre - 1919",
+    "Simon Commission - 1929",
+    "Quit India Movement - 1942"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 22,
+   "section": "General Knowledge",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Who were the first climbers to successfully summit Mount Everest?",
+   "options": [
+    "Reinhold Messner and Peter Habeler",
+    "Edmund Hillary and Tenzing Norgay",
+    "George Mallory and Andrew Irvine",
+    "Junko Tabei and Ang Tshering Sherpa"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 23,
+   "section": "General Knowledge",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Who became the first Indian to win an individual Olympic gold medal by clinching the men's 10 m Air Rifle event at the 2008 Beijing Olympics?",
+   "options": [
+    "Rajyavardhan Singh Rathore",
+    "Abhinav Bindra",
+    "Gagan Narang",
+    "Vijay Kumar"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 24,
+   "section": "General Knowledge",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Match the following scientists with their discoveries:\nList-I (Scientist)\ni. Homi J. Bhabha\nii. A. P. J. Abdul Kalam\niii. Har Gobind Khorana\niv. Vikram Sarabhai\nList-II (Discoveries)\na. India's Space Programme\nb. Indian Nuclear Programme\nc. Missile Programme\nd. Genetic Code and Protein Synthesis\nChoose the correct option:",
+   "options": [
+    "i-b, ii-c, iii-d, iv-a",
+    "i-b, ii-a, iii-c, iv-d",
+    "i-d, ii-a, iii-b, iv-c",
+    "i-a, ii-c, iii-b, iv-d"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 25,
+   "section": "General Knowledge",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Which of the following is an English daily newspaper published by Bennett, Coleman & Co. Ltd.?",
+   "options": [
+    "The Hindu",
+    "The Telegraph",
+    "The Pioneer",
+    "The Times of India"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 26,
+   "section": "General Knowledge",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Which of the following statements about Santali language is/are correct?\nI. It is the most widely spoken language of the Munda branch of the Austroasiatic family.\nII. It is spoken mainly in the Indian states of Jharkhand, Odisha, West Bengal, Bihar, Assam, Tripura, and Mizoram.\nIII. It is included in the Eighth Schedule of the Constitution of India.\nOptions:",
+   "options": [
+    "Only I",
+    "Only II",
+    "Only II and III",
+    "All of the above"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 27,
+   "section": "General Knowledge",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Which of the following pairs of International Organisations and their date of formation is NOT correct?",
+   "options": [
+    "UNO - 26 June 1946",
+    "UNESCO - 16 November 1945",
+    "WHO - 7 April 1948",
+    "IMF - 22 July 1944"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 28,
+   "section": "General Knowledge",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Which of the following statements regarding United Nations Conference on Trade and Development (UNCTAD) is NOT correct?",
+   "options": [
+    "It was established in 1964 as a permanent intergovernmental body of the United Nations.",
+    "It promotes trade as a tool for inclusive and sustainable development.",
+    "It has the authority to enforce binding trade agreements on member countries.",
+    "It provides research, policy analysis, and technical assistance."
+   ],
+   "answer": 2
+  },
+  {
+   "n": 29,
+   "section": "General Knowledge",
+   "topic": "Current Affairs",
+   "text": "Which of the following statements regarding the 2026 G20 Miami Summit is/are correct?\nStatement-I: President Trump announced that South Africa will not be invited to the 2026 G20 Summit.\nStatement-II: This decision was linked to South Africa's treatment of Afrikaners and its refusal to transfer G20 hosting duties to a U.S. Embassy representative at the end of the 2025 Johannesburg Summit.\nOptions:",
+   "options": [
+    "Only Statement-I is correct",
+    "Only Statement-II is correct",
+    "Both Statement-I and Statement-II are correct",
+    "Neither Statement-I nor Statement-II is correct"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 30,
+   "section": "General Knowledge",
+   "topic": "Current Affairs",
+   "text": "Which of the following represents the correct chronological order of the G7 Summit host countries from 2022 to 2026?\nI. Japan\nII. Canada\nIII. Germany\nIV. Italy\nV. France",
+   "options": [
+    "III, I, IV, II, V",
+    "I, III, IV, V, II",
+    "III, IV, I, II, V",
+    "III, I, II, IV, V"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 31,
+   "section": "General Knowledge",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Match the following Sustainable Development Goals (SDG) with their themes:\nList-I (SDG Number)\ni. SDG 2\nii. SDG 5\niii. SDG 7\niv. SDG 13\nList-II (Theme)\na. Affordable and Clean Energy\nb. Gender Equality\nc. Zero Hunger\nd. Climate Action\nChoose the correct option:",
+   "options": [
+    "i-c, ii-b, iii-a, iv-d",
+    "i-b, ii-a, iii-c, iv-d",
+    "i-d, ii-a, iii-b, iv-c",
+    "i-a, ii-c, iii-b, iv-d"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 32,
+   "section": "General Knowledge",
+   "topic": "Biology, Health and General Science",
+   "text": "The Bacillus Calmette Guerin (BCG) vaccine provides immunity against which disease?",
+   "options": [
+    "Diphtheria",
+    "Tuberculosis",
+    "Tetanus",
+    "Pertussis"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 33,
+   "section": "General Knowledge",
+   "topic": "Biology, Health and General Science",
+   "text": "During the COVID-19 pandemic, which surveillance programme was run by NCDC to track disease trends across India?",
+   "options": [
+    "National Vector Borne Disease Control Programme",
+    "Integrated Disease Surveillance Programme",
+    "Universal Immunization Programme",
+    "Rashtriya Swasthya Nigrani Abhiyan"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 34,
+   "section": "General Knowledge",
+   "topic": "Current Affairs",
+   "text": "Which of the following pairs of Nobel Peace Prizes and related discovery is NOT correct?",
+   "options": [
+    "John Clarke, Michel H. Devoret and John M. Martinis - macroscopic quantum mechanical tunnelling and energy quantisation in an electric circuit",
+    "Susumu Kitagawa, Richard Robson and Omar M. Yaghi - development of metal-organic frameworks",
+    "Mary E. Brunkow, Fred Ramsdell and Shimon Sakaguchi - discoveries concerning peripheral immune tolerance",
+    "Maria Corina Machado, Joel Mokyr and Philippe Aghion - for the theory of sustained growth through creative destruction"
+   ],
+   "answer": null
+  },
+  {
+   "n": 35,
+   "section": "General Knowledge",
+   "topic": "Current Affairs",
+   "text": "Which country/city will host the 2026 Commonwealth Games?",
+   "options": [
+    "Birmingham, England",
+    "Victoria, Australia",
+    "Glasgow, Scotland",
+    "Gold Coast, Australia"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 36,
+   "section": "General Knowledge",
+   "topic": "Indian Geography",
+   "text": "Which type of crop is characterized by the following features - sown after monsoon (October-December), requires a cool, dry climate for growth, and is harvested in spring (March-April)?",
+   "options": [
+    "Kharif crop",
+    "Rabi crop",
+    "Zaid crop",
+    "Plantation crop"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 37,
+   "section": "General Knowledge",
+   "topic": "Indian Geography",
+   "text": "Which of the following statements about physical features of India is correct?",
+   "options": [
+    "Northern Indian plains lie to the north of the Himalayas.",
+    "Peninsular plateau, nearly triangular in shape, lies to the south of northern plains.",
+    "Coastal plains lie to the East of the Western Ghats and the West of the Eastern Ghats.",
+    "Lakshadweep Islands lie to the southeast of the Indian mainland in the Bay of Bengal."
+   ],
+   "answer": 1
+  },
+  {
+   "n": 38,
+   "section": "General Knowledge",
+   "topic": "Indian Geography",
+   "text": "Which of the following is the largest lake of India in terms of area?",
+   "options": [
+    "Chilika Lake - Odisha",
+    "Pulicat Lake - Andhra Pradesh",
+    "Shivaji Sagar Lake - Maharashtra",
+    "Indira Sagar Lake - Madhya Pradesh"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 39,
+   "section": "General Knowledge",
+   "topic": "Indian Economy",
+   "text": "Which of the following is a characteristic of a direct tax?",
+   "options": [
+    "It is collected from the final consumer at the time of purchase.",
+    "Essential goods are taxed at lower rates than luxury goods.",
+    "The tax burden can be transferred to the end consumer.",
+    "Tax liability generally increases with the taxpayer's income."
+   ],
+   "answer": 3
+  },
+  {
+   "n": 40,
+   "section": "General Knowledge",
+   "topic": "Indian Geography",
+   "text": "Match the following pairs of Hydroelectric Projects and their respective rivers:\nList-I (Hydroelectric Projects)\ni. Tehri Hydroelectric Project\nii. Sardar Sarovar Dam\niii. Nathpa Jhakri Hydroelectric Station\niv. Dulhasti Hydroelectric Project\nList-II (Respective rivers)\na. Narmada\nb. Bhagirathi\nc. Sutlej\nd. Chenab\nChoose the correct option:",
+   "options": [
+    "i-c, ii-b, iii-d, iv-a",
+    "i-a, ii-c, iii-b, iv-d",
+    "i-a, ii-b, iii-c, iv-d",
+    "i-b, ii-a, iii-c, iv-d"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 41,
+   "section": "J&K General Knowledge",
+   "topic": "History and Culture of J&K",
+   "text": "Which of the following pairs of Jammu and Kashmir personalities and their popular titles is NOT correctly matched?",
+   "options": [
+    "Raj Begum - The Luminary artiste",
+    "Lalleshwari - The Mystic Poetess",
+    "Agha Shahid Ali - The Voice of Kashmiri Exile",
+    "Ghulam Nabi Dar - The Master of Pashmina"
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "note": "JKSSB's final answer key accepts more than one option."
+  },
+  {
+   "n": 42,
+   "section": "J&K General Knowledge",
+   "topic": "Static GK and Miscellaneous",
+   "text": "\"Bard of Avon\" is a popular epithet used for which of the following personalities?",
+   "options": [
+    "Charles Dickens",
+    "William Wordsworth",
+    "William Shakespeare",
+    "John Milton"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 43,
+   "section": "J&K General Knowledge",
+   "topic": "Geography and Economy of J&K",
+   "text": "Which of the following statements about Temperate Kashmir Valley is NOT correct?",
+   "options": [
+    "It lies between the Pir Panjal range and the western end of the Great Himalayan ranges",
+    "This region has varied topography: plains, valleys, hills and mountains of Pir Panjal and Shiwalik ranges.",
+    "The Kashmir Valley has a temperate climate with cold winters and pleasant summers.",
+    "The Jhelum River flows through the Kashmir Valley and forms its principal drainage system."
+   ],
+   "answer": 1
+  },
+  {
+   "n": 44,
+   "section": "J&K General Knowledge",
+   "topic": "Geography and Economy of J&K",
+   "text": "Match the Kashmiri seasonal names (List-I) with their time period (List-II):\nList-I (Kashmiri seasonal name)\ni. Sonth/ Soant\nii. Grishm/ Greeshim\niii. Harud\niv. Wand/ Vandha\nList-II (Time period)\na. Mid-November to Mid-January\nb. Mid-March to Mid-May\nc. Mid-May to Mid-July\nd. Mid-September to Mid-November\nChoose the correct option:",
+   "options": [
+    "i-b, ii-c, iii-d, iv-a",
+    "i-c, ii-b, iii-a, iv-d",
+    "i-d, ii-a, iii-b, iv-c",
+    "i-a, ii-d, iii-c, iv-b"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 45,
+   "section": "J&K General Knowledge",
+   "topic": "Geography and Economy of J&K",
+   "text": "Which of the following pairs is NOT correctly matched under ODOP?",
+   "options": [
+    "Jammu - Milk/ Dairy based products",
+    "Kishtwar - Walnut products",
+    "Samba - Spices and Pickle",
+    "Ramban - Honey"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 46,
+   "section": "J&K General Knowledge",
+   "topic": "Geography and Economy of J&K",
+   "text": "Which of the following statements about Saffron cultivation is NOT correct?",
+   "options": [
+    "It grows best in a cold, dry climate",
+    "The ideal temperature is about 15°C-20°C",
+    "Light sandy-loam, well-drained soil is most suitable",
+    "Ideal soil pH is 9-12"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 47,
+   "section": "J&K General Knowledge",
+   "topic": "Geography and Economy of J&K",
+   "text": "Which of the following pairs is INCORRECTLY matched?",
+   "options": [
+    "Zojila Tunnel - connects Baltal to Minamarg",
+    "T-50 Tunnel - connects Khari to Sumber",
+    "Tunnel T-33 - connects Jammu to Udhampur",
+    "Pir Panjal Tunnel - connects Banihal to Qazigund"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 48,
+   "section": "J&K General Knowledge",
+   "topic": "Geography and Economy of J&K",
+   "text": "The highway starting from Baramulla on NH-1 connecting Rafiabad, Kupwara and terminating at Tangdhar in J&K is",
+   "options": [
+    "NH-244A",
+    "NH-444",
+    "NH-501",
+    "NH-701"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 49,
+   "section": "J&K General Knowledge",
+   "topic": "History and Culture of J&K",
+   "text": "Who is the author of \"Rajatarangini,\" a major historical chronicle of ancient Kashmir?",
+   "options": [
+    "Abul Fazl",
+    "Kalhana",
+    "Bilhana",
+    "Jonaraja"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 50,
+   "section": "J&K General Knowledge",
+   "topic": "History and Culture of J&K",
+   "text": "Match the Dance forms of Jammu & Kashmir (List-I) with their special features (List-II)\nList-I (Dance Form)\ni. Rouf\nii. Kud\niii. Dumhal\niv. Bacha Nagma\nList-II (Special Feature)\na. Dance performed by the Wattal community\nb. Harvest/festival dance by women in colorful pherans\nc. Hafiza-style dance by boys dressed as women\nd. Ritual dance performed as a thanksgiving ritual to Kul Devtas\nChoose the correct option:",
+   "options": [
+    "i-a, ii-b, iii-c, iv-d",
+    "i-b, ii-d, iii-a, iv-c",
+    "i-c, ii-b, iii-a, iv-d",
+    "i-d, ii-c, iii-b, iv-a"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 51,
+   "section": "J&K General Knowledge",
+   "topic": "Environment and Ecology",
+   "text": "The scientific name of the Chinar is:",
+   "options": [
+    "Cedrus deodara",
+    "Platanus orientalis",
+    "Abies webbiana",
+    "Pinus roxburghii"
+   ],
+   "answer": 1,
+   "note": "Answer changed in JKSSB's final answer key."
+  },
+  {
+   "n": 52,
+   "section": "J&K General Knowledge",
+   "topic": "Environment and Ecology",
+   "text": "Which of the following statements about Kashmir Markhor is/are correct?\nI. The scientific name is Capra falconeri\nII. Key habitats are Kazinag National Park, Baramulla and Hirpora Wildlife Sanctuaries, Poonch\nIII. It is protected under Schedule II of the Wildlife (Protection) Act, 1975, and the J&K Wildlife (Protection) Act, 1978\nOptions:",
+   "options": [
+    "Only III",
+    "Only I and II",
+    "Only I and III",
+    "All of the above"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 53,
+   "section": "J&K General Knowledge",
+   "topic": "Rivers of J&K",
+   "text": "Which of the following statements about Marusudar River in Jammu and Kashmir is/are correct?\nI. The largest tributary of the Chenab River with an approximate length of 133 km\nII. It originates from Kailash Kund spring, Soej hills, Bhaderwah\nIII. It joins Chenab at Bhandarkoot / Bhandalkot in Kishtwar district\nIV. The Pakal Dul Dam is being constructed on this river\nOptions:",
+   "options": [
+    "Only I and III",
+    "Only I and III and IV",
+    "Only I, II and III",
+    "All of the above"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 54,
+   "section": "J&K General Knowledge",
+   "topic": "Geography and Economy of J&K",
+   "text": "Which lake in Jammu has the Sheshnag Temple on its eastern bank?",
+   "options": [
+    "Surinsar Lake",
+    "Sanasar Lake",
+    "Mansar Lake",
+    "Gharana Wetland"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 55,
+   "section": "J&K General Knowledge",
+   "topic": "Rivers of J&K",
+   "text": "Pahalgam, a popular tourist destination in the Kashmir Valley, is located on the banks of which river?",
+   "options": [
+    "Jhelum",
+    "Chenab",
+    "Lidder",
+    "Sindh"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 56,
+   "section": "J&K General Knowledge",
+   "topic": "Geography and Economy of J&K",
+   "text": "Which of the following pairs is correct regarding tourist destinations in J&K and their famous names?",
+   "options": [
+    "Pahalgam - Meadow of Gold",
+    "Sonmarg - Valley of Shepherds",
+    "Doodhpathri - Valley of Flowers",
+    "Gulmarg - Meadow of Flowers"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 57,
+   "section": "J&K General Knowledge",
+   "topic": "J&K Polity and Reorganisation",
+   "text": "The J&K Panchayati Raj Act, 1989 established a three-tier system consisting of which of the following?",
+   "options": [
+    "Gram Panchayat, Panchayat Samiti, Zila Parishad",
+    "Halqa Panchayat, Block Development Council, District Planning and Development Board",
+    "Village Council, Taluka Panchayat, District Council",
+    "Gram Sabha, Nyaya Panchayat, Zila Panchayat"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 58,
+   "section": "J&K General Knowledge",
+   "topic": "J&K Polity and Reorganisation",
+   "text": "Before the Panchayati Raj Act of 1989, panchayat-related governance in J&K was governed by which legislation?",
+   "options": [
+    "The Village Panchayat Act, 1958",
+    "The Zila Parishad Act, 1963",
+    "The Local Self Government Act, 1972",
+    "The Community Development Act, 1952"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 59,
+   "section": "J&K General Knowledge",
+   "topic": "Indian Polity and Constitution",
+   "text": "Which of the following statements is correct?\nI. The 73rd Constitutional Amendment introduced Part IX of the Constitution, gave constitutional status to Panchayati Raj Institutions.\nII. The 74th Constitutional Amendment introduced Part IX-A of the Constitution gave constitutional status to Urban Local Bodies.\nIII. Both amendments came into force in 1993.\nOptions:",
+   "options": [
+    "Only I and II",
+    "Only II and III",
+    "Only I and III",
+    "I, II and III"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 60,
+   "section": "J&K General Knowledge",
+   "topic": "J&K Polity and Reorganisation",
+   "text": "The Jammu and Kashmir Reorganisation Bill was introduced in Parliament by which minister, and in which house first?",
+   "options": [
+    "Rajnath Singh, in the Lok Sabha",
+    "Amit Shah, in the Rajya Sabha",
+    "Ram Nath Kovind, in the Lok Sabha",
+    "Nirmala Sitharaman, in the Rajya Sabha"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 61,
+   "section": "General Science",
+   "topic": "Physics",
+   "text": "A village plans to install a renewable energy generation plant that can provide a continuous supply of electricity even if weather conditions change suddenly, provided that an adequate fuel supply is available. Which type of power plant is most suitable?",
+   "options": [
+    "Wind Power Plant",
+    "Biomass power plant",
+    "Solar power plant",
+    "Tidal power plant"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 62,
+   "section": "General Science",
+   "topic": "Physics",
+   "text": "A new technology improves the efficiency of electricity generation in both biomass and wind power plants, while the biomass supply and average wind speed remain unchanged. Which of the following statements must be true?",
+   "options": [
+    "More electrical energy can be generated from the same amount of biomass and wind energy.",
+    "The total energy contained in the biomass and wind increases automatically.",
+    "The renewable sources begin producing electricity without requiring any conversion equipment.",
+    "The total output energy becomes greater than the total energy input."
+   ],
+   "answer": 0
+  },
+  {
+   "n": 63,
+   "section": "General Science",
+   "topic": "Physics",
+   "text": "A coastal town is deciding between the installation of two renewable energy projects: a large solar power plant and a tidal power plant. The town receives abundant sunshine during certain seasons, but experiences regular high and low tides throughout the year. Which option is better suited to provide a more reliable and predictable supply of electricity?",
+   "options": [
+    "Build a solar power plant, as sunlight is always available during the daytime.",
+    "Build a tidal power plant, as tidal cycles occur at regular intervals independent of weather conditions.",
+    "Build a solar power plant, because solar panels generate electricity equally well in all weather conditions.",
+    "Either plant will provide the same level of reliability because both depend equally on weather conditions."
+   ],
+   "answer": 1
+  },
+  {
+   "n": 64,
+   "section": "General Science",
+   "topic": "Physics",
+   "text": "A block of mass 4 kg is placed on a smooth horizontal surface. Two students apply horizontal forces of 26 N and 18 N in opposite directions at the same time. If the block starts from rest and moves for 3 seconds, which statement correctly describes the block's motion?",
+   "options": [
+    "Acceleration = 2 m/s²; Final velocity = 6 m/s towards the 26 N force.",
+    "Acceleration = 11 m/s²; Final velocity = 33 m/s towards the 26 N force.",
+    "Acceleration = 0 m/s²; The block remains at rest.",
+    "Acceleration = 2 m/s²; Final velocity = 6 m/s towards the 18 N force."
+   ],
+   "answer": 0
+  },
+  {
+   "n": 65,
+   "section": "General Science",
+   "topic": "Physics",
+   "text": "Two cars, P and Q, are moving along the same straight road. At a particular instant, car P has a velocity of 12 m/s east and a constant acceleration of 4 m/s² west, while car Q has a velocity of 8 m/s west and a constant acceleration of 2 m/s² east. After 2 seconds, which of the following statements correctly describes their velocities according to the principles of kinematics and Newton's laws?",
+   "options": [
+    "Both cars move westward.",
+    "Both cars move eastward.",
+    "Car P moves westward, while Car Q moves eastward.",
+    "Car P moves eastward, while Car Q moves westward."
+   ],
+   "answer": 3
+  },
+  {
+   "n": 66,
+   "section": "General Science",
+   "topic": "Physics",
+   "text": "A 13.6 V D.C. battery with an internal resistance of 2 Ω is connected to two resistors of 8 Ω and 12 Ω in parallel. What is the power lost inside the battery due to its internal resistance?",
+   "options": [
+    "8 W",
+    "9 W",
+    "10 W",
+    "12 W"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 67,
+   "section": "General Science",
+   "topic": "Physics",
+   "text": "A resistor R is connected to an ideal 18 V D.C. battery and dissipates 54 W of power. The same resistor is now connected to an ideal 9 V D.C. battery, while another identical resistor is connected in parallel with it. Compared with the original circuit, the total power supplied by the battery is:",
+   "options": [
+    "One-fourth of the original power",
+    "One-half of the original power",
+    "Equal to the original power",
+    "Twice the original power"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 68,
+   "section": "General Science",
+   "topic": "Physics",
+   "text": "A monochromatic beam of light travels from air into a glass slab of refractive index 1.5. Which of the following statements correctly describes the changes in its speed, frequency, and wavelength as it enters the glass?",
+   "options": [
+    "Speed decreases to 2/3 of its value in air, the frequency remains unchanged, and the wavelength decreases proportionally.",
+    "Speed remains unchanged, the frequency decreases, and the wavelength increases.",
+    "Speed increases in glass, the frequency decreases, and the wavelength remains unchanged.",
+    "Both the speed and the frequency decrease, while the wavelength remains unchanged."
+   ],
+   "answer": 0
+  },
+  {
+   "n": 69,
+   "section": "General Science",
+   "topic": "Physics",
+   "text": "When an electron in a hydrogen atom falls from the 5th energy level (n=5) to the 2nd energy level (n=2), the emitted radiation belongs to which series?",
+   "options": [
+    "Lyman series",
+    "Balmer series",
+    "Paschen series",
+    "Brackett series"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 70,
+   "section": "General Science",
+   "topic": "Physics",
+   "text": "A 1 kg substance initially at –10°C in solid state inside a perfectly insulated container and is heated by supplying energy at a constant rate of 100 kJ per minute. Given: specific heat of solid = 2 kJ/kg/K, specific heat of liquid = 4 kJ/kg/K, latent heat of fusion = 200 kJ/kg. The melting point is 0°C and the boiling point is not reached within the process. What is the total time required for the substance to reach 100°C completely in liquid state?",
+   "options": [
+    "5.8 minutes",
+    "6.2 minutes",
+    "6.8 minutes",
+    "7.2 minutes"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 71,
+   "section": "General Science",
+   "topic": "Biology, Health and General Science",
+   "text": "A plant is kept in bright sunlight. It loses water through transpiration at a constant rate of 18 mL per hour. Its root hair absorbs 15 mL of water per hour. Additionally, 1 mL per hour is redistributed within the plant through the phloem to help maintain water balance. Initially, the plant has no water deficit. After how many hours will the plant develop a total water deficit of 30 mL due to imbalance between loss and uptake?",
+   "options": [
+    "12",
+    "15",
+    "18",
+    "20"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 72,
+   "section": "General Science",
+   "topic": "Biology, Health and General Science",
+   "text": "A plant carries out active absorption of minerals, which requires ATP. Every 10 ATP molecules transport 2 units of minerals. The plant breaks down glucose by aerobic respiration, producing 36 ATP molecules from each glucose molecule. If the plant respires 5 glucose molecules in one hour and 60 ATP molecules per hour are used for other cellular activities, while the remaining ATP is used only for active mineral absorption, how many units of minerals are absorbed by the plant in one hour?",
+   "options": [
+    "20 units per hour",
+    "22 units per hour",
+    "24 units per hour",
+    "26 units per hour"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 73,
+   "section": "General Science",
+   "topic": "Biology, Health and General Science",
+   "text": "Which of the following statements is false?",
+   "options": [
+    "Autotrophic nutrition involves synthesis of food from inorganic substances using light or chemical energy.",
+    "Xylem transports water due to cohesion and transpiration pull without requiring metabolic energy.",
+    "Phloem transport requires ATP for loading and unloading of sugars at source and sink regions.",
+    "Plants stop respiration during the day due to photosynthesis."
+   ],
+   "answer": 3
+  },
+  {
+   "n": 74,
+   "section": "General Science",
+   "topic": "Biology, Health and General Science",
+   "text": "A patient has night blindness, bleeding gums, bowed legs, and prolonged bleeding after a minor cut. If only one deficiency is treated, which combination of the remaining deficiencies explains all the other symptoms?",
+   "options": [
+    "Vitamin A and Vitamin D only",
+    "Vitamin C and Vitamin K only",
+    "Vitamin A, Vitamin C and Vitamin D only",
+    "Vitamin A, Vitamin C and Vitamin K only"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "note": "JKSSB's final answer key accepts more than one option."
+  },
+  {
+   "n": 75,
+   "section": "General Science",
+   "topic": "Biology, Health and General Science",
+   "text": "Four individuals (P, Q, R, and S) each have a deficiency of only one vitamin. Their symptoms are given below:\n• P → Night blindness\n• Q → Rickets\n• R → Excessive bleeding due to poor blood clotting\n• S → Scurvy\nIf the vitamins are coded as 1 = Vitamin A, 2 = Vitamin C, 3 = Vitamin D, and 4 = Vitamin K, which sequence correctly represents P, Q, R, and S?",
+   "options": [
+    "1, 3, 4, 2",
+    "3, 1, 2, 4",
+    "1, 4, 3, 2",
+    "2, 3, 4, 1"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 76,
+   "section": "General Science",
+   "topic": "Environment and Ecology",
+   "text": "In an ecosystem, four species interact as follows: Grass → Rabbit, Grass → Mouse, Rabbit → Fox, Mouse → Snake, Snake → Hawk, Fox → Hawk. If a disease completely eliminates the snake population while all other species remain alive initially, which of the following is the most likely immediate effect on the food web?",
+   "options": [
+    "Rabbit population increases because hawks completely shift to feeding on rabbits, so grazing pressure remains unchanged.",
+    "Mouse population increases, grass biomass decreases, hawk food diversity decreases, and energy transfer pathways become fewer.",
+    "Fox population decreases because rabbits immediately disappear after snake removal, reducing secondary consumers.",
+    "Grass biomass increases because every consumer above the producer loses its only available food source simultaneously."
+   ],
+   "answer": 1
+  },
+  {
+   "n": 77,
+   "section": "General Science",
+   "topic": "Environment and Ecology",
+   "text": "A grassland food web contains 1 producer, 3 primary consumers, 2 secondary consumers, and 1 tertiary consumer. Each primary consumer feeds on the producer. Each secondary consumer feeds on all three primary consumers, and the tertiary consumer feeds on both secondary consumers. How many distinct food chains can be formed from the producer to the tertiary consumer?",
+   "options": [
+    "6",
+    "8",
+    "10",
+    "12"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 78,
+   "section": "General Science",
+   "topic": "Environment and Ecology",
+   "text": "Due to human activities, the concentrations of carbon dioxide (CO₂) and chlorofluorocarbons (CFCs) increase, while the ozone layer becomes thinner. Which of the following conclusions is scientifically correct?",
+   "options": [
+    "More UV radiations reach Earth's surface, and greenhouse warming increases.",
+    "Less UV radiations reaches Earth's surface, and greenhouse warming decreases.",
+    "More UV reaches Earth's surface, but greenhouse warming remains unchanged.",
+    "Ozone depletion has no effect on UV reaching Earth and greenhouse effect."
+   ],
+   "answer": 0
+  },
+  {
+   "n": 79,
+   "section": "General Science",
+   "topic": "Physics",
+   "text": "A person loses 2.0 L of water through sweating in a hot day without drinking any water. Given that 1 L of water = 1 kg, and the latent heat of vaporization of water = 2.4 × 10⁶ J kg⁻¹. What is the approximate heat removed from the body by evaporation, and which property of water makes this cooling process effective?",
+   "options": [
+    "4.8 × 10⁶ J, Strong hydrogen bonding gives water a high latent heat of vaporization.",
+    "2.4 × 10⁶ J, Water reflects infrared radiation, preventing further heat absorption.",
+    "4.8 × 10⁶ J, Water has high specific gravity, allowing rapid heat exchange.",
+    "2.4 × 10⁶ J, Dissolved salts in sweat lower the energy required for evaporation."
+   ],
+   "answer": 0
+  },
+  {
+   "n": 80,
+   "section": "General Science",
+   "topic": "Environment and Ecology",
+   "text": "Which of the following atmospheric change would increase Earth's average surface temperature without directly increasing the amount of ultraviolet radiation reaching the surface?",
+   "options": [
+    "Decrease in ozone thickness with no change in carbon dioxide concentration",
+    "Decrease in carbon dioxide concentration with increase in ozone thickness",
+    "Increase in ozone thickness with decrease in carbon dioxide concentration",
+    "Increase in carbon dioxide concentration with no change in ozone thickness"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 81,
+   "section": "Reasoning",
+   "topic": "Number and Letter Series",
+   "text": "Find the next term in the series:\n7, 14, 19, 29, 31, 44, 43, ?",
+   "options": [
+    "55",
+    "60",
+    "65",
+    "59"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 82,
+   "section": "Reasoning",
+   "topic": "Number and Letter Series",
+   "text": "Find the next term in the series:\n4, 9, 12, 25, 20, 49, 28,",
+   "options": [
+    "29",
+    "56",
+    "81",
+    "33"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 83,
+   "section": "Reasoning",
+   "topic": "Number and Letter Series",
+   "text": "Find the missing term in the series:\nAZ, CX, EV, GT, ?",
+   "options": [
+    "IR",
+    "IT",
+    "KR",
+    "IP"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 84,
+   "section": "Reasoning",
+   "topic": "Number and Letter Series",
+   "text": "Find the missing term in the series:\nA, B, C, E, H, ?",
+   "options": [
+    "L",
+    "K",
+    "M",
+    "N"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 85,
+   "section": "Reasoning",
+   "topic": "Coding-decoding",
+   "text": "Direction: In a certain code language, the word SPARK is written as GJYHO. Using the same coding logic, word SURGE is written as?",
+   "options": [
+    "GHUST",
+    "GEHSU",
+    "FHEUT",
+    "SHURF"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 86,
+   "section": "Reasoning",
+   "topic": "Coding-decoding",
+   "text": "Direction: In a certain mathematical code ruleset:\nPRIME is coded as 11-36-18-52-22\nLOGIC is coded as 15-30-20-36-24\nFollowing this multi-layered pattern, how will the word BRAIN be coded?",
+   "options": [
+    "2-36-1-36-14",
+    "25-18-26-13",
+    "25-36-26-36-13",
+    "25-36-1-36-13"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 87,
+   "section": "Reasoning",
+   "topic": "Direction Sense",
+   "text": "A high-tech research drone is programmed to navigate across a flat field. Due to a software malfunction, its internal digital compass rotates 30° clockwise every hour relative to the true geographical directions. At exactly 12:00 PM, the internal compass is perfectly aligned with the true directions (i.e., Internal North = True North).\nStarting from point P, the drone follows the instructions below:\n• 1:00 PM - 2:00 PM: It travels 10 m in the direction its internal compass indicates as North.\n• 2:00 PM - 3:00 PM: It turns 90° to its internal right and travels 10 m in the direction its internal compass indicates as East.\n• 3:00 PM - 4:00 PM: It again turns 90° to its internal right and travels 10 m in the direction indicated by its internal compass as South.\n• 4:00 PM: The drone stops.\nAssuming the compass continues to rotate by 30° clockwise every hour, what is the drone's true geographical distance from its starting point P?",
+   "options": [
+    "10 meters",
+    "10√3 meters",
+    "5√2 meters",
+    "0 meters"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 88,
+   "section": "Reasoning",
+   "topic": "Direction Sense",
+   "text": "If you are facing North and turn 135° to your right, which direction will you be facing?",
+   "options": [
+    "North -East",
+    "South-East",
+    "South-West",
+    "North-West"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 89,
+   "section": "Reasoning",
+   "topic": "Blood Relations",
+   "text": "Carefully study the non-standard operator definitions below:\n• A + B means B is the mother of A (reverse relationship).\n• A - B means B is the brother of A (reverse relationship).\n• A × B means A is the father of B (forward relationship).\n• A ÷ B means A is the sister of B (forward relationship).\nWhich of the following expressions shows that M is the maternal uncle of K?",
+   "options": [
+    "M - T + K",
+    "M ÷ T × K",
+    "K + T - M",
+    "K - T + M"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 90,
+   "section": "Reasoning",
+   "topic": "Blood Relations",
+   "text": "In a family of six members, U, V, W, X, Y, and Z, there are three generations and exactly two married couples. Read the clues carefully to deduce the hidden family tree.\nY belongs to the oldest generation and is the father of X. U's only sibling is the paternal uncle of Z. W is the daughter-in-law of V. Z is a female member of the youngest generation. Based on this structural framework, how is V related to Z, and what is the exact relationship of X to W?",
+   "options": [
+    "V is the Maternal Grandmother of Z; X is the Brother-in-law of W.",
+    "V is the Paternal Grandmother of Z; X is the Brother-in-law of W.",
+    "V is the Paternal Grandmother of Z; X is the Husband of W.",
+    "V is the Maternal Grandmother of Z; X is the Brother of W."
+   ],
+   "answer": 1
+  },
+  {
+   "n": 91,
+   "section": "Reasoning",
+   "topic": "Arithmetic and Word Problems",
+   "text": "Anish is adding up the page numbers of his mental ability workbook starting from page 1 up to page N. He is distracted by a text message and accidentally adds one of the page numbers twice. The incorrect total sum he arrives at is 250. Which page number did Anish count twice?",
+   "options": [
+    "12",
+    "15",
+    "19",
+    "21"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 92,
+   "section": "Reasoning",
+   "topic": "Arithmetic and Word Problems",
+   "text": "A three-digit integer ABC (where A is not 0) is classified as a \"Symmetric Balanced Number\" if the arithmetic mean of its first and last digits equals its middle digit. Mathematically, this is expressed as:\n(A+C)/2 = B\nHow many such three-digit numbers exist when B = 5?",
+   "options": [
+    "5",
+    "9",
+    "10",
+    "11"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 93,
+   "section": "Reasoning",
+   "topic": "Time, Speed and Distance",
+   "text": "Rohit can climb a steadily rising (ascending) escalator in 40 seconds, taking steps at his normal walking pace. When he doubles his internal walking speed, it takes him exactly 24 seconds to reach the top. How many seconds will he take to walk down the same escalator at his doubled walking speed?",
+   "options": [
+    "16 seconds",
+    "22 seconds",
+    "40 seconds",
+    "46 seconds"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 94,
+   "section": "Reasoning",
+   "topic": "Time, Speed and Distance",
+   "text": "A commuter travels from his home to his office along the same fixed route on two different days.\nDay 1: He divides the journey into three equal distances and drives them at 30 km/h, 40 km/h, and 60 km/h, respectively.\nDay 2: Due to varying traffic conditions, he drives for three equal time intervals, maintaining the same speeds of 30 km/h, 40 km/h, and 60 km/h during each interval. He reaches his office exactly at the end of the third time interval. What is the exact ratio of the total time taken on Day 1 to the total time taken on Day 2?",
+   "options": [
+    "1 : 1",
+    "2 : 13",
+    "13 : 12",
+    "14 : 13"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 95,
+   "section": "Reasoning",
+   "topic": "Logical and Analytical Reasoning",
+   "text": "Statement:\nAll roses are flowers. Some flowers are red.\nConclusions:\nI. Some roses are red.\nII. Some flowers are roses.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 96,
+   "section": "Reasoning",
+   "topic": "Logical and Analytical Reasoning",
+   "text": "Statement: Some teachers are writers. All writers are readers.\nConclusions:\nI. Some teachers are readers.\nII. All teachers are readers.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 97,
+   "section": "Reasoning",
+   "topic": "Logical and Analytical Reasoning",
+   "text": "Directions for questions 97 and 98: Read the passage carefully and find the statement that must be true based only on the information given.\nPassage: Meera has been working at the same bakery for eight years. Every weekday, she arrives at 5 AM to start baking bread before the shop opens at 8 AM. On weekends, her younger brother Arjun, who lives in the same town, covers the early shift so Meera can rest. Which of the following must be true?",
+   "options": [
+    "Arjun is a better baker than Meera.",
+    "Meera and Arjun live in the same town.",
+    "The bakery is closed on weekends.",
+    "Meera plans to retire soon."
+   ],
+   "answer": 1
+  },
+  {
+   "n": 98,
+   "section": "Reasoning",
+   "topic": "Logical and Analytical Reasoning",
+   "text": "Directions for questions 97 and 98: Read the passage carefully and find the statement that must be true based only on the information given.\nPassage: Every member of the chess club must attend at least one practice session per week. Rina has attended every Monday session this semester without fail. The club's coach only holds sessions on Mondays and Thursdays. Which statement must be true?",
+   "options": [
+    "Rina never attends Thursday sessions.",
+    "Rina has fulfilled the club's attendance requirement every week.",
+    "Rina is the best player in the club.",
+    "Coach prefers Monday sessions over Thursday sessions."
+   ],
+   "answer": 1
+  },
+  {
+   "n": 99,
+   "section": "Reasoning",
+   "topic": "Analogy and Classification",
+   "text": "Book : Author :: Symphony : ?",
+   "options": [
+    "Orchestra",
+    "Composer",
+    "Concert",
+    "Instrument"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 100,
+   "section": "Reasoning",
+   "topic": "Analogy and Classification",
+   "text": "Law : Legislature :: Verdict : ?",
+   "options": [
+    "Lawyer",
+    "Judge",
+    "Jury",
+    "Court"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 101,
+   "section": "Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "The word \"Hello\" consists of the characters H, e, l, l, and o. The UTF-8 decimal values of these characters are H = 72, e = 101, l = 108, l = 108, and o = 111. Based on these values, what is the correct hexadecimal representation of the word \"Hello\"?",
+   "options": [
+    "48 65 6C 6C 6F",
+    "48 65 6F 6C 6C",
+    "65 48 6C 6C 6F",
+    "48 66 6C 6C 6F"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 102,
+   "section": "Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Match the gates with their outputs under different inputs.\nList-I (GATES)\ni. XOR Gate\nii. NAND Gate\niii. XNOR Gate\niv. NOR Gate\nList-II (OUTPUT)\na. Output is LOW only when both inputs are HIGH.\nb. Output is HIGH only when both inputs are the same.\nc. Output is HIGH only when the inputs are different.\nd. Output is HIGH only when both inputs are LOW.\nChoose the correct option:",
+   "options": [
+    "i → c, ii → a, iii → b, iv → d",
+    "i → b, ii → c, iii → d, iv → a",
+    "i → d, ii → b, iii → a, iv → c",
+    "i → a, ii → d, iii → c, iv → b"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 103,
+   "section": "Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Which data structure follows the LIFO (Last In, First Out) principle?",
+   "options": [
+    "Queue",
+    "Stack",
+    "Array",
+    "Linked List"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 104,
+   "section": "Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Which of the following statements about Binary Search is NOT correct?",
+   "options": [
+    "Binary Search can work on any size array",
+    "Binary Search repeatedly divides the search space into two halves.",
+    "Binary Search can be applied directly to any unsorted array.",
+    "Binary Search has a time complexity of O(log n)."
+   ],
+   "answer": 2
+  },
+  {
+   "n": 105,
+   "section": "Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Which cache level is generally the fastest?",
+   "options": [
+    "L3 Cache",
+    "L2 Cache",
+    "L1 Cache",
+    "Main Memory"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 106,
+   "section": "Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Which memory is both non-volatile and reprogrammable?",
+   "options": [
+    "SRAM",
+    "ROM",
+    "FLASH",
+    "DRAM"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 107,
+   "section": "Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Which storage device has the lowest average access time?",
+   "options": [
+    "Magnetic Tape",
+    "Hard Disk Drive",
+    "Solid State Drive",
+    "DVD-ROM"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 108,
+   "section": "Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Which device is both an input and output device?",
+   "options": [
+    "Keyboard",
+    "Monitor",
+    "Touchscreen",
+    "Printer"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 109,
+   "section": "Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Which printer produces the highest-quality photo prints?",
+   "options": [
+    "Dot Matrix Printer",
+    "Inkjet Printer",
+    "Daisy Wheel Printer",
+    "Line Printer"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 110,
+   "section": "Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Which of the following statements is correct?",
+   "options": [
+    "Optical Character Recognition (OCR) reads magnetic ink.",
+    "Magnetic Ink Character Recognition (MICR) reads ordinary printed text.",
+    "Optical Mark Recognition (OMR) reads marked responses on forms.",
+    "Barcode readers can read handwritten notes."
+   ],
+   "answer": 2
+  },
+  {
+   "n": 111,
+   "section": "Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Thrashing occurs when:",
+   "options": [
+    "CPU executes too many instructions",
+    "Excessive paging reduces CPU performance",
+    "Hard disk becomes full",
+    "RAM is physically damaged"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 112,
+   "section": "Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Deadlock can occur only if which of the following conditions are present simultaneously?",
+   "options": [
+    "Mutual exclusion, Hold and Wait, No Preemption",
+    "Paging, Segmentation, Swapping, Caching",
+    "Scheduling, Linking, Loading, Compiling",
+    "Multiprocessing, Multiprogramming, Multitasking, Time Sharing"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 113,
+   "section": "Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Which of the following scheduling algorithms can lead to starvation of a process (i.e., a process waits indefinitely and never gets executed)?",
+   "options": [
+    "First Come First Served (FCFS)",
+    "Round Robin (RR)",
+    "Priority Scheduling",
+    "Both A and C"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 114,
+   "section": "Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Which type of operating system is best suited for a system where multiple users at different terminals can access the same computer simultaneously, with the CPU switching rapidly between them so each user feels they have dedicated access?",
+   "options": [
+    "Batch Operating System",
+    "Time-Sharing Operating System",
+    "Real-Time Operating System",
+    "Distributed Operating System"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 115,
+   "section": "Computers",
+   "topic": "Office Software and Shortcuts",
+   "text": "You are creating a legal document where Section 1 must be in Portrait orientation with 1-inch margins, and Section 2 must be in Landscape orientation with 0.5-inch margins - both with the same .docx file. What is the correct method?",
+   "options": [
+    "Use Page Break between sections, then change orientation",
+    "Insert a Section Break, then apply margin changes only within Section 2",
+    "Create two separate Word files and merge them using Insert → Object",
+    "Use Format Painter to copy orientation settings"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 116,
+   "section": "Computers",
+   "topic": "Office Software and Shortcuts",
+   "text": "You have sales data in A2:A100 (Salesperson) and B2:B100 (Sales Amount). You need a formula that returns the name of the salesperson with the highest total sales, without using a helper column or PivotTable. Assume all salesperson are unique. Which formula correctly does this?",
+   "options": [
+    "=VLOOKUP(MAX(B2:B100), A2:A100, 1, FALSE)",
+    "=INDEX(A2:A100, MATCH(MAX(B2:B100), B2:B100, 0))",
+    "=MAX(A2:A100)",
+    "=SUMIF(B2:B100, MAX(B2:B100), A2:A100)"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 117,
+   "section": "Computers",
+   "topic": "Office Software and Shortcuts",
+   "text": "Consider the following employee table:\nEmpID | Name | Department | Salary\n101 | Alice | HR | 45,000\n102 | Bob | IT | 60,000\n103 | Carol | IT | 55,000\n104 | David | Sales | 4,800\nWhich SQL query returns the names of employees who work in the IT department?",
+   "options": [
+    "SELECT Name FROM Employees WHERE Department = 'IT';",
+    "SELECT Department FROM Employees WHERE Name = 'IT';",
+    "SELECT * FROM Employees WHERE Name = 'IT';",
+    "SELECT Name FROM Employees ORDER BY Department = 'IT';"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 118,
+   "section": "Computers",
+   "topic": "Office Software and Shortcuts",
+   "text": "Which of the following settings in the Animation Pane will make a text box's entrance animation play automatically 2 seconds after the previous animation finishes, without requiring a mouse click?",
+   "options": [
+    "Start: On Click + Delay: 2s",
+    "Start: With Previous + Duration: 2s",
+    "Start: After Previous + Delay: 2s",
+    "Start: After Previous + Duration: 0s"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 119,
+   "section": "Computers",
+   "topic": "Internet and Networking",
+   "text": "Email sent from Gmail (via Outlook/IMAP) to a friend's Yahoo account. Which protocol sequence is correct?",
+   "options": [
+    "SMTP → IMAP → POP3",
+    "SMTP → SMTP → IMAP",
+    "IMAP → SMTP → SMTP",
+    "POP3 → IMAP → SMTP"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 120,
+   "section": "Computers",
+   "topic": "Internet and Networking",
+   "text": "A company is given the network address 192.168.10.0/24 and needs to create 6 subnets, each capable of holding at least 25 hosts. What subnet mask should be used, and how many usable hosts does each resulting subnet actually support?",
+   "options": [
+    "/27 mask, 30 usable hosts per subnet",
+    "/28 mask, 14 usable hosts per subnet",
+    "/26 mask, 62 usable hosts per subnet",
+    "/29 mask, 6 usable hosts per subnet"
+   ],
+   "answer": 0
+  }
+ ]
+}

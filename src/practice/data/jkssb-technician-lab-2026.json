@@ -1,0 +1,1566 @@
+{
+ "questions": [
+  {
+   "n": 1,
+   "section": "Medical Laboratory Science",
+   "topic": "Anatomy and Physiology",
+   "text": "In a patient with severe emphysema, which of the following would be the most likely cause of their hypoxemia, and which corresponding compensatory mechanism would be most significantly impaired?",
+   "options": [
+    "Decreased surface area for diffusion; impairment of hypoxic vasoconstriction",
+    "Increased airway resistance; impairment of the Haldane effect",
+    "Reduced surfactant production; impairment of central chemoreceptor response",
+    "Thickened respiratory membrane; impairment of the Bohr effect"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 2,
+   "section": "Medical Laboratory Science",
+   "topic": "Anatomy and Physiology",
+   "text": "Which of the following correctly describes the oxygen-hemoglobin dissociation curve shift that occurs in metabolically active tissues, and what is its physiological significance?",
+   "options": [
+    "Rightward shift (decreased affinity) due to increased temperature, H⁺, and 2,3-BPG; facilitates O₂ unloading to tissues",
+    "Leftward shift (increased affinity) due to increased pH and decreased temperature; facilitates O₂ loading in lungs",
+    "Rightward shift due to decreased CO₂ and increased pH; enhances O₂ binding to hemoglobin",
+    "No shift occurs; O₂ delivery is determined solely by partial pressure gradients"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 3,
+   "section": "Medical Laboratory Science",
+   "topic": "Anatomy and Physiology",
+   "text": "A patient presents with polyuria, polydipsia, and urine with a specific gravity of 1.001. Which of the following is the most likely diagnosis and the underlying pathophysiological mechanism?",
+   "options": [
+    "Diabetes mellitus: osmotic diuresis due to glucose in the filtrate",
+    "Diabetes insipidus: impaired ADH action or secretion leading to decreased water reabsorption",
+    "Primary polydipsia: excessive water intake overwhelming the kidney's concentrating ability",
+    "Chronic kidney disease: loss of nephrons reduces concentrating ability"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 4,
+   "section": "Medical Laboratory Science",
+   "topic": "Anatomy and Physiology",
+   "text": "A patient's lab results show serum potassium of 6.5 mEq/L, metabolic acidosis, and an elevated aldosterone level. Which of the following best explains why aldosterone is elevated but fails to correct the hyperkalemia?",
+   "options": [
+    "Aldosterone primarily acts on the proximal tubule, where potassium handling is unaffected",
+    "Aldosterone's effect on potassium secretion is impaired due to reduced sodium delivery to the distal tubule",
+    "Aldosterone stimulates potassium reabsorption, not secretion, in the collecting duct",
+    "Aldosterone effects are overridden by ADH, which promotes potassium retention"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 5,
+   "section": "Medical Laboratory Science",
+   "topic": "Anatomy and Physiology",
+   "text": "A patient with normal visual acuity suddenly develops blurred vision in one eye with pain on eye movement. Fundoscopic examination reveals optic disc swelling. Which of the following best describes the underlying mechanism?",
+   "options": [
+    "Increased intraocular pressure damaging the optic nerve head",
+    "Vitreous hemorrhage obscuring vision",
+    "Ischemia of the retina due to embolic occlusion",
+    "Inflammatory demyelination of the optic nerve causing papilledema"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 6,
+   "section": "Medical Laboratory Science",
+   "topic": "Anatomy and Physiology",
+   "text": "The pituitary gland (hypophysis cerebri) is located in the sella turcica of which bone, and which structure lies immediately superior to it?",
+   "options": [
+    "Temporal bone; optic tracts",
+    "Sphenoid bone; optic chiasm",
+    "Ethmoid bone; olfactory bulbs",
+    "Frontal bone; corpus callosum"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 7,
+   "section": "Medical Laboratory Science",
+   "topic": "Anatomy and Physiology",
+   "text": "The sinoatrial (SA) node, which acts as the natural pacemaker of the heart, is located in which part of the heart?",
+   "options": [
+    "Interventricular septum",
+    "Right atrium near the opening of the superior vena cava",
+    "Left atrium near the opening of the pulmonary veins",
+    "Right ventricle near the apex"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 8,
+   "section": "Medical Laboratory Science",
+   "topic": "Anatomy and Physiology",
+   "text": "The stomach is a J-shaped organ that receives food from the esophagus and empties into the duodenum. The part of the stomach that connects to the duodenum is called the:",
+   "options": [
+    "Pylorus",
+    "Body",
+    "Fundus",
+    "Cardia"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 9,
+   "section": "Medical Laboratory Science",
+   "topic": "Anatomy and Physiology",
+   "text": "The middle muscular layer of the uterus, which is responsible for strong contractions during childbirth, is called the:",
+   "options": [
+    "Endometrium",
+    "Perimetrium",
+    "Epimetrium",
+    "Myometrium"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 10,
+   "section": "Medical Laboratory Science",
+   "topic": "Anatomy and Physiology",
+   "text": "Joints that are freely movable and contain a synovial cavity are classified as:",
+   "options": [
+    "Synarthroses",
+    "Diarthroses",
+    "Amphiarthroses",
+    "Syndesmoses"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 11,
+   "section": "Medical Laboratory Science",
+   "topic": "Biochemistry",
+   "text": "An autoclave is used in laboratories for sterilization. Which of the following correctly describes the principle of autoclave operation?",
+   "options": [
+    "Dry heat at 160°C for 2 hours kills all microorganisms",
+    "Steam under pressure at 121°C for 15-20 minutes achieves sterilization by denaturing microbial proteins",
+    "Ultraviolet radiation is used to sterilize equipment",
+    "Filtration through a 0.22 μm membrane removes all bacteria"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 12,
+   "section": "Medical Laboratory Science",
+   "topic": "Biochemistry",
+   "text": "In the International System of Units (SI), the base unit for measuring the amount of a substance is the:",
+   "options": [
+    "Kilogram",
+    "Mole",
+    "Liter",
+    "Gram"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 13,
+   "section": "Medical Laboratory Science",
+   "topic": "Biochemistry",
+   "text": "Which of the following correctly identifies the color change of litmus paper in acidic and basic solutions?",
+   "options": [
+    "Red litmus turns blue in acids; blue litmus turns red in bases",
+    "Blue litmus turns red in acids; red litmus turns blue in bases",
+    "Blue litmus remains blue in acids; red litmus remains red in bases",
+    "Both litmus papers turn yellow in acids and green in bases"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 14,
+   "section": "Medical Laboratory Science",
+   "topic": "Biochemistry",
+   "text": "When an acid reacts with a base, a neutralization reaction occurs, producing salt and water. Which of the following correctly represents the products of the neutralization reaction between hydrochloric acid (HCl) and sodium hydroxide (NaOH)?",
+   "options": [
+    "NaOH + H₂O",
+    "NaCl + HCl",
+    "NaCl + H₂O",
+    "NaCl + NaOH"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 15,
+   "section": "Medical Laboratory Science",
+   "topic": "Biochemistry",
+   "text": "A buffer solution resists changes in pH when small amounts of acid or base are added. The most important buffer system in human blood is the:",
+   "options": [
+    "Phosphate buffer system",
+    "Bicarbonate-carbonic acid buffer system",
+    "Protein buffer system",
+    "Hemoglobin buffer system"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 16,
+   "section": "Medical Laboratory Science",
+   "topic": "Biochemistry",
+   "text": "Which of the following statements accurately distinguishes amylopectin from amylose in terms of glycosidic linkages and structural properties?",
+   "options": [
+    "Amylopectin has only C₁-C₄ linkages and is linear, while amylose has C₁-C₆ branches",
+    "Amylopectin is a branched polymer composed of α-D-glucose units with both C₁-C₄ and C₁-C₆ glycosidic linkages, whereas amylose is a linear polymer with only C₁-C₄ linkages",
+    "Amylopectin is composed of β-D-glucose units, while amylose is composed of α-D-glucose units",
+    "Amylopectin has a higher proportion of C₁-C₆ linkages than amylose"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 17,
+   "section": "Medical Laboratory Science",
+   "topic": "Biochemistry",
+   "text": "The biuret test, xanthoproteic test, and ninhydrin test are all used to identify different biomolecules. Which of the following correctly describes the specificity of these tests?",
+   "options": [
+    "The biuret test detects reducing sugars; the xanthoproteic test detects lipids; the ninhydrin test detects nucleic acids",
+    "The biuret test detects free amino acids; the xanthoproteic test detects sulfur-containing amino acids; the ninhydrin test detects peptide bonds",
+    "The biuret test detects peptide bonds; the xanthoproteic test detects aromatic amino acids; the ninhydrin test detects free amino groups",
+    "All three tests detect proteins but through different chemical mechanisms"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 18,
+   "section": "Medical Laboratory Science",
+   "topic": "Biochemistry",
+   "text": "In the structure of glucose, the number of stereocenters differs between the linear and cyclic forms. Which of the following correctly states the number of stereocenters in each form?",
+   "options": [
+    "Both forms have 5 stereocenters",
+    "Linear glucose has 5 stereocenters; cyclic glucose has 4 stereocenters",
+    "Both forms have 4 stereocenters",
+    "Linear glucose has 4 stereocenters; cyclic glucose has 5 stereocenters"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 19,
+   "section": "Medical Laboratory Science",
+   "topic": "Biochemistry",
+   "text": "Which of the following correctly describes the pairing of nitrogenous bases in DNA and the specific hydrogen bonding pattern between them?",
+   "options": [
+    "Adenine pairs with uracil through two hydrogen bonds; guanine pairs with cytosine through two hydrogen bonds",
+    "Adenine pairs with thymine through three hydrogen bonds; guanine pairs with cytosine through two hydrogen bonds",
+    "Adenine pairs with thymine through two hydrogen bonds; guanine pairs with cytosine through three hydrogen bonds",
+    "Adenine pairs with cytosine through three hydrogen bonds; guanine pairs with thymine through two hydrogen bonds"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 20,
+   "section": "Medical Laboratory Science",
+   "topic": "Biochemistry",
+   "text": "The peptide that gives positive ceric ammonium nitrate test and carbylamine test simultaneously must contain which functional groups?",
+   "options": [
+    "An aromatic ring and a tertiary amine",
+    "A secondary amine and a carboxyl group",
+    "An amide bond and a thiol group",
+    "A primary amine group and an alcohol group in the same molecule"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 21,
+   "section": "Medical Laboratory Science",
+   "topic": "Pathology",
+   "text": "In histopathology, which staining technique is most appropriate for identifying acid-fast bacteria such as Mycobacterium tuberculosis in tissue sections?",
+   "options": [
+    "Ziehl-Neelsen stain",
+    "Hematoxylin and eosin (H&E) stain",
+    "Masson's trichrome stain",
+    "Periodic acid-Schiff (PAS) stain"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 22,
+   "section": "Medical Laboratory Science",
+   "topic": "Pathology",
+   "text": "An old woman with chronic gastroesophageal reflux disease undergoes an upper GI endoscopy. A biopsy reveals replacement of the normal squamous epithelium of the distal esophagus with intestinal-type columnar epithelium containing goblet cells. This metaplastic change carries a significant risk for progression to which malignancy?",
+   "options": [
+    "Squamous cell carcinoma",
+    "Small cell carcinoma",
+    "Esophageal adenocarcinoma",
+    "Leiomyosarcoma"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 23,
+   "section": "Medical Laboratory Science",
+   "topic": "Pathology",
+   "text": "In histopathology, Masson's trichrome stain is commonly used to visualize which tissue component?",
+   "options": [
+    "Nuclei",
+    "Amyloid deposits",
+    "Lipids",
+    "Collagen fibers"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 24,
+   "section": "Medical Laboratory Science",
+   "topic": "Pathology",
+   "text": "In a quality management framework for clinical pathology laboratories, a graphical method for displaying control results and evaluating whether a procedure is in control or out of control is called:",
+   "options": [
+    "Pareto chart",
+    "Standard deviation chart",
+    "Levey-Jennings chart",
+    "Scatter plot"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 25,
+   "section": "Medical Laboratory Science",
+   "topic": "Pathology",
+   "text": "A patient's arterial blood gas sample shows pH 7.25, pCO₂ 55 mmHg, and HCO₃⁻ 24 mEq/L. Which of the following best interprets this result?",
+   "options": [
+    "Uncompensated metabolic acidosis",
+    "Partially compensated respiratory acidosis",
+    "Compensated metabolic alkalosis",
+    "Uncompensated respiratory acidosis"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 26,
+   "section": "Medical Laboratory Science",
+   "topic": "Pathology",
+   "text": "A patient presents with clinical features of gout. Laboratory analysis of synovial fluid shows negatively birefringent needle-shaped crystals under polarized light microscopy. Which of the following is the correct identification of these crystals?",
+   "options": [
+    "Calcium pyrophosphate dihydrate crystals",
+    "Monosodium urate crystals",
+    "Cholesterol crystals",
+    "Calcium oxalate crystals"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 27,
+   "section": "Medical Laboratory Science",
+   "topic": "Haematology and Blood Transfusion",
+   "text": "In hematology, which of the following stain is used to demonstrate iron stores in bone marrow aspirates?",
+   "options": [
+    "Wright-Giemsa stain",
+    "Prussian blue stain",
+    "Periodic acid-Schiff stain",
+    "Sudan Black B stain"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 28,
+   "section": "Medical Laboratory Science",
+   "topic": "Haematology and Blood Transfusion",
+   "text": "A patient is identified as having the Bombay phenotype (hh) blood group. Which of the following correctly describes the serological findings in this individual?",
+   "options": [
+    "Forward grouping shows group O; reverse grouping shows anti-A and anti-B; H antigen is absent",
+    "Forward grouping shows group A; reverse grouping shows anti-B; H antigen is present",
+    "Forward grouping shows group AB; reverse grouping shows no antibodies; H antigen is present",
+    "Forward grouping shows group B; reverse grouping shows anti-A; H antigen is absent"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 29,
+   "section": "Medical Laboratory Science",
+   "topic": "Pathology",
+   "text": "In histopathology, 10% neutral buffered formalin is the most widely used fixative. The fixative of choice for electron microscopy, which provides superior ultrastructural preservation, is:",
+   "options": [
+    "10% formalin",
+    "Bouin's solution",
+    "Glutaraldehyde",
+    "Carnoy's fluid"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 30,
+   "section": "Medical Laboratory Science",
+   "topic": "Pathology",
+   "text": "A section of tissue stained with Hematoxylin and Eosin (H&E) shows nuclei that appear blue-purple. The hematoxylin component of this stain acts as which type of dye?",
+   "options": [
+    "Acidic dye (negatively charged)",
+    "Basic dye (positively charged)",
+    "Neutral dye",
+    "Metachromatic dye"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 31,
+   "section": "Medical Laboratory Science",
+   "topic": "Anatomy and Physiology",
+   "text": "Bone growth at the epiphysis proceeds due to the multiplication and mineralisation of which cell type?",
+   "options": [
+    "Osteoclasts",
+    "Osteoblasts",
+    "Chondrocytes",
+    "Osteocytes"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 32,
+   "section": "Medical Laboratory Science",
+   "topic": "Microbiology and Immunology",
+   "text": "Which agent is used as a biological indicator for autoclave effectiveness?",
+   "options": [
+    "Geobacillus stearothermophilus",
+    "Bacillus atrophaeus",
+    "Mycobacterium tuberculosis",
+    "Candida albicans"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 33,
+   "section": "Medical Laboratory Science",
+   "topic": "Microbiology and Immunology",
+   "text": "What is a key limitation of ethylene oxide sterilization?",
+   "options": [
+    "Incompatibility with metals",
+    "Inability to sterilize semicritical items",
+    "Requirement for aeration to remove toxic residues",
+    "Ineffectiveness against viruses"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 34,
+   "section": "Medical Laboratory Science",
+   "topic": "Microbiology and Immunology",
+   "text": "A small molecule that can bind to a larger carrier molecule and behave as an antigen when coupled to that carrier is called a:",
+   "options": [
+    "Epitope",
+    "Adjuvant",
+    "Immunogen",
+    "Hapten"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 35,
+   "section": "Medical Laboratory Science",
+   "topic": "Microbiology and Immunology",
+   "text": "Why is an annual influenza vaccine required, while a chickenpox vaccine is typically given only once or twice in a lifetime?",
+   "options": [
+    "Influenza vaccine provides only temporary immunity; chickenpox vaccine provides lifelong immunity",
+    "Influenza virus mutates rapidly, requiring updated vaccines; varicella-zoster virus is antigenically stable",
+    "Influenza is more dangerous than chickenpox",
+    "Chickenpox vaccine contains live attenuated virus; influenza vaccine does not"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 36,
+   "section": "Medical Laboratory Science",
+   "topic": "Microbiology and Immunology",
+   "text": "A stool examination reveals oval eggs with a clear area around an eight-celled immature embryo. Which parasite is most likely responsible?",
+   "options": [
+    "Ascaris lumbricoides",
+    "Enterobius vermicularis",
+    "Hookworm",
+    "Trichuris trichiura"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 37,
+   "section": "Medical Laboratory Science",
+   "topic": "Microbiology and Immunology",
+   "text": "A complete, infectious viral particle outside a host cell is correctly termed a:",
+   "options": [
+    "Capsid",
+    "Nucleocapsid",
+    "Prion",
+    "Virion"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 38,
+   "section": "Medical Laboratory Science",
+   "topic": "Microbiology and Immunology",
+   "text": "According to the Baltimore classification system, retroviruses such as HIV belong to which group?",
+   "options": [
+    "Group IV (+ssRNA)",
+    "Group V (-ssRNA)",
+    "Group VI (ssRNA-RT)",
+    "Group VII (dsDNA-RT)"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 39,
+   "section": "Medical Laboratory Science",
+   "topic": "Microbiology and Immunology",
+   "text": "What is the maximum permissible time from generation of biomedical waste to its final treatment, as specified under the BMW Rules 2016?",
+   "options": [
+    "24 hours",
+    "48 hours",
+    "72 hours",
+    "7 days"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 40,
+   "section": "Medical Laboratory Science",
+   "topic": "Microbiology and Immunology",
+   "text": "In biomedical waste incineration, what is the minimum required temperature of the secondary combustion chamber?",
+   "options": [
+    "1050°C ± 50°C",
+    "800°C ± 50°C",
+    "1200°C ± 50°C",
+    "600°C ± 50°C"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 41,
+   "section": "Medical Laboratory Science",
+   "topic": "Nursing and First Aid",
+   "text": "Which of the following establishes criteria for the education and licensure of nurses?",
+   "options": [
+    "Nursing process",
+    "Nurse practice acts",
+    "ANA standards of nursing practice",
+    "National League for Nursing"
+   ],
+   "answer": 1,
+   "officialKey": 2,
+   "note": "JKSSB's key says C. Nurse practice acts (B) set the rules for nurses' education and licences."
+  },
+  {
+   "n": 42,
+   "section": "Medical Laboratory Science",
+   "topic": "Nursing and First Aid",
+   "text": "The acronym ABC in first aid procedures stands for:",
+   "options": [
+    "Airway, Breathing, Cardiac",
+    "Assessment, Breathing, Circulation",
+    "Airway, Body check, Cardiac",
+    "Airway, Breathing, Circulation"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 43,
+   "section": "Medical Laboratory Science",
+   "topic": "Nursing and First Aid",
+   "text": "A substance that can be used to treat bee stings is:",
+   "options": [
+    "Bicarbonate of soda",
+    "Vinegar",
+    "Water",
+    "Alcohol"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 44,
+   "section": "Medical Laboratory Science",
+   "topic": "Nursing and First Aid",
+   "text": "A patient is found unresponsive and not breathing. After activating emergency response and checking for a pulse, the rescuer begins CPR. What is the recommended compression-to-ventilation ratio for one-rescuer adult CPR, and what is the required compression depth?",
+   "options": [
+    "30:2; at least 2 inches (5 cm) or approximately 1/3 the depth of the chest",
+    "15:2; at least 2 inches (5 cm)",
+    "30:1; at least 1 inch (2.5 cm)",
+    "15:1; approximately 1/2 inch (1 cm)"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 45,
+   "section": "Medical Laboratory Science",
+   "topic": "Nursing and First Aid",
+   "text": "A child has sustained a burn from hot water. The burned area is red, painful, and blistered, involving the entire right arm and the anterior chest. What is the estimated percentage of Total Body Surface Area (TBSA) burned using the rule of nines, and should this patient receive immediate medical attention?",
+   "options": [
+    "18%; no medical attention needed if blisters are intact",
+    "27%; yes, medical attention is required because the burn involves multiple areas",
+    "9%; no medical attention needed for second-degree burns",
+    "36%; yes, because it is a first-degree burn"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 46,
+   "section": "Medical Laboratory Science",
+   "topic": "Biochemistry",
+   "text": "Two monosaccharides are joined together by a glycosidic bond. Which of the following disaccharides is a non-reducing sugar because both of its anomeric carbons are involved in the glycosidic linkage?",
+   "options": [
+    "Maltose",
+    "Lactose",
+    "Sucrose",
+    "Cellobiose"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 47,
+   "section": "Medical Laboratory Science",
+   "topic": "Biochemistry",
+   "text": "Starch is a polymer of glucose that exists in two forms: amylose and amylopectin. Which of the following statements correctly differentiates their structures?",
+   "options": [
+    "Amylose is a branched polymer, while amylopectin is a linear polymer.",
+    "Amylose contains β-1,4-glycosidic bonds, while amylopectin contains α-1,4-glycosidic bonds.",
+    "Both amylose and amylopectin are unbranched polymers.",
+    "Amylose is a linear polymer with α-1,4-glycosidic bonds, while amylopectin is a branched polymer with both α-1,4 and α-1,6-glycosidic bonds."
+   ],
+   "answer": 3
+  },
+  {
+   "n": 48,
+   "section": "Medical Laboratory Science",
+   "topic": "Biochemistry",
+   "text": "Which of the following amino acids is considered optically inactive and is the simplest amino acid because its side chain is a hydrogen atom?",
+   "options": [
+    "Glycine",
+    "Alanine",
+    "Proline",
+    "Serine"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 49,
+   "section": "Medical Laboratory Science",
+   "topic": "Biochemistry",
+   "text": "A protein loses its biological function when exposed to high heat or extreme pH. This process is called denaturation. Which level(s) of protein structure are disrupted during denaturation?",
+   "options": [
+    "Only the primary structure",
+    "Only the secondary structure",
+    "Both the secondary and tertiary structures",
+    "All levels, including the primary structure"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 50,
+   "section": "Medical Laboratory Science",
+   "topic": "Biochemistry",
+   "text": "In the context of time-dependent kinetic complexities in enzyme assays, hysteresis refers to:",
+   "options": [
+    "A burst of product formation at the start of the reaction",
+    "A lag or delay in the onset of the steady-state rate",
+    "Complete loss of enzyme activity after prolonged incubation",
+    "A gradual change in enzyme activity over time that is not due to substrate depletion"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 51,
+   "section": "Medical Laboratory Science",
+   "topic": "Biochemistry",
+   "text": "Which of the following is the most specific pancreatic marker for acute pancreatitis?",
+   "options": [
+    "Lipase",
+    "Amylase",
+    "Lactate dehydrogenase",
+    "Creatine kinase"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 52,
+   "section": "Medical Laboratory Science",
+   "topic": "Biochemistry",
+   "text": "Which of the following solutes is distributed almost exclusively in the extracellular compartment and contributes significantly to tonicity?",
+   "options": [
+    "Sodium salts",
+    "Potassium salts",
+    "Glucose",
+    "Urea"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 53,
+   "section": "Medical Laboratory Science",
+   "topic": "Pathology",
+   "text": "What is the normal range for urine pH, and which of the following conditions promotes the formation of calcium phosphate stones?",
+   "options": [
+    "4.5 to 8.0; acidic urine",
+    "4.5 to 8.0; alkalotic urine",
+    "1.0 to 3.0; acidic urine",
+    "7.0 to 9.0; neutral urine"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 54,
+   "section": "Medical Laboratory Science",
+   "topic": "Pathology",
+   "text": "Bence-Jones proteins have unique solubility properties that are useful in their detection. Which of the following correctly describes these properties?",
+   "options": [
+    "Precipitate at 100°C and redissolve at 40°C; precipitate at 40°C on cooling",
+    "Precipitate at 40°C and redissolve at 100°C; precipitate at 60°C and redissolve at 40°C on cooling",
+    "Precipitate at 60°C and remain precipitated at 100°C",
+    "Precipitate at 100°C and remain precipitated on cooling"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 55,
+   "section": "Medical Laboratory Science",
+   "topic": "Pathology",
+   "text": "A patient with a spinal cord injury has a urinary specific gravity fixed at 1.010. This condition is called:",
+   "options": [
+    "Hypersthenuria",
+    "Hyposthenuria",
+    "Isosthenuria",
+    "Anuria"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 56,
+   "section": "Medical Laboratory Science",
+   "topic": "Microbiology and Immunology",
+   "text": "Which of the following statements about Staphylococcus aureus are correct?\nI. It is a gram-positive coccus arranged in clusters\nII. It is catalase-positive and coagulase-positive\nIII. It has a thick peptidoglycan layer with teichoic acids and no outer membrane\nIV. It is bacitracin-sensitive and beta-hemolytic\nWhich of the above statement is/are correct?",
+   "options": [
+    "All of the above are correct",
+    "II, III, and IV are correct",
+    "I, III, and IV are correct",
+    "I, II, and III are correct"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 57,
+   "section": "Medical Laboratory Science",
+   "topic": "Microbiology and Immunology",
+   "text": "Match the following gram-positive organisms with their key characteristics:\nColumn-A (Organism)\ni. Bacillus anthracis\nii. Clostridium difficile\niii. Corynebacterium diphtheriae\niv. Listeria monocytogenes\nColumn-B (Characteristic)\na. Chinese-letter formation; pseudomembrane; ADP-ribosylation of EF-2\nb. Boxcar-shaped; painless black eschar; poly-D-glutamic acid capsule\nc. Anaerobic; spore-forming; pseudomembranous colitis; toxins A and B\nd. Tumbling motility at 25°C; beta-hemolytic; meningitis in neonates\nChoose the correct match:",
+   "options": [
+    "i-b, ii-a, iii-d, iv-c",
+    "i-a, ii-b, iii-c, iv-d",
+    "i-b, ii-c, iii-a, iv-d",
+    "i-d, ii-c, iii-a, iv-b"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 58,
+   "section": "Medical Laboratory Science",
+   "topic": "Microbiology and Immunology",
+   "text": "Match the following gram-positive organisms with the diseases they cause:\nColumn-A (Organism)\ni. Bacillus anthracis\nii. Clostridium difficile\niii. Corynebacterium diphtheriae\niv. Listeria monocytogenes\nColumn-B (Disease)\na. Pseudomembranous colitis\nb. Cutaneous eschar (malignant pustule)\nc. Neonatal meningitis\nd. Respiratory diphtheria with pseudomembrane\nChoose the correct match:",
+   "options": [
+    "i-c, ii-a, iii-d, iv-b",
+    "i-a, ii-b, iii-c, iv-d",
+    "i-b, ii-d, iii-a, iv-c",
+    "i-b, ii-a, iii-d, iv-c"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 59,
+   "section": "Medical Laboratory Science",
+   "topic": "Microbiology and Immunology",
+   "text": "Which of the following statements about Treponema pallidum is CORRECT?",
+   "options": [
+    "It is a spirochete with a corkscrew morphology.",
+    "It is visualized by Gram stain and grows readily on standard culture media",
+    "It is a gram-positive bacterium that causes respiratory diphtheria with a pseudomembrane",
+    "It is transmitted by Ixodes ticks and causes Lyme disease with erythema migrans"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 60,
+   "section": "Medical Laboratory Science",
+   "topic": "Microbiology and Immunology",
+   "text": "In the microbiological analysis of food, the Aerobic Plate Count (APC) is used to estimate the total number of viable aerobic microorganisms. According to standard methods, which of the following correctly describes the incubation conditions for total aerobic bacterial counts in food samples?",
+   "options": [
+    "Incubation at 37°C for 24 hours on MacConkey agar",
+    "Incubation at 30°C for 48-72 hours on plate count agar",
+    "Incubation at 7°C for 10 days on blood agar",
+    "Incubation at 45°C for 24 hours on Salmonella-Shigella agar"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 61,
+   "section": "Medical Laboratory Science",
+   "topic": "Microbiology and Immunology",
+   "text": "In food microbiology, psychrotrophic bacteria are defined as microorganisms that are able to grow at temperatures ranging from:",
+   "options": [
+    "0°C to 7°C",
+    "10°C to 20°C",
+    "20°C to 45°C",
+    "45°C to 60°C"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 62,
+   "section": "Medical Laboratory Science",
+   "topic": "Microbiology and Immunology",
+   "text": "In the microbiological analysis of milk, the methylene blue reduction test is used to assess:",
+   "options": [
+    "The presence of specific pathogens",
+    "The fat content of milk",
+    "The somatic cell count",
+    "The overall bacteriological quality based on oxygen consumption"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 63,
+   "section": "Medical Laboratory Science",
+   "topic": "Microbiology and Immunology",
+   "text": "Which of the following is the correct composition of Peptone Water, commonly used as a diluent for microbiological analysis of milk samples?",
+   "options": [
+    "1% peptone, 0.5% NaCl, pH 7.0",
+    "1% glucose, 0.5% NaCl, pH 6.0",
+    "2% peptone, 1% NaCl, pH 8.0",
+    "0.5% peptone, 0.1% NaCl, pH 5.0"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 64,
+   "section": "Medical Laboratory Science",
+   "topic": "Microbiology and Immunology",
+   "text": "In the membrane filtration method for bacteriological examination of water, a 100 mL water sample is filtered through a membrane filter with a pore size of:",
+   "options": [
+    "0.22 μm",
+    "0.45 μm",
+    "1.0 μm",
+    "5.0 μm"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 65,
+   "section": "Medical Laboratory Science",
+   "topic": "Microbiology and Immunology",
+   "text": "The slit sampler for air-borne bacteria collection operates by:",
+   "options": [
+    "Drawing air through a liquid medium to trap microorganisms",
+    "Filtering air through a membrane filter",
+    "Impinging air through a narrow slit onto a rotating agar plate",
+    "Centrifuging air to sediment microorganisms"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 66,
+   "section": "Medical Laboratory Science",
+   "topic": "Pathology",
+   "text": "Which stain is commonly used to visualize collagen fibers in histopathology?",
+   "options": [
+    "Masson's trichrome",
+    "Papanicolaou",
+    "Giemsa",
+    "Hematoxylin"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 67,
+   "section": "Medical Laboratory Science",
+   "topic": "Pathology",
+   "text": "The stain commonly used to detect iron in tissues is:",
+   "options": [
+    "Prussian blue",
+    "Sudan black B",
+    "Ziehl-Neelsen",
+    "Periodic acid-Schiff"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 68,
+   "section": "Medical Laboratory Science",
+   "topic": "Pathology",
+   "text": "Which of the following techniques is used to demonstrate acid-fast bacilli in tissue sections?",
+   "options": [
+    "Congo red stain",
+    "Periodic acid-Schiff stain",
+    "Ziehl-Neelsen stain",
+    "Hematoxylin and eosin stain"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 69,
+   "section": "Medical Laboratory Science",
+   "topic": "Pathology",
+   "text": "Which organelle is stained blue with hematoxylin stain in histopathology?",
+   "options": [
+    "Endoplasmic reticulum",
+    "Golgi apparatus",
+    "Mitochondria",
+    "Nucleus"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 70,
+   "section": "Medical Laboratory Science",
+   "topic": "Haematology and Blood Transfusion",
+   "text": "What is the fixative incorporated in Wright's stain?",
+   "options": [
+    "Eosin",
+    "Buffer",
+    "Methanol",
+    "Ethylene blue"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 71,
+   "section": "Medical Laboratory Science",
+   "topic": "Haematology and Blood Transfusion",
+   "text": "Which reagent is used to demonstrate malaria parasites in red blood cells?",
+   "options": [
+    "Giemsa",
+    "Wright",
+    "Crystal violet",
+    "New methylene blue"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 72,
+   "section": "Medical Laboratory Science",
+   "topic": "Haematology and Blood Transfusion",
+   "text": "In the cytochemical stain for peroxidase, which cell stains negative?",
+   "options": [
+    "Lymphocytes",
+    "Neutrophils",
+    "Eosinophils",
+    "Monocytes"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 73,
+   "section": "Medical Laboratory Science",
+   "topic": "Pathology",
+   "text": "The refractive index of glass, an important consideration in mounting media, is:",
+   "options": [
+    "1.47",
+    "1.532",
+    "1.518",
+    "1.43"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 74,
+   "section": "Medical Laboratory Science",
+   "topic": "Haematology and Blood Transfusion",
+   "text": "The direct Coombs test is used to detect which of the following?",
+   "options": [
+    "Antibodies in the patient's serum directed against red cell antigens",
+    "Coagulation factor inhibitors",
+    "Platelet-associated antibodies",
+    "Antibodies or complement proteins attached to the patient's red blood cells"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 75,
+   "section": "Medical Laboratory Science",
+   "topic": "Biochemistry",
+   "text": "Which of the following tests is used to measure transferrin activity in serum?",
+   "options": [
+    "Total iron binding capacity",
+    "Serum ferritin",
+    "Serum iron",
+    "Reticulocyte count"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 76,
+   "section": "Medical Laboratory Science",
+   "topic": "Biochemistry",
+   "text": "In the context of enzyme assays, what does the term \"zero-order kinetics\" refer to?",
+   "options": [
+    "The reaction rate is independent of substrate concentration",
+    "The reaction rate is proportional to substrate concentration",
+    "The reaction rate decreases as substrate concentration increases",
+    "The reaction rate is proportional to enzyme concentration"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 77,
+   "section": "Medical Laboratory Science",
+   "topic": "Biochemistry",
+   "text": "In a patient with multiple myeloma, which of the following laboratory findings is most characteristic?",
+   "options": [
+    "Decreased total serum protein with decreased albumin",
+    "M-band (monoclonal spike) on serum protein electrophoresis",
+    "Polyclonal increase in gamma globulins",
+    "Decreased alpha-1 globulin fraction"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 78,
+   "section": "Medical Laboratory Science",
+   "topic": "Biochemistry",
+   "text": "Which of the following is the correct formula for estimating Total Iron-Binding Capacity (TIBC) from serum transferrin?",
+   "options": [
+    "TIBC = transferrin × 1.0",
+    "TIBC = transferrin × 1.4",
+    "TIBC = transferrin × 2.0",
+    "TIBC = transferrin × 0.7"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 79,
+   "section": "Medical Laboratory Science",
+   "topic": "Biochemistry",
+   "text": "Which of the following lipoprotein fractions is most strongly associated with increased risk of coronary artery disease?",
+   "options": [
+    "Chylomicrons",
+    "VLDL (Very Low-Density Lipoprotein)",
+    "LDL (Low-Density Lipoprotein)",
+    "HDL (High-Density Lipoprotein)"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 80,
+   "section": "Medical Laboratory Science",
+   "topic": "Biochemistry",
+   "text": "Which of the following laboratory findings is most consistent with acute pancreatitis?",
+   "options": [
+    "Decreased serum amylase with increased lipase",
+    "Increased serum amylase and lipase with normal blood glucose",
+    "Increased serum amylase and lipase with hypocalcemia",
+    "Decreased serum amylase and lipase with hypercalcemia"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 81,
+   "section": "Medical Laboratory Science",
+   "topic": "Biochemistry",
+   "text": "Which of the following statements about amylase isoenzymes is correct?",
+   "options": [
+    "Pancreatic amylase is the predominant isoenzyme in normal serum",
+    "Amylase isoenzymes cannot be differentiated in the laboratory",
+    "Both pancreatic and salivary amylase contribute equally to total serum amylase",
+    "Salivary amylase is the predominant isoenzyme in normal serum"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 82,
+   "section": "Medical Laboratory Science",
+   "topic": "Biochemistry",
+   "text": "What is the correct relationship between LDL cholesterol and the Friedewald formula?",
+   "options": [
+    "LDL = Total cholesterol - HDL - (Triglycerides/5)",
+    "LDL = Total cholesterol + HDL + Triglycerides",
+    "LDL = Total cholesterol × HDL / Triglycerides",
+    "LDL = Triglycerides / 5 - HDL"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 83,
+   "section": "Medical Laboratory Science",
+   "topic": "Biochemistry",
+   "text": "Which of the following tumor markers is most specific for hepatocellular carcinoma?",
+   "options": [
+    "Carcinoembryonic antigen",
+    "Alpha-fetoprotein",
+    "CA 19-9",
+    "CA 125"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 84,
+   "section": "Medical Laboratory Science",
+   "topic": "Biochemistry",
+   "text": "A patient with a suspected carcinoid tumor has a 24-hour urine sample collected. Which biochemical marker should be measured?",
+   "options": [
+    "Vanillylmandelic acid",
+    "Homovanillic acid",
+    "Metanephrines",
+    "5-hydroxyindoleacetic acid"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 85,
+   "section": "Medical Laboratory Science",
+   "topic": "Biochemistry",
+   "text": "Which of the following is the most sensitive indicator of primary hypothyroidism?",
+   "options": [
+    "Serum total T4",
+    "Serum thyroid-stimulating hormone",
+    "Serum free T4",
+    "Serum total T3"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 86,
+   "section": "Medical Laboratory Science",
+   "topic": "Biostatistics and Epidemiology",
+   "text": "Which study design follows a group of exposed and unexposed individuals over time?",
+   "options": [
+    "Cohort",
+    "Cross-sectional",
+    "Case-control",
+    "Ecological"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 87,
+   "section": "Medical Laboratory Science",
+   "topic": "Biostatistics and Epidemiology",
+   "text": "Which of the following is an Index of communicability of an infection?",
+   "options": [
+    "Carrier rate",
+    "Secondary attack rate",
+    "Prevalence rate",
+    "Primary attack rate"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 88,
+   "section": "General Knowledge",
+   "topic": "Indian Polity and Constitution",
+   "text": "Which expression is mentioned in the Preamble of the Indian Constitution?",
+   "options": [
+    "Federal Secular Democratic State",
+    "Sovereign Socialist Secular Democratic Republic",
+    "Democratic Socialist Federal Republic",
+    "Sovereign Federal Democratic Republic"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 89,
+   "section": "General Knowledge",
+   "topic": "Indian Polity and Constitution",
+   "text": "Which Article deals with the Amendment of the Constitution?",
+   "options": [
+    "Article 356",
+    "Article 370",
+    "Article 372",
+    "Article 368"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 90,
+   "section": "General Knowledge",
+   "topic": "Environment and Ecology",
+   "text": "The Montreal Protocol refers to:",
+   "options": [
+    "Persistent organic pollutants",
+    "Global warming and climate change",
+    "Substances that deplete the ozone layer",
+    "Biosafety of genetically modified organisms"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 91,
+   "section": "Medical Laboratory Science",
+   "topic": "Microbiology and Immunology",
+   "text": "Which of the following cell types is most commonly associated with recognizing antigens found inside of cells?",
+   "options": [
+    "Macrophages",
+    "B cells",
+    "T helper cells",
+    "Cytotoxic T lymphocytes"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 92,
+   "section": "Medical Laboratory Science",
+   "topic": "Microbiology and Immunology",
+   "text": "The immunoglobulin involved in Type I hypersensitivity reaction is:",
+   "options": [
+    "IgE",
+    "IgM",
+    "IgA",
+    "IgG"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 93,
+   "section": "Medical Laboratory Science",
+   "topic": "Microbiology and Immunology",
+   "text": "Which region of the antigen receptor of B and T cells has the greatest importance for antigen recognition and specificity?",
+   "options": [
+    "FR1",
+    "CDR1",
+    "CDR2",
+    "CDR3"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 94,
+   "section": "Medical Laboratory Science",
+   "topic": "Microbiology and Immunology",
+   "text": "Goodpasture syndrome is an example of which type of hypersensitivity reaction?",
+   "options": [
+    "Type I",
+    "Type II",
+    "Type III",
+    "Type IV"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 95,
+   "section": "Medical Laboratory Science",
+   "topic": "Microbiology and Immunology",
+   "text": "The characteristic lesion in rheumatoid arthritis, formed by proliferating synovial-lining cells admixed with inflammatory cells, granulation tissue, and fibrous connective tissue, is called:",
+   "options": [
+    "Pannus",
+    "Granuloma",
+    "Immune complex",
+    "Fibrinoid necrosis"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 96,
+   "section": "Medical Laboratory Science",
+   "topic": "Microbiology and Immunology",
+   "text": "Which cytokine plays a central role in the pathogenesis of rheumatoid arthritis?",
+   "options": [
+    "IL-4",
+    "IFN-γ",
+    "TNF",
+    "IL-10"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 97,
+   "section": "Medical Laboratory Science",
+   "topic": "Microbiology and Immunology",
+   "text": "Which of the following statements about primary immunodeficiency diseases is correct?",
+   "options": [
+    "They are acquired during adulthood",
+    "They are caused by mutations in genes involved in lymphocyte maturation or function",
+    "They only affect B cells",
+    "They are always X-linked"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 98,
+   "section": "Medical Laboratory Science",
+   "topic": "Microbiology and Immunology",
+   "text": "Which cytokine produced by some tumors suppresses cell-mediated immunity (CMI)?",
+   "options": [
+    "Interleukin-2",
+    "Interferon-γ",
+    "Transforming growth factor β",
+    "Tumor necrosis factor"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 99,
+   "section": "Medical Laboratory Science",
+   "topic": "Microbiology and Immunology",
+   "text": "Lymphokine-activated killer cells obtained by treatment of natural killer cells with interleukin-2 have been found useful in the treatment of certain malignancies such as:",
+   "options": [
+    "Breast carcinoma",
+    "Renal carcinoma",
+    "Lung carcinoma",
+    "Colon carcinoma"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 100,
+   "section": "Medical Laboratory Science",
+   "topic": "Microbiology and Immunology",
+   "text": "Which of the following is an opportunistic fungus that commonly causes infections in immunocompromised patients?",
+   "options": [
+    "Histoplasma capsulatum",
+    "Blastomyces dermatitidis",
+    "Candida albicans",
+    "Coccidioides immitis"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 101,
+   "section": "Medical Laboratory Science",
+   "topic": "Pathology",
+   "text": "In fine needle aspiration cytology, which of the following is a key diagnostic feature of squamous cell carcinoma?",
+   "options": [
+    "Tumor diathesis and keratotic changes",
+    "Uniform cell population with low nuclear-to-cytoplasmic ratio",
+    "Abundant colloid background",
+    "Psammoma bodies and papillary clusters"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 102,
+   "section": "Medical Laboratory Science",
+   "topic": "Pathology",
+   "text": "Which of the following is the most common causative agent of non-specific inflammatory diseases of the female genital organs?",
+   "options": [
+    "Staphylococcus species",
+    "Mycobacterium tuberculosis",
+    "Plasmodium falciparum",
+    "Histoplasma capsulatum"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 103,
+   "section": "Medical Laboratory Science",
+   "topic": "Pathology",
+   "text": "A patient presents with a \"web neck,\" short stature, and streak ovaries on CT scan. Which karyotype is most likely?",
+   "options": [
+    "46, XX",
+    "47, XXY",
+    "45, X",
+    "69, XXY"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 104,
+   "section": "Medical Laboratory Science",
+   "topic": "Pathology",
+   "text": "Endometriosis is characterized by the presence of which of the following on laparoscopy?",
+   "options": [
+    "Filmy fibrous adhesions among fimbriated end of fallopian tube and ovary",
+    "Circumscribed myometrial mass",
+    "Microglandular endocervical hyperplasia",
+    "Reddish-blue to brownish nodules scattered on serosal surfaces"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 105,
+   "section": "Medical Laboratory Science",
+   "topic": "Anatomy and Physiology",
+   "text": "The trachea is composed of which type of cartilage rings?",
+   "options": [
+    "C-shaped rings of hyaline cartilage",
+    "C-shaped rings of fibrous cartilage",
+    "Complete rings of elastic cartilage",
+    "Complete rings of hyaline cartilage"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 106,
+   "section": "Medical Laboratory Science",
+   "topic": "Anatomy and Physiology",
+   "text": "The anatomical relationship of the trachea to the esophagus is:",
+   "options": [
+    "The trachea is posterior to the esophagus",
+    "The trachea is anterior to the esophagus",
+    "The trachea is lateral to the esophagus",
+    "The trachea and esophagus are not related"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 107,
+   "section": "Medical Laboratory Science",
+   "topic": "Pathology",
+   "text": "During the preparation phase of immunocytochemistry, what is the purpose of antigen retrieval?",
+   "options": [
+    "To remove excess water from tissue",
+    "To eliminate background staining",
+    "To increase the rate of antibody production",
+    "To expose antigens for antibody binding"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 108,
+   "section": "Medical Laboratory Science",
+   "topic": "Anatomy and Physiology",
+   "text": "Which of the following statements about the right lung is TRUE?",
+   "options": [
+    "It has three lobes",
+    "It has two lobes",
+    "It has a cardiac notch",
+    "It is smaller than the left lung"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 109,
+   "section": "Medical Laboratory Science",
+   "topic": "Pathology",
+   "text": "What is the chromosome number range typically observed in HeLa cells?",
+   "options": [
+    "Between 80 and 90 chromosomes, sometimes more than 200",
+    "23 chromosomes consistently",
+    "46 chromosomes consistently",
+    "Exactly 92 chromosomes"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 110,
+   "section": "Medical Laboratory Science",
+   "topic": "Anatomy and Physiology",
+   "text": "Which of the following is an example of an exocrine gland?",
+   "options": [
+    "Thyroid gland",
+    "Salivary gland",
+    "Pituitary gland",
+    "Adrenal gland"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 111,
+   "section": "Medical Laboratory Science",
+   "topic": "Biostatistics and Epidemiology",
+   "text": "Which measure of central tendency is most suitable for calculating the average growth rate of a bacterial population?",
+   "options": [
+    "Arithmetic mean",
+    "Median",
+    "Harmonic mean",
+    "Geometric mean"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 112,
+   "section": "Medical Laboratory Science",
+   "topic": "Biostatistics and Epidemiology",
+   "text": "Which measure of dispersion is expressed in the same units as the original data and is most commonly used in medical research?",
+   "options": [
+    "Standard deviation",
+    "Variance",
+    "Coefficient of variation",
+    "Range"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 113,
+   "section": "Medical Laboratory Science",
+   "topic": "Biostatistics and Epidemiology",
+   "text": "A 95% Confidence Interval (CI) for a relative risk is considered statistically significant when:",
+   "options": [
+    "The CI includes zero",
+    "The CI does not include one",
+    "The CI includes one",
+    "The CI does not include zero"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 114,
+   "section": "Medical Laboratory Science",
+   "topic": "Biostatistics and Epidemiology",
+   "text": "Which probability distribution is most appropriate for modeling the number of rare events occurring in a fixed interval of time or space?",
+   "options": [
+    "Binomial distribution",
+    "Poisson distribution",
+    "Normal distribution",
+    "t-distribution"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 115,
+   "section": "Medical Laboratory Science",
+   "topic": "Biostatistics and Epidemiology",
+   "text": "A researcher divides the population into subgroups (strata) based on characteristics such as age or gender, then randomly samples from each subgroup. This is called:",
+   "options": [
+    "Cluster sampling",
+    "Snowball sampling",
+    "Systematic sampling",
+    "Stratified random sampling"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 116,
+   "section": "English and Communication",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Identify the correct reported speech form of: He said, \"I am feeling unwell.\"",
+   "options": [
+    "He said that he is feeling unwell",
+    "He said that he was feeling unwell",
+    "He said that I was feeling unwell",
+    "He says that he was feeling unwell"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 117,
+   "section": "English and Communication",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Choose the sentence with correct subject-verb agreement:",
+   "options": [
+    "The list of medications are on the desk",
+    "The list of medications is on the desk",
+    "The list of medications were on the desk",
+    "The list of medications have been on the desk"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 118,
+   "section": "English and Communication",
+   "topic": "Spelling and Vocabulary",
+   "text": "Identify the figure of speech in: \"The wind whispered through the trees.\"",
+   "options": [
+    "Simile",
+    "Metaphor",
+    "Personification",
+    "Hyperbole"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 119,
+   "section": "English and Communication",
+   "topic": "Reading Comprehension",
+   "text": "Which reading strategy involves quickly glancing through a text to get a general idea of its content?",
+   "options": [
+    "Scanning",
+    "Skimming",
+    "Intensive reading",
+    "Critical reading"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 120,
+   "section": "English and Communication",
+   "topic": "Communication Skills",
+   "text": "Which of the following is the most appropriate verbal response when a patient expresses anxiety about a procedure?",
+   "options": [
+    "Don't worry, it's nothing.",
+    "You shouldn't feel anxious.",
+    "I understand you're feeling anxious. Can you tell me what concerns you?",
+    "Everyone feels that way. It's normal."
+   ],
+   "answer": 2
+  }
+ ]
+}

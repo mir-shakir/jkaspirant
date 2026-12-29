@@ -1,0 +1,170 @@
+{
+ "examKey": "jkp-constable-executive-2026-jammu",
+ "closedOn": "2026-12-20",
+ "lastScoreAt": "2026-12-20T11:59:22+05:30",
+ "total": 109,
+ "networks": 105,
+ "fromAnswerKey": 89,
+ "onLeaderboard": 62,
+ "byDay": [
+  [
+   "2026-12-13",
+   26
+  ],
+  [
+   "2026-12-14",
+   34
+  ],
+  [
+   "2026-12-15",
+   18
+  ],
+  [
+   "2026-12-16",
+   6
+  ],
+  [
+   "2026-12-17",
+   10
+  ],
+  [
+   "2026-12-18",
+   7
+  ],
+  [
+   "2026-12-19",
+   7
+  ],
+  [
+   "2026-12-20",
+   1
+  ]
+ ],
+ "histogram": [
+  {
+   "bucket": 35,
+   "count": 5
+  },
+  {
+   "bucket": 40,
+   "count": 6
+  },
+  {
+   "bucket": 45,
+   "count": 8
+  },
+  {
+   "bucket": 50,
+   "count": 7
+  },
+  {
+   "bucket": 55,
+   "count": 12
+  },
+  {
+   "bucket": 60,
+   "count": 26
+  },
+  {
+   "bucket": 65,
+   "count": 11
+  },
+  {
+   "bucket": 70,
+   "count": 16
+  },
+  {
+   "bucket": 75,
+   "count": 6
+  },
+  {
+   "bucket": 80,
+   "count": 8
+  },
+  {
+   "bucket": 85,
+   "count": 2
+  },
+  {
+   "bucket": 90,
+   "count": 2
+  }
+ ],
+ "catCounts": {
+  "OM": 28,
+  "SC": 16,
+  "ST-1": 17,
+  "ST-2": 9,
+  "OBC": 8,
+  "ALC/IB": 9,
+  "RBA": 9,
+  "EWS": 13
+ },
+ "catMedian": {
+  "OM": 71.5,
+  "SC": 59.25,
+  "ST-1": 61.25,
+  "ST-2": 68.75,
+  "OBC": 55.125,
+  "ALC/IB": 62.75,
+  "RBA": 74.75,
+  "EWS": 51.5
+ },
+ "median": 63,
+ "p90": 80.35,
+ "avgCorrect": 66.9,
+ "avgWrong": 15.7,
+ "excludedAsFake": 12,
+ "board": [
+  {
+   "name": "Mu*** Al*** Re***",
+   "score": 94,
+   "category": "ST-1"
+  },
+  {
+   "name": "Ak*** Sh***",
+   "score": 93.75,
+   "category": "RBA"
+  },
+  {
+   "name": "Me*** Ha***",
+   "score": 89,
+   "category": "OM"
+  },
+  {
+   "name": "As***",
+   "score": 85,
+   "category": "SC"
+  },
+  {
+   "name": "Ri*** Si***",
+   "score": 84.25,
+   "category": "ALC/IB"
+  },
+  {
+   "name": "Ho***",
+   "score": 83.5,
+   "category": "OM"
+  },
+  {
+   "name": "So*** Ak*** Mt***",
+   "score": 83.25,
+   "category": "EWS"
+  },
+  {
+   "name": "An*** Ba***",
+   "score": 81.5,
+   "category": "OM"
+  },
+  {
+   "name": "As***",
+   "score": 80.75,
+   "category": "OM"
+  },
+  {
+   "name": "Sh***",
+   "score": 80.25,
+   "category": "EWS"
+  }
+ ]
+}

@@ -1,0 +1,1568 @@
+{
+ "questions": [
+  {
+   "n": 1,
+   "section": "Environmental Science",
+   "topic": "Environmental Laws and Treaties",
+   "text": "Which of the following international conferences is correctly matched with its primary outcome?",
+   "options": [
+    "Stockholm Conference (1972) - adopted the Kyoto Protocol",
+    "Rio Earth Summit (1992) - adopted Agenda 21 and the Convention on Biological Diversity",
+    "Paris Agreement (2015) - first global agreement on ozone layer protection",
+    "Montreal Protocol (1997) - focused on climate change mitigation"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 2,
+   "section": "Environmental Science",
+   "topic": "Environmental Laws and Treaties",
+   "text": "Which of the following is not a Multilateral Environmental Agreement (MEA) related to climate change?",
+   "options": [
+    "UNFCCC",
+    "Kyoto Protocol",
+    "Paris Agreement",
+    "CITES (Convention on International Trade in Endangered Species)"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 3,
+   "section": "Environmental Science",
+   "topic": "Environment and Ecology",
+   "text": "Which of the following correctly describes an abiotic component of the environment?",
+   "options": [
+    "Green plants synthesizing organic matter through photosynthesis",
+    "Wind patterns influencing erosion and sediment transport",
+    "Decomposer microbes breaking down organic waste",
+    "Predation of deer by tiger in a forest ecosystem"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 4,
+   "section": "Environmental Science",
+   "topic": "Environment and Ecology",
+   "text": "Which of the following best describes a biotic environment?",
+   "options": [
+    "Air, water, and soil",
+    "Sunlight, temperature, and topography",
+    "Plants, animals, and microorganisms",
+    "Minerals and rocks"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 5,
+   "section": "Environmental Science",
+   "topic": "Environment and Ecology",
+   "text": "Which of the following is not an example of a non-renewable resource?",
+   "options": [
+    "Coal",
+    "Petroleum",
+    "Groundwater in a recharge-limited aquifer",
+    "Solar energy"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 6,
+   "section": "Environmental Science",
+   "topic": "Environment and Ecology",
+   "text": "Over-exploitation of non-renewable resources primarily leads to:",
+   "options": [
+    "Decrease in biodiversity only",
+    "Increased photosynthetic rates in forests",
+    "Depletion of resource stock and long-term environmental degradation",
+    "Stabilization of atmospheric temperature"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 7,
+   "section": "Environmental Science",
+   "topic": "Pollution and Waste Management",
+   "text": "Which of the following conditions is least likely to be caused by long-term exposure to air pollution in urban areas?",
+   "options": [
+    "Chronic bronchitis",
+    "Ischemic heart disease",
+    "Vitamin-D deficiency",
+    "Asthma exacerbations"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 8,
+   "section": "Environmental Science",
+   "topic": "Pollution and Waste Management",
+   "text": "Which of the following pollutants is most strongly associated with methemoglobinemia (blue-baby syndrome) in infants?",
+   "options": [
+    "Sulfur dioxide (SO₂)",
+    "Nitrate (NO₃⁻) in drinking water",
+    "Lead (Pb) in soil",
+    "Ozone (O₃) in air"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 9,
+   "section": "Environmental Science",
+   "topic": "Environmental Laws and Treaties",
+   "text": "The National Green Tribunal (NGT) was established under:",
+   "options": [
+    "The Environment (Protection) Act, 1986",
+    "The National Green Tribunal Act, 2010",
+    "The Water (Prevention and Control of Pollution) Act, 1974",
+    "The Air (Prevention and Control of Pollution) Act, 1981"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 10,
+   "section": "Environmental Science",
+   "topic": "Environmental Laws and Treaties",
+   "text": "Which of the following environmental laws is not explicitly covered under the NGT Act for adjudicating disputes?",
+   "options": [
+    "Forest (Conservation) Act, 1980",
+    "Wildlife (Protection) Act, 1972",
+    "Environment (Protection) Act, 1986",
+    "Biological Diversity Act, 2002"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 11,
+   "section": "Environmental Science",
+   "topic": "Environment and Ecology",
+   "text": "Consider the following statements regarding abiotic and biotic components of the environment:\nI. Abiotic components are governed primarily by physical and chemical laws and do not reproduce.\nII. Biotic components include only plants and animals, excluding microorganisms.\nIII. Interaction between abiotic and biotic components determines productivity and carrying capacity of an ecosystem.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I and II only",
+    "I and III only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 12,
+   "section": "Environmental Science",
+   "topic": "Environmental Laws and Treaties",
+   "text": "Consider the following statements regarding the National Green Tribunal (NGT) Act, 2010:\nI. NGT primarily hears civil disputes arising under specified environmental enactments.\nII. Orders of NGT are appealable only before the respective High Court.\nIII. NGT can frame new criminal substantive law and independently prosecute offenders under the IPC.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "I and II only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 13,
+   "section": "Environmental Science",
+   "topic": "Pollution and Waste Management",
+   "text": "Consider the following statements regarding non-renewable resources and health hazards:\nI. Coal and petroleum are non-renewable resources whose extraction often leads to land subsidence and acid mine drainage.\nII. Long-term exposure to groundwater contaminated with arsenic is associated with skin lesions and black-foot disease.\nIII. Indoor air pollution from solid-fuel stoves does not cause any significant health burden in developing countries.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I and II only",
+    "I and III only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 14,
+   "section": "Environmental Science",
+   "topic": "Pollution and Waste Management",
+   "text": "Consider the following statements regarding pollution indices and environmental events:\nI. The Air Quality Index (AQI) in India is based on the concentration of multiple pollutants including PM₂.₅, PM₁₀, NO₂, and CO.\nII. The Pollutant Standards Index (PSI) is used in India as the primary national air quality index.\nIII. The Montreal Protocol (1987) is an international agreement aimed at protecting the ozone layer by phasing out ozone depleting substances.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I and II only",
+    "I and III only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 15,
+   "section": "Environmental Science",
+   "topic": "Pollution and Waste Management",
+   "text": "Match List-I (Pollution Type) with List-II (Associated Health Hazard / Effect) and select the correct code:\nList-I\ni. Air (PM2.5)\nii. Water (Nitrates)\niii. Land (Heavy Metals)\niv. Noise\nList-II\na. Methemoglobinemia\nb. Hearing loss\nc. Respiratory diseases\nd. Neurological disorders\nChoose the correct match :",
+   "options": [
+    "i-c, ii-a, iii-d, iv-b",
+    "i-a, ii-c, iii-b, iv-d",
+    "i-d, ii-b, iii-c, iv-a",
+    "i-c, ii-d, iii-a, iv-b"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 16,
+   "section": "Environmental Science",
+   "topic": "Environmental Laws and Treaties",
+   "text": "Match List-I (Environmental Agreement) with List-II (Year / Description) and select the correct code:\nList-I\ni. Stockholm\nii. Rio\niii. Kyoto\niv. Paris\nList-II\na. 1997 targets,\nb. 1992 Agenda 21\nc. 1972 first UN conf\nd. 2015 global agreement\nChoose the correct match :",
+   "options": [
+    "i-c, ii-b, iii-a, iv-d",
+    "i-b, ii-c, iii-d, iv-a",
+    "i-c, ii-a, iii-b, iv-d",
+    "i-a, ii-b, iii-c, iv-d"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 17,
+   "section": "Environmental Science",
+   "topic": "Environment and Ecology",
+   "text": "Match List-I (Resource Type) with List-II (Example) and select the correct code:\nList-I\ni. Non-renewable\nii. Renewable\niii. Abiotic\niv. Biotic\nList-II\na. Solar\nb. Petroleum\nc. Topography\nd. Forest\nChoose the correct match :",
+   "options": [
+    "i-b, ii-a, iii-c, iv-d",
+    "i-a, ii-b, iii-d, iv-c",
+    "i-b, ii-c, iii-a, iv-d",
+    "i-d, ii-a, iii-b, iv-c"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 18,
+   "section": "Environmental Science",
+   "topic": "Pollution and Waste Management",
+   "text": "Match List-I (Pollution Index / Tool) with List-II (Purpose) and select the correct code:\nList-I\ni. AQI\nii. WQI\niii. BOD\niv. PSI\nList-II\na. Organic pollution in water\nb. Overall water quality\nc. Urban air quality\nd. Old US index\nChoose the correct match :",
+   "options": [
+    "i-c, ii-b, iii-a, iv-d",
+    "i-b, ii-c, iii-d, iv-a",
+    "i-d, ii-a, iii-c, iv-b",
+    "i-c, ii-a, iii-b, iv-d"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 19,
+   "section": "Environmental Science",
+   "topic": "Environmental Laws and Treaties",
+   "text": "Arrange the following environmental events in chronological order (earliest first):\nI. Earth Summit (Rio Earth Summit)\nII. Stockholm Conference on Human Environment\nIII. Adoption of the Kyoto Protocol\nIV. Paris Agreement on Climate Change\nChoose the correct order:",
+   "options": [
+    "I-II-III-IV",
+    "II-I-III-IV",
+    "II-III-I-IV",
+    "I-III-II-IV"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 20,
+   "section": "Environmental Science",
+   "topic": "Environmental Laws and Treaties",
+   "text": "Arrange the following environment-related days in chronological order within a single calendar year (earliest first):\nI. World Health Day\nII. World Environment Day\nIII. Earth Day\nIV. World Ozone Day\nChoose the correct order:",
+   "options": [
+    "I-III-II-IV",
+    "III-I-II-IV",
+    "I-II-III-IV",
+    "III-IV-I-II"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 21,
+   "section": "Environmental Science",
+   "topic": "Pollution and Waste Management",
+   "text": "The quantity of sewage generated in a town is generally estimated as approximately:",
+   "options": [
+    "20-30% of per-capita water supplied",
+    "50-60% of per-capita water supplied",
+    "75-85% of per-capita water supplied",
+    "100% of per-capita water supplied"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 22,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "For proper design of sewerage components, the design period is normally taken as:",
+   "options": [
+    "5-10 years for sewers and 1-5 years for treatment works",
+    "10-15 years for sewers and 5-10 years for treatment works",
+    "20-30 years for sewers and 15-25 years for treatment works",
+    "40-50 years for both sewers and treatment works"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 23,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "In a conventional activated sludge process, the secondary clarifier is primarily used for:",
+   "options": [
+    "Aeration of mixed liquor",
+    "Settling and separation of biomass (sludge) from treated effluent",
+    "Equalization of flow and BOD",
+    "Disinfection of effluent"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 24,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "The Rotating Biological Contactor (RBC) is a type of:",
+   "options": [
+    "Suspended-growth biological system",
+    "Attached-growth biological system",
+    "Physical sedimentation unit",
+    "Chemical coagulation unit"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 25,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "Which of the following unit operations removes fine suspended solids and colloidal particles by chemical destabilization and formation of flocs?",
+   "options": [
+    "Sedimentation",
+    "Filtration",
+    "Coagulation and flocculation",
+    "Disinfection"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 26,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "In a UASB (Upflow Anaerobic Sludge Blanket) reactor, the key feature is:",
+   "options": [
+    "Naturally formed granular sludge bed through which wastewater flows upward",
+    "Aeration provided through mechanical diffusers",
+    "Use of rotating media to support biomass",
+    "Only chemical precipitation of organics"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 27,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "Which of the following industrial wastewaters is characterized by high BOD, high solids, and high alkalinity, and often requires neutralization and equalization before treatment?",
+   "options": [
+    "Textile",
+    "Tannery",
+    "Dairy",
+    "Distillery"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 28,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "In a Sequencing Batch Reactor (SBR), the operational sequence within each cycle is:",
+   "options": [
+    "Fill → Aerate → Settle → Decant → Idle",
+    "Aerate → Fill → Decant → Idle → Settle",
+    "Settle → Fill → Idle → Aerate → Decant",
+    "Idle → Aerate → Fill → Settle → Decant"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 29,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "Which of the following pumps is most commonly used for pumping raw sewage containing suspended solids?",
+   "options": [
+    "Reciprocating pump",
+    "Diaphragm pump",
+    "Pneumatic ejector",
+    "Centrifugal pump with open impeller"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 30,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "Pumping stations for sewage are generally located:",
+   "options": [
+    "Only at the extreme downstream end of the sewer network",
+    "At depression points, along the sewer line, and at the sewage treatment plant head",
+    "Only at the start of the sewer line",
+    "At random locations without any pattern"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 31,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "Consider the following statements about sewage discharge and design periods:\nI. Per-capita sewage generated is generally taken as about 75-85% of per-capita water supplied.\nII. The average daily sewage flow is sufficient for sizing all components of the sewerage system without any peak-factor consideration.\nIII. Design periods for sewers are usually longer than those for treatment-plant components.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I and II only",
+    "I and III only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 32,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "Consider the following statements regarding unit operations in water and wastewater treatment:\nI. Coagulation neutralizes the surface charge of colloids, while flocculation promotes their aggregation.\nII. Sedimentation tanks are designed mainly for the removal of dissolved organics.\nIII. Adsorption (e.g., using activated carbon) is effective for removing color, taste- and-odor compounds, and some micropollutants.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I and II only",
+    "I and III only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 33,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "Consider the following statements regarding biological treatment systems:\nI. Trickling filters are attached-growth systems in which wastewater trickles over a media bed.\nII. Sequencing Batch Reactor (SBR) is a suspended-growth system that operates in time-phased cycles in a single tank.\nIII. Anaerobic filters are used only for treating sewage and not for industrial effluents.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I and II only",
+    "I and III only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 34,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "Consider the following statements regarding nitrification and denitrification;\nI. Nitrification converts ammonium (NH₄⁺) to nitrate (NO₃⁻) under aerobic conditions.\nII. Denitrification converts nitrate (NO₃⁻) to nitrogen gas (N₂) under anaerobic/anoxic conditions.\nIII. Both processes are performed by the same group of autotrophic bacteria.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I and II only",
+    "I and III only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 35,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "Match List-I (Unit Process) with List-II (Primary Purpose) and select the correct code:\nList-I\ni. Equalization\nii. Aeration\niii. Adsorption\niv. Disinfection\nList-II\na. Pathogen removal\nb. Reduction of variations\nc. Supply oxygen\nd. Removal of color/odour\nChoose the correct match :",
+   "options": [
+    "i-b, ii-c, iii-d, iv-a",
+    "i-c, ii-b, iii-a, iv-d",
+    "i-b, ii-a, iii-d, iv-c",
+    "i-d, ii-c, iii-b, iv-a"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 36,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "Match List-I (Biological System) with List-II (Type of Growth / Configuration) and select the correct code:\nList-I\ni. Activated Sludge\nii. Trickling Filter\niii. RBC\niv. UASB\nList-II\na. Attached (rotating)\nb. Attached (stationary)\nc. Suspended (aeration+clarifier)\nd. Anaerobic granular bed\nChoose the correct match :",
+   "options": [
+    "i-c, ii-b, iii-a, iv-d",
+    "i-b, ii-c, iii-a, iv-d",
+    "i-c, ii-a, iii-b, iv-d",
+    "i-d, ii-b, iii-c, iv-a"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 37,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "Match List-I (Industrial Effluent) with List-II (Characteristics / Major Issues) and select the correct code:\nList-I\ni. Textile\nii. Tannery\niii. Dairy\niv. Distillery\nList-II\na. Salinity/Anaerobic\nb. Nutrients/Fats\nc. Colour/Dyes\nd. Organics/Chromium\nChoose the correct match :",
+   "options": [
+    "i-c, ii-d, iii-b, iv-a",
+    "i-d, ii-c, iii-a, iv-b",
+    "i-c, ii-b, iii-d, iv-a",
+    "i-a, ii-c, iii-b, iv-d"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 38,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "Match List-I (Pump Type) with List-II (Typical Use) and select the correct code:\nList-I\ni. Centrifugal\nii. Reciprocating\niii. Diaphragm\niv. Pneumatic\nList-II\na. Viscous sludge\nb. Raw sewage\nc. Small-scale lifting\nd. Dosing chemicals\nChoose the correct match :",
+   "options": [
+    "i-b, ii-a, iii-d, iv-c",
+    "i-a, ii-b, iii-c, iv-d",
+    "i-b, ii-d, iii-c, iv-a",
+    "i-c, ii-a, iii-b, iv-d"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 39,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "Arrange the following steps in a conventional biological wastewater treatment train in correct order (flow direction):\nI. Secondary clarifier\nII. Aeration tank\nIII. Primary clarifier\nIV. Coagulation flocculation settling (if included)\nChoose the correct sequence:",
+   "options": [
+    "IV-III-II-I",
+    "III-IV-II-I",
+    "IV-II-I-III",
+    "III-II-I-IV"
+   ],
+   "answer": 1,
+   "note": "Answer changed in JKSSB's final answer key."
+  },
+  {
+   "n": 40,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "Arrange the following biological treatment configurations in the order of increasing level of process control / sophistication (simplest first):\nI. Wastewater stabilization ponds\nII. Trickling filter\nIII. Conventional activated sludge process\nIV. Sequencing Batch Reactor (SBR)\nChoose the correct sequence:",
+   "options": [
+    "I-II-III-IV",
+    "II-I-III-IV",
+    "I-III-II-IV",
+    "IV-III-II-I"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 41,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "Which of the following is primarily a physical characteristic of water or sewage?",
+   "options": [
+    "pH",
+    "COD",
+    "BOD",
+    "Turbidity"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 42,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "High BOD in wastewater indicates:",
+   "options": [
+    "High inorganic salt content",
+    "High concentration of biodegradable organic matter",
+    "High dissolved oxygen concentration",
+    "High alkalinity"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 43,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "Which of the following parameters measures both biodegradable and non-biodegradable organic matter in wastewater?",
+   "options": [
+    "BOD",
+    "COD",
+    "Alkalinity",
+    "Total nitrogen"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 44,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "Coliform bacteria are used as indicator organisms because they:",
+   "options": [
+    "Have very high treatment cost",
+    "Are present in human/animal faeces and are easy to detect",
+    "Are resistant to disinfectants",
+    "Indicate only physical pollution"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 45,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "The most common parameter used to assess the efficiency of a primary sedimentation tank is:",
+   "options": [
+    "Removal of Suspended Solids (SS)",
+    "Reduction in COD",
+    "Reduction in BOD",
+    "Change in pH"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 46,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "For a given industrial wastewater sample, BOD is usually less than COD because:",
+   "options": [
+    "COD measures only biodegradable organics",
+    "COD measures more organic compounds (including non-biodegradable) than BOD",
+    "BOD is determined at higher temperature",
+    "COD excludes toxic organics"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 47,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "The self-purification of a natural stream after discharge of sewage is retarded by:",
+   "options": [
+    "Low dissolved oxygen and high organic load",
+    "High sunlight and turbulence",
+    "Moderate temperature",
+    "High flow velocity"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 48,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "Which of the following is not a typical method of performance evaluation of a wastewater treatment plant?",
+   "options": [
+    "Comparing design discharge with personal opinion",
+    "Checking percentage removal of BOD, COD, SS and nutrients",
+    "Monitoring effluent discharge against standards (e.g., CPCB)",
+    "Recording operating parameters (F/M ratio, SRT, DO, sludge volume index)"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 49,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "Which of the following is most closely related to the odour of sewage under anaerobic conditions?",
+   "options": [
+    "Oxygen",
+    "Hydrogen sulfide (H₂S)",
+    "Carbon dioxide (CO₂)",
+    "Methane (CH₄)"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 50,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "The most widely used test for measuring dissolved oxygen consumed by microorganisms in 5 days at 20°C is:",
+   "options": [
+    "COD test",
+    "BOD₅ test",
+    "TOD test",
+    "Residual chlorine test"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 51,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "Consider the following statements regarding physical characteristics of water and sewage:\nI. Turbidity is a measure of light-scattering due to suspended solids.\nII. Colour in water is mainly a biological characteristic related to algal blooms.\nIII. Temperature affects the solubility of gases and the rate of biochemical reactions.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "I and III only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 52,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "Consider the following statements regarding chemical characteristics:\nI. COD usually gives a higher value than BOD for the same wastewater sample.\nII. High hardness in water is mainly due to dissolved Ca²⁺ and Mg²⁺ salts.\nIII. BOD is used to estimate the concentration of inorganic salts in water.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I and II only",
+    "I and III only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 53,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "Consider the following statements regarding biological characteristics and performance evaluation:\nI. Presence of coliforms in treated effluent indicates possible faecal contamination.\nII. High Sludge Volume Index (SVI) indicates poor settling characteristics of secondary sludge.\nIII. Performance evaluation of a plant should be done only once, after construction.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I and II only",
+    "I and III only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 54,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "Consider the following statements regarding self-purification and parameter interpretation:\nI. Satisfying oxygen demand in a stream promotes self-purification.\nII. High temperature always reduces the self-purification capacity of a stream.\nIII. Complete oxidation of organic matter by microorganisms produces CO₂, H₂O, and inorganic salts.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I and II only",
+    "I and III only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "answer": 0,
+   "note": "Answer changed in JKSSB's final answer key."
+  },
+  {
+   "n": 55,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "Match List-I (Parameter) with List-II (Type of Characteristic) and select the correct code:\nList-I\ni. Turbidity\nii. BOD\niii. Total coliforms\niv. COD\nList-II\na. Total organic matter\nb. Faecal contamination\nc. Suspended solids\nd. Biodegradable organics\nChoose the correct match :",
+   "options": [
+    "i-c, ii-d, iii-b, iv-a",
+    "i-d, ii-c, iii-b, iv-a",
+    "i-c, ii-a, iii-d, iv-b",
+    "i-b, ii-d, iii-c, iv-a"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 56,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "Match List-I (Performance Indicator) with List-II (Indication) and select the correct code:\nList-I\ni. BOD removal\nii. SS removal\niii. SVI\niv. F/M ratio\nList-II\na. Settling properties\nb. Organic-load efficiency\nc. Solids-separation\nd. Substrate/Biomass balance\nChoose the correct match :",
+   "options": [
+    "i-b, ii-c, iii-a, iv-d",
+    "i-c, ii-b, iii-d, iv-a",
+    "i-b, ii-a, iii-c, iv-d",
+    "i-d, ii-c, iii-b, iv-a"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 57,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "Match List-I (Test / Process) with List-II (Main outcome measured) and select the correct code:\nList-I\ni. BOD₅\nii. COD\niii. DO measurement\niv. SVI\nList-II\na. Available Oxygen\nb. Aerobic biodegradable load\nc. Total COD\nd. Settling ability\nChoose the correct match :",
+   "options": [
+    "i-b, ii-c, iii-a, iv-d",
+    "i-c, ii-b, iii-d, iv-a",
+    "i-b, ii-a, iii-c, iv-d",
+    "i-d, ii-c, iii-b, iv-a"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 58,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "Match List-I (Factor) with List-II (Effect on self-purification) and select the correct code:\nList-I\ni. High DO\nii. High organic load\niii. Sunlight\niv. Low temperature\nList-II\na. Retards\nb. Promotes\nc. Enhances O₂ production\nd. Slows reactions\nChoose the correct match :",
+   "options": [
+    "i-b, ii-a, iii-c, iv-d",
+    "i-a, ii-b, iii-d, iv-c",
+    "i-b, ii-d, iii-a, iv-c",
+    "i-c, ii-a, iii-b, iv-d"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 59,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "Arrange the following parameters in the order of increasing complexity (simplest first):\nI. COD\nII. Turbidity\nIII. BOD\nIV. Total nitrogen and phosphorus\nChoose the correct sequence:",
+   "options": [
+    "II-I-III-IV",
+    "II-III-I-IV",
+    "I-II-III-IV",
+    "III-I-II-IV"
+   ],
+   "answer": 1,
+   "note": "Answer changed in JKSSB's final answer key."
+  },
+  {
+   "n": 60,
+   "section": "Wastewater Engineering",
+   "topic": "Water and Wastewater Treatment",
+   "text": "Arrange the following steps in performance evaluation in logical order:\nI. Compare effluent quality with standards\nII. Collect and analyse samples\nIII. Calculate removal efficiencies (%)\nIV. Identify operational issues\nChoose the correct sequence:",
+   "options": [
+    "II-III-I-IV",
+    "II-I-III-IV",
+    "III-II-IV-I",
+    "I-II-III-IV"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 61,
+   "section": "Environmental Impact Assessment",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "Which of the following best defines Environmental Impact Assessment (EIA)?",
+   "options": [
+    "A legal tax on polluting industries",
+    "A process of identifying, predicting, and evaluating environmental impacts of a proposed project and designing mitigation",
+    "Only a public-hearing mechanism for industrial projects",
+    "A method of financial auditing of environmental projects"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 62,
+   "section": "Environmental Impact Assessment",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "An Environmental Impact Statement (EIS) is prepared:",
+   "options": [
+    "Only after project completion",
+    "As a detailed written report summarizing the results of EIA, normally submitted with EIA notification",
+    "By the public, not by the consultant",
+    "Optionally, without any statutory backing"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 63,
+   "section": "Environmental Impact Assessment",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "The Environment Management Plan (EMP) essentially:",
+   "options": [
+    "Is only a financial plan for the project",
+    "Specifies mitigation, monitoring, and contingency measures to manage environmental impacts during construction and operation",
+    "Replaces the EIA process",
+    "Is prepared only for pollution control boards"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 64,
+   "section": "Environmental Impact Assessment",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "Which of the following impacts is not typically considered in an EIA?",
+   "options": [
+    "Air quality change",
+    "Groundwater contamination",
+    "General economic inflation rates",
+    "Noise and vibration during construction"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 65,
+   "section": "Environmental Impact Assessment",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "Which stage of EIA specifically involves collection of baseline environmental data (air, water, soil, biota, socio-economic)?",
+   "options": [
+    "Screening",
+    "Environmental inventory / baseline study",
+    "Mitigation",
+    "Decision-making"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 66,
+   "section": "Environmental Impact Assessment",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "In rapid EIA, the level of prediction and analysis is generally:",
+   "options": [
+    "Less detailed and more qualitative, often used for less-sensitive or small-scale projects",
+    "More detailed than comprehensive EIA",
+    "Entirely based on secondary data only",
+    "Only for international projects"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 67,
+   "section": "Environmental Impact Assessment",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "Public participation in EIA is most explicitly sought during:",
+   "options": [
+    "Project conception only",
+    "Public hearing and scoping stages",
+    "After project completion",
+    "Only in environmental inventory stage"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 68,
+   "section": "Environmental Impact Assessment",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "GIS is most helpful in EIA for:",
+   "options": [
+    "Mapping project area, overlaying layers (land use, hydrology, ecology, settlements) and visualizing cumulative impacts",
+    "Only printing reports",
+    "Estimating project cost",
+    "Replacing field studies"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 69,
+   "section": "Environmental Impact Assessment",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "Remote sensing in EIA is particularly useful for:",
+   "options": [
+    "Measuring employee income",
+    "Monitoring land-use/land-cover changes, vegetation status, and water bodies over time",
+    "Estimating legal liabilities",
+    "Conducting interviews with affected people"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 70,
+   "section": "Environmental Impact Assessment",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "Which of the following is not a typical component of an Environment Management Plan (EMP)?",
+   "options": [
+    "Financial statements of the promoter",
+    "Mitigation measures for noise and air pollution",
+    "Monitoring plan for water and soil quality",
+    "Schedule and responsibilities for implementation"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 71,
+   "section": "Environmental Impact Assessment",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "Consider the following statements regarding EIA basics:\nI. EIA aims to predict environmental impacts at an early stage in project planning and design.\nII. EIA is only a technical document with no legal or policy implications.\nIII. Public participation is an important part of the EIA process in many national legislations.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I and II only",
+    "I and III only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 72,
+   "section": "Environmental Impact Assessment",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "Consider the following statements regarding EIS and EMP:\nI. The Environmental Impact Statement (EIS) is essentially a written compilation of EIA findings.\nII. The Environment Management Plan (EMP) is implemented only after project completion.\nIII. Mitigation and monitoring measures are part of the EMP.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I and II only",
+    "I and III only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 73,
+   "section": "Environmental Impact Assessment",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "Consider the following statements regarding impact prediction and assessment:\nI. Impacts on air, water, biota, noise, cultural, and socio-economic environment are normally assessed in an EIA.\nII. Cultural heritage sites and socio-economic structures are excluded from EIA coverage.\nIII. The impact of construction and infrastructure development on land typically includes habitat loss, soil erosion, and water-related pollution.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I and II only",
+    "I and III only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 74,
+   "section": "Environmental Impact Assessment",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "Consider the following statements about rapid vs comprehensive EIA and GIS use:\nI. Rapid EIA studies usually cover shorter time-frames and less detailed field work than comprehensive EIA.\nII. Comprehensive EIA is often required for projects with high potential Environmental impact.\nIII. GIS and remote sensing are used in EIA mainly for printing brochures and advertisements.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I and II only",
+    "I and III only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 75,
+   "section": "Environmental Impact Assessment",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "Match List-I (EIA Stage / Element) with List-II (Main purpose / focus) and select the correct code:\nList-I\ni. Screening\nii. Scoping\niii. Environmental inventory\niv. EMP\nList-II\na. Identifying impacts to study\nb. Baseline data collection\nc. Deciding if EIA is required\nd. Mitigation measures\nChoose the correct match :",
+   "options": [
+    "i-c, ii-a, iii-b, iv-d",
+    "i-a, ii-c, iii-b, iv-d",
+    "i-b, ii-a, iii-c, iv-d",
+    "i-c, ii-d, iii-a, iv-b"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 76,
+   "section": "Environmental Impact Assessment",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "Match List-I (Impact Type) with List-II (Example / key focus) and select the correct code:\nList-I\ni. Air-quality\nii. Water-quantity\niii. Noise\niv. Socio-economic\nList-II\na. Employment patterns\nb. Dust/Emissions\nc. Groundwater drawdown\nd. Noise levels\nChoose the correct match :",
+   "options": [
+    "i-b, ii-c, iii-d, iv-a",
+    "i-c, ii-b, iii-a, iv-d",
+    "i-b, ii-d, iii-c, iv-a",
+    "i-a, ii-c, iii-b, iv-d"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 77,
+   "section": "Environmental Impact Assessment",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "Match List-I (Tool / Technology) with List-II (Use in EIA) and select the correct code:\nList-I\ni. GIS\nii. Remote sensing\niii. Noise-software\niv. Water-network\nList-II\na. Sound levels\nb. Mapping/Overlaying\nc. Time-series monitoring\nd. Satellite land-cover\nChoose the correct match :",
+   "options": [
+    "i-b, ii-d, iii-a, iv-c",
+    "i-c, ii-b, iii-a, iv-d",
+    "i-b, ii-a, iii-c, iv-d",
+    "i-d, ii-b, iii-a, iv-c"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 78,
+   "section": "Environmental Impact Assessment",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "Match List-I (EIA Approach) with List-II (Typical context) and select the correct code:\nList-I\ni. Rapid EIA\nii. Comprehensive\niii. Sectoral\niv. Strategic (SEA)\nList-II\na. High-impact projects\nb. Policy/Plan level\nc. Moderate-impact\nd. Whole sector guidelines\nChoose the correct match :",
+   "options": [
+    "i-c, ii-a, iii-d, iv-b",
+    "i-a, ii-c, iii-b, iv-d",
+    "i-c, ii-b, iii-a, iv-d",
+    "i-d, ii-a, iii-c, iv-b"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 79,
+   "section": "Environmental Impact Assessment",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "Arrange the following steps in a typical EIA process in logical sequence (earliest first):\nI. Decision-making and clearance\nII. Environmental Impact Statement (EIS) preparation\nIII. Scoping and baseline study\nIV. Screening and project identification\nChoose the correct sequence:",
+   "options": [
+    "IV-III-II-I",
+    "III-IV-II-I",
+    "IV-II-III-I",
+    "III-II-IV-I"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 80,
+   "section": "Environmental Impact Assessment",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "Arrange the following impact-assessment categories for an industrial EIA in the order of increasing complexity / scope (simplest first):\nI. Noise and vibration\nII. Air-quality impacts\nIII. Cultural and socio - economic impacts\nIV. Hydrological and aquatic - biological impacts\nChoose the correct sequence:",
+   "options": [
+    "I-II-IV-III",
+    "I-III-II-IV",
+    "I-II-III-IV",
+    "IV-III-II-I"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 81,
+   "section": "Environmental Legislation",
+   "topic": "Environmental Laws and Treaties",
+   "text": "The Environment (Protection) Act, 1986 is often called an \"umbrella Act\" because it:",
+   "options": [
+    "Replaces all other environmental laws",
+    "Provides a general framework and power to issue rules for various pollution and environment-related issues",
+    "Only deals with industrial siting and displacement",
+    "Is applicable only to urban areas"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 82,
+   "section": "Environmental Legislation",
+   "topic": "Environmental Laws and Treaties",
+   "text": "The Environmental (Protection) Act, 1986 derives its statutory basis from a direction issued after the:",
+   "options": [
+    "Kyoto Protocol (1997)",
+    "Stockholm Conference (1972)",
+    "Rio Earth Summit (1992)",
+    "Montreal Protocol (1987)"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 83,
+   "section": "Environmental Legislation",
+   "topic": "Environmental Laws and Treaties",
+   "text": "Under Section 5 of the Environment (Protection) Act, 1986, the Central Government can issue:",
+   "options": [
+    "Advisory guidelines only",
+    "Binding directions, including closure of industries and stoppage of services",
+    "Recommendations to the Supreme Court only",
+    "Directions to State Governments to amend the Constitution"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 84,
+   "section": "Environmental Legislation",
+   "topic": "Environmental Laws and Treaties",
+   "text": "The Environmental Impact Assessment (EIA) Notification, 2006 is issued under:",
+   "options": [
+    "Water (P&CP) Act, 1974",
+    "Air (P&CP) Act, 1981",
+    "Environment (Protection) Act, 1986",
+    "Public Liability Insurance Act, 1991"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 85,
+   "section": "Environmental Legislation",
+   "topic": "Environmental Laws and Treaties",
+   "text": "Under the EIA Notification, 2006, Category A projects:",
+   "options": [
+    "Are appraised only at State level",
+    "Require environmental clearance at national level and are not screened by SEIAA",
+    "Are exempted from public hearing",
+    "Do not require consent to operate"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 86,
+   "section": "Environmental Legislation",
+   "topic": "Environmental Laws and Treaties",
+   "text": "The Water (Prevention and Control of Pollution) Act, 1974 envisages the establishment of:",
+   "options": [
+    "Only Central Pollution Control Board (CPCB)",
+    "CPCB and State-Pollution Control Boards (SPCBs)",
+    "Only State-level industry-clearance commissions",
+    "National Green Tribunal only"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 87,
+   "section": "Environmental Legislation",
+   "topic": "Environmental Laws and Treaties",
+   "text": "Under the Water (P&CP) Act, 1974, setting of effluent and water-quality standards is a function of:",
+   "options": [
+    "Ministry of Agriculture",
+    "Pollution control boards (CPCB/SPCBs)",
+    "National Green Tribunal",
+    "Environmental Appraisal Committees"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 88,
+   "section": "Environmental Legislation",
+   "topic": "Environmental Laws and Treaties",
+   "text": "The Air (Prevention and Control of Pollution) Act, 1981 was enacted to give effect to the decisions of the:",
+   "options": [
+    "Montreal Protocol",
+    "Kyoto Protocol",
+    "Stockholm Conference (1972)",
+    "Rio Earth Summit"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 89,
+   "section": "Environmental Legislation",
+   "topic": "Environmental Laws and Treaties",
+   "text": "Under the Air (P&CP) Act, 1981, the State Pollution Control Board (SPCB) is entrusted with:",
+   "options": [
+    "Regulating and monitoring air pollution in the State and granting consent to operate",
+    "Conducting only indoor-air-quality audits",
+    "Issuing EIA clearance for Category A projects",
+    "Regulating only vehicular emissions in metros"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 90,
+   "section": "Environmental Legislation",
+   "topic": "Environmental Laws and Treaties",
+   "text": "For most industries, consent to establish and consent to operate (CTO) are required under:",
+   "options": [
+    "Only the Environment (Protection) Act, 1986",
+    "Both Water (P&CP) Act, 1974 and Air (P&CP) Act, 1981",
+    "Only EIA Notification, 2006",
+    "Only the Public Liability Insurance Act"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 91,
+   "section": "Environmental Legislation",
+   "topic": "Environmental Laws and Treaties",
+   "text": "Consider the following statements regarding the Environment (Protection) Act, 1986:\nI. It was passed to give effect to the decisions of the Stockholm Conference (1972).\nII. Section 5 empowers the Central Government to issue binding directions, including closure of industries.\nIII. The Act explicitly repeals all other environmental laws (Water Act, Air Act, Forest Act).\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I and II only",
+    "I and III only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 92,
+   "section": "Environmental Legislation",
+   "topic": "Environmental Laws and Treaties",
+   "text": "Consider the following statements regarding the EIA Notification, 2006:\nI. It categorizes projects into Category A (national level) and Category B (state level).\nII. Category B projects are appraised only by the national-level Impact Assessment Agency (IAA).\nIII. The EIA cycle (post 2006) comprises screening, scoping, public hearing, and appraisal.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I and II only",
+    "I and III only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 93,
+   "section": "Environmental Legislation",
+   "topic": "Environmental Laws and Treaties",
+   "text": "Consider the following statements about the Water (P&CP) Act, 1974:\nI. CPCB and SPCBs have powers to set water quality and effluent standards under the Act.\nII. The Act does not deal with groundwater at all.\nIII. Monitoring of river-quality and industrial effluents is a key function of the Boards under this Act.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I and III only",
+    "I and II only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 94,
+   "section": "Environmental Legislation",
+   "topic": "Environmental Laws and Treaties",
+   "text": "Consider the following statements related to the Air (P&CP) Act, 1981:\nI. The Act provides for establishment of CPCB and State-level air-pollution boards.\nII. Ambient air-quality monitoring and emission-standards are regulated under this Act.\nIII. Public hearings for every individual air-pollution complaint are mandatory under Section 19.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I and II only",
+    "I and III only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 95,
+   "section": "Environmental Legislation",
+   "topic": "Environmental Laws and Treaties",
+   "text": "Match List-I (Act / Notification) with List-II (Key feature / purpose) and select the correct code:\nList-I\ni. EPA-1986\nii. EIA-2006\niii. Water Act-1974\niv. Air Act-1981\nList-II\na. Water standards\nb. Air standards\nc. Umbrella framework\nd. A/B Project categories\nChoose the correct match :",
+   "options": [
+    "i-c, ii-d, iii-a, iv-b",
+    "i-d, ii-c, iii-b, iv-a",
+    "i-c, ii-b, iii-a, iv-d",
+    "i-a, ii-d, iii-c, iv-b"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 96,
+   "section": "Environmental Legislation",
+   "topic": "Environmental Laws and Treaties",
+   "text": "Match List-I (Section / Power) with List-II (Enactment / Context) and select the correct code:\nList-I\ni. Section-5 directions\nii. Category A/B classification\niii. CTO\niv. Ambient air monitoring\nList-II\na. EPA-1986\nb. EIA-2006\nc. Water Act-1974\nd. Air Act-1981\nChoose the correct match :",
+   "options": [
+    "i-a, ii-b, iii-c, iv-d",
+    "i-b, ii-a, iii-d, iv-c",
+    "i-a, ii-c, iii-b, iv-d",
+    "i-c, ii-a, iii-d, iv-b"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 97,
+   "section": "Environmental Legislation",
+   "topic": "Environmental Laws and Treaties",
+   "text": "Match List-I (Board / Authority) with List-II (Primary environmental domain) and select the correct code:\nList-I\ni. CPCB\nii. SPCB\niii. ENVIS\niv. IAA\nList-II\na. National EIA appraisal\nb. National water/air control\nc. State water/air control\nd. Info network\nChoose the correct match :",
+   "options": [
+    "i-b, ii-c, iii-d, iv-a",
+    "i-c, ii-b, iii-a, iv-d",
+    "i-b, ii-d, iii-c, iv-a",
+    "i-d, ii-c, iii-b, iv-a"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 98,
+   "section": "Environmental Legislation",
+   "topic": "Environmental Laws and Treaties",
+   "text": "Match List-I (Legal requirement) with List-II (Enactment) and select the correct code:\nList-I\ni. Environmental clearance\nii. Effluent standards\niii. Stack standards\niv. General rule framework\nList-II\na. EPA-1986\nb. Water Act\nc. Air Act\nd. EIA-2006\nChoose the correct match :",
+   "options": [
+    "i-d, ii-b, iii-c, iv-a",
+    "i-a, ii-d, iii-c, iv-b",
+    "i-d, ii-a, iii-b, iv-c",
+    "i-b, ii-d, iii-a, iv-c"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 99,
+   "section": "Environmental Legislation",
+   "topic": "Environmental Laws and Treaties",
+   "text": "Arrange the following key stages related to project clearance and compliance in India in chronological order (earliest first):\nI. Grant of Environmental Clearance (EC)\nII. Grant of Consent to Establish (CTE)\nIII. Construction and commissioning\nIV. Grant of Consent to Operate (CTO)\nChoose the correct sequence:",
+   "options": [
+    "II-I-III-IV",
+    "I-II-III-IV",
+    "II-III-I-IV",
+    "I-III-II-IV"
+   ],
+   "answer": 1,
+   "note": "Answer changed in JKSSB's final answer key."
+  },
+  {
+   "n": 100,
+   "section": "Environmental Legislation",
+   "topic": "Environmental Laws and Treaties",
+   "text": "Arrange the following statutory Acts and instruments in chronological order of enactment (earliest first):\nI. Environment (Protection) Act, 1986\nII. Water (Prevention and Control of Pollution) Act, 1974\nIII. Air (Prevention and Control of Pollution) Act, 1981\nIV. Environmental Impact Assessment Notification, 2006\nChoose the correct sequence:",
+   "options": [
+    "II-III-I-IV",
+    "II-I-III-IV",
+    "III-II-I-IV",
+    "I-II-III-IV"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 101,
+   "section": "Environmental Audits and Safety",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "An Environmental Audit in an industrial unit is primarily:",
+   "options": [
+    "A financial-cost-analysis exercise",
+    "A systematic and documented verification of compliance with environmental laws and EMS performance",
+    "Only a pollution-source-identification exercise for academic projects",
+    "A periodic tax-audit of the company"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 102,
+   "section": "Environmental Audits and Safety",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "A Safety Audit in an industrial unit mainly aims to:",
+   "options": [
+    "Assess only the aesthetic appearance of the plant",
+    "Identify unsafe practices, hazards, and effectiveness of safety management systems",
+    "Replace legal clearance processes",
+    "Measure only noise levels in the office"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 103,
+   "section": "Environmental Audits and Safety",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "Under which legislation is an On-Site Emergency Plan (OSEP) typically mandated for hazardous-industry units in India?",
+   "options": [
+    "EIA Notification, 2006",
+    "National Green Tribunal Act, 2010",
+    "Factories Act, 1948 (as amended, e.g., Section 41-B)",
+    "Environment (Protection) Act, 1986"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 104,
+   "section": "Environmental Audits and Safety",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "The main objective of an On-Site Emergency Plan is to:",
+   "options": [
+    "Ensure orderly evacuation and control of an incident within the plant boundary",
+    "Coordinate response only for off-city casualties",
+    "Replace routine maintenance schedules",
+    "Only display panic-buttons and sirens"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 105,
+   "section": "Environmental Audits and Safety",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "An Off-site emergency plan focuses on:",
+   "options": [
+    "Only internal housekeeping",
+    "Coordination with local fire-services, police, hospitals and local authorities during a major accident",
+    "Internal quality-control audits",
+    "Only traffic-movement inside the plant"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 106,
+   "section": "Environmental Audits and Safety",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "Which of the following is not a typical component of an Environmental Audit in an industry?",
+   "options": [
+    "Checking compliance with consent-to-operate conditions",
+    "Directly setting new pollution-control standards for the State",
+    "Reviewing monitoring-data, SOPs, and record-keeping",
+    "Verifying waste-management and resource conservation measures"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 107,
+   "section": "Environmental Audits and Safety",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "In a safety audit, HAZOP (Hazard and Operability Study) is used to:",
+   "options": [
+    "Verify financial profitability",
+    "Systematically identify hazards and operability problems in process-design",
+    "Replace statutory clearances",
+    "Only inspect employee-canteen safety"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 108,
+   "section": "Environmental Audits and Safety",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "A Disaster-Management Plan (DMP) in an industrial unit usually emphasizes:",
+   "options": [
+    "Only fire-insurance settlement procedures",
+    "Prevention, preparedness, response, and recovery across multiple hazards",
+    "Only weather-forecast downloading",
+    "Only annual-holiday-planning"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 109,
+   "section": "Environmental Audits and Safety",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "For major accident hazard units, on-site and off-site emergency plans are typically required under:",
+   "options": [
+    "Only internal-policy manuals",
+    "State-level disaster-management / pollution-control-board guidelines",
+    "Only EIA-Notification-2006",
+    "Only ISO-9001 certification"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 110,
+   "section": "Environmental Audits and Safety",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "Periodic audits and drills of the on-site emergency plan are important mainly to:",
+   "options": [
+    "Increase paperwork only",
+    "Validate and update procedures, roles, and equipment readiness",
+    "Avoid legal vigilance enquiry",
+    "Replace safety-training"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 111,
+   "section": "Environmental Audits and Safety",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "Consider the following statements about Environmental and Safety Audits:\nI. Environmental Audit verifies compliance with laws and effectiveness of an EMS.\nII. Safety Audit is primarily a one-time exercise for project-inception only.\nIII. Regular audits contribute to continuous improvement of performance.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I and II only",
+    "I and III only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 112,
+   "section": "Environmental Audits and Safety",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "Consider the following statements about On-Site Emergency Plan (OSEP):\nI. OSEP is required mainly for high - hazard industries (e.g., MHU units).\nII. OSEP is prepared only by the local fire-department, not by the occupier.\nIII. OSEP includes incident-control organization, alarms, and evacuation routes.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I and II only",
+    "I and III only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 113,
+   "section": "Environmental Audits and Safety",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "Consider the following statements about Off-site emergency and disaster management plans:\nI. Off-site emergency plan involves coordination between industries, fire-services, and district administration.\nII. A Disaster-Management Plan (DMP) must rely solely on government assistance.\nIII. Both on-site and off-site plans should be reviewed and tested periodically through drills.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I and II only",
+    "I and III only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 114,
+   "section": "Environmental Audits and Safety",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "Consider the following statements about audits in relation to emergency plans:\nI. Environmental Audit can include review of emergency plans as part of EMS.\nII. Safety Audit may assess emergency-response training and equipment readiness.\nIII. Conducting an audit eliminates all risk of accidents, making plans unnecessary.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I and II only",
+    "I and III only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 115,
+   "section": "Environmental Audits and Safety",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "Match List-I (Plan / Concept) with List-II (Main Focus) and select the correct code:\nList-I\ni. Env. Audit\nii. Safety Audit\niii. OSEP\niv. Off-site Plan\nList-II\na. multi-agency coordination\nb. EMS verification\nc. hazard identification\nd. Internal incident control\nChoose the correct match :",
+   "options": [
+    "i-b, ii-c, iii-d, iv-a",
+    "i-c, ii-b, iii-d, iv-a",
+    "i-b, ii-a, iii-c, iv-d",
+    "i-d, ii-b, iii-c, iv-a"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 116,
+   "section": "Environmental Audits and Safety",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "Match List-I (Tool / Technique) with List-II (Use in Audits / Plans) and select the correct code:\nList-I\ni. HAZOP\nii. MSDS\niii. Drills\niv. Incident-Controller\nList-II\na. chemical info\nb. process-design hazards\nc. validate plans\nd. coordinate on-site response\nChoose the correct match :",
+   "options": [
+    "i-b, ii-a, iii-c, iv-d",
+    "i-a, ii-b, iii-d, iv-c",
+    "i-b, ii-d, iii-c, iv-a",
+    "i-c, ii-a, iii-b, iv-d"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 117,
+   "section": "Environmental Audits and Safety",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "Match List-I (Legal / Institutional driver) with List-II (Mandate) and select the correct code:\nList-I\ni. Factories Act\nii. PCB guidelines\niii. ISO 14001\niv. District DMP\nList-II\na. Internal EMS audit\nb. OSEP mandate\nc. Off-site linkages\nd. Regulatory compliance\nChoose the correct match:",
+   "options": [
+    "i-b, ii-d, iii-a, iv-c",
+    "i-d, ii-b, iii-c, iv-a",
+    "i-b, ii-c, iii-a, iv-d",
+    "i-a, ii-d, iii-b, iv-c"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 118,
+   "section": "Environmental Audits and Safety",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "Match List-I (Phase of disaster-management) with List-II (Typical activity) and select the correct code:\nList-I\ni. Prevention\nii. Preparedness\niii. Response\niv. Recovery\nList-II\na. Rehabilitation\nb. Evacuation\nc. Training/Drills\nd. Safer design\nChoose the correct match :",
+   "options": [
+    "i-d, ii-c, iii-b, iv-a",
+    "i-c, ii-d, iii-b, iv-a",
+    "i-d, ii-b, iii-c, iv-a",
+    "i-b, ii-d, iii-c, iv-a"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 119,
+   "section": "Environmental Audits and Safety",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "Arrange the following phases of an industrial disaster-management cycle in logical order (early to late):\nI. Recovery\nII. Response\nIII. Preparedness\nIV. Prevention\nChoose the correct sequence:",
+   "options": [
+    "IV-III-II-I",
+    "III-IV-II-I",
+    "IV-II-III-I",
+    "III-II-IV-I"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 120,
+   "section": "Environmental Audits and Safety",
+   "topic": "Environmental Impact Assessment and Audits",
+   "text": "Arrange the key steps in the activation of an On-Site Emergency Plan (OSEP) in logical sequence (earliest first):\nI. Incident-controller assumes command\nII. Alarm is raised and personnel alerted\nIII. Emergency drills and review (post-incident)\nIV. Evacuation or containment initiated\nChoose the correct sequence:",
+   "options": [
+    "II-I-IV-III",
+    "II-IV-I-III",
+    "I-II-IV-III",
+    "III-II-I-IV"
+   ],
+   "answer": 0
+  }
+ ]
+}

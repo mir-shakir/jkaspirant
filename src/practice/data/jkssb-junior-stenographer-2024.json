@@ -1,0 +1,800 @@
+{
+ "questions": [
+  {
+   "n": 1,
+   "section": "General Knowledge",
+   "topic": "Current Affairs",
+   "text": "Which institution has launched the '100 Microsites Project'?",
+   "options": [
+    "NABARD",
+    "NITI Aayog",
+    "National Health Authority",
+    "National Institute of Virology"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 2,
+   "section": "General Knowledge",
+   "topic": "Current Affairs",
+   "text": "Which institution released the 'Consultation Paper on Digital Inclusion in the Era of Emerging Technologies'?",
+   "options": [
+    "NITI Aayog",
+    "TRAI",
+    "NASSCOM",
+    "RBI"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 3,
+   "section": "General Knowledge",
+   "topic": "Current Affairs",
+   "text": "Which country has been selected to host the \"Loss and Damage\" fund board aimed at supporting countries affected by climate change?",
+   "options": [
+    "Germany",
+    "United States",
+    "Philippines",
+    "India"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 4,
+   "section": "General Knowledge",
+   "topic": "Indian Geography",
+   "text": "The highest peak of the Himalayas in India is in",
+   "options": [
+    "Uttar Pradesh",
+    "Kashmir",
+    "Sikkim",
+    "Himachal Pradesh"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 5,
+   "section": "General Knowledge",
+   "topic": "Indian Geography",
+   "text": "Which is the smallest union territory of India in terms of total area?",
+   "options": [
+    "Puducherry",
+    "Daman and Diu",
+    "Chandigarh",
+    "Lakshadweep"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 6,
+   "section": "General Knowledge",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Kalachakra ceremony is associated with which religion?",
+   "options": [
+    "Islam",
+    "Buddhism",
+    "Hinduism",
+    "Jainism"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 7,
+   "section": "General Knowledge",
+   "topic": "Indian History",
+   "text": "Who among the following Arab scholars studied Sanskrit and astronomy for a decade at Varanasi ?",
+   "options": [
+    "Alberuni",
+    "Amir Khusrau",
+    "Al'bidari",
+    "Al'Masher"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 8,
+   "section": "General Knowledge",
+   "topic": "Indian History",
+   "text": "With which of the following is the comment 'no vakil, no appeal, no dalil' associated?",
+   "options": [
+    "The Communal Award, 1932",
+    "The Simon Commission, 1928",
+    "The Rowlatt Act, 1919",
+    "The Vernacular Press Act, 1878"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 9,
+   "section": "General Knowledge",
+   "topic": "Indian Geography",
+   "text": "As per the 2011 Census, which is the least populated state in India?",
+   "options": [
+    "Mizoram",
+    "Sikkim",
+    "Tripura",
+    "Uttarakhand"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 10,
+   "section": "General Knowledge",
+   "topic": "Indian Geography",
+   "text": "Indira Sagar Dam located in Madhya Pradesh is built on which of the following river?",
+   "options": [
+    "Yamuna",
+    "Chambal",
+    "Narmada",
+    "Krishna"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 11,
+   "section": "General Knowledge",
+   "topic": "Indian Geography",
+   "text": "Which of the following is the largest fresh water lake of India?",
+   "options": [
+    "Pulicat lake",
+    "Chilka lake",
+    "Wular",
+    "Vembanad"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 12,
+   "section": "General Knowledge",
+   "topic": "General Science",
+   "text": "A natural phenomenon wherein a dark funnel shaped cloud reaches the ground from sky is",
+   "options": [
+    "Tornado",
+    "Cyclone",
+    "Tsunami",
+    "Earthquake"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 13,
+   "section": "General Knowledge",
+   "topic": "Indian Geography",
+   "text": "India's forest sponge iron plant is at",
+   "options": [
+    "Kothagudam",
+    "Kurnool",
+    "Cuddappah",
+    "Kavaratti"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 14,
+   "section": "General Knowledge",
+   "topic": "Indian Geography",
+   "text": "Heavy retentive soil is favorable for which type of crop?",
+   "options": [
+    "Sugarcane and Rice",
+    "Maize",
+    "Gram and fodder crop",
+    "Cotton"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 15,
+   "section": "General Knowledge",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Which is the busiest sea route in the world?",
+   "options": [
+    "North Atlantic",
+    "Pacific Route",
+    "Indian Ocean",
+    "Panama route"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 16,
+   "section": "General Knowledge",
+   "topic": "History and Culture of J&K",
+   "text": "Hari parbat was built by",
+   "options": [
+    "Emperor Humayun",
+    "Chandragupta Maurya",
+    "Chattrapati Shivaji Maharaj",
+    "Atta Mohammed Khan"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 17,
+   "section": "General Knowledge",
+   "topic": "Indian Economy",
+   "text": "Which of the following best describes the Phillips Curve in macroeconomics?",
+   "options": [
+    "It shows the trade off between inflation and unemployment",
+    "It illustrates the relationship between interest rate and unemployment",
+    "It analyzes the impact of government spending on national income",
+    "It represents the equilibrium in the foreign exchange market"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 18,
+   "section": "General Knowledge",
+   "topic": "Indian Economy",
+   "text": "Consider the following states:\n1. Rajasthan\n2. Gujarat\n3. Jammu & Kashmir\n4. Himachal Pradesh\nDesert Development programme was started in which of the above states?",
+   "options": [
+    "1 & 2 Only",
+    "1, 2 & 3 Only",
+    "1, 2 & 4 Only",
+    "1, 2, 3 & 4"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 19,
+   "section": "General Knowledge",
+   "topic": "History and Culture of J&K",
+   "text": "Kasida is",
+   "options": [
+    "A folk dance",
+    "An embroidery",
+    "Famous poem",
+    "Painting"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 20,
+   "section": "General Knowledge",
+   "topic": "Geography and Economy of J&K",
+   "text": "Which district is known as 'Apple Bowl of Jammu and Kashmir'?",
+   "options": [
+    "Ganderbal",
+    "Srinagar",
+    "Shopian",
+    "Kulgam"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 21,
+   "section": "General English",
+   "topic": "Tenses",
+   "text": "Which tense is used to express an action that began in the past before some point and continued up to that point?",
+   "options": [
+    "Past indefinite tense",
+    "Past perfect tense",
+    "Past perfect continuous tense",
+    "Past continuous tense"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 22,
+   "section": "General English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Choose the correct sentence.",
+   "options": [
+    "He visit the temple frequently.",
+    "He visits the temple frequently.",
+    "He had visiting the temple frequently.",
+    "He have had visited the temple frequently."
+   ],
+   "answer": 1
+  },
+  {
+   "n": 23,
+   "section": "General English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "The boss said to him, \"Please tell me what the old man said today.\"",
+   "options": [
+    "The boss requested him to tell him what the old man had said that day.",
+    "The boss requested him to tell him what the old man had said today.",
+    "The boss requested him to tell him what the old man said that day.",
+    "The boss requested him to tell him what the old man said today."
+   ],
+   "answer": 0
+  },
+  {
+   "n": 24,
+   "section": "General English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "______ I call the witness?",
+   "options": [
+    "Could",
+    "Can",
+    "Should",
+    "May"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 25,
+   "section": "General English",
+   "topic": "Articles and Determiners",
+   "text": "I saw ______ good deal of him during ______ war.",
+   "options": [
+    "the, a",
+    "the, the",
+    "a, a",
+    "a, the"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 26,
+   "section": "General English",
+   "topic": "Reading Comprehension",
+   "text": "If you wish to be a writer, you must learn to develop your own point of view. All good writers make us see things in a different light. You may be writing about the same thing as your classmates, but your presentation must reflect your personality and individuality.\nQuestion: The most important thing about being a writer is that-",
+   "options": [
+    "You must have a pen and paper",
+    "You must have a degree in writing",
+    "You must write in different light",
+    "You must develop your own view point"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 27,
+   "section": "General English",
+   "topic": "Idioms, Phrases and One-word Substitution",
+   "text": "Pick the right meanings of the following idioms/phrase\nAt the drop of the hat:",
+   "options": [
+    "As soon as it was spoken",
+    "Done easily, without any preparation",
+    "Done in an instant",
+    "After something is done"
+   ],
+   "answer": 1,
+   "note": "JKSSB's answer. Dictionaries give this idiom as \"at once, without delay\", which is closer to C."
+  },
+  {
+   "n": 28,
+   "section": "General English",
+   "topic": "Idioms, Phrases and One-word Substitution",
+   "text": "Pick the right meanings of the following idioms/phrase\nHold one's horse:",
+   "options": [
+    "Keep one's expectations",
+    "Keep one's gift",
+    "Have patience",
+    "High on energy"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 29,
+   "section": "General English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Choose the correct pronoun:\nLet you and ______ try what we can do.",
+   "options": [
+    "I",
+    "Me",
+    "She",
+    "Him"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 30,
+   "section": "General English",
+   "topic": "Spelling and Vocabulary",
+   "text": "Fill in the blank with correct homophone:\nWe sat under the shade of the ______ tree.",
+   "options": [
+    "breach",
+    "beach",
+    "beech",
+    "beich"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 31,
+   "section": "General English",
+   "topic": "Spelling and Vocabulary",
+   "text": "Fill in the blank with correct homophone:\nThe ______ thread was thrown away.",
+   "options": [
+    "naughty",
+    "notty",
+    "knotty",
+    "notey"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 32,
+   "section": "General English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "They left early.",
+   "options": [
+    "Noun clause",
+    "Declarative clause",
+    "Adjective clause",
+    "Adverb clause"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 33,
+   "section": "General English",
+   "topic": "Synonyms and Antonyms",
+   "text": "Choose the correct synonym of the given word:\nConsummation",
+   "options": [
+    "Act of forgiveness",
+    "Act of devouring",
+    "Failure",
+    "Ultimate completion"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 34,
+   "section": "General English",
+   "topic": "Synonyms and Antonyms",
+   "text": "Choose the correct antonym of the given word:\nDissolute",
+   "options": [
+    "Distant",
+    "Repulsive",
+    "Honest",
+    "Moral"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 35,
+   "section": "General English",
+   "topic": "Sentence Rearrangement",
+   "text": "In the following question, there are six sentences marked S1, S6, P, Q, R, S. The positions of S1 and S6 are fixed. You are required to choose one of the four alternatives which would be the most logical sequence of the sentence in the passage.\nS1: While crossing a busy road we should obey the policeman on duty.\nP: We should always cross the road at the zebra crossing.\nQ: We must look to the signal lights and cross the road only when the road is clear.\nR: If there are no signal lights at the crossing, we should look to the right, then to the left and again to the right before crossing the road.\nS: If the road is not clear we should wait.\nS6: We should never run while crossing a road.",
+   "options": [
+    "QRPS",
+    "RQSP",
+    "PQRS",
+    "PSRQ"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 36,
+   "section": "General English",
+   "topic": "Prepositions and Conjunctions",
+   "text": "He gave a talk ______ the causes of dengue fever.",
+   "options": [
+    "of",
+    "on",
+    "for",
+    "off"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 37,
+   "section": "General English",
+   "topic": "Prepositions and Conjunctions",
+   "text": "The kitchen is ______ the back of the house.",
+   "options": [
+    "about",
+    "in",
+    "of",
+    "at"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 38,
+   "section": "General English",
+   "topic": "Active and Passive Voice",
+   "text": "Convert the following active voice sentence into passive voice -\n\"Is Sarah writing the novel\" ?",
+   "options": [
+    "Is the novel being written by Sarah?",
+    "Had the novel being written by Sarah?",
+    "The novel has been written by Sarah?",
+    "Was the novel written by Sarah?"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 39,
+   "section": "General English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Which of the options given below the sentence should replace the part underlined to make the sentence grammatically correct?\n[u]\"Have you been\"[/u] more careful, the accident could have been averted.",
+   "options": [
+    "If you have been",
+    "Had you been",
+    "Have you been",
+    "If you could have been"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 40,
+   "section": "General English",
+   "topic": "Spelling and Vocabulary",
+   "text": "Select the correctly spelt word.",
+   "options": [
+    "Prevenseon",
+    "Prevention",
+    "Previnsion",
+    "Prevenson"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 41,
+   "section": "Reasoning and Numerical Ability",
+   "topic": "Number and Letter Series",
+   "text": "Find the missing number in the following series:\n10, 100, 200, 310, ?",
+   "options": [
+    "430",
+    "420",
+    "410",
+    "440"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 42,
+   "section": "Reasoning and Numerical Ability",
+   "topic": "Time, Speed and Distance",
+   "text": "A car completes a certain journey in 8 hours. It covers half the distance at 40 km/hr. and the rest at 60 km/hr. The total distance of the journey is:",
+   "options": [
+    "350 km",
+    "384 km",
+    "400 km",
+    "420 km"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 43,
+   "section": "Reasoning and Numerical Ability",
+   "topic": "Number System and Simplification",
+   "text": "What is 7 + 7 ÷ 7 + 7 × 7 - 7 =",
+   "options": [
+    "0",
+    "50",
+    "42",
+    "57"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 44,
+   "section": "Reasoning and Numerical Ability",
+   "topic": "Analogy and Classification",
+   "text": "Knob : Door",
+   "options": [
+    "Water : Tip",
+    "Ear : Face",
+    "Power : Battery",
+    "Error : Omission"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 45,
+   "section": "Reasoning and Numerical Ability",
+   "topic": "Arithmetic and Word Problems",
+   "text": "A mango cost Rs. 7 each. An apple cost Rs. 5 each. If Rs. 38 are spent on these fruits, the number of mangoes purchased is",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 46,
+   "section": "Reasoning and Numerical Ability",
+   "topic": "Mathematical Operations and Venn Diagrams",
+   "text": "In the following equation, by using which mathematical operator will the expression become correct?\n(18 ? 6) ? 9 ? 27",
+   "options": [
+    "x, ÷ and =",
+    "÷, x and =",
+    "x, + and =",
+    "+, - and ="
+   ],
+   "answer": 1
+  },
+  {
+   "n": 47,
+   "section": "Reasoning and Numerical Ability",
+   "topic": "Non-verbal Reasoning",
+   "text": "From the given options, which answer figure can be formed by folding the given in the question.",
+   "options": [
+    "[Figure A]",
+    "[Figure B]",
+    "[Figure C]",
+    "[Figure D]"
+   ],
+   "answer": 2,
+   "figure": "/practice/jkssb-junior-stenographer-2024/q47.png",
+   "optionFigures": [
+    "/practice/jkssb-junior-stenographer-2024/q47_A.png",
+    "/practice/jkssb-junior-stenographer-2024/q47_B.png",
+    "/practice/jkssb-junior-stenographer-2024/q47_C.png",
+    "/practice/jkssb-junior-stenographer-2024/q47_D.png"
+   ],
+   "figureNote": "Net of a cube: a row of four squares 6, 3, 4, 5, with 1 above the 6 and 2 below the 5. The options are cubes showing three faces (front, right, top): A) 6, 4, 1; B) 5, 2, 3; C) 3, 4, 1; D) 6, 1, 2.",
+   "note": "Answer changed in JKSSB's final answer key."
+  },
+  {
+   "n": 48,
+   "section": "Reasoning and Numerical Ability",
+   "topic": "Mathematical Operations and Venn Diagrams",
+   "text": "The following diagram shows the number of people who eat Indian, Chinese, Italian and Mexican dishes. If the total number of people is 100, then what is the number of people who eats Indian and Chinese but not Italian or Mexican?",
+   "options": [
+    "18",
+    "12",
+    "10",
+    "11"
+   ],
+   "answer": 2,
+   "figure": "/practice/jkssb-junior-stenographer-2024/q48.png",
+   "figureNote": "Venn diagram of four circles. Only Indian 25, only Chinese 35, only Italian 30, only Mexican 20; Indian and Chinese 10; Indian and Italian 12; Indian, Chinese and Italian 5; Chinese and Italian 10; Chinese, Italian and Mexican 3; Chinese and Mexican 4; Italian and Mexican 8.",
+   "note": "The numbers in the diagram add up to more than 100. The answer is read straight from the diagram."
+  },
+  {
+   "n": 49,
+   "section": "Reasoning and Numerical Ability",
+   "topic": "Non-verbal Reasoning",
+   "text": "Find out from amongst the four alternatives as to how the pattern would appear when the transparent sheet is folded at the dotted line.",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 3,
+   "figure": "/practice/jkssb-junior-stenographer-2024/q49.png",
+   "figureNote": "Square sheet (X) with a circle and a slanting rounded bar across it from lower left to upper right; the dotted fold line runs down the middle. Four half-sheets (1) to (4) show the folded pattern."
+  },
+  {
+   "n": 50,
+   "section": "General English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Choose the sentence that has the correct capital letter usage.",
+   "options": [
+    "He went to the cricket match and I went to the music concert.",
+    "He went to the cricket match and i went to the music concert.",
+    "he went to the cricket match and I went to the music concert.",
+    "He went to the cricket match and I went to the music Concert."
+   ],
+   "answer": 0
+  },
+  {
+   "n": 51,
+   "section": "Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "What is the name of non-volatile chip that stores the date, time and system configuration?",
+   "options": [
+    "RAM",
+    "CMOS",
+    "JFET",
+    "FET"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 52,
+   "section": "Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "ROM contain some coding known as",
+   "options": [
+    "System files",
+    "Data files",
+    "Pinching",
+    "BIOS"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 53,
+   "section": "Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "The term 'Computer' is derived from ______",
+   "options": [
+    "Latin",
+    "German",
+    "French",
+    "Arabic"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 54,
+   "section": "Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "PNG is a",
+   "options": [
+    "image format",
+    "file format",
+    "internet format",
+    "html format"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 55,
+   "section": "Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Wireless mouse communicates through",
+   "options": [
+    "radiowaves",
+    "wire",
+    "microwaves",
+    "electromagnetic signal"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 56,
+   "section": "Computers",
+   "topic": "Office Software and Shortcuts",
+   "text": "'Ctrl + Right Arrow' is used to",
+   "options": [
+    "Move the cursor one word right",
+    "Move the cursor end of the line",
+    "Move the cursor end of the document",
+    "Move the cursor one paragraph down"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 57,
+   "section": "Computers",
+   "topic": "Cyber Security and Software",
+   "text": "______ gets installed and stays hidden in your computer's memory. It stays involved to the specific type of files which it infects.",
+   "options": [
+    "Boot Sector Virus",
+    "Direct Action Virus",
+    "Polymorphic Virus",
+    "Multipartite Virus"
+   ],
+   "answer": 1,
+   "note": "JKSSB's answer. A virus that stays in memory is usually called a resident virus; no option says this."
+  },
+  {
+   "n": 58,
+   "section": "Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "How many color dots make up one color pixel on a screen?",
+   "options": [
+    "8",
+    "1080",
+    "3",
+    "265"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 59,
+   "section": "Computers",
+   "topic": "Internet and Networking",
+   "text": "Total number of layers in OSI model is",
+   "options": [
+    "5",
+    "7",
+    "9",
+    "11"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 60,
+   "section": "Computers",
+   "topic": "Internet and Networking",
+   "text": "The \"e-NAM\" platform in India is related to",
+   "options": [
+    "Online booking of cinema tickets",
+    "Agricultural marketing",
+    "Online fashion retail",
+    "International trade"
+   ],
+   "answer": 1
+  }
+ ]
+}

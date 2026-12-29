@@ -1,0 +1,99 @@
+{
+ "_note": "Announced-for-a-date items the hourly sync confirms and acts on. See scripts/watch.mjs. The sync adds an item when it records an admit card notice with a date.",
+ "items": [
+  {
+   "id": "admit-constable-executive-2026",
+   "kind": "admit_card",
+   "exam": "constable-executive",
+   "name": "JKP Constable (Executive)",
+   "from": "2026-12-09",
+   "match": [
+    "12 of 2025",
+    "Executive"
+   ],
+   "update": "jkp-constable-executive-admit-card-2026",
+   "status": "done",
+   "link": "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx",
+   "postedAt": "2026-12-09 19:50",
+   "note": "Handled by hand on 9 Dec (first use of this flow)."
+  },
+  {
+   "id": "admit-constable-armed-irp-sdrf-2026",
+   "kind": "admit_card",
+   "exam": "constable-armed-irp-sdrf",
+   "name": "JKP Constable (Armed/IRP & SDRF)",
+   "from": "2026-12-17",
+   "match": [
+    "14 of 2025",
+    "Armed"
+   ],
+   "update": "jkp-constable-armed-irp-sdrf-admit-card-2026",
+   "status": "done",
+   "lastCheck": "2026-12-17 18:04 IST: live",
+   "link": "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx",
+   "postedAt": "2026-12-17 18:08",
+   "posted": {
+    "@jkaspirant_in": 29,
+    "@JkExamSpark_jkssb": 2104
+   }
+  },
+  {
+   "id": "admit-si-telecom-2026",
+   "kind": "admit_card",
+   "exam": "sub-inspector-telecom",
+   "name": "JKP Sub-Inspector (Telecommunication)",
+   "from": "2026-12-20",
+   "match": [
+    "11 of 2025",
+    "Telecom"
+   ],
+   "update": "jkp-si-telecom-admit-card-2026",
+   "status": "done",
+   "lastCheck": "2026-12-20 16:03 IST: live",
+   "link": "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx",
+   "postedAt": "2026-12-20 16:08",
+   "posted": {
+    "@jkaspirant_in": 33,
+    "@JkExamSpark_jkssb": 2151
+   }
+  },
+  {
+   "id": "admit-constable-telecom-2026",
+   "kind": "admit_card",
+   "exam": "constable-telecom-photographer",
+   "name": "JKP Constable (Telecommunication)",
+   "from": "2026-12-28",
+   "match": [
+    "15 of 2025",
+    "Telecom"
+   ],
+   "update": "jkp-constable-telecom-admit-card-2026",
+   "status": "done",
+   "lastCheck": "2026-12-28 22:47 IST: live",
+   "escalatedAt": "2026-12-28 21:02",
+   "link": "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx",
+   "note": "Owner, 28 Dec 22:55 IST: no Telegram post for this one; marked done without posting."
+  },
+  {
+   "id": "admit-constable-photographer-2026",
+   "kind": "admit_card",
+   "exam": "constable-telecom-photographer",
+   "name": "JKP Constable (Photographer)",
+   "from": "2026-12-27",
+   "match": [
+    "15 of 2025",
+    "Photographer"
+   ],
+   "update": "jkp-constable-photographer-admit-card-2026",
+   "status": "done",
+   "lastCheck": "2026-12-28 03:03 IST: live",
+   "escalatedAt": "2026-12-27 21:02",
+   "link": "https://jkssb.nic.in/dynamic-jkssb-test/pages/login.aspx",
+   "postedAt": "2026-12-28 03:08",
+   "posted": {
+    "@jkaspirant_in": 48,
+    "@JkExamSpark_jkssb": 2243
+   }
+  }
+ ]
+}

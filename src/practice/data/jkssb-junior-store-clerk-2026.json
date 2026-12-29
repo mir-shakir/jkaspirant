@@ -1,0 +1,1566 @@
+{
+ "questions": [
+  {
+   "n": 1,
+   "section": "Management, Accounts and Economics",
+   "topic": "Management",
+   "text": "Consider the following statements:\nStatement I: Division of work increases efficiency through specialization.\nStatement II: According to Fayol, every employee should receive orders from only one superior.\nWhich of the above statements is/are correct?",
+   "options": [
+    "Both statements are true and Statement II correctly explains Statement I.",
+    "Statement I is true but Statement II is false.",
+    "Both statements are true but Statement II does not explain Statement I.",
+    "Statement I is false but Statement II is true."
+   ],
+   "answer": 2
+  },
+  {
+   "n": 2,
+   "section": "Management, Accounts and Economics",
+   "topic": "Management",
+   "text": "Consider the following statements:\nStatement I: Functional foremanship violates the principle of unity of command.\nStatement II: Functional foremanship was proposed by Taylor to improve specialization in supervision.\nWhich of the above statements is/are correct?",
+   "options": [
+    "Both statements are true.",
+    "Both statements are false.",
+    "Statement I is true but Statement II is false.",
+    "Statement I is false but Statement II is true."
+   ],
+   "answer": 0
+  },
+  {
+   "n": 3,
+   "section": "Management, Accounts and Economics",
+   "topic": "Management",
+   "text": "Consider the following statements:\nStatement I: Planning reduces uncertainty but cannot eliminate it completely.\nStatement II: Planning is a one-time activity performed only at the top level.\nWhich of the above statements is/are correct?",
+   "options": [
+    "Both statements are true.",
+    "Both statements are false.",
+    "Statement I is false but Statement II is true.",
+    "Statement I is true but Statement II is false."
+   ],
+   "answer": 3
+  },
+  {
+   "n": 4,
+   "section": "Management, Accounts and Economics",
+   "topic": "Management",
+   "text": "Consider the following statements:\nStatement I: Delegation involves transfer of authority but not accountability.\nStatement II: Accountability can be delegated to subordinates along with authority.\nWhich of the above statements is/are correct?",
+   "options": [
+    "Both statements are true.",
+    "Both statements are false.",
+    "Statement I is false but Statement II is true.",
+    "Statement I is true but Statement II is false."
+   ],
+   "answer": 3
+  },
+  {
+   "n": 5,
+   "section": "Management, Accounts and Economics",
+   "topic": "Management",
+   "text": "Consider the following statements:\nStatement I: Supervision, motivation and leadership are elements of directing.\nStatement II: Communication is unnecessary if employees are highly motivated.\nWhich of the above statements is/are correct?",
+   "options": [
+    "Both statements are true.",
+    "Both statements are false.",
+    "Statement I is true but Statement II is false.",
+    "Statement I is false but Statement II is true."
+   ],
+   "answer": 2
+  },
+  {
+   "n": 6,
+   "section": "Management, Accounts and Economics",
+   "topic": "Management",
+   "text": "Consider the following statements:\nStatement I: Controlling is a backward-looking as well as forward-looking function.\nStatement II: Deviations identified through controlling help managers take corrective action.\nWhich of the above statements is/are correct?",
+   "options": [
+    "Statement I is true but Statement II is false.",
+    "Both statements are true but Statement II does not explain Statement I.",
+    "Both statements are true and Statement II explains Statement I.",
+    "Statement I is false but Statement II is true."
+   ],
+   "answer": 2
+  },
+  {
+   "n": 7,
+   "section": "Management, Accounts and Economics",
+   "topic": "Management",
+   "text": "Consider the following statements:\nStatement I: Coordination is the essence of management.\nStatement II: Coordination is required only when an organisation has many departments.\nWhich of the above statements is/are correct?",
+   "options": [
+    "Statement I is true but Statement II is false.",
+    "Both statements are true.",
+    "Statement I is false but Statement II is true.",
+    "Both statements are false."
+   ],
+   "answer": 0
+  },
+  {
+   "n": 8,
+   "section": "Management, Accounts and Economics",
+   "topic": "Management",
+   "text": "Consider the following statements:\nStatement I: According to Maslow, esteem needs arise only after social needs are reasonably satisfied.\nStatement II: Self-actualization needs are the lowest-level needs in Maslow's hierarchy.\nWhich of the above statements is/are correct?",
+   "options": [
+    "Both statements are true.",
+    "Both statements are false.",
+    "Statement I is false but Statement II is true.",
+    "Statement I is true but Statement II is false."
+   ],
+   "answer": 3
+  },
+  {
+   "n": 9,
+   "section": "Management, Accounts and Economics",
+   "topic": "Management",
+   "text": "Consider the following statements:\nStatement I: Authority and responsibility should go hand in hand according to Fayol.\nStatement II: Granting responsibility without adequate authority leads to ineffective performance.\nWhich of the above statements is/are correct?",
+   "options": [
+    "Statement I is false but Statement II is true.",
+    "Both statements are true but Statement II does not explain Statement I.",
+    "Statement I is true but Statement II is false.",
+    "Both statements are true and Statement II explains Statement I."
+   ],
+   "answer": 3
+  },
+  {
+   "n": 10,
+   "section": "Management, Accounts and Economics",
+   "topic": "Accountancy",
+   "text": "The accounting equation is:",
+   "options": [
+    "Assets = Liabilities – Capital",
+    "Assets = Capital + Liabilities",
+    "Capital = Assets + Liabilities",
+    "Assets + Liabilities = Capital"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 11,
+   "section": "Management, Accounts and Economics",
+   "topic": "Accountancy",
+   "text": "Purchases Book records:",
+   "options": [
+    "All purchases",
+    "Cash purchases",
+    "Credit purchases of goods",
+    "Purchase of assets"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 12,
+   "section": "Management, Accounts and Economics",
+   "topic": "Accountancy",
+   "text": "Trade discount is generally:",
+   "options": [
+    "Recorded separately in accounts",
+    "Treated as income",
+    "Treated as an expense",
+    "Not recorded in books"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 13,
+   "section": "Management, Accounts and Economics",
+   "topic": "Accountancy",
+   "text": "Trial Balance is prepared to:",
+   "options": [
+    "Check arithmetical accuracy",
+    "Calculate profit",
+    "Determine cash balance",
+    "Prepare budget"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 14,
+   "section": "Management, Accounts and Economics",
+   "topic": "Accountancy",
+   "text": "Balance Sheet shows:",
+   "options": [
+    "Profit earned",
+    "Financial position on a specific date",
+    "Sales made",
+    "Cash transactions"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 15,
+   "section": "Management, Accounts and Economics",
+   "topic": "Management",
+   "text": "The \"Hawthorne Studies\" primarily highlighted the importance of:",
+   "options": [
+    "Financial incentives",
+    "Scientific work methods",
+    "Social and psychological factors",
+    "Bureaucratic controls"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 16,
+   "section": "Management, Accounts and Economics",
+   "topic": "Accountancy",
+   "text": "Under FIFO method, inventory issued first is:",
+   "options": [
+    "Latest stock",
+    "Damaged stock",
+    "Average stock",
+    "Oldest stock"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 17,
+   "section": "Management, Accounts and Economics",
+   "topic": "Accountancy",
+   "text": "Weighted Average Method values inventory based on:",
+   "options": [
+    "Average cost of units available",
+    "Latest price",
+    "Oldest price",
+    "Selling price"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 18,
+   "section": "Management, Accounts and Economics",
+   "topic": "Economics",
+   "text": "Stagflation is a situation of:",
+   "options": [
+    "High growth and low inflation",
+    "Low inflation and low unemployment",
+    "High inflation and high unemployment",
+    "Deflation and economic boom"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 19,
+   "section": "Management, Accounts and Economics",
+   "topic": "Economics",
+   "text": "Fiscal policy is mainly related to:",
+   "options": [
+    "Interest rates and money supply",
+    "Government taxation and expenditure",
+    "Exchange rate management",
+    "Foreign trade only"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 20,
+   "section": "Management, Accounts and Economics",
+   "topic": "Economics",
+   "text": "Which index is commonly used to measure inflation?",
+   "options": [
+    "GDP Index",
+    "Stock Market Index",
+    "Human Development Index",
+    "Consumer Price Index (CPI)"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 21,
+   "section": "Management, Accounts and Economics",
+   "topic": "Economics",
+   "text": "GDP measures:",
+   "options": [
+    "Total exports of a country",
+    "Total value of goods and services produced within a country",
+    "Total government expenditure",
+    "Total population income only"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 22,
+   "section": "Management, Accounts and Economics",
+   "topic": "Management",
+   "text": "Span of control refers to:",
+   "options": [
+    "Number of departments in an organization",
+    "Number of employees reporting to a manager",
+    "Level of authority of a manager",
+    "Organizational hierarchy"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 23,
+   "section": "Management, Accounts and Economics",
+   "topic": "Economics",
+   "text": "If demand is highly elastic, a small change in price causes:",
+   "options": [
+    "A very small change in demand",
+    "A large change in demand",
+    "No change in demand",
+    "A change in supply only"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 24,
+   "section": "Management, Accounts and Economics",
+   "topic": "Economics",
+   "text": "The point where demand equals supply is called:",
+   "options": [
+    "Equilibrium point",
+    "Break-even point",
+    "Maximum profit point",
+    "Monopoly point"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 25,
+   "section": "Management, Accounts and Economics",
+   "topic": "Economics",
+   "text": "The law of demand states that, other things remaining constant, quantity demanded and price are:",
+   "options": [
+    "Directly related",
+    "Inversely related",
+    "Unrelated",
+    "Equal"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 26,
+   "section": "Management, Accounts and Economics",
+   "topic": "Business Law",
+   "text": "Consideration in a contract means:",
+   "options": [
+    "Kindness shown to another party",
+    "Written agreement only",
+    "Legal notice",
+    "Something of value exchanged between parties"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 27,
+   "section": "Management, Accounts and Economics",
+   "topic": "Business Law",
+   "text": "An agreement made with a minor is treated as:",
+   "options": [
+    "Valid",
+    "legal",
+    "Void",
+    "Illegal"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 28,
+   "section": "Management, Accounts and Economics",
+   "topic": "Business Law",
+   "text": "The Consumer Protection Act aims to:",
+   "options": [
+    "Protect consumers against unfair trade practices",
+    "Protect traders only",
+    "Promote exports only",
+    "Regulate stock exchanges"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 29,
+   "section": "Management, Accounts and Economics",
+   "topic": "Business Law",
+   "text": "The right of a consumer to seek compensation for defective goods is known as:",
+   "options": [
+    "Right to Safety",
+    "Right to Representation",
+    "Right to Redressal",
+    "Right to Education"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 30,
+   "section": "Management, Accounts and Economics",
+   "topic": "Business Law",
+   "text": "Which forum generally handles consumer disputes involving smaller claim amounts at the first level?",
+   "options": [
+    "Supreme Court",
+    "District Consumer Commission",
+    "National Commission",
+    "High Court"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 31,
+   "section": "Computers",
+   "topic": "Internet and Networking",
+   "text": "Which protocol is commonly used for secure web browsing?",
+   "options": [
+    "FTP",
+    "HTTP",
+    "HTTPS",
+    "SMTP"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 32,
+   "section": "Computers",
+   "topic": "Internet and Networking",
+   "text": "What is a subnet mask used for in a network?",
+   "options": [
+    "To connect to the internet",
+    "To monitor traffic",
+    "To encrypt data",
+    "To divide an IP address into network and host portions"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 33,
+   "section": "Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "What is the binary equivalent of decimal number 13?",
+   "options": [
+    "1011",
+    "1101",
+    "1110",
+    "1001"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 34,
+   "section": "Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "What is the difference between system software and application software?",
+   "options": [
+    "System software is optional, while application software is mandatory",
+    "System software is used to perform specific tasks, while application software manages resources",
+    "System software manages computer resources, while application software performs specific tasks for users",
+    "There is no difference"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 35,
+   "section": "Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "What is the primary purpose of an operating system?",
+   "options": [
+    "To manage hardware and software resources",
+    "To perform arithmetic calculations",
+    "To run network cables based on given instructions",
+    "To create graphics as per the instructions"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 36,
+   "section": "Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Which of the following is a function of the kernel in an operating system?",
+   "options": [
+    "User interface design",
+    "File management",
+    "Hardware design",
+    "Memory management"
+   ],
+   "answer": 3,
+   "officialKey": 2,
+   "note": "JKSSB's key says C, but a kernel manages memory (D). It does not design hardware."
+  },
+  {
+   "n": 37,
+   "section": "Computers",
+   "topic": "Internet and Networking",
+   "text": "What is the default port number for HTTP?",
+   "options": [
+    "21",
+    "25",
+    "80",
+    "443"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 38,
+   "section": "Computers",
+   "topic": "Internet and Networking",
+   "text": "A network administrator notices that the network is experiencing high latency. What could be a possible cause?",
+   "options": [
+    "Heavy network traffic",
+    "Incorrect IP configuration",
+    "Hardware failure",
+    "Malware infection"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 39,
+   "section": "Computers",
+   "topic": "Office Software and Shortcuts",
+   "text": "Which key is used to check spelling and grammar in MS Word?",
+   "options": [
+    "F1",
+    "F2",
+    "F7",
+    "F9"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 40,
+   "section": "Computers",
+   "topic": "Office Software and Shortcuts",
+   "text": "Which function in Excel is used to find the largest value in a range?",
+   "options": [
+    "HIGHEST()",
+    "LARGEST()",
+    "MAX()",
+    "ELEVATED()"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 41,
+   "section": "Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Which of the following storage devices generally has the fastest access speed?",
+   "options": [
+    "DVD",
+    "HDD",
+    "SSD",
+    "Magnetic Tape"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 42,
+   "section": "Computers",
+   "topic": "Office Software and Shortcuts",
+   "text": "In MS PowerPoint, which view is used to see all slides at once in miniature form?",
+   "options": [
+    "Slide Show",
+    "Slide Sorter",
+    "Normal View",
+    "Notes Page"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 43,
+   "section": "Computers",
+   "topic": "Office Software and Shortcuts",
+   "text": "The keystrokes Ctrl + I is used to",
+   "options": [
+    "Increase font size",
+    "Inserts a line break",
+    "Indicate the text should be bold",
+    "Applies italic format to selected text"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 44,
+   "section": "Computers",
+   "topic": "Office Software and Shortcuts",
+   "text": "Which tab in MS Word contains the 'Header and Footer' option?",
+   "options": [
+    "Home",
+    "Insert",
+    "Page Layout",
+    "View"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 45,
+   "section": "Computers",
+   "topic": "Office Software and Shortcuts",
+   "text": "Which of the following is an example of page orientation?",
+   "options": [
+    "Landscape",
+    "Subscript",
+    "Superscript",
+    "A4"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 46,
+   "section": "Computers",
+   "topic": "Office Software and Shortcuts",
+   "text": "Ctrl + N is used to",
+   "options": [
+    "Save the Document",
+    "Open the Document",
+    "Create a New Document",
+    "Close the Document"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 47,
+   "section": "Computers",
+   "topic": "Office Software and Shortcuts",
+   "text": "What is maximum zoom percentage in Ms Powerpoint?",
+   "options": [
+    "100%",
+    "200%",
+    "300%",
+    "400%"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 48,
+   "section": "Computers",
+   "topic": "Office Software and Shortcuts",
+   "text": "To apply \"Center Alignment \" to a paragraph we can press:",
+   "options": [
+    "Ctrl + S",
+    "Ctrl + C",
+    "Ctrl +C + A",
+    "Ctrl + E"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 49,
+   "section": "Computers",
+   "topic": "Office Software and Shortcuts",
+   "text": "Which one of the following is a Date & Time function in Excel?",
+   "options": [
+    "FIND()",
+    "MOD()",
+    "NOW()",
+    "MID()"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 50,
+   "section": "Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Which string is an example of binary data?",
+   "options": [
+    "01010000",
+    "00120000",
+    "00fe0001",
+    "000A110"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 51,
+   "section": "Computers",
+   "topic": "Internet and Networking",
+   "text": "Which email field hides recipients from each other?",
+   "options": [
+    "To",
+    "CC",
+    "BCC",
+    "Subject"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 52,
+   "section": "Computers",
+   "topic": "Internet and Networking",
+   "text": "The full form of URL is:",
+   "options": [
+    "Uniform Resource Locator",
+    "Universal Resource Link",
+    "Unified Resource Locator",
+    "Universal Reference Link"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 53,
+   "section": "Computers",
+   "topic": "Internet and Networking",
+   "text": "Which protocol is commonly used for sending emails?",
+   "options": [
+    "FTP",
+    "SMTP",
+    "HTTP",
+    "TCP"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 54,
+   "section": "Computers",
+   "topic": "Internet and Networking",
+   "text": "What does the term 'Cloud Computing' refer to?",
+   "options": [
+    "Storing data only on personal computers",
+    "Weather forecasting systems",
+    "Using internet-based services for storage and computing",
+    "Computer networking cables"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 55,
+   "section": "Computers",
+   "topic": "Cyber Security and Software",
+   "text": "What is phishing?",
+   "options": [
+    "A method of computer repair",
+    "A type of web browser",
+    "A cloud storage technique",
+    "A cyberattack to steal sensitive information through fake messages or websites"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 56,
+   "section": "Computers",
+   "topic": "Cyber Security and Software",
+   "text": "What is the purpose of Two-Factor Authentication (2FA)?",
+   "options": [
+    "Increase internet speed",
+    "Provide an extra layer of security during login",
+    "Reduce storage space",
+    "Send automatic emails"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 57,
+   "section": "Computers",
+   "topic": "Cyber Security and Software",
+   "text": "Which of the following is an example of a database management system (DBMS)?",
+   "options": [
+    "Microsoft world",
+    "Oracle Paint",
+    "Microsoft Access",
+    "Sequel pad"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 58,
+   "section": "Computers",
+   "topic": "Cyber Security and Software",
+   "text": "What is the purpose of a query in a database?",
+   "options": [
+    "To print data",
+    "To retrieve or manipulate specific data",
+    "To create folders",
+    "To delete the database permanently"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 59,
+   "section": "Computers",
+   "topic": "Cyber Security and Software",
+   "text": "Data backup refers to:",
+   "options": [
+    "Deleting unwanted files",
+    "Renaming files for hiding purpose",
+    "Compressing files for future use",
+    "Making copies of data for recovery purposes"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 60,
+   "section": "Computers",
+   "topic": "Cyber Security and Software",
+   "text": "What is the main advantage of cloud backup?",
+   "options": [
+    "Requires no internet access",
+    "Data can be accessed from multiple locations",
+    "Uses no storage space",
+    "Eliminates the need for passwords"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 61,
+   "section": "Numerical Ability",
+   "topic": "Problems on Ages",
+   "text": "B was born when A was 4 years 7 months old and C was born when B was 3 years 4 months old. When C was 5 years 2 months old, then their average age was:",
+   "options": [
+    "8 years 9 months",
+    "7 years 3 months",
+    "8 years 7 months",
+    "8 years 11 months"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 62,
+   "section": "Numerical Ability",
+   "topic": "Average",
+   "text": "The mean of 100 items was 46. Later on it was discovered that an item 16 was misread as 61 and another item 43 was misread as 34. It was also found that the number of item was 90 and not 100. Then what is the correct mean?",
+   "options": [
+    "50",
+    "50.7",
+    "52",
+    "52.7"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 63,
+   "section": "Numerical Ability",
+   "topic": "Percentage",
+   "text": "In a certain time, a sum becomes 4 times of itself on simple interest at the rate of 10% per annum. What is the rate of interest if the same sum becomes 7 times of itself in the same duration?",
+   "options": [
+    "15%",
+    "10%",
+    "5%",
+    "20%"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 64,
+   "section": "Numerical Ability",
+   "topic": "Number System and Simplification",
+   "text": "What least number must be added to 1056 to get a number exactly divisible by 23?",
+   "options": [
+    "2",
+    "3",
+    "21",
+    "25"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 65,
+   "section": "Numerical Ability",
+   "topic": "Number System and Simplification",
+   "text": "287 × 287+269 × 269-2×287×269 = ?",
+   "options": [
+    "534",
+    "446",
+    "354",
+    "324"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 66,
+   "section": "Numerical Ability",
+   "topic": "Number System and Simplification",
+   "text": "In a division sum, the remainder was 71. With the same divisor but twice the dividend, the remainder is 43. Which one of the following is the divisor?",
+   "options": [
+    "86",
+    "93",
+    "99",
+    "104"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 67,
+   "section": "Numerical Ability",
+   "topic": "Percentage",
+   "text": "14% of 14 + 28% of 28 + 92% of 96 -15% of 85 = ?",
+   "options": [
+    "8.37",
+    "85.37",
+    "89.37",
+    "None of these"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 68,
+   "section": "Numerical Ability",
+   "topic": "Percentage",
+   "text": "In a college election between two candidates, one candidate got 55% of the total valid votes. 15% of the votes were invalid. If the total votes were 15200, what is the number of valid votes the other candidate got?",
+   "options": [
+    "5814",
+    "6840",
+    "7106",
+    "8360"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 69,
+   "section": "Numerical Ability",
+   "topic": "Ratio and Proportion",
+   "text": "The number of students in 3 classes is in the ratio 2: 3: 4. If 12 students are increased in each class this ratio changes to 8: 11:14. The total number of students in the three classes in the beginning was",
+   "options": [
+    "162",
+    "108",
+    "96",
+    "54"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 70,
+   "section": "Numerical Ability",
+   "topic": "Ratio and Proportion",
+   "text": "A sum of Rs.1250 has to distributed among A, B, C and D. Total share of B and D is equal to (14/11) of total share of A and C. Share of D is half of share of A. Share of C is 1.2 of share of A. What are the shares of A, B, C and D respectively?",
+   "options": [
+    "Rs.250, Rs.575, Rs.300, Rs.175",
+    "Rs.250, Rs.575, Rs.300, Rs.125",
+    "Rs.350, Rs.525, Rs.300, Rs.125",
+    "Rs.250, Rs.525, Rs.300, Rs.125"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 71,
+   "section": "Numerical Ability",
+   "topic": "Profit, Loss and Discount",
+   "text": "A man sold two chairs at Rs.1200 each. On one he gained 20% and on the other he loss 20%. His gain or loss in the whole transaction is:",
+   "options": [
+    "1% loss",
+    "2% loss",
+    "4% loss",
+    "15 gain"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 72,
+   "section": "Numerical Ability",
+   "topic": "Profit, Loss and Discount",
+   "text": "Ranjan purchased 120 tables at a price of Rs.110 per table. He sold 30 tables at a profit of Rs.12 per table and 75 tables at a profit of Rs.14 per table. The remaining tables were sold at a loss of Rs.7 per table. What is the average profit per table?",
+   "options": [
+    "Rs.10.04",
+    "Rs.10.875",
+    "Rs.12.80",
+    "Rs.12.875"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 73,
+   "section": "Numerical Ability",
+   "topic": "Time, Speed and Distance",
+   "text": "A man completes a certain journey by a car. If he covered 30% of the distance at the speed of 20kmph. 60% of the distance at 40km/h and the remaining of the distance at 10 kmph, his average speed is:",
+   "options": [
+    "25 km/h",
+    "28 km/h",
+    "30 km/h",
+    "33 km/h"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 74,
+   "section": "Numerical Ability",
+   "topic": "Time, Speed and Distance",
+   "text": "Two trains starting at the same time from two stations 200 km apart and going in opposite directions cross each other at a distance of 110 km from one of the stations. What is the ratio of their speeds?",
+   "options": [
+    "9:20",
+    "11:9",
+    "11:20",
+    "None of these"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 75,
+   "section": "Numerical Ability",
+   "topic": "Time and Work",
+   "text": "If 10 men can do a piece of work in 12 days, the time taken by 12 men to do the same piece of work will be:",
+   "options": [
+    "12 days",
+    "10 days",
+    "9 days",
+    "8 days"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 76,
+   "section": "Numerical Ability",
+   "topic": "Time and Work",
+   "text": "Amit and Sumit can plough a field in 4 days. Sumit alone can plough the field in 6 days. In how many days will Amit alone plough the feild?",
+   "options": [
+    "10 days",
+    "12 days",
+    "14 days",
+    "15 days"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 77,
+   "section": "Numerical Ability",
+   "topic": "Probability",
+   "text": "In how many ways 4 boys and 3 girls can be seated in a row so that they are alternate.",
+   "options": [
+    "144",
+    "288",
+    "12",
+    "256"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 78,
+   "section": "Numerical Ability",
+   "topic": "Ratio and Proportion",
+   "text": "In a 729 litres mixture of milk and water, the ratio of milk to water is 7 : 2. to get a new mixture containing milk and water in the ratio 7: 3, the amount of water to be added is:",
+   "options": [
+    "81 litres",
+    "71 litres",
+    "56 litres",
+    "50 litres"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 79,
+   "section": "Numerical Ability",
+   "topic": "Percentage",
+   "text": "A milkman borrowed a sum of Rs.2,500 from two moneylenders for one loan on simple interest at the rate of 5% and 7%, respectively, for a period of 2 years. If the total interest paid by him was Rs.276, then how much did he borrow at the rate of 7% p.a.?",
+   "options": [
+    "Rs.700",
+    "Rs.650",
+    "Rs.675",
+    "Rs.550"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 80,
+   "section": "Numerical Ability",
+   "topic": "Ratio and Proportion",
+   "text": "In a business, A and C invested amounts in the ratio 2: 1, whereas the ratio between amounts invested by A and B was 3: 2. If Rs.1,57,300 was their profit, how much amount did B receive?",
+   "options": [
+    "Rs.48,000",
+    "Rs.48,200",
+    "Rs.48,400",
+    "Rs.48,600"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 81,
+   "section": "Numerical Ability",
+   "topic": "Time, Speed and Distance",
+   "text": "A train passes a station platform in 36 seconds and a man standing on the platform in 20 seconds. If the speed of the train is 54 km/hr, what is the length of the platform?",
+   "options": [
+    "120 m",
+    "240 m",
+    "300 m",
+    "None of these"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 82,
+   "section": "Numerical Ability",
+   "topic": "Time, Speed and Distance",
+   "text": "A train takes 5 minutes to cross a telegraphic post. Then the time taken by another train whose length is just double of the first train and moving with same speed to cross a platform of its own length is :",
+   "options": [
+    "10 minutes",
+    "15 minutes",
+    "20 minutes",
+    "Data inadequate"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 83,
+   "section": "Numerical Ability",
+   "topic": "Time, Speed and Distance",
+   "text": "A train 125 m long passes a man, running at 5 kmph in the same direction in which the train is going, in 10 seconds. The speed of the train is:",
+   "options": [
+    "45 km/hr",
+    "50 km/hr",
+    "54 km/hr",
+    "55 km/hr"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 84,
+   "section": "Numerical Ability",
+   "topic": "Mensuration and Geometry",
+   "text": "The angle of elevation of a ladder leaning against a wall is 60° and the foot of the ladder is 4.6 m away from the wall. The length of the ladder is:",
+   "options": [
+    "2.3 m",
+    "4.6 m",
+    "7.8 m",
+    "9.2 m"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 85,
+   "section": "Numerical Ability",
+   "topic": "Probability",
+   "text": "Two dice are thrown simultaneously. What is the probability of getting two numbers whose product is even?",
+   "options": [
+    "1/2",
+    "3/4",
+    "3/8",
+    "5/16"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 86,
+   "section": "Numerical Ability",
+   "topic": "Probability",
+   "text": "A bag contains 12 white and 18 black balls. Two balls are drawn in succession without replacement. What is the probability that first is white and second is black?",
+   "options": [
+    "18/145",
+    "18/29",
+    "36/135",
+    "36/145"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 87,
+   "section": "Numerical Ability",
+   "topic": "Percentage",
+   "text": "A man wants to sell his scooter. There are two offers, one at Rs.12,000 cash and the other a credit of Rs.12,880 to be paid after 8 months, money being at 18% per annum. Which is the better offer?",
+   "options": [
+    "Rs.12,000 in cash",
+    "Rs.12,880 at credit",
+    "Both are equally good",
+    "Rs.18.33"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 88,
+   "section": "Numerical Ability",
+   "topic": "Time, Speed and Distance",
+   "text": "A boat running upstream takes 8 hours 48 minutes to cover a certain distance, while it takes 4 hours to cover the same distance running downstream. What is the ratio between the speed of the boat and speed of the water current respectively?",
+   "options": [
+    "2:1",
+    "3:2",
+    "8:3",
+    "Cannot be determined"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 89,
+   "section": "Numerical Ability",
+   "topic": "Time and Work",
+   "text": "A tank is filled by three pipes with uniform flow. The first two pipes operating simultaneously fill the tank in the same time during which the tank is filled by the third pipe alone. The second pipe fills the tank 5 hours faster than the first pipe and 4 hours slower than the third pipe. The time required by the first pipe is:",
+   "options": [
+    "6 hours",
+    "10 hours",
+    "15 hours",
+    "30 hours"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 90,
+   "section": "Numerical Ability",
+   "topic": "Problems on Ages",
+   "text": "The sum of ages of 5 children born at the intervals of 3 years each is 50 years. What is the age of the youngest child?",
+   "options": [
+    "4 years",
+    "8 years",
+    "10 years",
+    "None of these"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 91,
+   "section": "General Knowledge and Current Affairs",
+   "topic": "Current Affairs",
+   "text": "Who became the first Indian to win the Norway Chess title in 2026?",
+   "options": [
+    "D. Gukesh",
+    "Viswanathan Anand",
+    "R. Praggnanandhaa",
+    "Arjun Erigaisi"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 92,
+   "section": "General Knowledge and Current Affairs",
+   "topic": "Current Affairs",
+   "text": "Where was Software Technology Parks of India (STPI) Tech Summit 2026 held?",
+   "options": [
+    "New Delhi",
+    "Chennai",
+    "Hyderabad",
+    "Bengaluru"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 93,
+   "section": "General Knowledge and Current Affairs",
+   "topic": "Current Affairs",
+   "text": "The 2026 FIFA World Cup has been jointly hosted by which countries?",
+   "options": [
+    "USA, Mexico, Chile",
+    "USA, Canada, Mexico",
+    "Mexico, Uruguay, USA",
+    "Canada, Mexico, Venezuela"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 94,
+   "section": "General Knowledge and Current Affairs",
+   "topic": "Current Affairs",
+   "text": "What is rank of India in the Global Peace Index 2026?",
+   "options": [
+    "118th",
+    "126th",
+    "127th",
+    "129th"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 95,
+   "section": "General Knowledge and Current Affairs",
+   "topic": "Rivers of J&K",
+   "text": "The Uri Dam is located on which river in Jammu & Kashmir (J & K)?",
+   "options": [
+    "Beas River",
+    "Chenab River",
+    "Ravi River",
+    "Jhelum River"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 96,
+   "section": "General Knowledge and Current Affairs",
+   "topic": "Indian Geography",
+   "text": "Which plateau lies between the Aravalli and the Vindhya ranges?",
+   "options": [
+    "Malwa",
+    "Deccan",
+    "Chhota Nagpur",
+    "None of the above"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 97,
+   "section": "General Knowledge and Current Affairs",
+   "topic": "Indian Polity and Constitution",
+   "text": "Which important human right is protected in Article 21 of the Constitution of India?",
+   "options": [
+    "Right to Equality",
+    "Right to Freedom of Religion",
+    "Right to Freedom of Speech and Expression",
+    "Right to life and liberty"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 98,
+   "section": "General Knowledge and Current Affairs",
+   "topic": "Current Affairs",
+   "text": "Which country developed the Yildirimhan Missile?",
+   "options": [
+    "Iran",
+    "Israel",
+    "Turkey",
+    "Russia"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 99,
+   "section": "General Knowledge and Current Affairs",
+   "topic": "Current Affairs",
+   "text": "Which Indian mission received the 2026 Goddard Astronautics Award?",
+   "options": [
+    "Aditya-L1",
+    "Chandrayaan-2",
+    "Chandrayaan-3",
+    "Mangalyaan"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 100,
+   "section": "General Knowledge and Current Affairs",
+   "topic": "Indian Economy",
+   "text": "Which among the following has the regulatory powers to prevent recurrence of scams in Indian Capital Market?",
+   "options": [
+    "SEBI",
+    "RBI",
+    "SBI",
+    "SIB"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 101,
+   "section": "General Knowledge and Current Affairs",
+   "topic": "Indian History",
+   "text": "Operation Blue Star was carried out in June 1984. What was its objective?",
+   "options": [
+    "Evicting militants led by Jarnail Singh Bhindranwale from the Golden Temple, Amritsar",
+    "Neutralising anti-India operatives along the Punjab-Pakistan border",
+    "Securing the Wagah-Attari border post from cross-border infiltration",
+    "Suppressing the Naxalite movement in Punjab"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 102,
+   "section": "General Knowledge and Current Affairs",
+   "topic": "Current Affairs",
+   "text": "Which country became the latest nation where Indian travelers can use UPI-enabled applications for seamless QR-code-based payments through a partnership between NPCI International and ACLEDA Bank?",
+   "options": [
+    "Nepal",
+    "Sri Lanka",
+    "Cambodia",
+    "Bhutan"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 103,
+   "section": "General Knowledge and Current Affairs",
+   "topic": "Current Affairs",
+   "text": "Which tennis player completed the Career Golden Masters by winning the Italian Open in 2026?",
+   "options": [
+    "Novak Djokovic",
+    "Casper Ruud",
+    "Jannik Sinner",
+    "Carlos Alcaraz"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 104,
+   "section": "General Knowledge and Current Affairs",
+   "topic": "Current Affairs",
+   "text": "Which indigenous air-to-surface missile was successfully flight-tested by the DRDO and the Indian Air Force on June 02, 2026?",
+   "options": [
+    "BrahMos-NG",
+    "Astra Mk-II",
+    "RudraM-II",
+    "Akash Prime"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 105,
+   "section": "General Knowledge and Current Affairs",
+   "topic": "Static GK and Miscellaneous",
+   "text": "When is the World Population Day observed?",
+   "options": [
+    "May 31",
+    "October 4",
+    "December 10",
+    "July 11"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 106,
+   "section": "Reasoning",
+   "topic": "Coding-decoding",
+   "text": "MO: 13 11 :: HJ : ?",
+   "options": [
+    "19 17",
+    "18 16",
+    "8 10",
+    "16 18"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 107,
+   "section": "Reasoning",
+   "topic": "Number and Letter Series",
+   "text": "What will come in the place of Question Mark?\n6, 11, 21, 36, 56, ?",
+   "options": [
+    "91",
+    "61",
+    "81",
+    "71"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 108,
+   "section": "Reasoning",
+   "topic": "Number and Letter Series",
+   "text": "Find out the wrong term: 6, 15, 35, 77, 165, 221",
+   "options": [
+    "35",
+    "77",
+    "165",
+    "221"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 109,
+   "section": "Reasoning",
+   "topic": "Logical and Analytical Reasoning",
+   "text": "What will be the total weight of 10 poles, each of the same weight?\nStatements:\nI. One-fourth of the weight of each pole is 5 kg.\nII. The total weight of three poles is 20 kilograms more than the total weight of two poles.",
+   "options": [
+    "I alone is sufficient while II alone is not sufficient",
+    "II alone is sufficient while I alone is not sufficient",
+    "Either I or II is sufficient",
+    "Neither I nor II is sufficient"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 110,
+   "section": "Reasoning",
+   "topic": "Number and Letter Series",
+   "text": "Choose the correct order of the given alternative: a_c_abb_a_bc_bc_ab",
+   "options": [
+    "cbcaaa",
+    "bcccab",
+    "bccaac",
+    "acbabc"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 111,
+   "section": "Reasoning",
+   "topic": "Coding-decoding",
+   "text": "In a certain code language, COMPUTRONE is written as PMOCTUENOR. How is ADVANTAGES written in that code?",
+   "options": [
+    "SEGATNAVAD",
+    "AVDATNSEGA",
+    "AVDATASEGN",
+    "NAVDASEGAT"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 112,
+   "section": "Reasoning",
+   "topic": "Logical and Analytical Reasoning",
+   "text": "Based on the following statements, how many sons does D have?\nStatements:\nI. A's father has three children.\nII. B is A's brother and son of D.",
+   "options": [
+    "I alone is sufficient while II alone is not sufficient",
+    "II alone is sufficient while I alone is not sufficient",
+    "Either I or II is sufficient",
+    "Neither I nor II is sufficient"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 113,
+   "section": "Reasoning",
+   "topic": "Blood Relations",
+   "text": "The mother of Sukesh is the only daughter of Saritha's father. How Saritha is related to Sukesh?",
+   "options": [
+    "Sister",
+    "Mother",
+    "Aunt",
+    "Data inadequate"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 114,
+   "section": "Reasoning",
+   "topic": "Logical and Analytical Reasoning",
+   "text": "Statements:\nI. All cups are books\nII. All books are shirts\nConclusions:\nI. Some cups are not shirts\nII. Some shirts are cups",
+   "options": [
+    "Only conclusion I follows",
+    "Only conclusion II follows",
+    "Both I and II follow",
+    "Neither of them follows"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 115,
+   "section": "Reasoning",
+   "topic": "Analogy and Classification",
+   "text": "In the following question, select the related number pair from the given alternatives.\n31 : 42 : : ? : ?",
+   "options": [
+    "53 : 64",
+    "47 : 59",
+    "61 : 73",
+    "44 : 34"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 116,
+   "section": "Reasoning",
+   "topic": "Blood Relations",
+   "text": "A is mother of D and sister of B. B has a daughter C, who is married to F. G is the husband of A. How is G related to D?",
+   "options": [
+    "Husband",
+    "Son",
+    "Father",
+    "Uncle"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 117,
+   "section": "Reasoning",
+   "topic": "Direction Sense",
+   "text": "A woman is shopping in a plaza. She walks 80 m South, then she turns East and walks 50 m, then she turns North and walks 110 m, then she turns to her left and walks 50 m. Where is she now with reference to her starting position?",
+   "options": [
+    "30 m North",
+    "190 m North",
+    "30 m South",
+    "190 m South"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 118,
+   "section": "Reasoning",
+   "topic": "Logical and Analytical Reasoning",
+   "text": "Statement: Should India make efforts to harness solar energy to fulfil its energy requirements?\nArguments:\nI. Yes, Most of the energy sources used at present is exhaustible.\nII. No. Harnessing solar energy requires a lot of capital, which India lacks in.",
+   "options": [
+    "Only argument I is strong",
+    "Only argument II is strong",
+    "Either I or II is strong",
+    "Neither I nor II is strong"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 119,
+   "section": "Reasoning",
+   "topic": "Seating Arrangement and Puzzles",
+   "text": "P, Q, R, S, T, U and V are sitting on a row, facing north. U is immediate right of T. T is 4th to the right of V. R is the neighbor of Q and S. Person who is third to the left of S is at one of ends.\nWho are the neighbours of Q ?",
+   "options": [
+    "R and S",
+    "R and V",
+    "V and U",
+    "R and T"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 120,
+   "section": "Reasoning",
+   "topic": "Seating Arrangement and Puzzles",
+   "text": "P, Q, R, S, T, U and V are sitting on a row, facing north. U is immediate right of T. T is 4th to the right of V. R is the neighbor of Q and S. Person who is third to the left of S is at one of ends.\nWhat is position of P?",
+   "options": [
+    "Between T and S",
+    "Extreme left",
+    "Extreme right",
+    "Centre"
+   ],
+   "answer": 2
+  }
+ ]
+}

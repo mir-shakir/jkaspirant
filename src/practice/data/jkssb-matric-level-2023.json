@@ -1,0 +1,1574 @@
+{
+ "questions": [
+  {
+   "n": 1,
+   "section": "Basic English",
+   "topic": "Idioms, Phrases and One-word Substitution",
+   "text": "Select the most appropriate meaning of the idiom.",
+   "options": [
+    "Smooth surface",
+    "Pleasant experience",
+    "Easy task",
+    "Active"
+   ],
+   "answer": null
+  },
+  {
+   "n": 2,
+   "section": "Basic English",
+   "topic": "Spelling and Vocabulary",
+   "text": "Find the correctly spelt word.",
+   "options": [
+    "Embarasment",
+    "Embarassment",
+    "Embarrasment",
+    "Embarrassment"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 3,
+   "section": "Basic English",
+   "topic": "Synonyms and Antonyms",
+   "text": "Select the most appropriate ANTONYM of the given word.",
+   "options": [
+    "Dishonour",
+    "Pleasantry",
+    "Modest",
+    "Arrogant"
+   ],
+   "answer": null
+  },
+  {
+   "n": 4,
+   "section": "Basic English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Choose the correct sentence.",
+   "options": [
+    "He visit the temple frequently.",
+    "He visits the temple frequently.",
+    "He had visiting the temple frequently.",
+    "He have had visited the temple frequently."
+   ],
+   "answer": 1
+  },
+  {
+   "n": 5,
+   "section": "Basic English",
+   "topic": "Tenses",
+   "text": "Identify the tense used in the given sentence. \"You are always working on your laptop.\"",
+   "options": [
+    "Present indefinite tense",
+    "Present perfect tense",
+    "Present continuous tense",
+    "Present perfect continuous tense"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 6,
+   "section": "General Awareness and Science",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Every year the International Yoga Day is celebrated on",
+   "options": [
+    "18 June",
+    "21 July",
+    "21 June",
+    "18 July"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 7,
+   "section": "General Awareness and Science",
+   "topic": "History and Culture of J&K",
+   "text": "The Jammu and Kashmir Reorganization Act was passed by the Indian Parliament in which year",
+   "options": [
+    "2019",
+    "2018",
+    "2020",
+    "2023"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 8,
+   "section": "General Awareness and Science",
+   "topic": "History and Culture of J&K",
+   "text": "The Shalimar Bagh in Jammu and Kashmir was built by",
+   "options": [
+    "Jahangir",
+    "Shah Jahan",
+    "Akbar",
+    "Babur"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 9,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "The Shanti Swarup Bhatnagar Award is given to recognize excellent work done in the field of",
+   "options": [
+    "Economics",
+    "Mathematics",
+    "Music",
+    "Science and Technology"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 10,
+   "section": "General Awareness and Science",
+   "topic": "Indian Polity and Constitution",
+   "text": "At present, how many languages are there in the Eighth Schedule of the Indian Constitution?",
+   "options": [
+    "Twelve",
+    "Twenty-Two",
+    "Eight",
+    "Eighteen"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 11,
+   "section": "Basic Mathematics",
+   "topic": "Profit, Loss and Discount",
+   "text": "The cost price of a book is Rs. 150. At what price should it be sold to gain 20%?",
+   "options": [
+    "Rs. 120",
+    "Rs. 180",
+    "Rs. 100",
+    "Rs. 80"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 12,
+   "section": "Basic Mathematics",
+   "topic": "Average",
+   "text": "The average of five numbers is 27. If one number is excluded, the average becomes 25. The excluded number is",
+   "options": [
+    "27",
+    "30",
+    "25",
+    "35"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 13,
+   "section": "Basic Mathematics",
+   "topic": "Percentage",
+   "text": "If 125% of x is 100, then x is",
+   "options": [
+    "400",
+    "125",
+    "80",
+    "150"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 14,
+   "section": "Basic Mathematics",
+   "topic": "Percentage",
+   "text": "The population of a village is 25,000. One fifth are females and the rest are males. 5% of males and 40% of females are uneducated. What percentage on the whole are educated?",
+   "options": [
+    "88%",
+    "75%",
+    "85%",
+    "55%"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 15,
+   "section": "Basic Mathematics",
+   "topic": "Probability",
+   "text": "A dice is thrown. What is the probability that the number shown on the dice is not divisible by 3?",
+   "options": [
+    "2/5",
+    "1/3",
+    "2/3",
+    "1/4"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 16,
+   "section": "Basic Mathematics",
+   "topic": "Problems on Ages",
+   "text": "The present ages of Aman and Nina are 59 and 37 years, respectively. What was the ratio of the ages of Nina and Aman 13 years ago?",
+   "options": [
+    "3:2",
+    "46:25",
+    "12:23",
+    "8:3"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 17,
+   "section": "Basic Mathematics",
+   "topic": "Time and Work",
+   "text": "A can do a work in 6 days and B in 9 days. How many days will both take together to complete the work?",
+   "options": [
+    "3 days",
+    "3.6 days",
+    "7.5 days",
+    "5.4 days"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 18,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "The Sun's energy is due to",
+   "options": [
+    "Nuclear fission of hydrogen",
+    "Nuclear fusion of hydrogen",
+    "Natural combustion of hydrogen",
+    "Nuclear fusion of uranium"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 19,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Which statement is true for the reflection of light?",
+   "options": [
+    "The angle of incidence and reflection are equal.",
+    "The reflected light is less bright than the incident light.",
+    "The sum of the angle of incidence and reflection is always greater than 90°.",
+    "The beams of the incident light, after reflection, diverge at unequal angles."
+   ],
+   "answer": 0
+  },
+  {
+   "n": 20,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Bleaching action of chlorine is by",
+   "options": [
+    "Decomposition",
+    "Hydrolysis",
+    "Reduction",
+    "Oxidation"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 21,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "The most abundant metal in the earth's crust is",
+   "options": [
+    "Iron",
+    "Aluminum",
+    "Calcium",
+    "Sodium"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 22,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Which device is used to measure the potential difference between two points in an electric circuit?",
+   "options": [
+    "Ammeter",
+    "Galvanometer",
+    "Voltmeter",
+    "Rheostat"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 23,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "The primary consumers are",
+   "options": [
+    "Carnivores",
+    "Herbivores",
+    "Omnivores",
+    "Producers"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 24,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "During respiration exchange of gases take place in",
+   "options": [
+    "Trachea and larynx",
+    "Alveoli of lungs",
+    "Alveoli and throat",
+    "Throat and larynx"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 25,
+   "section": "General Awareness and Science",
+   "topic": "Indian History",
+   "text": "The partition of Bengal took place in which year?",
+   "options": [
+    "1906",
+    "1905",
+    "1904",
+    "1907"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 26,
+   "section": "General Awareness and Science",
+   "topic": "Indian History",
+   "text": "Which of the following movement was combined with the Non-Cooperation movement in 1920?",
+   "options": [
+    "Swadeshi Movement",
+    "Khilafat Movement",
+    "Home Rule Movement",
+    "August Kranti"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 27,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "Which line passes through India?",
+   "options": [
+    "Tropic of Cancer",
+    "Topic of Capricorn",
+    "Equator",
+    "None of the above"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 28,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "India used how many time zones",
+   "options": [
+    "01",
+    "02",
+    "03",
+    "04"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 29,
+   "section": "General Awareness and Science",
+   "topic": "Indian Polity and Constitution",
+   "text": "Article 21A of the Indian Constitution provides Right to",
+   "options": [
+    "Work",
+    "Privacy",
+    "Equality",
+    "Education"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 30,
+   "section": "General Awareness and Science",
+   "topic": "Indian Polity and Constitution",
+   "text": "The system of Panchayati Raj involves:",
+   "options": [
+    "Village and State levels",
+    "Village, State and Union levels",
+    "Village, Block and District levels",
+    "Village, District and State levels"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 31,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "As per the 2011 census, which among the following states has the highest literacy rate?",
+   "options": [
+    "Kerala",
+    "Tamil Nadu",
+    "Karnataka",
+    "Andhra Pradesh"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 32,
+   "section": "Basic Reasoning",
+   "topic": "Analogy and Classification",
+   "text": "Scribble : Write : : Stammer : ?",
+   "options": [
+    "Speak",
+    "Walk",
+    "Play",
+    "Dance"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 33,
+   "section": "Basic Reasoning",
+   "topic": "Direction Sense",
+   "text": "A man goes 5 km East, then he turns right and goes 4 km, then he turns left and goes 5 km. Which direction is he facing now?",
+   "options": [
+    "North",
+    "South",
+    "East",
+    "West"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 34,
+   "section": "Basic Reasoning",
+   "topic": "Coding-decoding",
+   "text": "If in a certain code language 'TIGER' is written as 'GRTVT', then what word will be written for 'HMZPV'?",
+   "options": [
+    "PLATE",
+    "SNAKE",
+    "TRACK",
+    "GREAT"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 35,
+   "section": "Employability and Workplace Skills",
+   "topic": "Workplace Safety, Standards and Communication",
+   "text": "Which of the following is/are aim of the First Aid",
+   "options": [
+    "Preserve life and limbs",
+    "To limit further injuries",
+    "To promote recovery",
+    "All of the above"
+   ],
+   "answer": 3,
+   "note": "Answer changed in JKSSB's final answer key."
+  },
+  {
+   "n": 36,
+   "section": "Employability and Workplace Skills",
+   "topic": "Workplace Safety, Standards and Communication",
+   "text": "Bureau of Indian Standards works under aegis of",
+   "options": [
+    "Department of Heavy Industry",
+    "Ministry of Consumer Affairs, Food & Public Distribution",
+    "Ministry of Micro Small and Medium Enterprises",
+    "Ministry of Commerce and Industry"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 37,
+   "section": "Employability and Workplace Skills",
+   "topic": "Workplace Safety, Standards and Communication",
+   "text": "When the organic matter present in the sanitary landfill decomposes, it generates",
+   "options": [
+    "Methane gas",
+    "Nitrogen gas",
+    "Hydrogen gas",
+    "All of the above"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 38,
+   "section": "Employability and Workplace Skills",
+   "topic": "Workplace Safety, Standards and Communication",
+   "text": "Raising a hand to greet or say goodbye is an example of",
+   "options": [
+    "Verbal Communication",
+    "Non-Verbal Communication",
+    "Written Communication",
+    "None of the above"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 39,
+   "section": "Employability and Workplace Skills",
+   "topic": "Workplace Safety, Standards and Communication",
+   "text": "Minimum _____ persons must be employed in as establishment for the applicability of the PF act.",
+   "options": [
+    "10",
+    "15",
+    "20",
+    "25"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 40,
+   "section": "Employability and Workplace Skills",
+   "topic": "Workplace Safety, Standards and Communication",
+   "text": "According to Payment of Wages Act, the maximum wage period or payment of wages to employees by employer should not exceed",
+   "options": [
+    "45 days",
+    "60 days",
+    "30 days",
+    "90 days"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 41,
+   "section": "Basic English",
+   "topic": "Articles and Determiners",
+   "text": "There is _ fish, in __ bottle.",
+   "options": [
+    "the, the",
+    "a, a",
+    "a, an",
+    "a, the"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 42,
+   "section": "Basic English",
+   "topic": "Synonyms and Antonyms",
+   "text": "Choose the correct antonym of the given word:\nDissolute",
+   "options": [
+    "Distant",
+    "Repulsive",
+    "Honest",
+    "Moral"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 43,
+   "section": "Basic English",
+   "topic": "Spelling and Vocabulary",
+   "text": "Choose the correctly spelt word",
+   "options": [
+    "Clandestine",
+    "Clandistine",
+    "Clandistene",
+    "Clandestene"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 44,
+   "section": "Basic English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Find the error in part of sentence\nEveryone misses (Part A) a class from time to time (Part B) but no one skip an examination (Part C)",
+   "options": [
+    "Part A",
+    "Part B",
+    "Part C",
+    "No Error"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 45,
+   "section": "Basic English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Which of the following sentence is/are correct?\nI. The robbers' seas the money in the bank.\nII. Tina seas three geese in the pond.\nIII. The sailor travelled the deep seas during the voyage.",
+   "options": [
+    "I and II are correct",
+    "II is correct",
+    "III is correct",
+    "I is correct"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 46,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "Who has been named as the national ambassador for TB Mukt Bharat Campaign?",
+   "options": [
+    "Virat Kohli",
+    "Deepika Padukone",
+    "Deepa Malik",
+    "PV Sindhu"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 47,
+   "section": "General Awareness and Science",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Bodo language is spoken mainly in which of the following states of India?",
+   "options": [
+    "Assam",
+    "Jharkhand",
+    "Himachal Pradesh",
+    "Karnataka"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 48,
+   "section": "General Awareness and Science",
+   "topic": "History and Culture of J&K",
+   "text": "In Kashmir valley 'Shivratri' is also known as",
+   "options": [
+    "Tila Ashtami",
+    "Naw Warih",
+    "Herath",
+    "Achhen Trai"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 49,
+   "section": "General Awareness and Science",
+   "topic": "Geography and Economy of J&K",
+   "text": "Kerewa soil is best for growing",
+   "options": [
+    "Wheat",
+    "Saffron",
+    "Rice",
+    "Tea"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 50,
+   "section": "General Awareness and Science",
+   "topic": "History and Culture of J&K",
+   "text": "A traditional Gondola type lightweight rowing boat ride which is famous of the Dal Lake in Kashmir is referred to as",
+   "options": [
+    "Gondola ride",
+    "Tonga ride",
+    "Shikara ride",
+    "Coracle ride"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 51,
+   "section": "Basic Mathematics",
+   "topic": "Profit, Loss and Discount",
+   "text": "A man buys oranges at Rs. 5 a dozen and an equal number Rs. 4 a dozen. He sells them at Rs. 5.50 a dozen and makes a profit of Rs. 50. How many oranges does he buy?",
+   "options": [
+    "30 dozens",
+    "40 dozens",
+    "50 dozens",
+    "60 dozens"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 52,
+   "section": "Basic Mathematics",
+   "topic": "Problems on Ages",
+   "text": "The age of Anu's father is four times his age. If 5 years ago, the father's age was seven times the age of his son at that time, what is Anu's father's present age?",
+   "options": [
+    "35 years",
+    "40 years",
+    "70 years",
+    "84 years"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 53,
+   "section": "Basic Mathematics",
+   "topic": "Probability",
+   "text": "Three squares of a chess board are chosen at random, the probability that two are of one colour, and one of another is",
+   "options": [
+    "16/21",
+    "8/21",
+    "32/12",
+    "24/21"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 54,
+   "section": "Basic Mathematics",
+   "topic": "LCM and HCF",
+   "text": "What is the greatest number of three digits which when divided by 6, 9 and 12 leaves remainder of 3 in each case?",
+   "options": [
+    "975",
+    "886",
+    "939",
+    "903"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 55,
+   "section": "Basic Mathematics",
+   "topic": "Mensuration and Geometry",
+   "text": "If the sides of a triangle are 26 cm, 24 cm and 10 cm, what is its area?",
+   "options": [
+    "120 cm²",
+    "130 cm²",
+    "312 cm²",
+    "315 cm²"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 56,
+   "section": "Basic Mathematics",
+   "topic": "Time, Speed and Distance",
+   "text": "A car completes a certain journey in 8 hours. It covers half the distance at 40 km/hr. and the rest at 60 km/hr. The total distance of the journey is:",
+   "options": [
+    "350 km",
+    "384 km",
+    "400 km",
+    "420 km"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 57,
+   "section": "Basic Mathematics",
+   "topic": "Ratio and Proportion",
+   "text": "An alloy contains copper and zinc in the ratio 9:4. The zinc required (in kg) to be melted with 24 kg of copper is",
+   "options": [
+    "32/3",
+    "31/3",
+    "29/3",
+    "9"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 58,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Both power and manure is provided by:",
+   "options": [
+    "Biogas plant",
+    "Nuclear plant",
+    "Thermal plant",
+    "Hydroelectric plant"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 59,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Which among the following lens is used to correct Presbyopia",
+   "options": [
+    "Convex",
+    "Concave",
+    "Bifocal",
+    "Cylindrical"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 60,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Consider the following statement(s) is/are related to the device of Ammeter\nI: It is a measuring device used to measure the current in a circuit.\nII: It is a measuring device used to measure the altitude of an object above a fixed level.\nWhich of following statement(s) is/are correct?",
+   "options": [
+    "Only I",
+    "Only II",
+    "Both I & II",
+    "Neither I nor II"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 61,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "The property of electric current which is applicable in the fuse wire is",
+   "options": [
+    "Chemical effect of current",
+    "Magnetic effect of current",
+    "Heating effect of current",
+    "Optical property of current"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 62,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Which of the following would produce minimum environmental pollution?",
+   "options": [
+    "Diesel",
+    "Coal",
+    "Hydrogen",
+    "Kerosene"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 63,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Which is communicable disease?",
+   "options": [
+    "Asthma",
+    "Scurvy",
+    "Measles",
+    "Diabetes"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 64,
+   "section": "General Awareness and Science",
+   "topic": "Indian History",
+   "text": "Who among the following annulled the Partition of Bengal?",
+   "options": [
+    "Lord Hardinge",
+    "Lord Minto",
+    "Lord Curzon",
+    "Lord Chelmsford"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 65,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "What name is given to 180° longitude due to the spherical shape of the earth?",
+   "options": [
+    "Greenwich line",
+    "Equator",
+    "International date line",
+    "Capricorn line"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 66,
+   "section": "General Awareness and Science",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Which among the following is known as Flame of the forest?",
+   "options": [
+    "Palash",
+    "Orchids",
+    "Bamboo",
+    "Rohida"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 67,
+   "section": "General Awareness and Science",
+   "topic": "Geography and Economy of J&K",
+   "text": "Saffron town of Kashmir is",
+   "options": [
+    "Sonmarg",
+    "Gulmarg",
+    "Kupwara",
+    "Pampore"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 68,
+   "section": "General Awareness and Science",
+   "topic": "Geography and Economy of J&K",
+   "text": "Where is Sapphire found in Jammu and Kashmir?",
+   "options": [
+    "Ramban",
+    "Kistiwar",
+    "Baramullah",
+    "Pounch"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 69,
+   "section": "General Awareness and Science",
+   "topic": "Indian Polity and Constitution",
+   "text": "Who defined democracy as a form of Government of the people, for the people and by the people?",
+   "options": [
+    "Mahatma Gandhi",
+    "Abraham Lincoln",
+    "John F. Kennedy",
+    "George Washington"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 70,
+   "section": "General Awareness and Science",
+   "topic": "Indian Polity and Constitution",
+   "text": "What is the meaning of 'Alliance'?",
+   "options": [
+    "Two parties together form the government.",
+    "Leftist and Rightist together form the government.",
+    "When state and national parties together form the government.",
+    "When several parties in a multiparty system join for the purpose of contesting election and winning power"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 71,
+   "section": "General Awareness and Science",
+   "topic": "Indian Economy",
+   "text": "The head quarters of Hindustan Zinc Limited is located at",
+   "options": [
+    "Jaipur",
+    "Jodhpur",
+    "Jaisalmer",
+    "Udaipur"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 72,
+   "section": "Basic Reasoning",
+   "topic": "Non-verbal Reasoning",
+   "text": "In the given four figures, three of them are similar in some respect, while one is different. Out of the four figures select the figure which is different.",
+   "options": [
+    "Figure A",
+    "Figure B",
+    "Figure C",
+    "Figure D"
+   ],
+   "answer": 3,
+   "optionFigures": [
+    "/practice/jkssb-matric-level-2023/q72_A.png",
+    "/practice/jkssb-matric-level-2023/q72_B.png",
+    "/practice/jkssb-matric-level-2023/q72_C.png",
+    "/practice/jkssb-matric-level-2023/q72_D.png"
+   ],
+   "figureNote": "Four option figures (figures/q72_A.png to q72_D.png): each shows a teardrop/petal loop with crossed tail lines and a small cross/tick mark on one tail; three are rotations of each other while D is a reflection."
+  },
+  {
+   "n": 73,
+   "section": "Basic Reasoning",
+   "topic": "Analogy and Classification",
+   "text": "Find odd one out",
+   "options": [
+    "Fish",
+    "Snake",
+    "Crocodile",
+    "Whale"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 74,
+   "section": "Basic Reasoning",
+   "topic": "Mathematical Operations and Venn Diagrams",
+   "text": "Three circles representing GRADUATES, CLERKS and GOVERNMENT EMPLOYEES are intersecting one another. They intersecting one another. The intersections are marked A, B, C, e, f, g, and h. Which part best represents the statements in question.\nClerks who are graduates as well as in government service.",
+   "options": [
+    "e",
+    "f",
+    "g",
+    "h"
+   ],
+   "answer": 3,
+   "figure": "/practice/jkssb-matric-level-2023/q74.png",
+   "figureNote": "Three-circle Venn diagram (figures/q74.png) labeled Graduates (top-left, unique region B), Clerks (top-right, unique region A), and Govt. Employees (bottom, unique region C), with pairwise overlaps e (Graduates∩Clerks), f (Graduates∩Govt. Employees), g (Clerks∩Govt. Employees), and central triple overlap h."
+  },
+  {
+   "n": 75,
+   "section": "Employability and Workplace Skills",
+   "topic": "Computer Awareness",
+   "text": "Which of the following is NOT a social network?",
+   "options": [
+    "Linkedin",
+    "Instagram",
+    "Twitter",
+    "Ebay"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 76,
+   "section": "Employability and Workplace Skills",
+   "topic": "Workplace Safety, Standards and Communication",
+   "text": "What should a casualty with a severe allergy carry at all times?",
+   "options": [
+    "Adrenaline",
+    "Acetaminophen/Paracetamol",
+    "Insulin",
+    "Aspirin"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 77,
+   "section": "Employability and Workplace Skills",
+   "topic": "Workplace Safety, Standards and Communication",
+   "text": "What is the cause of angina?",
+   "options": [
+    "Insufficient blood reaching the lungs",
+    "Insufficient blood reaching the brain",
+    "Insufficient blood reaching the heart muscle",
+    "Insufficient blood reaching the leg muscles"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 78,
+   "section": "Employability and Workplace Skills",
+   "topic": "General Science",
+   "text": "Chlorofluorocarbons (CFCs) are also known as",
+   "options": [
+    "Chlorocarbon",
+    "Fluoromethane",
+    "Anisol",
+    "Freon"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 79,
+   "section": "Basic Mathematics",
+   "topic": "Number System and Simplification",
+   "text": "A ring of platinum weighs 5g 8 dg 6 cg 9 mg. If it has a diamond of weight 1 dg 3 cg 5 mg in it, then what is the weight of the platinum in the ring?",
+   "options": [
+    "5 g 7 dg 3 cg 4 mg",
+    "5 g 8 dg 6 cg 4 mg",
+    "5 g 9 dg 2 cg 4 mg",
+    "5 g 7 dg 2 cg 4 mg"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 80,
+   "section": "Basic English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Rita ........... go to market to buy the grocery.",
+   "options": [
+    "May be",
+    "Might be",
+    "Has to",
+    "Can play"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 81,
+   "section": "Basic English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Pick out the clause in the following sentence:\nNeha played when evening came.",
+   "options": [
+    "Neha played",
+    "Played when evening",
+    "When evening came",
+    "Evening came"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 82,
+   "section": "Basic English",
+   "topic": "Spelling and Vocabulary",
+   "text": "Identify the pair that does not consist of homophones.",
+   "options": [
+    "Flower - flour",
+    "Bear - bare",
+    "Hair - hare",
+    "Break - Brake"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 83,
+   "section": "Basic English",
+   "topic": "Articles and Determiners",
+   "text": "_____________ Indians are very good in maths.",
+   "options": [
+    "A",
+    "An",
+    "The",
+    "None of these"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 84,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "Who recently was conferred with the honor \"The Order of the Nile\"?",
+   "options": [
+    "Droupadi Murmu",
+    "Narendra Modi",
+    "S Jaishankar",
+    "Nitin Gadkari"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 85,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "What is the capital of Meghalaya?",
+   "options": [
+    "Kohima",
+    "Imphal",
+    "Shillong",
+    "Aizol"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 86,
+   "section": "General Awareness and Science",
+   "topic": "Geography and Economy of J&K",
+   "text": "Which is the gateway of the famous Wildlife sanctuary of Dachigam?",
+   "options": [
+    "Harwan Garden",
+    "Shalimar Bagh",
+    "Nishat Bagh",
+    "None of the above"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 87,
+   "section": "General Awareness and Science",
+   "topic": "History and Culture of J&K",
+   "text": "The union territory of J&K came into existence on",
+   "options": [
+    "31 Aug, 2019",
+    "21 Aug, 2019",
+    "31 Oct, 2019",
+    "21 Oct, 2019"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 88,
+   "section": "General Awareness and Science",
+   "topic": "Geography and Economy of J&K",
+   "text": "Basholi town is located in which district of Jammu & Kashmir?",
+   "options": [
+    "Kathua",
+    "Kishtwar",
+    "Udhampur",
+    "Srinagar"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 89,
+   "section": "Basic Mathematics",
+   "topic": "Percentage",
+   "text": "Evaluate 28% of 450 + 45% of 280?",
+   "options": [
+    "225",
+    "252",
+    "525",
+    "522"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 90,
+   "section": "Basic Mathematics",
+   "topic": "Percentage",
+   "text": "In an election a candidate, who gets 84% of the votes is elected by a majority of 476 votes. What is the total no. of votes polled?",
+   "options": [
+    "672",
+    "700",
+    "749",
+    "848"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 91,
+   "section": "Basic Mathematics",
+   "topic": "Average",
+   "text": "A cricketer has a certain average for 10 innings. In the 11th inning, he scored 108 runs, thereby increasing his average by 6 runs. His new average is",
+   "options": [
+    "48 runs",
+    "52 runs",
+    "55 runs",
+    "60 runs"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 92,
+   "section": "Basic Mathematics",
+   "topic": "Time and Work",
+   "text": "A and B can do a work in 12 days. B and C in 15 days. C and A in 20 days. If A, B and C work together they will complete work in",
+   "options": [
+    "5 days",
+    "47/6 days",
+    "10 days",
+    "47/3 days"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 93,
+   "section": "Basic Mathematics",
+   "topic": "Time, Speed and Distance",
+   "text": "The speed of a car increases by 2 km after every hour. If the distance travelled in the first one hour was 35 km. What the total distance travelled in 12 hours?",
+   "options": [
+    "456 km",
+    "482 km",
+    "552 km",
+    "556 km"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 94,
+   "section": "Basic Mathematics",
+   "topic": "Problems on Ages",
+   "text": "The average age of a husband, the wife, and the child two years ago was 28 years and the average age of the husband and the child 5 years ago was 21 years. What is the present age of the wife?",
+   "options": [
+    "38 years",
+    "40 years",
+    "36 years",
+    "42 years"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 95,
+   "section": "Basic Mathematics",
+   "topic": "LCM and HCF",
+   "text": "The HCF of two numbers is 11, and their LCM is 7700. If one of the numbers is 275, then the other number is",
+   "options": [
+    "279",
+    "283",
+    "308",
+    "318"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 96,
+   "section": "Basic Mathematics",
+   "topic": "Algebra and Equations",
+   "text": "The degree of the polynomial, x⁴-x²+2 is",
+   "options": [
+    "2",
+    "4",
+    "1",
+    "0"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 97,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "The power generated in a windmill",
+   "options": [
+    "Depends on the tower height",
+    "Depends on the wind velocity",
+    "Does not depend on the wind velocity",
+    "Depends on the trees surrounding it"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 98,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "A beam of light incident on a plane mirror forms a real image on reflection. The incident beam is",
+   "options": [
+    "Parallel",
+    "Convergent",
+    "Divergent",
+    "Not certain"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 99,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "An object is placed 10 cm from a diverging lens which forms an image 6.5 cm from the lens. What is the focal length of the lens?",
+   "options": [
+    "+18.5 cm",
+    "-3.9 cm",
+    "+3.9 cm",
+    "-18.5 cm"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 100,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Ohm's law is true for",
+   "options": [
+    "Metallic conductors at low temperature",
+    "Metallic conductors at high temperature",
+    "For electrolytes, when current passes through them",
+    "For diode when current flows"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 101,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Excessive bleeding during an injury is a deficiency of",
+   "options": [
+    "Vitamin A",
+    "Vitamin B",
+    "Vitamin K",
+    "Vitamin E"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 102,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Which of the following element is used in the process of galvanization?",
+   "options": [
+    "Zinc",
+    "Tin",
+    "Copper",
+    "Sodium"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 103,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Which one of the following mechanical properties enables a metal to be made into thin sheets?",
+   "options": [
+    "Hardness",
+    "Toughness",
+    "Malleability",
+    "Ductility"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 104,
+   "section": "General Awareness and Science",
+   "topic": "Indian History",
+   "text": "With reference to Indian freedom struggle, which one among the following event occur earliest?",
+   "options": [
+    "Lucknow Pact",
+    "Gandhi Irwin Pact",
+    "Cripps India Movement",
+    "Quit India Movement"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 105,
+   "section": "General Awareness and Science",
+   "topic": "Indian History",
+   "text": "Which of the following is a feature of the Indian Independence Act, 1947?",
+   "options": [
+    "Declaring India as a Republic",
+    "Accession of Princely states into Indian union",
+    "Partition of India",
+    "None of the above"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 106,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "If Greenwich meridian time is 12 noon, then what will be the time at 45 degree East longitude?",
+   "options": [
+    "9 AM",
+    "3PM",
+    "10 AM",
+    "2PM"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 107,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "Which of the following state is the highest milk producing state in India?",
+   "options": [
+    "Uttar Pradesh",
+    "Rajasthan",
+    "Gujarat",
+    "Andhra Pradesh"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 108,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "Which of the following is a Kharif crop?",
+   "options": [
+    "Wheat",
+    "Peas",
+    "Groundnut",
+    "Pumpkin"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 109,
+   "section": "General Awareness and Science",
+   "topic": "Indian Polity and Constitution",
+   "text": "Fundamental duties are mentioned in",
+   "options": [
+    "Part-IV A",
+    "Part-IV",
+    "Part-III",
+    "In schedule-IV A"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 110,
+   "section": "Basic Reasoning",
+   "topic": "Coding-decoding",
+   "text": "If Z = 52 and ACT = 48, then BAT will be equals to",
+   "options": [
+    "39",
+    "41",
+    "44",
+    "46"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 111,
+   "section": "Basic Reasoning",
+   "topic": "Coding-decoding",
+   "text": "If PIPE written as 169165, then what is the last digit of SWAN?",
+   "options": [
+    "5",
+    "6",
+    "4",
+    "3"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 112,
+   "section": "Basic Reasoning",
+   "topic": "Mathematical Operations and Venn Diagrams",
+   "text": "Among 200 persons, 90 people like Tea while 108 people like Coffee and 46 people like both Tea and Coffee. How many person like neither nor coffee?",
+   "options": [
+    "46",
+    "44",
+    "62",
+    "48"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 113,
+   "section": "Employability and Workplace Skills",
+   "topic": "Workplace Safety, Standards and Communication",
+   "text": "The communication between two persons through letters is an instance of",
+   "options": [
+    "Intra Personnel Verbal Communication",
+    "Intra Personnel Non Verbal Communication",
+    "Inter Personnel Verbal Communication",
+    "Inter Personnel Non Verbal Communication"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 114,
+   "section": "Employability and Workplace Skills",
+   "topic": "Workplace Safety, Standards and Communication",
+   "text": "Studying the practical use of signs and their impact on everyday life is called",
+   "options": [
+    "Linguistics",
+    "Syntactics",
+    "Semantics",
+    "Pragmatics"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 115,
+   "section": "Employability and Workplace Skills",
+   "topic": "Workplace Safety, Standards and Communication",
+   "text": "Occupational safety and health is concerned with health and welfare of",
+   "options": [
+    "Co workers",
+    "Family members",
+    "Employees and customers",
+    "All of the above"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 116,
+   "section": "Employability and Workplace Skills",
+   "topic": "Workplace Safety, Standards and Communication",
+   "text": "In case of arc welding, one should protect his eyes using",
+   "options": [
+    "Dark Glass screen",
+    "Mask",
+    "Safety goggles",
+    "Sun goggles"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 117,
+   "section": "Employability and Workplace Skills",
+   "topic": "Workplace Safety, Standards and Communication",
+   "text": "Which of the following solid wastage describes the term 'Municipal Solid Waste'?",
+   "options": [
+    "Toxic",
+    "Hazardous",
+    "Non Toxic",
+    "Non Hazardous"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 118,
+   "section": "Employability and Workplace Skills",
+   "topic": "Workplace Safety, Standards and Communication",
+   "text": "The ambulance room is to be provided if a factory engage more than ______________",
+   "options": [
+    "50 employees",
+    "100 employees",
+    "200 employees",
+    "500 employees"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 119,
+   "section": "Basic Mathematics",
+   "topic": "Mensuration and Geometry",
+   "text": "If the length and breadth of a rectangle are 15 cm and 10 cm respectively, then its area is",
+   "options": [
+    "100 sq. cm",
+    "150 sq. cm",
+    "115 sq. cm",
+    "200 sq. cm"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 120,
+   "section": "Basic Mathematics",
+   "topic": "Number System and Simplification",
+   "text": "800 cm + 80.8 km = ____________ metre?",
+   "options": [
+    "80808 m",
+    "808008 m",
+    "800808 m",
+    "None of the above"
+   ],
+   "answer": 0
+  }
+ ]
+}

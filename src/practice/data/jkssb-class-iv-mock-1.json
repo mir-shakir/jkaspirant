@@ -1,0 +1,1695 @@
+{
+ "questions": [
+  {
+   "n": 1,
+   "section": "Basic Mathematics",
+   "topic": "Ratio and Proportion",
+   "text": "A's income is to B's income as 5:7. A saves Rs. 4,000, and B saves Rs. 5,000. If A's spending is two-thirds of B's spending, what's the combined income of A and B?",
+   "options": [
+    "Rs. 22,200/-",
+    "Rs. 24,000/-",
+    "Rs. 22,800/-",
+    "Rs. 46,800/-"
+   ],
+   "answer": 1,
+   "source": "JKSSB Wildlife Guard 2026, question 11"
+  },
+  {
+   "n": 2,
+   "section": "Basic Mathematics",
+   "topic": "LCM and HCF",
+   "text": "An electronic device makes a beep after every 60 sec. Another device makes a beep after every 62 sec. They beeped together at 10 a.m. The next time, when they would beep together at the earliest is",
+   "options": [
+    "10.30 a.m",
+    "10.31 a.m",
+    "10.59 a.m",
+    "11 a.m"
+   ],
+   "answer": 1,
+   "source": "JKP Constable 2024, question 62"
+  },
+  {
+   "n": 3,
+   "section": "Basic Mathematics",
+   "topic": "Percentage",
+   "text": "A man’s wage was reduced by 50%. Again the reduced wage was increased by 50%. Find his loss in terms of percentage.",
+   "options": [
+    "25%",
+    "30%",
+    "20%",
+    "35%"
+   ],
+   "answer": 0,
+   "source": "JKP Constable 2024, question 72"
+  },
+  {
+   "n": 4,
+   "section": "Basic Mathematics",
+   "topic": "Arithmetic and Word Problems",
+   "text": "(0.08 × 0.007) is equal to",
+   "options": [
+    "0.056",
+    "0.0056",
+    "0.00056",
+    "0.56"
+   ],
+   "answer": 2,
+   "source": "JKP Constable Telecom 2024, question 40"
+  },
+  {
+   "n": 5,
+   "section": "Basic Mathematics",
+   "topic": "LCM and HCF",
+   "text": "The H.C.F. and L.C.M. of two numbers are 84 and 21 respectively. If the ratio of the two numbers is 1: 4, then the larger of the two numbers is",
+   "options": [
+    "12",
+    "48",
+    "84",
+    "108"
+   ],
+   "answer": 2,
+   "source": "JKP Constable 2024, question 61"
+  },
+  {
+   "n": 6,
+   "section": "Basic Mathematics",
+   "topic": "Arithmetic and Word Problems",
+   "text": "If the price of the commodity is increased by 50% by what fraction must its consumption be reduced so as to keep the same expenditure on its consumption?",
+   "options": [
+    "1/4",
+    "1/3",
+    "1/2",
+    "2/3"
+   ],
+   "answer": 1,
+   "source": "JKP Constable Telecom 2024, question 36"
+  },
+  {
+   "n": 7,
+   "section": "Basic Mathematics",
+   "topic": "Arithmetic and Word Problems",
+   "text": "A man rides on a motorbike at 18 km/hour and reaches his office 6 minutes late. The next day he increases his speed to 27 km/hour and reaches the office 10 minutes early. How far is the office from his house in km?",
+   "options": [
+    "15",
+    "14.4",
+    "15.2",
+    "16"
+   ],
+   "answer": 1,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 117"
+  },
+  {
+   "n": 8,
+   "section": "Basic Mathematics",
+   "topic": "Problems on Ages",
+   "text": "13 years back my father's age was triple of my brother's age. Five years from now my father will be twice as old as my brother. Find my age now if I am twice of my brother's age.",
+   "options": [
+    "62",
+    "63",
+    "92",
+    "15"
+   ],
+   "answer": 0,
+   "source": "JKSSB Wildlife Guard 2026, question 16"
+  },
+  {
+   "n": 9,
+   "section": "Basic Mathematics",
+   "topic": "Algebra and Equations",
+   "text": "In a hockey championship, there are 153 matches played. Every two-team played one match with each other. The number of teams participating in the championship is:",
+   "options": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ],
+   "answer": 2,
+   "source": "JKP Constable Photographer 2024, question 54"
+  },
+  {
+   "n": 10,
+   "section": "Basic Mathematics",
+   "topic": "Average",
+   "text": "Out of three numbers, the first is twice the second and is half of the third. If the average of the three numbers is 56, then difference of first and third numbers is",
+   "options": [
+    "12",
+    "20",
+    "24",
+    "48"
+   ],
+   "answer": 3,
+   "source": "JKP Constable 2024, question 68"
+  },
+  {
+   "n": 11,
+   "section": "Basic Mathematics",
+   "topic": "Average",
+   "text": "A class of 40 students took a test, and the average score was calculated to be 45. However, there were errors in recording some scores: 25 was mistakenly recorded as 35 twice, and 38 was mistakenly recorded as 32 once. What is the correct average score of the class?",
+   "options": [
+    "44.65",
+    "38",
+    "48.27",
+    "49.80"
+   ],
+   "answer": 0,
+   "source": "JKSSB Wildlife Guard 2026, question 22"
+  },
+  {
+   "n": 12,
+   "section": "Basic Mathematics",
+   "topic": "Percentage",
+   "text": "A television manufacturer earns 20% profit by selling each T.V. set for Rs. 14400. If the production cost is increased by 15%, what should be the new selling price of a set so as to gain 15%?",
+   "options": [
+    "Rs. 15870",
+    "Rs. 15000",
+    "Rs. 16500",
+    "Rs. 16350"
+   ],
+   "answer": 0,
+   "source": "JKP Constable 2024, question 73"
+  },
+  {
+   "n": 13,
+   "section": "Basic Mathematics",
+   "topic": "Average",
+   "text": "A shooting team of eight members had a competition. The top scorer got 85 points. If that person had scored 92 points, the team's average score would have been 84. What was the team's total score?",
+   "options": [
+    "679",
+    "665",
+    "666",
+    "657"
+   ],
+   "answer": 1,
+   "source": "JKSSB Wildlife Guard 2026, question 24"
+  },
+  {
+   "n": 14,
+   "section": "Basic Mathematics",
+   "topic": "Algebra and Equations",
+   "text": "If x = 2.45 and y = 1.85, then what is the value of x² - 2xy + y² ?",
+   "options": [
+    "0.36",
+    "0.45",
+    "0.67",
+    "0.89"
+   ],
+   "answer": 0,
+   "source": "JKP Constable Photographer 2024, question 31"
+  },
+  {
+   "n": 15,
+   "section": "Basic Mathematics",
+   "topic": "Algebra and Equations",
+   "text": "If each child is given 10 sweets, there are 3 sweets left over. But if each is given 11, then the number of sweets is 4 less. Find the number of sweets.",
+   "options": [
+    "37",
+    "57",
+    "73",
+    "75"
+   ],
+   "answer": 2,
+   "source": "JKP Constable 2024, question 65"
+  },
+  {
+   "n": 16,
+   "section": "Basic Mathematics",
+   "topic": "Ratio and Average",
+   "text": "Alloy X consists of gold and silver in the ratio of 3:5, while Alloy Y consists of gold and silver in the ratio of 5:7. If 2/3 volume of Alloy X and 1/3 volume of Alloy Y are mixed to form a new alloy Z, what will be the ratio of gold to silver in alloy Z?",
+   "options": [
+    "11:15",
+    "7:11",
+    "9:10",
+    "11:17"
+   ],
+   "answer": 1,
+   "source": "JKP Constable Photographer 2024, question 29"
+  },
+  {
+   "n": 17,
+   "section": "Basic Mathematics",
+   "topic": "Arithmetic and Word Problems",
+   "text": "Two trains A and B traveling at constant speeds cross an electric pole in 20 s and 30 s respectively. The length of train A is 240 m and that of the train B is 300 m. The difference in the speed of the two trains (in km/h)?",
+   "options": [
+    "2",
+    "7.2",
+    "6.4",
+    "4"
+   ],
+   "answer": 1,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 103"
+  },
+  {
+   "n": 18,
+   "section": "Basic Mathematics",
+   "topic": "Time and Work",
+   "text": "To complete a work, A takes 50% more time than B. If together they take 18 days to complete the work, how much time shall B take to do it?",
+   "options": [
+    "30 days",
+    "25 days",
+    "18 days",
+    "42 days"
+   ],
+   "answer": 0,
+   "source": "JKSSB Wildlife Guard 2026, question 19"
+  },
+  {
+   "n": 19,
+   "section": "Basic Mathematics",
+   "topic": "Algebra and Equations",
+   "text": "Two railway tickets from city A to B and three tickets from city A to C cost Rs. 177. Three tickets from city A to B and two tickets from city A to C cost Rs. 173. The fare for city B from city A will be Rs.",
+   "options": [
+    "25",
+    "27",
+    "30",
+    "33"
+   ],
+   "answer": 3,
+   "source": "JKP Constable Photographer 2024, question 60"
+  },
+  {
+   "n": 20,
+   "section": "Basic Mathematics",
+   "topic": "Algebra and Equations",
+   "text": "One-third of the boys and one-half of the girls of a college participated in a social work project. If the number of participating students is 300 out of which 100 are boys, what is the total number of students in the college?",
+   "options": [
+    "500",
+    "600",
+    "700",
+    "800"
+   ],
+   "answer": 2,
+   "source": "JKP Constable 2024, question 63"
+  },
+  {
+   "n": 21,
+   "section": "Basic Mathematics",
+   "topic": "Time, Speed and Distance",
+   "text": "A 900 km trip takes 11 hours. If 2/5 of the distance is covered at 60 km/h, what speed is needed for the rest of the trip?",
+   "options": [
+    "108",
+    "77",
+    "81",
+    "93"
+   ],
+   "answer": 0,
+   "source": "JKSSB Wildlife Guard 2026, question 12"
+  },
+  {
+   "n": 22,
+   "section": "Basic Mathematics",
+   "topic": "Time, Speed and Distance",
+   "text": "A person covered 42 kilometers in 5 hours, using both walking and cycling. Walking speed was 6 km/h, and cycling speed was 10 km/h. What distance did they cover by walking?",
+   "options": [
+    "12 km",
+    "1.2 km",
+    "37 km",
+    "3.9 km"
+   ],
+   "answer": 0,
+   "source": "JKSSB Wildlife Guard 2026, question 13"
+  },
+  {
+   "n": 23,
+   "section": "Basic Mathematics",
+   "topic": "Percentage",
+   "text": "The monthly income of a person was Rs. 13500/- and his monthly expenditure was Rs. 9000/-. Next year, his income increased by 14% and his expenditure by 7%. Find the percentage increase in his savings.",
+   "options": [
+    "38%",
+    "28%",
+    "32%",
+    "45%"
+   ],
+   "answer": 1,
+   "source": "JKP Constable 2024, question 70"
+  },
+  {
+   "n": 24,
+   "section": "Basic Mathematics",
+   "topic": "Arithmetic and Word Problems",
+   "text": "Determine the number of months required to get Rs. 25.5 as simple interest on Rs. 850 at 3.6% per annum.",
+   "options": [
+    "10 months",
+    "9 months",
+    "8 months",
+    "7 months"
+   ],
+   "answer": 0,
+   "source": "JKP Constable Telecom 2024, question 41"
+  },
+  {
+   "n": 25,
+   "section": "Basic Reasoning",
+   "topic": "Number and Letter Series",
+   "text": "What number should come next in the following series?\n10, 11, 15, 24, 40, ?",
+   "options": [
+    "65",
+    "60",
+    "55",
+    "50"
+   ],
+   "answer": 0,
+   "source": "JKSSB Wildlife Guard 2026, question 48"
+  },
+  {
+   "n": 26,
+   "section": "Basic Reasoning",
+   "topic": "Blood Relations and Direction Sense",
+   "text": "A man starts from point A, walks 20 km East to reach point B. He then turns North and walks 15 km to reach point C. Next, he turns West and walks 8 km to reach point D. Finally, he turns South and walks 15 km to reach point E. What is the distance and direction of point E from point A?",
+   "options": [
+    "3 km East",
+    "12 km South",
+    "3 km North",
+    "12 km East"
+   ],
+   "answer": 3,
+   "source": "JKSSB Wildlife Guard 2026, question 29"
+  },
+  {
+   "n": 27,
+   "section": "Basic Reasoning",
+   "topic": "Number and Letter Series",
+   "text": "Find the missing letters in the following sequence in the correct order\nabca_bcaab_ca_bbc_",
+   "options": [
+    "ccaa",
+    "abac",
+    "abba",
+    "bbaa"
+   ],
+   "answer": 1,
+   "source": "JKP Constable Telecom 2024, question 43"
+  },
+  {
+   "n": 28,
+   "section": "Basic Reasoning",
+   "topic": "Number and Letter Series",
+   "text": "Select the number from among the given options that can replace the question mark (?) in the following series.\n28, 32, 41, 57, ?",
+   "options": [
+    "28",
+    "82",
+    "156",
+    "981"
+   ],
+   "answer": 1,
+   "source": "JKSSB Wildlife Guard 2026, question 32"
+  },
+  {
+   "n": 29,
+   "section": "Basic Reasoning",
+   "topic": "Logical and Analytical Reasoning",
+   "text": "For the Assertion (A) and Reason (R) below, choose the correct alternative\nAssertion (A): Simla is colder than Delhi.\nReason (R) : Simla is at a higher altitude as compared to Delhi.",
+   "options": [
+    "Both A and R are true and R is the correct explanation of A.",
+    "Both A and R are true but R is NOT the correct explanation of A.",
+    "A is true but R is false.",
+    "A is false but R is true."
+   ],
+   "answer": 0,
+   "source": "JKP Constable Telecom 2024, question 48"
+  },
+  {
+   "n": 30,
+   "section": "Basic Reasoning",
+   "topic": "Number and Letter Series",
+   "text": "Complete the series 13, 15, 19, 25, 33, ___",
+   "options": [
+    "39",
+    "41",
+    "43",
+    "37"
+   ],
+   "answer": 2,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 101"
+  },
+  {
+   "n": 31,
+   "section": "Basic Reasoning",
+   "topic": "Logical and Analytical Reasoning",
+   "text": "Correct the following equations by interchanging the two signs\n9² × 5² + (6² − 4) + 8= 208",
+   "options": [
+    "+ −",
+    "+ ×",
+    "− ×",
+    "+ +"
+   ],
+   "answer": 2,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 113"
+  },
+  {
+   "n": 32,
+   "section": "Basic Reasoning",
+   "topic": "Logical and Analytical Reasoning",
+   "text": "Given below are two premises (1 and 2). Four conclusions are drawn from them. Select the code that states validly drawn conclusion(s) (taking the premises individually or jointly).\nPremises:\n1) Most of the dancers are physically fit.\n2) Most of the singers are dancers.\nConclusions:\n(I) Most of the singers are physically fit.\n(II) Most of the dancers are singers.\n(III) Most of the physically fit persons are dancers.\n(IV) Most of the physically fit persons are singers.\nCodes:",
+   "options": [
+    "(I) and (II)",
+    "(II) and (III)",
+    "(III) and (IV)",
+    "(IV) and (I)"
+   ],
+   "answer": 1,
+   "source": "JKP Constable Photographer 2024, question 57"
+  },
+  {
+   "n": 33,
+   "section": "Basic Reasoning",
+   "topic": "Blood Relations and Direction Sense",
+   "text": "A bird travels: 40 km north, then 50 km east, then 110 km north, and finally 50 km west. What is the bird's final position relative to its starting point?",
+   "options": [
+    "50 km South",
+    "150 km North",
+    "50 km East",
+    "120 South"
+   ],
+   "answer": 1,
+   "source": "JKSSB Wildlife Guard 2026, question 26"
+  },
+  {
+   "n": 34,
+   "section": "Basic Reasoning",
+   "topic": "Logical and Analytical Reasoning",
+   "text": "Select the correct set of symbols that will fit in the given equation.\n16  7  8  24  6 = 108",
+   "options": [
+    "- + × ÷",
+    "+ ÷ × -",
+    "× - + ÷",
+    "× - ÷ +"
+   ],
+   "answer": 2,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 105"
+  },
+  {
+   "n": 35,
+   "section": "Basic Reasoning",
+   "topic": "Coding-decoding",
+   "text": "In a certain code FIRE is coded as DGPC. What will be the last letter of the coded word for SHOT.",
+   "options": [
+    "Q",
+    "R",
+    "S",
+    "T"
+   ],
+   "answer": 1,
+   "source": "JKSSB Wildlife Guard 2026, question 33"
+  },
+  {
+   "n": 36,
+   "section": "Basic Reasoning",
+   "topic": "Blood Relations and Direction Sense",
+   "text": "I walk 30 metres in North-West direction from my house and then 30 metres in South-West direction. After this I walk 30 metres in South-East direction. Now, I turn to my house, in what direction am I going?",
+   "options": [
+    "North-East",
+    "North-West",
+    "South-East",
+    "South-West"
+   ],
+   "answer": 0,
+   "source": "JKSSB Wildlife Guard 2026, question 50"
+  },
+  {
+   "n": 37,
+   "section": "Basic Reasoning",
+   "topic": "Logical and Analytical Reasoning",
+   "text": "Sidharth ranks twenty-fifth from the bottom and ninth from the top in a class. How many students are there in the class?",
+   "options": [
+    "34",
+    "35",
+    "33",
+    "32"
+   ],
+   "answer": 2,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 111"
+  },
+  {
+   "n": 38,
+   "section": "Basic Reasoning",
+   "topic": "Number and Letter Series",
+   "text": "Complete the series: 182, 210, 240, 272 _____________.",
+   "options": [
+    "304",
+    "302",
+    "306",
+    "300"
+   ],
+   "answer": 2,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 119"
+  },
+  {
+   "n": 39,
+   "section": "Basic Reasoning",
+   "topic": "Blood Relations and Direction Sense",
+   "text": "A girl is facing South. She turns 90° in the clock-wise direction and then another 45° in the same direction and then 270° in the anti-clockwise direction. Which direction is she facing now?",
+   "options": [
+    "South East",
+    "North East",
+    "West North",
+    "West South"
+   ],
+   "answer": 1,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 115"
+  },
+  {
+   "n": 40,
+   "section": "Basic Reasoning",
+   "topic": "Logical and Analytical Reasoning",
+   "text": "In a certain code language, BOARD is written as EQBNC. How will be the word CLIMB be written in that language?",
+   "options": [
+    "CLJKD",
+    "DKJLF",
+    "DNHMB",
+    "FNJRO"
+   ],
+   "answer": 0,
+   "source": "JKP Constable Photographer 2024, question 58"
+  },
+  {
+   "n": 41,
+   "section": "Basic Reasoning",
+   "topic": "Coding-decoding",
+   "text": "In a certain code language, 'MOHAN' is coded as 39-45-24-3-42 and 'KABIR' is coded as 33-3-6-27-54. How will 'RAGHU' be coded in that language?",
+   "options": [
+    "54-2-21-16-42",
+    "36-2-14-24-42",
+    "54-3-21-24-63",
+    "36-3-14-16-63"
+   ],
+   "answer": 2,
+   "source": "JKSSB Wildlife Guard 2026, question 40"
+  },
+  {
+   "n": 42,
+   "section": "Basic Reasoning",
+   "topic": "Blood Relations and Direction Sense",
+   "text": "A is the mother of B. B is the sister of C. C is married to D. E is the son of D. How is A related to E?",
+   "options": [
+    "Sister",
+    "Grandmother",
+    "Daughter",
+    "Mother"
+   ],
+   "answer": 1,
+   "source": "JKSSB Wildlife Guard 2026, question 44"
+  },
+  {
+   "n": 43,
+   "section": "Basic Reasoning",
+   "topic": "Blood Relations and Direction Sense",
+   "text": "Pointing to a man in the photograph, a woman said, “He is the only grandson of my father's father-in-law and my mother is the only child of my grandfather.” Then How this man related to that woman.",
+   "options": [
+    "Brother",
+    "Father",
+    "Cousin",
+    "Son in law"
+   ],
+   "answer": 0,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 116"
+  },
+  {
+   "n": 44,
+   "section": "Basic Reasoning",
+   "topic": "Logical and Analytical Reasoning",
+   "text": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.\nStatements: All dogs are mammals. No mammal is a reptile. All snakes are reptiles.\nConclusions: I. No dog is a snake. II. Some snakes are not mammals. III. Some dogs may be snakes.",
+   "options": [
+    "Only Conclusion I follows",
+    "Only Conclusion I and II follows",
+    "Only Conclusion II and III follows",
+    "Neither Conclusion I, II nor III follows"
+   ],
+   "answer": 1,
+   "source": "JKSSB Wildlife Guard 2026, question 39"
+  },
+  {
+   "n": 45,
+   "section": "Basic Reasoning",
+   "topic": "Number and Letter Series",
+   "text": "F2, —, D8, C16, B32 What number should fill the blank?",
+   "options": [
+    "A16",
+    "G4",
+    "E4",
+    "E3"
+   ],
+   "answer": 2,
+   "source": "JKP Constable Photographer 2024, question 56"
+  },
+  {
+   "n": 46,
+   "section": "Basic Reasoning",
+   "topic": "Logical and Analytical Reasoning",
+   "text": "Identify the diagram that best represents the relationship among the class given below.\nWomen, Cricketer, Singer",
+   "options": [
+    "Figure A",
+    "Figure B",
+    "Figure C",
+    "Figure D"
+   ],
+   "answer": 0,
+   "optionFigures": [
+    "/practice/jkssb-si-finance-2024/q107_A.png",
+    "/practice/jkssb-si-finance-2024/q107_B.png",
+    "/practice/jkssb-si-finance-2024/q107_C.png",
+    "/practice/jkssb-si-finance-2024/q107_D.png"
+   ],
+   "figureNote": "Four Venn diagram options cropped individually into q107_A.png (three mutually intersecting circles), q107_B.png (two concentric circles intersected by a third circle), q107_C.png (three concentric circles), and q107_D.png (three circles intersecting in a linear chain).",
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 107"
+  },
+  {
+   "n": 47,
+   "section": "Basic Reasoning",
+   "topic": "Number and Letter Series",
+   "text": "Refer to the following letter, number, and symbol series and answer the question.\n(Left) Q $ 7 & F # 6 T 8 N ! H 3 @ K T * 9 ? % V 4 6 (Right)\nHow many such symbols are there of which is immediately preceded by a letter and immediately followed by a number?",
+   "options": [
+    "5",
+    "3",
+    "2",
+    "4"
+   ],
+   "answer": 1,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 112"
+  },
+  {
+   "n": 48,
+   "section": "Basic Reasoning",
+   "topic": "Logical and Analytical Reasoning",
+   "text": "Archaeologist: Archaeology :: Ornithologist: _____________",
+   "options": [
+    "Aquatic",
+    "Bird",
+    "Horse",
+    "Mediators"
+   ],
+   "answer": 1,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 120"
+  },
+  {
+   "n": 49,
+   "section": "Basic English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Fill in the blanks with the most appropriate option.\nMaking pies and cakes _______ Mrs. Reddy's specialty.",
+   "options": [
+    "has",
+    "are",
+    "had",
+    "is"
+   ],
+   "answer": 3,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 20"
+  },
+  {
+   "n": 50,
+   "section": "Basic English",
+   "topic": "Synonyms and Antonyms",
+   "text": "Pick the right meaning of the given idioms or phrases.\nLong for",
+   "options": [
+    "Desire",
+    "Long",
+    "Far",
+    "Age"
+   ],
+   "answer": 0,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 8"
+  },
+  {
+   "n": 51,
+   "section": "Basic English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Which form of verb is used in the sentence below?\nThe apparatus functioned as it was originally designed to do, but only after repeated trials.",
+   "options": [
+    "Transitive Verb",
+    "Intransitive Verb",
+    "Linking Verb",
+    "Auxiliary Verb"
+   ],
+   "answer": 1,
+   "source": "JKSSB Wildlife Guard 2026, question 66"
+  },
+  {
+   "n": 52,
+   "section": "Basic English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Select the most appropriate option to fill in the blank.\nThe sky is quite overcast. We’re _____ to have rain today.",
+   "options": [
+    "likely",
+    "mostly",
+    "surely",
+    "certainly"
+   ],
+   "answer": 0,
+   "source": "JKP Constable Telecom 2024, question 14"
+  },
+  {
+   "n": 53,
+   "section": "Basic English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Identify the sentence with correct punctuation marks.",
+   "options": [
+    "Are you coming to the party? he asked, raising an eyebrow.",
+    "“Are you coming to the party?” he asked, raising an eyebrow.",
+    "“Are you coming to the party” he asked; raising an eyebrow.",
+    "Are you coming to the party? he asked raising an eyebrow."
+   ],
+   "answer": 1,
+   "source": "JKP Constable 2024, question 13"
+  },
+  {
+   "n": 54,
+   "section": "Basic English",
+   "topic": "Spelling and Vocabulary",
+   "text": "Select the word which means the same as the group of words given.\nTo express in an unclear way",
+   "options": [
+    "eloquent",
+    "garbled",
+    "lucid",
+    "Intelligible"
+   ],
+   "answer": 1,
+   "source": "JKP Constable Telecom 2024, question 13"
+  },
+  {
+   "n": 55,
+   "section": "Basic English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Select the correct spelling of the word meaning\n\"A person who talks through his or her hat.\"",
+   "options": [
+    "Perpilocutionist",
+    "Perorationalist",
+    "Perlocutionist",
+    "Prelocutionist"
+   ],
+   "answer": 0,
+   "source": "JKSSB Wildlife Guard 2026, question 70"
+  },
+  {
+   "n": 56,
+   "section": "Basic English",
+   "topic": "Articles and Determiners",
+   "text": "Fill in the blank using suitable articles. When no article is required, select no article among the given options.\nI work at — company in New York. _____ company is called Global Tech Solutions.",
+   "options": [
+    "a, the",
+    "the, the",
+    "a, No article",
+    "No article, the"
+   ],
+   "answer": 0,
+   "source": "JKP Constable 2024, question 2"
+  },
+  {
+   "n": 57,
+   "section": "Basic English",
+   "topic": "Spelling and Vocabulary",
+   "text": "Out of the four alternatives, choose the one which can be substituted for the given words/ sentence.\nProhibited by law or treaty from being imported or exported",
+   "options": [
+    "contraband",
+    "smuggled",
+    "counterfeit",
+    "forged"
+   ],
+   "answer": 0,
+   "note": "Answer changed in JKSSB's final answer key.",
+   "source": "JKP Constable Telecom 2024, question 3"
+  },
+  {
+   "n": 58,
+   "section": "Basic English",
+   "topic": "Synonyms and Antonyms",
+   "text": "Match the word with its synonym.\nWords | Synonyms\ni. Ricochet | a. Carom\nii. Melancholy | b. Heart-rending\niii. Poignant | c. Dejected\niv. Subterfuge | d. Ploy\nChoose the correct match:",
+   "options": [
+    "i-a, ii-b, iii-c, iv-d",
+    "i-b, ii-a, iii-c, iv-d",
+    "i-b, ii-c, iii-a, iv-d",
+    "i-a, ii-c, iii-b, iv-d"
+   ],
+   "answer": 3,
+   "source": "JKSSB Wildlife Guard 2026, question 72"
+  },
+  {
+   "n": 59,
+   "section": "Basic English",
+   "topic": "Idioms, Phrases and One-word Substitution",
+   "text": "Choose the alternative which best expresses the meaning of the Idiom/ Phrase.\nTo [u]let off steam[/u], my friend started murmuring.",
+   "options": [
+    "to release his tension",
+    "to show his anger",
+    "to show his approval",
+    "to show his displeasure"
+   ],
+   "answer": 0,
+   "note": "Answer changed in JKSSB's final answer key.",
+   "source": "JKP Constable Telecom 2024, question 11"
+  },
+  {
+   "n": 60,
+   "section": "Basic English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Pick out the independent clause in the below sentence.\nYou need to complete your homework and then you can watch your favorite show.",
+   "options": [
+    "you need to complete your homework",
+    "then you can watch your favorite show",
+    "you can watch your favorite show",
+    "Both A and C"
+   ],
+   "answer": 3,
+   "source": "JKP Constable 2024, question 4"
+  },
+  {
+   "n": 61,
+   "section": "Basic English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Which of the following sentence has a possessive pronoun?",
+   "options": [
+    "The team members frequently encourage each other during practice",
+    "There was a period when I experienced great joy.",
+    "That cat in the yard belongs to her.",
+    "I will be returning home this evening."
+   ],
+   "answer": 2,
+   "source": "JKP Constable 2024, question 5"
+  },
+  {
+   "n": 62,
+   "section": "Basic English",
+   "topic": "Synonyms and Antonyms",
+   "text": "In the following sentences, a word or phrase is written in bold. For each bold part, four words/phrases are listed below each sentence. Choose the word nearest in meaning to the bold part.\nThe early monsoon has brought [b]respite[/b] to the people.",
+   "options": [
+    "Despite",
+    "Inspite of",
+    "Interval of relief",
+    "Rest"
+   ],
+   "answer": 2,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 1"
+  },
+  {
+   "n": 63,
+   "section": "Basic English",
+   "topic": "Idioms, Phrases and One-word Substitution",
+   "text": "Fill in the blank with a suitable phrasal verb in the sentence below.\nShe was feeling unwell, but after some rest, she managed to_________.",
+   "options": [
+    "come around",
+    "give up",
+    "put off",
+    "run out"
+   ],
+   "answer": 0,
+   "source": "JKP Constable Photographer 2024, question 15"
+  },
+  {
+   "n": 64,
+   "section": "Basic English",
+   "topic": "Spelling and Vocabulary",
+   "text": "Choose the correct homophone to complete the sentence.\nThe artist mixed various colors to achieve the perfect — for her painting.",
+   "options": [
+    "Hew",
+    "Heu",
+    "Hue",
+    "Hewe"
+   ],
+   "answer": 2,
+   "source": "JKP Constable 2024, question 7"
+  },
+  {
+   "n": 65,
+   "section": "Basic English",
+   "topic": "Active and Passive Voice",
+   "text": "Choose the correct active/passive voice form the four alternatives of the following sentences.\nThe waiter filled the glasses with water.",
+   "options": [
+    "The glasses filled with water by the waiter",
+    "The glasses were filled with water by the waiter",
+    "The waiter was filled the glasses with water",
+    "The water were filled in the glasses by waiter"
+   ],
+   "answer": 1,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 11"
+  },
+  {
+   "n": 66,
+   "section": "Basic English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "What is the type of pronouns of underlined words in the below sentence.\n“Did [u]you[/u] do it [u]yourself[/u] ?”",
+   "options": [
+    "Personal pronoun, Reflexive pronoun",
+    "Personal pronoun, Personal pronoun",
+    "Interrogative pronoun, Reflexive Pronoun",
+    "Interrogative pronoun, Demonstrative pronoun"
+   ],
+   "answer": 0,
+   "source": "JKP Constable 2024, question 6"
+  },
+  {
+   "n": 67,
+   "section": "Basic English",
+   "topic": "Active and Passive Voice",
+   "text": "Choose the correct active/passive voice form the four alternatives of the following sentences.\nWho asked you to draft the letter?",
+   "options": [
+    "By the who you are asked to draft this letter?",
+    "By who have you been asked to draft this letter?",
+    "By whom were you asked to draft this letter?",
+    "By whom you were asked to draft this letter?"
+   ],
+   "answer": 2,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 14"
+  },
+  {
+   "n": 68,
+   "section": "Basic English",
+   "topic": "Synonyms and Antonyms",
+   "text": "Select the Synonyms of the word:\nQuibble",
+   "options": [
+    "Acquiesce",
+    "Prevaricate",
+    "Concur",
+    "Reconciliation"
+   ],
+   "answer": 1,
+   "source": "JKP Constable 2024, question 14"
+  },
+  {
+   "n": 69,
+   "section": "Basic English",
+   "topic": "Sentence Rearrangement",
+   "text": "Given below are four jumbled sentences. Out of the given options pick the one that gives their correct order.\nP: Most of them are in jail because of their circumstances.\nQ : Not all prisoners are hardcore criminals.\nR : So, they deserve a chance to rehabilitate themselves.\nS : Therefore, learning a trade would help them reintegrate with society.",
+   "options": [
+    "QPRS",
+    "PQRS",
+    "SRQP",
+    "QSRP"
+   ],
+   "answer": 0,
+   "note": "Answer changed in JKSSB's final answer key.",
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 15"
+  },
+  {
+   "n": 70,
+   "section": "Basic English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Find out which part of a sentence has an error.\nAfter knowing truth, (a)/ they took the right decision (b)/ in the matter. (c)/ No error (d)",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": 0,
+   "source": "JKP Constable Telecom 2024, question 2"
+  },
+  {
+   "n": 71,
+   "section": "Basic English",
+   "topic": "Articles and Determiners",
+   "text": "Fill in the blank using suitable articles. When no article is required, select no article among the given options.\nJohn decided to enroll in _____ MBA program at _____ University to enhance his business skills.",
+   "options": [
+    "an, the",
+    "No article, the",
+    "an, a",
+    "No article, a"
+   ],
+   "answer": 2,
+   "source": "JKP Constable 2024, question 1"
+  },
+  {
+   "n": 72,
+   "section": "Basic English",
+   "topic": "Spelling and Vocabulary",
+   "text": "Choose the correct homophone to complete the sentence.\nThe _____ predicted a future where a great heat would ____the land, leaving it dry and ___.",
+   "options": [
+    "sear, seer, sere",
+    "seer, sear, sere",
+    "sere, sear, seer",
+    "seer, sere, sear"
+   ],
+   "answer": 1,
+   "source": "JKP Constable Photographer 2024, question 5"
+  },
+  {
+   "n": 73,
+   "section": "General Awareness and Science",
+   "topic": "Biology, Health and General Science",
+   "text": "Which of the following is mismatched?",
+   "options": [
+    "Vitamin A - Xerophthalmia",
+    "Vitamin D - Rickets",
+    "Vitamin K - Beriberi",
+    "Vitamin C -Scurvy"
+   ],
+   "answer": 2,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 89"
+  },
+  {
+   "n": 74,
+   "section": "General Awareness and Science",
+   "topic": "History and Culture of J&K",
+   "text": "Match the following:\nColumn - I | Column - II\ni) Founder of Dogra Dynasty | 1) 1846\nii) Last ruler of Dev Dynasty | 2) 1632\niii) Chashme Sahi garden was build | 3) Jit Singh\niv) Year of Treaty of Lahore | 4) Gulab Singh\nChoose the correct answer",
+   "options": [
+    "i-4, ii-3, iii-1, iv-2",
+    "i-4, ii-3, iii-2, iv-1",
+    "i-3, ii-4, iii-2, iv-1",
+    "i-3, ii-4, iii-1, iv-2"
+   ],
+   "answer": 1,
+   "source": "JKP Constable Photographer 2024, question 49"
+  },
+  {
+   "n": 75,
+   "section": "General Awareness and Science",
+   "topic": "Physics",
+   "text": "Which of these physical properties will be conserved due to Newton's Third Law of Motion?",
+   "options": [
+    "Momentum",
+    "Angular Momentum",
+    "Acceleration",
+    "Force exerted"
+   ],
+   "answer": 0,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 95"
+  },
+  {
+   "n": 76,
+   "section": "General Awareness and Science",
+   "topic": "Physics",
+   "text": "Which one of the following optical phenomena supports that the light is a transverse wave?",
+   "options": [
+    "Refraction",
+    "Diffraction",
+    "Polarization",
+    "Fluorescence"
+   ],
+   "answer": 2,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 97"
+  },
+  {
+   "n": 77,
+   "section": "General Awareness and Science",
+   "topic": "Geography and Economy of J&K",
+   "text": "Consider the following statements about Manasbal Lake:\nI. It is the deepest freshwater lake, located in the Poonch district of the Jammu and Kashmir.\nII. The large growth of lotus (Nelumbo nucifera) at the periphery of the lake (blooms during July and August) adds to the beauty of the clear waters of the lake.\nIII. It is a good site for aquatic birds and birdwatching and has the sobriquet of \"supreme gem of all Kashmir Lakes\"\nWhich of the above statements are INCORRECT?",
+   "options": [
+    "I only",
+    "III only",
+    "I and III only",
+    "None of the above"
+   ],
+   "answer": 0,
+   "source": "JKSSB Wildlife Guard 2026, question 93"
+  },
+  {
+   "n": 78,
+   "section": "General Awareness and Science",
+   "topic": "Physics",
+   "text": "The property of a medium necessary for wave propagation is its:",
+   "options": [
+    "Inertia",
+    "Elasticity",
+    "Low resistance",
+    "All of the above"
+   ],
+   "answer": 3,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 83"
+  },
+  {
+   "n": 79,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "With reference to India-Myanmar Border, consider the following statements:\n1. It was demarcated by the British Government in India in 1826.\n2. It extends along the States of Meghalaya, Assam and Tripura.\n3. The Free Movement Regime enables tribes along the border to travel up to 16 km inside the neighbouring country without a visa.\nWhich of the statements given above are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": 2,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 79"
+  },
+  {
+   "n": 80,
+   "section": "General Awareness and Science",
+   "topic": "History and Culture of J&K",
+   "text": "Jammu and Kashmir Rifles is",
+   "options": [
+    "Infantry regiment of the Indian Army",
+    "A battalion of the Rashtriya Rifles",
+    "The name of the armed police of Jammu and Kashmir",
+    "A parliamentary force under the Ministry of Home Affairs"
+   ],
+   "answer": 0,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 35"
+  },
+  {
+   "n": 81,
+   "section": "General Awareness and Science",
+   "topic": "Indian History",
+   "text": "Match List-I (Organization) with List-II (Founder) and select the correct answer:\nOrganisation | Founders\ni. Tattvabodhini Sabha | a. Raja Ram Mohan Roy\nii. Prarthana Samaj | b. Debendranath Tagore\niii. Satyashodhak Samaj | c. Jyotiba Phule\niv. Atmiya Sabha | d. Atmaram Pandurang",
+   "options": [
+    "i-b, ii-a, iii-c, iv-d",
+    "i-a, ii-b, iii-c, iv-d",
+    "i-b, ii-d, iii-c, iv-a",
+    "i-a, ii-d, iii-c, iv-b"
+   ],
+   "answer": 2,
+   "source": "JKSSB Wildlife Guard 2026, question 81"
+  },
+  {
+   "n": 82,
+   "section": "General Awareness and Science",
+   "topic": "Indian History",
+   "text": "Which of the following statements about Ajanta Caves is/are correct?\n1. Ajanta caves are series of rock-cut caves on Waghora River near Aurangabad in Maharashtra\n2. These caves are located in the Sahyadri ranges on Eastern Ghats.\n3. There are a total 32 caves in Ajanta of which 6 were used as prayer halls while 26 were used as residential caves.\n4. Ajanta Caves are crescent shapes in the form of a gigantic horseshoe, with paintings themed around Buddhism.\nChoose the correct answer:",
+   "options": [
+    "1 and 4",
+    "1, 2 and 4",
+    "2, 3 and 4",
+    "1, 2, 3 and 4"
+   ],
+   "answer": 0,
+   "source": "JKP Constable Photographer 2024, question 21"
+  },
+  {
+   "n": 83,
+   "section": "General Awareness and Science",
+   "topic": "Environment and Ecology",
+   "text": "A researcher is studying the varying concentrations of \"Curcumin\" in Curcuma longa (Turmeric) plants growing across different altitudes in the Shivalik hills. This is an assessment of:",
+   "options": [
+    "Species diversity",
+    "Genetic Diversity",
+    "Ecosystem Diversity",
+    "Global Diversity"
+   ],
+   "answer": 1,
+   "source": "JKSSB Wildlife Guard 2026, question 107"
+  },
+  {
+   "n": 84,
+   "section": "General Awareness and Science",
+   "topic": "Chemistry",
+   "text": "The neutral atoms of all of the isotopes of the same element have",
+   "options": [
+    "Different numbers of protons.",
+    "Equal numbers of neutrons.",
+    "The same number of electrons.",
+    "The same mass numbers."
+   ],
+   "answer": 2,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 96"
+  },
+  {
+   "n": 85,
+   "section": "General Awareness and Science",
+   "topic": "Environment and Ecology",
+   "text": "Match the following List-I (sacred Groves) with List-II (states)\nSacred Groves | States\ni. Law Lyngdoh | a. Meghalaya\nii. Sarpa Kavu | b. Kerala\niii. Devban | c. Himachal Pradesh\niv. Gumpa Forest | d. Arunachal Pradesh\nChoose the correct match:",
+   "options": [
+    "i-b, ii-a, iii-d, iv-c",
+    "i-d, ii-b, iii-c, iv-a",
+    "i-a, ii-d, iii-c, iv-b",
+    "i-a, ii-b, iii-c, iv-d"
+   ],
+   "answer": 3,
+   "source": "JKSSB Wildlife Guard 2026, question 101"
+  },
+  {
+   "n": 86,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "Match the following Dams to the rivers on which it is situated:\nDam | River\n1. Sardar Sarovar | i. Mahanadi\n2. Hirakud | ii. Periyar\n3. Bhakra Nangal | iii. Narmada\n4. Idukki | iv. Sutlej\nWhich of the pairs given above is/are correctly matched?",
+   "options": [
+    "1-iii, 2-i, 3-iv, 4-ii",
+    "1-iii, 2-i, 3-ii, 4-iv",
+    "1-i, 2-iii, 3-ii, 4-iv",
+    "1-i, 2-iii, 3-iv, 4-ii"
+   ],
+   "answer": 0,
+   "source": "JKP Constable Telecom 2024, question 28"
+  },
+  {
+   "n": 87,
+   "section": "General Awareness and Science",
+   "topic": "Indian Polity and Economy",
+   "text": "Market in which currencies buy and sell and their prices settle on is called the",
+   "options": [
+    "International bond market",
+    "International capital market",
+    "Foreign exchange market",
+    "Eurocurrency market"
+   ],
+   "answer": 2,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 49"
+  },
+  {
+   "n": 88,
+   "section": "General Awareness and Science",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Which city is known as 'Electronic City of India'?",
+   "options": [
+    "Mumbai",
+    "Hyderabad",
+    "Delhi",
+    "Bangalore"
+   ],
+   "answer": 3,
+   "source": "JKP Constable 2024, question 32"
+  },
+  {
+   "n": 89,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "Who was the first Indian to receive the Nobel Prize?",
+   "options": [
+    "Mother Teresa",
+    "C. V. Raman",
+    "Rabindranath Tagore",
+    "Sarojini Naidu"
+   ],
+   "answer": 2,
+   "source": "JKP Constable 2024, question 38"
+  },
+  {
+   "n": 90,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "Which of the following rivers is known as ‘Vridha Ganga’?",
+   "options": [
+    "Godavari",
+    "Krishna",
+    "Mahanadi",
+    "Cauvery"
+   ],
+   "answer": 0,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 48"
+  },
+  {
+   "n": 91,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "The Services team defeated which state in the finals to become the champion of the 79th National Football Championship for the Santosh Trophy 2025-26?",
+   "options": [
+    "Kerala",
+    "Maharashtra",
+    "Assam",
+    "Karnataka"
+   ],
+   "answer": 0,
+   "source": "JKSSB Wildlife Guard 2026, question 77"
+  },
+  {
+   "n": 92,
+   "section": "General Awareness and Science",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Who is often considered the \"Father of Indian Cinema\"?",
+   "options": [
+    "Satyajit Ray",
+    "Raj Kapoor",
+    "Dadasaheb Phalke",
+    "Bimal Roy"
+   ],
+   "answer": 2,
+   "source": "JKP Constable 2024, question 39"
+  },
+  {
+   "n": 93,
+   "section": "General Awareness and Science",
+   "topic": "History and Culture of J&K",
+   "text": "King Harsha belongs to which dynasty of Kashmir?",
+   "options": [
+    "Lohara",
+    "Utpal",
+    "Karkot",
+    "Chandella"
+   ],
+   "answer": 0,
+   "source": "JKP Constable Telecom 2024, question 20"
+  },
+  {
+   "n": 94,
+   "section": "General Awareness and Science",
+   "topic": "Environment and Ecology",
+   "text": "A species whose presence or absence significantly has a disproportionately large impact on the structure and function of an entire community is known as a:",
+   "options": [
+    "Pioneer Species",
+    "Indicator Species",
+    "Keystone Species",
+    "Endemic Species"
+   ],
+   "answer": 2,
+   "source": "JKSSB Wildlife Guard 2026, question 108"
+  },
+  {
+   "n": 95,
+   "section": "General Awareness and Science",
+   "topic": "History and Culture of J&K",
+   "text": "_______ is also known as Koh-e-Maran lies on the west of Dal Lake in Srinagar.",
+   "options": [
+    "Golcha Fort",
+    "Golconda Fort",
+    "Hari Parbat Fort",
+    "Tulip Fort"
+   ],
+   "answer": 2,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 33"
+  },
+  {
+   "n": 96,
+   "section": "General Awareness and Science",
+   "topic": "History and Culture of J&K",
+   "text": "Consider the following statements:\nAssertion (A): Rajatarangini presents a written account of the history of Jammu.\nReason (R): Historians seek lot of relevant information from Rajatarangini as it is a valuable source of information on the history of Kashmir.",
+   "options": [
+    "A is true but R is false",
+    "A is false but R is true",
+    "Both A and R are true and R is the correct explanation of A",
+    "Both A and R are true but R is not the correct explanation of A"
+   ],
+   "answer": 1,
+   "officialKey": 2,
+   "source": "JKP Constable Photographer 2024, question 50"
+  },
+  {
+   "n": 97,
+   "section": "General Awareness and Science",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Bodo language is spoken mainly in which state of India?",
+   "options": [
+    "Assam",
+    "Jharkhand",
+    "Himachal Pradesh",
+    "Karnataka"
+   ],
+   "answer": 0,
+   "source": "JKP Constable 2024, question 33"
+  },
+  {
+   "n": 98,
+   "section": "General Awareness and Science",
+   "topic": "Physics",
+   "text": "In the context of physics, why do we use a Convex Mirror as a 'Rear-view mirror in vehicles?\nI. It always forms an erect and diminished image.\nII. It has a wider field of view as it is curved outwards.\nIII. It forms a real image of the objects behind.\nChoose the correct option:",
+   "options": [
+    "II only",
+    "I and II only",
+    "I and III only",
+    "I, II and III"
+   ],
+   "answer": 1,
+   "source": "JKSSB Wildlife Guard 2026, question 86"
+  },
+  {
+   "n": 99,
+   "section": "General Awareness and Science",
+   "topic": "Static GK and Miscellaneous",
+   "text": "The first newspaper published in India was",
+   "options": [
+    "The Hindu",
+    "The Amrita Bazar Patrika",
+    "The Bengal Gazette",
+    "The Times of India"
+   ],
+   "answer": 2,
+   "source": "JKP Constable 2024, question 30"
+  },
+  {
+   "n": 100,
+   "section": "General Awareness and Science",
+   "topic": "Geography and Economy of J&K",
+   "text": "Arrange the following mountain ranges from north to south order:\n1. Pirpanjal\n2. Zaskar\n3. Dholadhar\n4. Ladakh",
+   "options": [
+    "1 ,2, 3, 4",
+    "4, 3, 2, 1",
+    "4, 2, 1, 3",
+    "1, 4, 3, 2"
+   ],
+   "answer": 2,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 23"
+  },
+  {
+   "n": 101,
+   "section": "General Awareness and Science",
+   "topic": "Static GK and Miscellaneous",
+   "text": "The Indian to beat the computers in mathematical wizardry is",
+   "options": [
+    "Ramanujam",
+    "Rina Panigrahi",
+    "Raja Ramanna",
+    "Shakuntala Devi"
+   ],
+   "answer": 3,
+   "source": "JKP Constable 2024, question 29"
+  },
+  {
+   "n": 102,
+   "section": "General Awareness and Science",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Government strategy regarding exporters and importers is called",
+   "options": [
+    "Commercial policy",
+    "Monetary policy",
+    "Fiscal policy",
+    "Finance policy"
+   ],
+   "answer": 0,
+   "source": "JKP Constable 2024, question 50"
+  },
+  {
+   "n": 103,
+   "section": "General Awareness and Science",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Match the following Countries to its currency.\n1. Russia | i. Peso\n2. Chile | ii. Kyat\n3. Georgia | iii. Ruble\n4. Myanmar | iv. Lari\nWhich of the pairs given above is/are correctly matched?",
+   "options": [
+    "1-iii, 2-i, 3-iv, 4-ii",
+    "1-iii, 2-i, 3-ii, 4-iv",
+    "1-i, 2-iii, 3-iv, 4-ii",
+    "1-i, 2-iii, 3-ii, 4-iv"
+   ],
+   "answer": 0,
+   "source": "JKP Constable Telecom 2024, question 26"
+  },
+  {
+   "n": 104,
+   "section": "General Awareness and Science",
+   "topic": "Indian Polity and Economy",
+   "text": "The 73ʳᵈ Constitutional Amendment Act of India 1992 provides for a _______ tier system of Panchayati Raj in each state.",
+   "options": [
+    "Three (03)",
+    "Five (05)",
+    "Seven (07)",
+    "One (01)"
+   ],
+   "answer": 0,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 27"
+  },
+  {
+   "n": 105,
+   "section": "General Awareness and Science",
+   "topic": "Environment and Ecology",
+   "text": "The phenomenon when the radiation absorbed by the atmosphere is re- radiated towards the surface of the earth is known as:",
+   "options": [
+    "Smog",
+    "Greenhouse effect",
+    "Darwin effect",
+    "Newton effect"
+   ],
+   "answer": 1,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 85"
+  },
+  {
+   "n": 106,
+   "section": "General Awareness and Science",
+   "topic": "Indian Polity and Constitution",
+   "text": "The first woman Governor of a state in free India was",
+   "options": [
+    "Indira Gandhi",
+    "Vijaya Laxmi Pandit",
+    "Sarojini Naidu",
+    "Sucheta Kripalani"
+   ],
+   "answer": 2,
+   "source": "JKP Constable 2024, question 43"
+  },
+  {
+   "n": 107,
+   "section": "General Awareness and Science",
+   "topic": "Indian History",
+   "text": "Who founded the association ‘Naujawan Bharat Sabha’ to help foster revolution against the British Raj by gathering together worker and peasant youth in 1926?",
+   "options": [
+    "Surya Sen",
+    "Bhagat Singh",
+    "Chandra Shekhar Azad",
+    "V.D. Savarkar"
+   ],
+   "answer": 1,
+   "source": "JKP Constable Photographer 2024, question 45"
+  },
+  {
+   "n": 108,
+   "section": "General Awareness and Science",
+   "topic": "Environment and Ecology",
+   "text": "Which of the following mechanisms explains the increase in soil erosion after deforestation?\nI. Reduction in interception of rainfall by the tree canopy\nII. Decrease in the infiltration rate of water into the soil\nIII. Increase in evapotranspiration\nIV. Loss of soil-binding root networks\nSelect the correct answer:",
+   "options": [
+    "I and IV only",
+    "II and III only",
+    "I, II and IV only",
+    "I, II, III and IV"
+   ],
+   "answer": 2,
+   "source": "JKSSB Wildlife Guard 2026, question 118"
+  },
+  {
+   "n": 109,
+   "section": "General Awareness and Science",
+   "topic": "Geography and Economy of J&K",
+   "text": "The source of which of the following river is the Kailash Kund spring at Soej hills in Bhaderwah in Doda district of the Jammu and Kashmir?",
+   "options": [
+    "Kishan Ganga",
+    "Indus",
+    "Tawi",
+    "Jhelum"
+   ],
+   "answer": 2,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 34"
+  },
+  {
+   "n": 110,
+   "section": "General Awareness and Science",
+   "topic": "Indian Polity and Constitution",
+   "text": "Who is responsible for establishing and maintain astound and efficient accounting and financial reporting system in India?",
+   "options": [
+    "The Controller General of Accounts",
+    "NITI Ayog",
+    "RBI",
+    "SEBI"
+   ],
+   "answer": 0,
+   "source": "JKP Constable Photographer 2024, question 48"
+  },
+  {
+   "n": 111,
+   "section": "General Awareness and Science",
+   "topic": "Indian Polity and Constitution",
+   "text": "India became a Republic on _____",
+   "options": [
+    "15th August 1947",
+    "26th January 1950",
+    "15th August 1950",
+    "26th January 1947"
+   ],
+   "answer": 1,
+   "source": "JKP Constable 2024, question 26"
+  },
+  {
+   "n": 112,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "Which of the peak given in the choices is [u]NOT[/u] one among the top 5 mountain peaks in India?",
+   "options": [
+    "Trisul",
+    "Kangchenjunga",
+    "Kamet",
+    "Nanda Devi"
+   ],
+   "answer": 0,
+   "source": "JKP Constable Telecom 2024, question 21"
+  },
+  {
+   "n": 113,
+   "section": "General Awareness and Science",
+   "topic": "Geography and Economy of J&K",
+   "text": "The lacustrine deposits of Kashmir called 'Karewas' are known for",
+   "options": [
+    "Saffron Cultivation",
+    "Terrace Cultivation",
+    "Apple Cultivation",
+    "Jhum Cultivation"
+   ],
+   "answer": 0,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 21"
+  },
+  {
+   "n": 114,
+   "section": "General Awareness and Science",
+   "topic": "Geography and Economy of J&K",
+   "text": "Which of the following rivers are allocated to India for exclusive use under the Indus Water Treaty?",
+   "options": [
+    "Chenab, Indus, Jhelum",
+    "Ravi, Sutlej, Beas",
+    "Ravi, Chenab, Jhelum",
+    "Indus, Beas, Sutlej"
+   ],
+   "answer": 1,
+   "source": "JKP Constable 2024, question 51"
+  },
+  {
+   "n": 115,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "Of the following ,which is India’s highest dam?",
+   "options": [
+    "Bhakra Nangal Dam",
+    "Tehri Dam",
+    "Nagarjuna Sagar Dam",
+    "Nurek Dam"
+   ],
+   "answer": 1,
+   "source": "JKP Constable Telecom 2024, question 29"
+  },
+  {
+   "n": 116,
+   "section": "General Awareness and Science",
+   "topic": "Static GK and Miscellaneous",
+   "text": "What is the name of the UN body that settles legal disputes between member states?",
+   "options": [
+    "General Assembly",
+    "Security Council",
+    "International Court of Justice",
+    "Human Rights Council"
+   ],
+   "answer": 2,
+   "source": "JKP Constable 2024, question 35"
+  },
+  {
+   "n": 117,
+   "section": "General Awareness and Science",
+   "topic": "Biology, Health and General Science",
+   "text": "All of the following are nutrients found in food except _____________.",
+   "options": [
+    "proteins",
+    "plasma",
+    "carbohydrates.",
+    "vitamins"
+   ],
+   "answer": 1,
+   "source": "JKSSB Sub-Inspector (Finance) 2024, question 81"
+  },
+  {
+   "n": 118,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "The fertile land between two rivers is called",
+   "options": [
+    "Drainage basin",
+    "Watershed",
+    "Doab",
+    "Lowland or terrain"
+   ],
+   "answer": 2,
+   "source": "JKP Constable 2024, question 46"
+  },
+  {
+   "n": 119,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "Which territory has banned popular apps like WhatsApp, WeChat, and Google Drive from government computers due to cybersecurity concerns?",
+   "options": [
+    "Singapore",
+    "Hong Kong",
+    "Taiwan",
+    "Macau"
+   ],
+   "answer": 1,
+   "source": "JKP Constable 2024, question 47"
+  },
+  {
+   "n": 120,
+   "section": "General Awareness and Science",
+   "topic": "Indian History",
+   "text": "Consider the following statements regarding the Permanent Settlement (1793):\nI. It was introduced by Lord Hastings in Bengal and Bihar.\nII. The Zamindars were made the owners of the land, but their rights were subject to the \"Sunset Law.\"\nIII. The share of the Government was fixed at 1/6 of the total produce.\nWhich of the above statements are correct?",
+   "options": [
+    "II only",
+    "I and II only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "answer": 0,
+   "source": "JKSSB Wildlife Guard 2026, question 80"
+  }
+ ]
+}

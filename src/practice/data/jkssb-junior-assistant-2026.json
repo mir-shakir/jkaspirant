@@ -1,0 +1,1053 @@
+{
+ "questions": [
+  {
+   "n": 1,
+   "section": "General English",
+   "topic": "Idioms, Phrases and One-word Substitution",
+   "text": "The senator's apology was widely viewed as \"too little, too late\" after months of public outrage.\nThe idiom \"too little, too late\" most precisely conveys that the apology:",
+   "options": [
+    "Was insincere and strategically calculated",
+    "Failed to address the full extent of the controversy",
+    "Was inadequate in both substance and timing to be effective",
+    "Was overshadowed by more pressing political developments"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 2,
+   "section": "General English",
+   "topic": "Idioms, Phrases and One-word Substitution",
+   "text": "The committee's proposal, though ambitious, was dismissed as \"a bridge too far\" by senior officials.\nIn this context, \"a bridge too far\" suggests that the proposal was:",
+   "options": [
+    "Poorly structured and lacking practical detail",
+    "Conceptually sound but politically unpopular",
+    "Excessively ambitious beyond what was feasible or acceptable",
+    "Intentionally provocative to test institutional boundaries"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 3,
+   "section": "General English",
+   "topic": "Synonyms and Antonyms",
+   "text": "The scholar was known for his perspicacious analysis of complex philosophical texts.\nWhich option is the closest synonym of perspicacious as used here?",
+   "options": [
+    "Methodical",
+    "Astute",
+    "Meticulous",
+    "Circumspect"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 4,
+   "section": "General English",
+   "topic": "Synonyms and Antonyms",
+   "text": "The editor criticized the article for its prolix treatment of an otherwise simple topic.\nWhich word is the most appropriate synonym of prolix in this context?",
+   "options": [
+    "Discursive",
+    "Redundant",
+    "Verbose",
+    "Diffuse"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 5,
+   "section": "General English",
+   "topic": "Synonyms and Antonyms",
+   "text": "Her argument was praised for being cogent and logically compelling.\nWhich option is the best antonym of cogent?",
+   "options": [
+    "Specious",
+    "Tentative",
+    "Ambiguous",
+    "Superficial"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 6,
+   "section": "General English",
+   "topic": "Synonyms and Antonyms",
+   "text": "The professor was admired for his equanimous response to harsh criticism.\nWhich word is the most precise antonym of equanimous?",
+   "options": [
+    "Volatile",
+    "Indifferent",
+    "Impulsive",
+    "Belligerent"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "note": "JKSSB's final answer key accepts more than one option."
+  },
+  {
+   "n": 7,
+   "section": "General English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Choose the option that correctly punctuates the sentence:\nThe proposal which was submitted last week however requires further revision",
+   "options": [
+    "The proposal, which was submitted last week however, requires further revision.",
+    "The proposal which was submitted last week, however, requires further revision.",
+    "The proposal, which was submitted last week, however requires further revision.",
+    "The proposal, which was submitted last week, however, requires further revision."
+   ],
+   "answer": 3
+  },
+  {
+   "n": 8,
+   "section": "General English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Identify the type of clause in the sentence below:\nWhat the committee decided surprised everyone present.\nThe clause \"What the committee decided\" is a:",
+   "options": [
+    "Noun clause functioning as the subject",
+    "Adjective clause modifying committee",
+    "Adverbial clause of result",
+    "Independent clause with an implied subject"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 9,
+   "section": "General English",
+   "topic": "Spelling and Vocabulary",
+   "text": "In which sentence is the word \"bank\" used as a homonym when compared to its use in the sentence below?\nShe deposited the cheque at the bank.",
+   "options": [
+    "The pilot had to bank the aircraft sharply during the landing.",
+    "The children played on the bank of the river after school.",
+    "The bank approved the loan after a detailed review.",
+    "He works at a multinational bank in the city."
+   ],
+   "answer": 1
+  },
+  {
+   "n": 10,
+   "section": "General English",
+   "topic": "Spelling and Vocabulary",
+   "text": "Choose the sentence in which the correct homophone has been used.",
+   "options": [
+    "The principal asked the students to bare the consequences of their actions.",
+    "She decided to compliment the dress with a matching scarf.",
+    "The hikers were advised to pause the trail before nightfall.",
+    "He could not cite a single example to support his claim."
+   ],
+   "answer": 3
+  },
+  {
+   "n": 11,
+   "section": "General English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Choose the sentence in which the pronoun usage is grammatically correct.",
+   "options": [
+    "Each of the participants must submit their assignment by Friday.",
+    "Neither of the proposals achieved their intended objective.",
+    "Every applicant should bring his or her identification for verification.",
+    "The committee reached their decision after prolonged deliberation."
+   ],
+   "answer": 2
+  },
+  {
+   "n": 12,
+   "section": "General English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Identify the sentence with a clear and unambiguous pronoun reference.",
+   "options": [
+    "When Sara met Lina, she was already upset.",
+    "The students informed the teacher that they would submit the project late.",
+    "Rahul told Amit that he had won the scholarship.",
+    "After the report was revised, it was criticized by the editor."
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "note": "JKSSB's provisional key said D and its final key says A. Both count here.",
+   "officialKey": 0
+  },
+  {
+   "n": 13,
+   "section": "General English",
+   "topic": "Articles and Determiners",
+   "text": "Choose the sentence in which the use of articles is grammatically and contextually correct.",
+   "options": [
+    "She is a expert in medieval literature and teaches at the university in Delhi.",
+    "He was appointed the head of department after an extensive review process.",
+    "An honest administrator is essential for a effective governance.",
+    "The committee reached a unanimous decision after the long discussion."
+   ],
+   "answer": null
+  },
+  {
+   "n": 14,
+   "section": "General English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Choose the option that best expresses a logical deduction about a past event.",
+   "options": [
+    "She may finish the experiment before the deadline.",
+    "He should have informed the committee earlier.",
+    "They must have overlooked the crucial data.",
+    "You can submit the application online."
+   ],
+   "answer": 2
+  },
+  {
+   "n": 15,
+   "section": "General English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "Choose the option that correctly converts the following sentence into indirect speech:\nThe professor said, \"I will review your thesis tomorrow.\"",
+   "options": [
+    "The professor said that he would review your thesis tomorrow.",
+    "The professor said that he will review your thesis the next day.",
+    "The professor said that he would review my thesis the next day.",
+    "The professor said that I would review your thesis the next day."
+   ],
+   "answer": 2
+  },
+  {
+   "n": 16,
+   "section": "General English",
+   "topic": "Sentence Rearrangement",
+   "text": "Rearrange the following sentences to form a meaningful paragraph:\nI. He worked hard to achieve his goals.\nII. Success did not come easily to him.\nIII. Eventually, his efforts paid off.\nIV. From a young age, he was determined to succeed.\nChoose the correct order:",
+   "options": [
+    "IV→I→II→III",
+    "IV→II→I→III",
+    "II→IV→I→III",
+    "I→IV→II→III"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 17,
+   "section": "General English",
+   "topic": "Sentence Rearrangement",
+   "text": "Rearrange the following sentences to form a coherent paragraph:\nI. She practiced every day to improve her skills.\nII. As a result, she won the competition.\nIII. She wanted to become a professional dancer.\nIV. Her dedication impressed her teachers.\nChoose the correct order:",
+   "options": [
+    "III→I→IV→II",
+    "I→III→IV→II",
+    "III→IV→I→II",
+    "IV→I→III→II"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 18,
+   "section": "General English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "The following sentence has an error. Identify the part that contains the error.\nThe students (A) has submitted (B) their assignments (C) before the deadline (D).",
+   "options": [
+    "The students",
+    "has submitted",
+    "their assignments",
+    "before the deadline"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 19,
+   "section": "General English",
+   "topic": "Prepositions and Conjunctions",
+   "text": "Choose the option that correctly complete the sentence:\nShe is proficient ___ French and German.",
+   "options": [
+    "in",
+    "at",
+    "on",
+    "with"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 20,
+   "section": "General English",
+   "topic": "Active and Passive Voice",
+   "text": "Choose the option that correctly converts the following sentence into the passive voice:\nThe committee will announce the results tomorrow.",
+   "options": [
+    "The results will be announced by the committee tomorrow.",
+    "The results are announced by the committee tomorrow.",
+    "The results will announce by the committee tomorrow.",
+    "The committee will be announced the results tomorrow."
+   ],
+   "answer": 0
+  },
+  {
+   "n": 21,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Number System and Simplification",
+   "text": "If a number 45678x9231 is divisible by 3, then how many values are possible for x ?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 22,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Number System and Simplification",
+   "text": "If x = 2¹⁰ × 5⁶ then how many zeros will be there at the end of x ?",
+   "options": [
+    "6",
+    "5",
+    "4",
+    "3"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 23,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Percentage",
+   "text": "The price of an article is reduced by 10%. By what percent should the new price be increased to get the original price?",
+   "options": [
+    "10%",
+    "9 1/9%",
+    "11 1/9%",
+    "12%"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 24,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Percentage",
+   "text": "If x% of y = y% of x, then which of the following is true?",
+   "options": [
+    "x > y",
+    "y > x",
+    "y = x",
+    "Cannot be determined"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 25,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Ratio and Average",
+   "text": "The average of x numbers is 15. The average of y numbers is 20. The average of all x+y numbers is 18. Find the ratio x:y.",
+   "options": [
+    "1:2",
+    "2:1",
+    "2:3",
+    "3:2"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 26,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Profit, Loss and Discount",
+   "text": "If a discount 10% given on the marked price of a book, the publisher gains 20%. If a discount is increased to 15%, the gain of the publisher is?",
+   "options": [
+    "12%",
+    "13 1/3%",
+    "11 1/3%",
+    "10%"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 27,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Ratio and Proportion",
+   "text": "A barrel contains a mixture of wine and water in the ratio 3:1. How much fraction of the mixture must be drawn off and substituted by water so that the ratio of wine and water in the resultant mixture in the barrel becomes 1:1?",
+   "options": [
+    "1/2",
+    "1/3",
+    "1/4",
+    "2/3"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 28,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Ratio and Proportion",
+   "text": "Find the Compound Ratio of a:b and c:d",
+   "options": [
+    "ac:bd",
+    "ab:cd",
+    "ad:bc",
+    "abc:bcd"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 29,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Time and Work",
+   "text": "Three men A, B and C complete a work in 10 days, 12 days and 15 days respectively. All three of them starts the work together. After 2 days A left and after next 2 days C also left. Find in how many more day's whole work will be completed?",
+   "options": [
+    "6 days",
+    "6 2/5 days",
+    "6 3/5 days",
+    "6 4/5 days"
+   ],
+   "answer": null
+  },
+  {
+   "n": 30,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Time and Work",
+   "text": "A can complete a work in 15 days and B can complete a work in 25 days. If they start work together and B leaves 7 days before completion, then the work will be completed in how many days?",
+   "options": [
+    "16 days",
+    "14 days",
+    "12 days",
+    "10 days"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 31,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Number and Letter Series",
+   "text": "1, 9, 35, 99, 225, ?",
+   "options": [
+    "375",
+    "441",
+    "451",
+    "299"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 32,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Number and Letter Series",
+   "text": "C, E, K, Q, W, ?",
+   "options": [
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 33,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Number and Letter Series",
+   "text": "A, D, I, P, Y, ?",
+   "options": [
+    "I",
+    "J",
+    "K",
+    "L"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 34,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Coding-decoding",
+   "text": "In a code language:\n• Letters are arranged in reverse order\n• Each vowel is replaced by its position number in alphabet\nIf BALLOON → N1515LL1B, find MONDAY",
+   "options": [
+    "Y1DN15M",
+    "M1DN15Y",
+    "Y15DN1M",
+    "M15DN15Y"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 35,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Direction Sense",
+   "text": "A man is facing east. He turns 135° clockwise, then 90° anticlockwise. Which direction is he facing now?",
+   "options": [
+    "South",
+    "South-East",
+    "South-West",
+    "East"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 36,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Blood Relations",
+   "text": "A man said, \"This girl is the daughter of my father's only son's wife.\" How is the girl related to him?",
+   "options": [
+    "Sister",
+    "Niece",
+    "Daughter",
+    "Mother"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 37,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Logical and Analytical Reasoning",
+   "text": "Given: P ≥ Q > R, R ≤ S < T, P > T\nWhich statement is always true?",
+   "options": [
+    "P = S",
+    "S < Q",
+    "Q > T",
+    "T > R"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 38,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Time, Speed and Distance",
+   "text": "Ram while going to school reduces his speed to 4/5th of his actual speed and reaches 15 minutes late. Find the actual time of Ram.",
+   "options": [
+    "45 minutes",
+    "60 minutes",
+    "30 minutes",
+    "75 minutes"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 39,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Logical and Analytical Reasoning",
+   "text": "Statement: \"The government plans to reduce the import duty on electronics.\"\nConclusions:\nI. Prices of electronics may fall.\nII. Domestic production of electronics will stop.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both follow",
+    "Neither follows"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 40,
+   "section": "Numerical and Reasoning Ability",
+   "topic": "Logical and Analytical Reasoning",
+   "text": "Statement: Some books are fiction. All fictional books are popular.\nConclusions:\nI. Some books are popular.\nII. All popular things are fiction.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both follow",
+    "Neither follows"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 41,
+   "section": "General Awareness with special reference to J&K UT",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Consider the following pairs:\nCity — Respective Country\nI. Maracaibo — Ukraine\nII. Tabriz — Venezuela\nIII. Nuuk — Greenland\nIV. Donetsk — Iran\nHow many of the pairs are correct?",
+   "options": [
+    "Only one pair",
+    "Only two pairs",
+    "Only three pairs",
+    "All of the above"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 42,
+   "section": "General Awareness with special reference to J&K UT",
+   "topic": "Indian Economy",
+   "text": "What are the key components of the recently launched Digital Agriculture Mission in India?\nI. Digital Public Infrastructure (DPI) for Agriculture, i.e. Agristack, Krishi Decision Support System, Comprehensive Soil Fertility, and Profile Maps.\nII. Digital General Crop Estimation Survey (DGCES).\nIII. Support for the Mahalanobis National Crop Forecasting Centre (MNCFC).\nIdentify the correct statements -",
+   "options": [
+    "I and III only",
+    "II and III only",
+    "I and II only",
+    "I, II and III only"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 43,
+   "section": "General Awareness with special reference to J&K UT",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Match the following and choose the correct option:\nStatues — Personalities Associated\n1. Statue of Unity — i. Sardar Vallabhbhai Patel\n2. Statue of Oneness — ii. Adi Shankaracharya\n3. Statue of Equality — iii. Sri RamanujaAcharya",
+   "options": [
+    "1-i, 2-ii, 3-iii",
+    "1-i, 2-iii, 3-ii",
+    "1-iii, 2-ii, 3-i",
+    "1-iii, 2-i, 3-ii"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 44,
+   "section": "General Awareness with special reference to J&K UT",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Which of the following sites are included in the Tentative List of World Heritage Sites released by UNESCO?\nI. Khangchendzonga National Park\nII. Natural Heritage of Varkala\nIII. Naga Hill Ophiolite\nIV. Natural Heritage of Tirumala Hills\nV. Meghalayan Age Caves\nVI. Rock Shelters of Bhimbetka\nChoose the correct option:",
+   "options": [
+    "II, III, IV and VI only",
+    "I, IV, V and VI only",
+    "II, III, IV and V only",
+    "All of the above"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 45,
+   "section": "General Awareness with special reference to J&K UT",
+   "topic": "Indian History",
+   "text": "Consider the following statements about the Tribal Freedom Fighters.\nI. Tilka Majhi mobilized the Pahadia tribe to which he belonged and raided the Company treasury.\nII. Sidhu and Kanhu Murmu from the Santhal community led the Santhal in the Hul rebellion.\nIII. Malati Mem of the Tea-garden community strictly opposed Mahatma Gandhi's satyagraha movement.\nWhich of the above statements are correct?",
+   "options": [
+    "I and II only",
+    "I and III only",
+    "All of the above",
+    "None of the above"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 46,
+   "section": "General Awareness with special reference to J&K UT",
+   "topic": "Indian History",
+   "text": "With reference to the Indian Freedom struggle, consider the following events-\nI. Poona Pact\nII. Lord Irwin's declaration\nIII. Second Round Table Conference\nArrange them in the correct chronological order:",
+   "options": [
+    "I-II-III",
+    "II-I-III",
+    "I-III-II",
+    "II-III-I"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 47,
+   "section": "General Awareness with special reference to J&K UT",
+   "topic": "Indian Geography",
+   "text": "Match the following pairs:\nHills — Related Regions\n1. Nilgiri Hills — i. Part of the Satpura Range\n2. Anaimalai Hills — ii. Parallel to the Narmada Valley\n3. Mahadeo Hills — iii. Junction of Eastern and Western Ghats\n4. Vindhyan Range — iv. The Southern Part of the Western Ghats\nChoose the correct match:",
+   "options": [
+    "1-i, 2-ii, 3-iii, 4-iv",
+    "1-iii, 2-ii, 3-iv, 4-i",
+    "1-iii, 2-iv, 3-ii, 4-i",
+    "1-iii, 2-iv, 3-i, 4-ii"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 48,
+   "section": "General Awareness with special reference to J&K UT",
+   "topic": "Indian Geography",
+   "text": "The Ten-degree channel separates which two regions?",
+   "options": [
+    "Andaman Islands and Nicobar Islands",
+    "Minicoy and Lakshadweep",
+    "Nicobar and Indonesia",
+    "Andaman and Myanmar"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 49,
+   "section": "General Awareness with special reference to J&K UT",
+   "topic": "Indian Economy",
+   "text": "Consider the following statements regarding India's demographic trends:\nI. Demographic dividend refers to the economic growth potential arising from a declining dependency ratio, due to a rising working-age population.\nII. Demographic winter refers to the economic and social challenges arising from an increasing working-age population and decreasing old-age dependency.\nIII. India is expected to enjoy its demographic dividend till the mid-21st century, and its realization depends on education, skill development, health, and employment generation.\nWhich of the above statements are correct?",
+   "options": [
+    "I and III only",
+    "II and III only",
+    "I and II only",
+    "All of the above"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 50,
+   "section": "General Awareness with special reference to J&K UT",
+   "topic": "Environment and Ecology",
+   "text": "Consider the following pairs:\nWetlands — States\nI. Kolleru Lake — Tamil Nadu\nII. Tawa Reservoir — Madhya Pradesh\nIII. Nanjarayan Bird Sanctuary — Andhra Pradesh\nIV. Sultanpur National Park — Haryana\nHow many of the above pairs are correctly matched?",
+   "options": [
+    "One pair only",
+    "Two pairs only",
+    "Three pairs only",
+    "All of the above"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 51,
+   "section": "General Awareness with special reference to J&K UT",
+   "topic": "Indian Geography",
+   "text": "Which Koppen climate type is described by the following characteristics?\nI. Average monthly temperature rarely falls below 18°C.\nII. Annual rainfall exceeds 2000 mm, distributed evenly throughout the year.\nIII. Humid conditions support dense evergreen forests.",
+   "options": [
+    "Aw - Tropical savanna",
+    "Af - Tropical rainforest",
+    "Am - Tropical monsoon",
+    "BWh - Hot desert"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 52,
+   "section": "General Awareness with special reference to J&K UT",
+   "topic": "Indian Geography",
+   "text": "Which of the following statements about India's National Waterways are correct?\nI. National Waterway 2 (NW-2) is the Brahmaputra River stretch from Dhubri to Sadiya in Assam, covering about 891 km.\nII. National Waterway 3 (NW-3) is the West Coast Canal, which connects Kollam and Kottapuram in Kerala.\nIII. National Waterway 97 (NW-97) runs on the Zuari River, connecting Sanvordem Bridge to Marmugao Port\nIV. National Waterways 111 (NW-111) is operational in the Sunderbans Region.",
+   "options": [
+    "I only",
+    "I and II only",
+    "I, II and III only",
+    "All of the above"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 53,
+   "section": "General Awareness with special reference to J&K UT",
+   "topic": "History and Culture of J&K",
+   "text": "According to Kalhana's Rajtarangini, identify the correct sequential order of the following dynasties in the Jammu and Kashmir region.\nI. Gonanda dynasty\nII. Utpala dynasty\nIII. Karkota Dynasty\nIV. Lohara dynasty\nChoose the correct option:",
+   "options": [
+    "I-II-III-IV",
+    "I-II-IV-III",
+    "I-IV-III-II",
+    "I-III-II-IV"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 54,
+   "section": "General Awareness with special reference to J&K UT",
+   "topic": "History and Culture of J&K",
+   "text": "Consider the following statements about Bahu Fort in Jammu.\nI. The ancient Bahu Fort in Jammu is believed to have been originally built by Raja Bahu Lochan about 3,000 years ago.\nII. It was refurbished by the Dogra rulers in the 19th century.\nIII. Just beneath the fort is the terraced Bagh-e-Bahu Garden laid in the style of Mughal gardens\nWhich of the above statements are correct?",
+   "options": [
+    "I only",
+    "I and II only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 55,
+   "section": "General Awareness with special reference to J&K UT",
+   "topic": "History and Culture of J&K",
+   "text": "Which Kashmiri art form is described by the following lines?\nI. It is a traditional folk theatre style combination of play and dance.\nII. It differs from other forms as it features a single performer who performs, dances, and plays music.\nIII. It was mentioned by Kashmiri Sufi Saint, Sheikh Noor-ud-din Noorani (RA) in his verses and travel book of English writer, Sir Walter Lawrence.",
+   "options": [
+    "Rouf",
+    "Chakri",
+    "Bhand Pather",
+    "Hafiza Dance"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 56,
+   "section": "General Awareness with special reference to J&K UT",
+   "topic": "History and Culture of J&K",
+   "text": "Which of the following statements about Mughal Gardens in Kashmir are correct?\nI. Nishant Bagh Laid out in the 17th century, is located directly along the eastern bank of the Dal Lake.\nII. The two most important structures within the Shalimar Bagh are the Pink Pavilion, in the Diwan-i-Aam zone of the garden, and the Black Pavilion, located in the Diwan-i-Khas.\nIII. Achabal Bagh was also known as Sahebabad during the Mughal period, in memory of the Mughal Emperor Jahangir.",
+   "options": [
+    "I, II and III",
+    "I and II only",
+    "I and III only",
+    "II and III only"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 57,
+   "section": "General Awareness with special reference to J&K UT",
+   "topic": "Geography and Economy of J&K",
+   "text": "Which of the following statements about the geographic characteristics of the Jammu region are correct?\nI. Jammu city is situated on a series of uneven ridges of low heights in the Shivalik Hills.\nII. It is surrounded by the Ladakh range to the north, east, and southeast, while the Trikuta Range borders it in the northwest.\nChoose the correct option:",
+   "options": [
+    "I only",
+    "II only",
+    "Both of the above",
+    "Neither of the above"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 58,
+   "section": "General Awareness with special reference to J&K UT",
+   "topic": "Geography and Economy of J&K",
+   "text": "Dachigam National Park is located in which mountain range?",
+   "options": [
+    "Ladakh Range",
+    "Zanskar Range",
+    "Karakoram Range",
+    "Zabarwan Range"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 59,
+   "section": "General Awareness with special reference to J&K UT",
+   "topic": "Environment and Ecology",
+   "text": "A Census planned in J & K in early 2026 is aimed at conservation of which species?",
+   "options": [
+    "Markhor",
+    "Hangul",
+    "Snow Leopard",
+    "Himalayan Brown Bear"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 60,
+   "section": "General Awareness with special reference to J&K UT",
+   "topic": "Rivers of J&K",
+   "text": "Which of the following rivers are tributaries of the river Chenab?\nI. Ujh river\nII. Tawi river\nIII. Poonch river\nIV. Neeru river\nChoose the correct option:",
+   "options": [
+    "I and II only",
+    "II and IV only",
+    "I, II and III only",
+    "II, III and IV only"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 61,
+   "section": "Basic Concepts of Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Which of the following is the fundamental operation performed by computers to carry out arithmetic computations in the ALU?",
+   "options": [
+    "Using transistors to store decimal values directly",
+    "Processing binary data through logic gate operations",
+    "Executing floating-point operations in software only",
+    "Running high-level programming instructions in the CPU"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 62,
+   "section": "Basic Concepts of Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Which of the following statements is correct regarding the relationship between instruction execution, memory hierarchy, and addressing modes in a typical von Neumann architecture computer system?",
+   "options": [
+    "Immediate addressing always speeds up execution by avoiding memory access.",
+    "A larger cache always improves performance, regardless of hit ratio.",
+    "Data hazards can occur in pipelined CPUs even with only register addressing.",
+    "Virtual memory removes the need for cache memory."
+   ],
+   "answer": 2
+  },
+  {
+   "n": 63,
+   "section": "Basic Concepts of Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Which statement is correct concerning computer memory and data storage fundamentals?",
+   "options": [
+    "RAM is non-volatile memory and retains data without power",
+    "ROM allows both read and write operations during normal computer functioning.",
+    "Cache memory is faster than the Main memory and stores frequently accessed data.",
+    "CPU directly accesses secondary storage devices without involving the main memory."
+   ],
+   "answer": 2
+  },
+  {
+   "n": 64,
+   "section": "Basic Concepts of Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Which statement is correct regarding CPU operation and instruction execution?",
+   "options": [
+    "The Program counter stores the address of the current instruction, executed by the CPU.",
+    "An interrupt is processed only after the completion of the entire program.",
+    "The instruction register stores the current instruction being decoded or executed.",
+    "All machine instructions require the same number of clock cycles to execute."
+   ],
+   "answer": 2
+  },
+  {
+   "n": 65,
+   "section": "Basic Concepts of Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Which of the following statements is/are correct?\nI. Overflow in two's complement addition can be detected by examining only the carry out of the most significant bit.\nII. When converting an unsigned integer to a larger type, zero extension is used to preserve its value.\nIII. In Binary-Coded Decimal (BCD) representation, each decimal digit is encoded separately using four binary bits.\nIV. In a byte-addressable system, the effective address calculation is dependent on instruction length.",
+   "options": [
+    "Only IV is True",
+    "Only II and III are True",
+    "Only II and IV are True",
+    "Only III and IV are True"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 66,
+   "section": "Basic Concepts of Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Which of the following correctly classifies hardware and system software?",
+   "options": [
+    "Device Driver - Hardware; Keyboard - System Software",
+    "Compiler - Hardware; RAM - System Software",
+    "CPU - Hardware; Operating System - System Software",
+    "Adobe Scan - Hardware; Monitor - System Software"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 67,
+   "section": "Basic Concepts of Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "A computer has a quad-core CPU with a 2.4 GHz frequency, 16 GB RAM, and a 1TB SSD. A program that uses many threads and performs frequent disk operations is running very slowly and sometimes crashes. What is the most likely cause?",
+   "options": [
+    "Inefficient multithreading and high memory usage",
+    "Insufficient CPU core performance",
+    "Large SSD causing slow disk access",
+    "Slow processor frequency"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 68,
+   "section": "Basic Concepts of Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Categorize the following devices as Input (I) and Output (O)\ni) Light Pen\nii) Punch Card Reader\niii) Plotter\niv) Sound Card\nv) Digitizer Tablet\nvi) Drum Printer\nvii) Scanner",
+   "options": [
+    "Input: i), ii), v), vii); Output: iii), iv), v), vi)",
+    "Input: i), ii), v); Output: i), iii), iv), vi)",
+    "Input: ii), vi), vii); Output: i), iii), iv), vi)",
+    "Input: i), ii), v), vii); Output: iii), iv), vi)"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 69,
+   "section": "Basic Concepts of Computers",
+   "topic": "Computer Fundamentals and Hardware",
+   "text": "Match the following devices with their corresponding descriptions.\nDevices — Statements\n1. Haptic Gloves — i. Generates tactile sensations and may sense user interaction.\n2. Tactile Display — ii. Captures fine hand/finger movements for computer input.\n3. Voice Response Unit (VRU) — iii. Detect user gestures and provide force feedback.\n4. Data Glove — iv. Generates synthesised audio output for interaction with users.\nChoose the correct match:",
+   "options": [
+    "1-ii, 2-i, 3-iv, 4-iii",
+    "1-ii, 2-iv, 3-i, 4-iii",
+    "1-iii, 2-iv, 3-i, 4-ii",
+    "1-iii, 2-i, 3-iv, 4-ii"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 70,
+   "section": "Basic Concepts of Computers",
+   "topic": "Cyber Security and Software",
+   "text": "In a system with multiple processes and resource types, which of the following is a valid method to recover from a deadlock?",
+   "options": [
+    "Decreasing the CPU priority of all processes",
+    "Preempt resources from one process and allocate to another",
+    "Increase the priority of all processes in the deadlock",
+    "Increase the priority of one of the processes in the deadlock"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 71,
+   "section": "Basic Concepts of Computers",
+   "topic": "Cyber Security and Software",
+   "text": "Consider a system using preemptive priority scheduling with multiple real-time and user-level processes. Priority inheritance protocol is implemented.\nI. Priority inversion can occur when a low-priority process holds a resource that a high-priority process needs.\nII. Under priority inheritance, the low-priority process temporarily inherits the higher priority to avoid blocking.\nIII. Priority inversion can be completely avoided if all processes are scheduled in a round-robin fashion.\nIV. Starvation may still occur for low-priority processes even with priority inheritance.\nWhich of the statements are correct?",
+   "options": [
+    "I and II only",
+    "II and III only",
+    "II and IV only",
+    "I, II and IV only"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 72,
+   "section": "Basic Concepts of Computers",
+   "topic": "Office Software and Shortcuts",
+   "text": "Which of the following statements is NOT correct about MS Word?",
+   "options": [
+    "A content control can restrict editing in a document; however cannot enforce data validation.",
+    "You can apply different first-line indents and hanging indents to different paragraphs within the same style.",
+    "The Navigation Pane allows searching by headings, pages, or results, but cannot directly display comments.",
+    "In Track Changes, accepting a change permanently removes the author's metadata associated with that change."
+   ],
+   "answer": 0
+  },
+  {
+   "n": 73,
+   "section": "Basic Concepts of Computers",
+   "topic": "Office Software and Shortcuts",
+   "text": "Which of the following statements is true about MS Word?",
+   "options": [
+    "Using Section Breaks allows different headers and footers in the same document.",
+    "Using Page Break allows you to have different headers and footers in the same document.",
+    "Headers and footers cannot be changed once set in a document.",
+    "Headers and footers are automatically deleted when you close the document"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 74,
+   "section": "Basic Concepts of Computers",
+   "topic": "Office Software and Shortcuts",
+   "text": "A company keeps sales data in column B and wants to categorise sales into three levels:\n\"High\" if sales ≥ 1000\n\"Medium\" if sales ≥ 500 but < 1000\n\"Low\" if sales < 500\nA student writes the formula in cell C2 as:\n=IF(B2>=1000,\"High\",IF(B2>=500,\"Medium\",\"Low\"))\nWhich of the following statements is/are correct?",
+   "options": [
+    "The formula will always give an error.",
+    "The formula will give an error if B2 is blank.",
+    "The formula will give an error for non-numeric values in B2.",
+    "The formula will work correctly for all numeric values in B2."
+   ],
+   "answer": 3
+  },
+  {
+   "n": 75,
+   "section": "Basic Concepts of Computers",
+   "topic": "Office Software and Shortcuts",
+   "text": "In Microsoft Excel, student scores are listed in column B (Math) and column C (Science). Which formula correctly counts the number of students who scored ≥ 80 in Math and ≥ 90 in Science? ( ≥ means greater than or equal to)",
+   "options": [
+    "= COUNTIFS(B2:B10,\">=80\",C2:C10,\">=90\")",
+    "= SUMPRODUCT((B2:B10>=80), (C2:C10>=90))",
+    "= SUM(IF((B2:B10>=80), (C2:C10>=90),1,0))",
+    "None of these"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 76,
+   "section": "Basic Concepts of Computers",
+   "topic": "Internet and Networking",
+   "text": "Which of the following statements is correct about email functionality?",
+   "options": [
+    "Email filters/rules cannot automatically forward emails to another account without user intervention.",
+    "Digital signatures in email encrypt the message body so that only the recipient can read it.",
+    "POP3 protocol is used to download emails from the server to a local computer.",
+    "Using BCC ensures the sender and recipients cannot see each other."
+   ],
+   "answer": 2
+  },
+  {
+   "n": 77,
+   "section": "Basic Concepts of Computers",
+   "topic": "Office Software and Shortcuts",
+   "text": "In Microsoft PowerPoint, which of the following existing slide contents CANNOT be directly converted into SmartArt, without re-entering the data?",
+   "options": [
+    "A bulleted list",
+    "A table of data",
+    "A block of descriptive text",
+    "An Indented text"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 78,
+   "section": "Basic Concepts of Computers",
+   "topic": "Internet and Networking",
+   "text": "Consider the following statements about TCP/IP and Internet communication:",
+   "options": [
+    "TCP guarantees delivery and the correct order of packets, but not the timing.",
+    "TCP is faster than UDP because it does not perform any error checking.",
+    "IPv6 uses 256-bit addresses, but the header size is fixed at 40 bytes.",
+    "ICMP is used primarily for application-layer data transfer between web servers."
+   ],
+   "answer": null
+  },
+  {
+   "n": 79,
+   "section": "Basic Concepts of Computers",
+   "topic": "Internet and Networking",
+   "text": "Which of the following statements about Internet routing and protocols is correct?",
+   "options": [
+    "BGP (Border Gateway Protocol) is used primarily for routing within a single local network.",
+    "ICMP is used to encrypt data packets over the Internet.",
+    "IPv6 adoption eliminates the need for NAT because it provides a vastly larger address space.",
+    "HTTP/3 relies on TCP for faster connections and multiplexing multiple streams."
+   ],
+   "answer": 2
+  },
+  {
+   "n": 80,
+   "section": "Basic Concepts of Computers",
+   "topic": "Internet and Networking",
+   "text": "In the context of cloud computing in an IaaS (Infrastructure as a Service) model, what is managed by the service provider?",
+   "options": [
+    "Networking hardware",
+    "Operating system",
+    "Hardware platform and operating system",
+    "Operating system and data"
+   ],
+   "answer": 0
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "slug": "warder",
+ "title": "Warder (Prisons)",
+ "board": "JKSSB",
+ "advert": {
+  "no": "05 of 2026",
+  "date": "6 Jul 2026",
+  "items": "92"
+ },
+ "postsTotal": 288,
+ "postsNote": null,
+ "postTables": [
+  {
+   "label": "All posts",
+   "counts": [
+    115,
+    23,
+    29,
+    29,
+    24,
+    11,
+    29,
+    28
+   ]
+  }
+ ],
+ "postList": null,
+ "pay": "Level-2 (19900-63200)",
+ "cadre": "UT",
+ "qualification": [
+  [
+   "",
+   "Minimum Matric, maximum 10+2, from a recognized Board"
+  ]
+ ],
+ "age": {
+  "asOn": "1 Jan 2026",
+  "rows": [
+   [
+    "OM",
+    "40"
+   ],
+   [
+    "SC/ST-1/ST-2/RBA/ALC-IB/EWS/OBC",
+    "43"
+   ]
+  ],
+  "min": 18,
+  "note": "Born on or before 1 January 2008. Ex-servicemen may deduct their service; the result may exceed the limit by up to 3 years. Persons with Benchmark Disabilities are not eligible for this post."
+ },
+ "fee": [
+  [
+   "general",
+   "₹700"
+  ],
+  [
+   "SC/ST-1/ST-2/EWS",
+   "₹600"
+  ]
+ ],
+ "dates": [
+  [
+   "Applications open",
+   "24 Dec 2026"
+  ],
+  [
+   "Last date to apply",
+   "22 Jan 2027, 11:59 PM (fee too)"
+  ],
+  [
+   "Exam date",
+   "February–March 2027 (JKSSB calendar 2027); exact date to be notified"
+  ],
+  [
+   "Admit card",
+   "3 days before the exam (JKSSB notice of 25 November 2026)"
+  ],
+  [
+   "Physical test (PET/PST)",
+   "March 2027 (JKSSB calendar 2027); exact dates to be notified"
+  ]
+ ],
+ "status": null,
+ "pattern": null,
+ "negativeText": "One-fourth of the marks of the question for each wrong answer",
+ "syllabusNote": "To be notified",
+ "selection": [
+  "Written test, objective type, in English (merit)",
+  "PST: 6x vacancies per category called, qualifying",
+  "PET: qualifying, no marks",
+  "Document verification, medical"
+ ],
+ "physical": [
+  [
+   "PST_male",
+   "Height 5'6\" min; chest 32\"-33.5\""
+  ],
+  [
+   "PST_female",
+   "Height 5'2\" min; physically fit"
+  ],
+  [
+   "PET_male",
+   "1600 m in 6.5 min; 20 push-ups"
+  ],
+  [
+   "PET_female",
+   "1000 m in 6.5 min; shot put (4 kg) 14.5 ft in three attempts"
+  ],
+  [
+   "ex_servicemen",
+   "Up to 30 years: same as others. Above 30 to 40: men 1600 m in 7.5 min and 16 push-ups; women 1000 m in 7.5 min and shot put 12.5 ft. Above 40: men 8.5 min and 12 push-ups; women 8.5 min and 10.5 ft. Age as on 1 Jan 2026"
+  ]
+ ],
+ "extras": [],
+ "weightage": null,
+ "pastCutoffs": null,
+ "papers": [],
+ "docs": [
+  {
+   "label": "Advertisement 05 of 2026 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Advt_05OF2026_06072026.pdf"
+  },
+  {
+   "label": "Fresh dates notice, 23.12.2026 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Online_Applications_Warder_23122026.pdf"
+  },
+  {
+   "label": "How to apply: instructions (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Instructions_Notice_Warder_23122026.pdf"
+  },
+  {
+   "label": "Exam calendar 2027 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Annual_Calendar_2027_24122026.pdf"
+  }
+ ],
+ "notes": [],
+ "checked": "2026-12-27",
+ "expectedSyllabus": {
+  "intro": "JKSSB hasn't published the Warder syllabus yet. This is its official syllabus for JK Police Constable, the closest Home Department exam at Matric level. The Warder syllabus will replace it here the day it is out.",
+  "source": "JKSSB syllabus for Constable (Executive), notice of 21 October 2026",
+  "pdf": "https://jkssb.nic.in/Pdf/Syllabus_Constable_Executive_21102026.pdf",
+  "paper": "100 marks · 2 hours (Constable exam)",
+  "sections": [
+   {
+    "name": "General English",
+    "marks": 25,
+    "topics": [
+     "Articles",
+     "Clauses",
+     "Pronouns",
+     "Homonyms and homophones",
+     "Tenses",
+     "Punctuation",
+     "Synonyms and antonyms",
+     "Analogies",
+     "Idioms and phrases",
+     "Prepositions"
+    ]
+   },
+   {
+    "name": "General Knowledge and Current Affairs (India)",
+    "marks": 25,
+    "topics": [
+     "Indian history and freedom struggle",
+     "Firsts in the world and in India",
+     "Personalities, books and authors",
+     "Newspapers, famous places, languages",
+     "Capitals and currencies",
+     "United Nations, SAARC, ASEAN",
+     "Everyday science",
+     "Awards and sports",
+     "Climate, crops, rivers and lakes",
+     "Constitution and forms of government",
+     "Economy, schemes and foreign trade",
+     "Current events"
+    ]
+   },
+   {
+    "name": "General Knowledge of J&K",
+    "marks": 10,
+    "topics": [
+     "Personalities and important dates",
+     "Weather, climate, crops and transport",
+     "Power projects",
+     "Rivers and lakes",
+     "Tourist destinations",
+     "History and historical places",
+     "RTI Act",
+     "Indus Water Treaty",
+     "Current events"
+    ]
+   },
+   {
+    "name": "Numerical and Reasoning Ability",
+    "marks": 25,
+    "topics": [
+     "Number system, percentage, average",
+     "Profit and loss, ratio, interest",
+     "Speed, distance and time",
+     "Algebra, mensuration, trigonometry",
+     "Number and letter series",
+     "Coding-decoding",
+     "Direction sense and blood relations",
+     "Statements, assertions and reasons"
+    ]
+   },
+   {
+    "name": "Basic Concepts of Computers",
+    "marks": 15,
+    "topics": [
+     "Computer terminology",
+     "Hardware and software",
+     "Input and output devices",
+     "MS Word and Excel",
+     "Storage and operating systems",
+     "Safety and security",
+     "Email, internet and search engines"
+    ]
+   }
+  ],
+  "pdfLabel": "Constable syllabus notice, October 2026 (PDF)"
+ },
+ "seoTitle": "JKSSB Warder 2027: Exam Date, Syllabus, 288 Posts & Physical Test",
+ "seoDescription": "JKSSB Warder: 288 posts (Advt 05 of 2026), apply by 22 January 2027. Exam planned for February–March 2027. Posts by category, age, height and running test, and the closest official syllabus.",
+ "syllabus": null
+}

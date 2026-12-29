@@ -1,0 +1,178 @@
+{
+ "examKey": "jkp-constable-executive-2026-kashmir",
+ "closedOn": "2026-12-20",
+ "lastScoreAt": "2026-12-20T12:01:37+05:30",
+ "total": 79,
+ "networks": 75,
+ "fromAnswerKey": 61,
+ "onLeaderboard": 37,
+ "byDay": [
+  [
+   "2026-12-13",
+   21
+  ],
+  [
+   "2026-12-14",
+   15
+  ],
+  [
+   "2026-12-15",
+   14
+  ],
+  [
+   "2026-12-16",
+   6
+  ],
+  [
+   "2026-12-17",
+   7
+  ],
+  [
+   "2026-12-18",
+   6
+  ],
+  [
+   "2026-12-19",
+   7
+  ],
+  [
+   "2026-12-20",
+   3
+  ]
+ ],
+ "histogram": [
+  {
+   "bucket": 0,
+   "count": 1
+  },
+  {
+   "bucket": 30,
+   "count": 2
+  },
+  {
+   "bucket": 35,
+   "count": 2
+  },
+  {
+   "bucket": 40,
+   "count": 1
+  },
+  {
+   "bucket": 45,
+   "count": 5
+  },
+  {
+   "bucket": 50,
+   "count": 7
+  },
+  {
+   "bucket": 55,
+   "count": 11
+  },
+  {
+   "bucket": 60,
+   "count": 13
+  },
+  {
+   "bucket": 65,
+   "count": 8
+  },
+  {
+   "bucket": 70,
+   "count": 16
+  },
+  {
+   "bucket": 75,
+   "count": 6
+  },
+  {
+   "bucket": 80,
+   "count": 5
+  },
+  {
+   "bucket": 85,
+   "count": 1
+  },
+  {
+   "bucket": 100,
+   "count": 1
+  }
+ ],
+ "catCounts": {
+  "OM": 30,
+  "SC": 5,
+  "ST-1": 5,
+  "ST-2": 15,
+  "OBC": 6,
+  "ALC/IB": 2,
+  "RBA": 14,
+  "EWS": 2
+ },
+ "catMedian": {
+  "OM": 72,
+  "SC": 48.5,
+  "ST-1": 50.25,
+  "ST-2": 58.25,
+  "OBC": 54.875,
+  "ALC/IB": 63.5,
+  "RBA": 70.75,
+  "EWS": 45.5
+ },
+ "median": 63.75,
+ "p90": 77.4,
+ "avgCorrect": 66.7,
+ "avgWrong": 14.1,
+ "excludedAsFake": 0,
+ "board": [
+  {
+   "name": "It*** Th***",
+   "score": 89,
+   "category": "RBA"
+  },
+  {
+   "name": "Sa***",
+   "score": 80.75,
+   "category": "RBA"
+  },
+  {
+   "name": "Ei***",
+   "score": 78,
+   "category": "RBA"
+  },
+  {
+   "name": "Ak***",
+   "score": 76,
+   "category": "OM"
+  },
+  {
+   "name": "Wa***",
+   "score": 75.5,
+   "category": "OBC"
+  },
+  {
+   "name": "Mu***",
+   "score": 75.25,
+   "category": "OM"
+  },
+  {
+   "name": "U***",
+   "score": 73,
+   "category": "RBA"
+  },
+  {
+   "name": "Fi*** Hu***",
+   "score": 73,
+   "category": "OM"
+  },
+  {
+   "name": "Fi*** Hu***",
+   "score": 73,
+   "category": "OM"
+  },
+  {
+   "name": "Sh***",
+   "score": 72.5,
+   "category": "OM"
+  }
+ ]
+}

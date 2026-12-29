@@ -1,0 +1,30 @@
+{
+ "examKey": "jkp-si-2026",
+ "closedOn": "2026-12-06",
+ "lastScoreAt": "2026-12-06T13:03:50+05:30",
+ "total": 692,
+ "networks": 660,
+ "fromAnswerKey": 381,
+ "onLeaderboard": 297,
+ "byDay": [["2026-11-29", 135], ["2026-11-30", 360], ["2026-12-01", 80], ["2026-12-02", 45], ["2026-12-03", 20], ["2026-12-04", 28], ["2026-12-05", 23], ["2026-12-06", 1]],
+ "histogram": [{"bucket":-50,"count":1},{"bucket":0,"count":2},{"bucket":5,"count":1},{"bucket":15,"count":1},{"bucket":30,"count":1},{"bucket":40,"count":2},{"bucket":45,"count":5},{"bucket":50,"count":9},{"bucket":55,"count":10},{"bucket":60,"count":9},{"bucket":65,"count":14},{"bucket":70,"count":17},{"bucket":75,"count":16},{"bucket":80,"count":31},{"bucket":85,"count":29},{"bucket":90,"count":26},{"bucket":95,"count":44},{"bucket":100,"count":47},{"bucket":105,"count":63},{"bucket":110,"count":59},{"bucket":115,"count":59},{"bucket":120,"count":54},{"bucket":125,"count":53},{"bucket":130,"count":46},{"bucket":135,"count":20},{"bucket":140,"count":24},{"bucket":145,"count":9},{"bucket":150,"count":9},{"bucket":155,"count":4},{"bucket":160,"count":4},{"bucket":165,"count":5},{"bucket":170,"count":2},{"bucket":175,"count":3},{"bucket":180,"count":3},{"bucket":185,"count":3},{"bucket":190,"count":3},{"bucket":195,"count":1},{"bucket":200,"count":3}],
+ "catCounts": {"OM": 260, "SC": 72, "ST-1": 53, "ST-2": 72, "OBC": 37, "ALC/IB": 42, "RBA": 127, "EWS": 29},
+ "catMedian": {"OM": 120, "SC": 98.25, "ST-1": 100, "ST-2": 105, "OBC": 107.5, "ALC/IB": 111.75, "RBA": 113.5, "EWS": 100},
+ "median": 111.5,
+ "p90": 140,
+ "avgCorrect": 59.4,
+ "avgWrong": 18.7,
+ "excludedAsFake": 4,
+ "board": [
+  {"name": "Hs***", "score": 188, "category": "SC"},
+  {"name": "Sy*** Sa*** Ah***", "score": 187, "category": "OM"},
+  {"name": "Er*** Za*** Ah***", "score": 186.5, "category": "ST-1"},
+  {"name": "Ju*** Ah*** Lo***", "score": 184, "category": "OM"},
+  {"name": "Ma*** Wa***", "score": 182.5, "category": "OM"},
+  {"name": "Gr***", "score": 177.5, "category": "RBA"},
+  {"name": "Im*** Kh***", "score": 176, "category": "ST-2"},
+  {"name": "Wa*** Ra*** Da***", "score": 173.5, "category": "OM"},
+  {"name": "Sk***", "score": 170, "category": "ALC/IB"},
+  {"name": "Ra*** Si***", "score": 167.5, "category": "ALC/IB"}
+ ]
+}

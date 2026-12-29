@@ -1,0 +1,322 @@
+{
+ "slug": "staff-nurse-grade-2",
+ "title": "Staff Nurse Grade-II",
+ "board": "JKSSB",
+ "seoTitle": "JKSSB Staff Nurse 2027: Syllabus, Question Paper & Exam Date",
+ "seoDescription": "JKSSB Staff Nurse Grade-II: 20 posts (Advt 01 of 2026). Exam planned for February–March 2027. Official syllabus with marks for each section, the 2026 question paper with answers, posts by category and eligibility.",
+ "advert": {
+  "no": "01 of 2026",
+  "date": "23 Jan 2026",
+  "items": "10"
+ },
+ "postsTotal": 20,
+ "postsNote": "UT cadre posts at SKIMS Soura.",
+ "postTables": [
+  {
+   "label": "All posts",
+   "counts": [
+    8,
+    2,
+    2,
+    2,
+    1,
+    1,
+    2,
+    2
+   ]
+  }
+ ],
+ "postList": null,
+ "pay": "Level-6D (35800-113200)",
+ "cadre": null,
+ "qualification": [
+  [
+   "",
+   "B.Sc Nursing /Post-Basic Nursing"
+  ]
+ ],
+ "age": {
+  "asOn": "1 Jan 2026",
+  "rows": [
+   [
+    "OM",
+    "40"
+   ],
+   [
+    "SC/ST-1/ST-2/RBA/ALC-IB/EWS/OBC",
+    "43"
+   ],
+   [
+    "PwBD",
+    "42"
+   ]
+  ],
+  "min": null,
+  "note": null
+ },
+ "fee": [
+  [
+   "general",
+   "₹600"
+  ],
+  [
+   "SC/ST-1/ST-2/EWS/PwBD",
+   "₹500"
+  ]
+ ],
+ "dates": [
+  [
+   "Applications",
+   "24 Feb 2026 – 4 Apr 2026 (closed)"
+  ],
+  [
+   "Exam date",
+   "February–March 2027 (JKSSB calendar 2027); exact date to be notified"
+  ]
+ ],
+ "status": null,
+ "pattern": {
+  "questions": 120,
+  "marksEach": 1,
+  "total": 120,
+  "negative": 0.25,
+  "durationMin": 120,
+  "sections": [
+   [
+    "Anatomy and Physiology",
+    10
+   ],
+   [
+    "Community Health Nursing I",
+    10
+   ],
+   [
+    "Fundamentals of Nursing",
+    25
+   ],
+   [
+    "Nutrition",
+    5
+   ],
+   [
+    "Medical Surgical Nursing I",
+    10
+   ],
+   [
+    "Paediatric Nursing",
+    10
+   ],
+   [
+    "Mental Health and Psychiatric Nursing",
+    10
+   ],
+   [
+    "Medical Surgical Nursing II",
+    10
+   ],
+   [
+    "Community Health Nursing II",
+    10
+   ],
+   [
+    "Midwifery",
+    20
+   ]
+  ],
+  "sectionUnit": "marks"
+ },
+ "negativeText": null,
+ "syllabusNote": null,
+ "syllabus": {
+  "source": "https://jkssb.nic.in/Pdf/syllabus_01OF2026_23102026.pdf",
+  "sections": [
+   {
+    "name": "Anatomy and Physiology",
+    "questions": 10,
+    "marks": 10,
+    "topics": [
+     [
+      null,
+      "Cells, tissues and membranes; All body systems; Sense organs."
+     ]
+    ]
+   },
+   {
+    "name": "Community Health Nursing I",
+    "questions": 10,
+    "marks": 10,
+    "topics": [
+     [
+      null,
+      "Community health nursing process; Health assessment; Epidemiology; Family health care; Referral, records and minor ailments."
+     ]
+    ]
+   },
+   {
+    "name": "Fundamentals of Nursing",
+    "questions": 25,
+    "marks": 25,
+    "topics": [
+     [
+      null,
+      "Nursing process and care plan; Bed making, comfort, moving and lifting; Nutrition, elimination and safety needs; Patient assessment; Asepsis and therapeutic care; Care of the dying; Introduction to pharmacology."
+     ]
+    ]
+   },
+   {
+    "name": "Nutrition",
+    "questions": 5,
+    "marks": 5,
+    "topics": [
+     [
+      null,
+      "Introduction; Classification of food."
+     ]
+    ]
+   },
+   {
+    "name": "Medical Surgical Nursing I",
+    "questions": 10,
+    "marks": 10,
+    "topics": [
+     [
+      null,
+      "Assessment and disease mechanisms; Clinical pharmacology; Fluids, electrolytes and acid-base balance; Pain, operation theatre and surgery; Respiratory, digestive, endocrine, renal and neurological disorders; Emergency management."
+     ]
+    ]
+   },
+   {
+    "name": "Paediatric Nursing",
+    "questions": 10,
+    "marks": 10,
+    "topics": [
+     [
+      null,
+      "Newborn and healthy child; The sick child; Behavioral disorders; Congenital defects; Childhood diseases; Child welfare."
+     ]
+    ]
+   },
+   {
+    "name": "Mental Health and Psychiatric Nursing",
+    "questions": 10,
+    "marks": 10,
+    "topics": [
+     [
+      null,
+      "History and assessment; Mental disorders; Therapies and psychopharmacology; Legal aspects; Psychiatric emergencies."
+     ]
+    ]
+   },
+   {
+    "name": "Medical Surgical Nursing II",
+    "questions": 10,
+    "marks": 10,
+    "topics": [
+     [
+      null,
+      "Oncology; Breast, skin, eye and ENT disorders; Heart and blood disorders; Communicable and sexually transmitted diseases; Musculoskeletal disorders; Emergency and disaster nursing."
+     ]
+    ]
+   },
+   {
+    "name": "Community Health Nursing II",
+    "questions": 10,
+    "marks": 10,
+    "topics": [
+     [
+      null,
+      "Health system, services and planning in India; National health programmes; Demography and family welfare; Health team; Vital health statistics."
+     ]
+    ]
+   },
+   {
+    "name": "Midwifery",
+    "questions": 20,
+    "marks": 20,
+    "topics": [
+     [
+      null,
+      "Reproductive system and foetal development; Care in pregnancy, labour and puerperium; Care of the baby at birth; Complications and high-risk cases; Obstetric operations and drugs; Ethical and legal aspects."
+     ]
+    ]
+   }
+  ],
+  "note": null
+ },
+ "expectedSyllabus": null,
+ "selection": [
+  "Written test (OMR), objective type, in English. Selection is on written marks only",
+  "Document verification"
+ ],
+ "physical": null,
+ "extras": [],
+ "weightage": null,
+ "pastCutoffs": null,
+ "lastShortlist": {
+  "held": "12 July 2026",
+  "outOf": 120,
+  "rows": [
+   [
+    "OM",
+    82.0,
+    96.5
+   ],
+   [
+    "SC",
+    71.75,
+    76.0
+   ],
+   [
+    "ST-1",
+    63.0,
+    75.25
+   ],
+   [
+    "ST-2",
+    65.75,
+    73.5
+   ],
+   [
+    "OBC",
+    73.0,
+    81.25
+   ],
+   [
+    "ALC/IB",
+    56.0,
+    61.5
+   ],
+   [
+    "RBA",
+    77.75,
+    88.0
+   ],
+   [
+    "EWS",
+    72.25,
+    77.5
+   ]
+  ]
+ },
+ "papers": [],
+ "docs": [
+  {
+   "label": "Advertisement 01 of 2026 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Advertisement_01OF2026_23012026.pdf"
+  },
+  {
+   "label": "Last date extended to 4 April 2026 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Extension_01OF2026_24032026.pdf"
+  },
+  {
+   "label": "Official syllabus, October 2026 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/syllabus_01OF2026_23102026.pdf"
+  },
+  {
+   "label": "Exam calendar 2027 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Annual_Calendar_2027_24122026.pdf"
+  }
+ ],
+ "notes": [],
+ "checked": "2026-12-27"
+}

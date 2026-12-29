@@ -1,0 +1,333 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Design: "the notice board". Paper, ink, a chinar-red accent and saffron highlights.
+  Editorial serif (Newsreader) for headlines, Geist for UI, Geist Mono for dates and numbers.
+*/
+@layer base {
+  :root {
+    --background: 40 33% 96%;
+    --panel: 40 40% 99%;
+    --panel-soft: 38 32% 91%;
+    --foreground: 220 35% 13%;
+    --muted: 220 10% 38%;
+    --line: 35 16% 82%;
+    --accent: 8 68% 46%;
+    --accent-strong: 8 72% 38%;
+    --warm: 33 92% 46%;
+    --success: 152 52% 29%;
+    --ink: 220 35% 13%;
+    --focus: 220 35% 13%;
+    --focus-fg: 40 33% 96%;
+    /* Charts: one highlight, neutral context (validated for colour-blind separation and 3:1 contrast). */
+    --chart-hi: 8 68% 46%;
+    --chart-base: 220 10% 58%;
+  }
+
+  .dark {
+    --background: 222 28% 8%;
+    --panel: 222 24% 11.5%;
+    --panel-soft: 222 20% 15.5%;
+    --foreground: 40 30% 93%;
+    --muted: 220 12% 68%;
+    --line: 222 16% 21%;
+    --accent: 10 82% 64%;
+    --accent-strong: 9 66% 48%;
+    --warm: 36 92% 60%;
+    --success: 150 45% 55%;
+    --ink: 40 30% 93%;
+    --focus: 14 42% 17%;
+    --focus-fg: 40 30% 94%;
+    --chart-hi: 10 72% 58%;
+    --chart-base: 220 8% 44%;
+  }
+
+  * {
+    @apply border-[hsl(var(--line))];
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-family: var(--font-sans), system-ui, sans-serif;
+    @apply antialiased;
+  }
+
+  /* faint paper grain */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.35;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .05 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+  .dark body::before {
+    opacity: 0.6;
+  }
+  body > * {
+    position: relative;
+    z-index: 1;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display), Georgia, serif;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+  }
+
+  a,
+  button,
+  input,
+  select,
+  textarea {
+    @apply outline-none focus-visible:ring-2 focus-visible:ring-[hsl(var(--accent))] focus-visible:ring-offset-2 focus-visible:ring-offset-[hsl(var(--background))];
+  }
+
+  ::selection {
+    background: hsla(var(--warm), 0.3);
+  }
+}
+
+@layer components {
+  /* One reading column everywhere: feels like an app on phones, calm on desktop. */
+  .page-shell {
+    @apply mx-auto w-full max-w-3xl px-4 sm:px-6;
+  }
+
+  .font-display {
+    font-family: var(--font-display), Georgia, serif;
+  }
+
+  .font-mono-num {
+    font-family: var(--font-mono), ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .surface-card {
+    background: hsl(var(--panel));
+    border: 1px solid hsl(var(--line));
+    @apply rounded-2xl;
+  }
+
+  .surface-soft {
+    background: hsl(var(--panel-soft));
+    @apply rounded-2xl;
+  }
+
+  /* Grouped list: the one pattern for "things you can tap". */
+  .group-list {
+    background: hsl(var(--panel));
+    border: 1px solid hsl(var(--line));
+    @apply divide-y overflow-hidden rounded-2xl;
+  }
+
+  .row {
+    @apply flex min-h-[60px] w-full items-center gap-3 px-4 py-3 text-left transition-colors;
+  }
+  a.row:hover,
+  button.row:hover {
+    background: hsl(var(--panel-soft) / 0.55);
+  }
+  a.row:active,
+  button.row:active {
+    background: hsl(var(--panel-soft));
+  }
+
+  .section-kicker {
+    color: hsl(var(--accent-strong));
+    font-family: var(--font-mono), ui-monospace, monospace;
+    @apply text-[11px] font-medium uppercase tracking-[0.16em];
+  }
+  .dark .section-kicker {
+    color: hsl(var(--accent));
+  }
+
+  .tag {
+    font-family: var(--font-mono), ui-monospace, monospace;
+    @apply inline-flex items-center rounded px-1.5 py-0.5 text-[10.5px] font-medium uppercase tracking-[0.08em];
+    background: hsl(var(--panel-soft));
+    color: hsl(var(--muted));
+  }
+  .tag-new {
+    background: hsl(var(--accent) / 0.12);
+    color: hsl(var(--accent));
+  }
+
+  .btn {
+    @apply inline-flex h-12 items-center justify-center gap-2 rounded-xl px-5 text-[15px] font-semibold transition active:scale-[0.985];
+  }
+  .btn-primary {
+    @apply btn text-white;
+    background: hsl(var(--accent-strong));
+  }
+  .btn-primary:hover {
+    background: hsl(var(--accent));
+  }
+  .btn-primary:disabled {
+    @apply cursor-not-allowed opacity-45;
+  }
+  .btn-secondary {
+    @apply btn border;
+    background: hsl(var(--panel));
+    color: hsl(var(--foreground));
+  }
+  .btn-secondary:hover {
+    border-color: hsl(var(--foreground) / 0.35);
+  }
+
+  .chip {
+    @apply inline-flex h-9 shrink-0 items-center rounded-full border px-3.5 text-[13.5px] font-medium transition;
+    background: hsl(var(--panel));
+    color: hsl(var(--muted));
+  }
+  .chip[aria-pressed="true"],
+  .chip[aria-current="page"] {
+    background: hsl(var(--foreground));
+    border-color: hsl(var(--foreground));
+    color: hsl(var(--background));
+  }
+
+  .text-link {
+    @apply inline-flex min-h-[44px] items-center text-sm font-semibold;
+    color: hsl(var(--accent));
+  }
+  .text-link:hover {
+    @apply underline underline-offset-4;
+  }
+
+  .field {
+    @apply h-12 w-full rounded-xl border px-3.5 text-base;
+    background: hsl(var(--panel));
+    border-color: hsl(var(--line));
+    color: hsl(var(--foreground));
+  }
+  .field:focus,
+  .field:focus-visible {
+    border-color: hsl(var(--accent));
+    box-shadow: 0 0 0 3px hsl(var(--accent) / 0.15);
+  }
+
+  /* Legacy alias, still used by the paused bundles pages. */
+  .pill-link {
+    @apply inline-flex min-h-[44px] items-center gap-2 rounded-xl border px-4 text-sm font-medium;
+    background: hsl(var(--panel));
+    color: hsl(var(--foreground));
+  }
+
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Article body for updates (HTML written by us or stored in the database). */
+  .notice-body {
+    @apply text-[15.5px] leading-7;
+  }
+  .notice-body p {
+    @apply mt-3;
+  }
+  .notice-body h2 {
+    font-family: var(--font-sans), system-ui, sans-serif;
+    @apply mt-7 text-[13px] font-semibold uppercase tracking-[0.08em];
+    color: hsl(var(--muted));
+  }
+  .notice-body h3 {
+    @apply mt-5 text-lg;
+  }
+  .notice-body ul {
+    @apply mt-3 space-y-2;
+  }
+  .notice-body li {
+    @apply relative pl-5;
+  }
+  .notice-body li::before {
+    content: "";
+    @apply absolute left-1 top-[0.7em] h-1.5 w-1.5 rounded-full;
+    background: hsl(var(--accent));
+  }
+  .notice-body a {
+    @apply font-semibold underline underline-offset-4;
+    color: hsl(var(--accent));
+  }
+  .notice-body strong {
+    @apply font-semibold;
+  }
+}
+
+@layer utilities {
+  .reveal {
+    animation: reveal 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+  @keyframes reveal {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal {
+      animation: none;
+    }
+  }
+}
+
+/* Year calendar (/calendar). The three colours pass the colour-blind and contrast checks in both themes. */
+:root {
+  --cal-written: 8 68% 46%;
+  --cal-physical: 38 100% 33%;
+  --cal-forms: 211 59% 41%;
+  --cal-tint: 0.13;
+  --cal-row: 48px;
+}
+@media (min-width: 640px) {
+  :root {
+    --cal-row: 60px;
+  }
+}
+.dark {
+  --cal-written: 8 68% 63%;
+  --cal-physical: 38 74% 45%;
+  --cal-forms: 211 65% 62%;
+  --cal-tint: 0.2;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .cal-in {
+    animation: cal-in 0.25s ease;
+  }
+  .cal-sheet[open] {
+    animation: cal-up 0.22s ease;
+  }
+}
+.cal-sheet::backdrop {
+  background: hsl(220 35% 8% / 0.55);
+}
+@keyframes cal-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+@keyframes cal-up {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+}

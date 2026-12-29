@@ -1,0 +1,307 @@
+{
+ "slug": "nursing-aid",
+ "title": "Nursing Aid Grade-III",
+ "board": "JKSSB",
+ "seoTitle": "JKSSB Nursing Aid 2027: Official Syllabus, 59 Posts & Exam Date",
+ "seoDescription": "JKSSB Nursing Aid: 59 posts (Advt 01 of 2026). Exam planned for February–March 2027. Official syllabus with marks for each section, posts by category and eligibility.",
+ "advert": {
+  "no": "01 of 2026",
+  "date": "23 Jan 2026",
+  "items": "19"
+ },
+ "postsTotal": 59,
+ "postsNote": "UT cadre posts at SKIMS Soura.",
+ "postTables": [
+  {
+   "label": "All posts",
+   "counts": [
+    23,
+    5,
+    6,
+    6,
+    6,
+    1,
+    6,
+    6
+   ]
+  }
+ ],
+ "postList": null,
+ "pay": "SL1-(14800-47100)",
+ "cadre": null,
+ "qualification": [
+  [
+   "",
+   "10+2 qualification with science (Physics, Chemistry & Biology)"
+  ]
+ ],
+ "age": {
+  "asOn": "1 Jan 2026",
+  "rows": [
+   [
+    "OM",
+    "40"
+   ],
+   [
+    "SC/ST-1/ST-2/RBA/ALC-IB/EWS/OBC",
+    "43"
+   ],
+   [
+    "PwBD",
+    "42"
+   ]
+  ],
+  "min": null,
+  "note": null
+ },
+ "fee": [
+  [
+   "general",
+   "₹600"
+  ],
+  [
+   "SC/ST-1/ST-2/EWS/PwBD",
+   "₹500"
+  ]
+ ],
+ "dates": [
+  [
+   "Applications",
+   "24 Feb 2026 – 4 Apr 2026 (closed)"
+  ],
+  [
+   "Exam date",
+   "February–March 2027 (JKSSB calendar 2027); exact date to be notified"
+  ]
+ ],
+ "status": null,
+ "pattern": {
+  "questions": 120,
+  "marksEach": 1,
+  "total": 120,
+  "negative": 0.25,
+  "durationMin": 120,
+  "sections": [
+   [
+    "General English",
+    20
+   ],
+   [
+    "Mathematics",
+    17
+   ],
+   [
+    "History",
+    10
+   ],
+   [
+    "Civics",
+    10
+   ],
+   [
+    "Geography",
+    10
+   ],
+   [
+    "General Science",
+    17
+   ],
+   [
+    "General Knowledge and Current Affairs",
+    13
+   ],
+   [
+    "General Knowledge of J&K",
+    10
+   ],
+   [
+    "Mental Ability",
+    13
+   ]
+  ],
+  "sectionUnit": "marks"
+ },
+ "negativeText": null,
+ "syllabusNote": null,
+ "syllabus": {
+  "source": "https://jkssb.nic.in/Pdf/syllabus_01OF2026_23102026.pdf",
+  "sections": [
+   {
+    "name": "General English",
+    "questions": 20,
+    "marks": 20,
+    "topics": [
+     [
+      null,
+      "Comprehension, narration, articles, clauses, punctuation; Synonyms, antonyms, idioms, prepositions."
+     ]
+    ]
+   },
+   {
+    "name": "Mathematics",
+    "questions": 17,
+    "marks": 17,
+    "topics": [
+     [
+      null,
+      "Surface areas and volumes; Profit and loss, interest; Linear equations; Progression, BODMAS, probability."
+     ]
+    ]
+   },
+   {
+    "name": "History",
+    "questions": 10,
+    "marks": 10,
+    "topics": [
+     [
+      null,
+      "Revolt of 1857 to Independence and Partition."
+     ]
+    ]
+   },
+   {
+    "name": "Civics",
+    "questions": 10,
+    "marks": 10,
+    "topics": [
+     [
+      null,
+      "Fundamental rights and duties; Directive principles; Democracy and elections; United Nations."
+     ]
+    ]
+   },
+   {
+    "name": "Geography",
+    "questions": 10,
+    "marks": 10,
+    "topics": [
+     [
+      null,
+      "Solar system, seasons; Forests, parks and sanctuaries; Water resources and transport, with J&K focus."
+     ]
+    ]
+   },
+   {
+    "name": "General Science",
+    "questions": 17,
+    "marks": 17,
+    "topics": [
+     [
+      null,
+      "Physics and chemistry basics; Energy sources; Metals and non-metals; Life processes; Environment and ecosystem; Heredity and reproduction."
+     ]
+    ]
+   },
+   {
+    "name": "General Knowledge and Current Affairs",
+    "questions": 13,
+    "marks": 13,
+    "topics": [
+     [
+      null,
+      "Personalities, books, awards, sports; International organisations; Space and atomic programmes; Economy and power plants."
+     ]
+    ]
+   },
+   {
+    "name": "General Knowledge of J&K",
+    "questions": 10,
+    "marks": 10,
+    "topics": [
+     [
+      null,
+      "Constitution and Centre-State relations; Climate, crops, transport; Rivers, lakes, tourist places; History, flora and fauna."
+     ]
+    ]
+   },
+   {
+    "name": "Mental Ability",
+    "questions": 13,
+    "marks": 13,
+    "topics": [
+     [
+      null,
+      "Series, coding, direction, blood relations; Speed, distance and time; Statements and conclusions."
+     ]
+    ]
+   }
+  ],
+  "note": null
+ },
+ "expectedSyllabus": null,
+ "selection": [
+  "Written test (OMR), objective type, in English. Selection is on written marks only",
+  "Document verification"
+ ],
+ "physical": null,
+ "extras": [],
+ "weightage": null,
+ "pastCutoffs": null,
+ "lastShortlist": {
+  "held": "25 October 2026",
+  "outOf": 120,
+  "rows": [
+   [
+    "OM",
+    74.0,
+    86.5
+   ],
+   [
+    "SC",
+    62.5,
+    72.0
+   ],
+   [
+    "ST-1",
+    62.0,
+    73.0
+   ],
+   [
+    "ST-2",
+    65.25,
+    77.25
+   ],
+   [
+    "OBC",
+    61.75,
+    82.75
+   ],
+   [
+    "ALC/IB",
+    57.75,
+    74.0
+   ],
+   [
+    "RBA",
+    71.25,
+    86.5
+   ],
+   [
+    "EWS",
+    51.0,
+    72.5
+   ]
+  ]
+ },
+ "papers": [],
+ "docs": [
+  {
+   "label": "Advertisement 01 of 2026 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Advertisement_01OF2026_23012026.pdf"
+  },
+  {
+   "label": "Last date extended to 4 April 2026 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Extension_01OF2026_24032026.pdf"
+  },
+  {
+   "label": "Official syllabus, October 2026 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/syllabus_01OF2026_23102026.pdf"
+  },
+  {
+   "label": "Exam calendar 2027 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Annual_Calendar_2027_24122026.pdf"
+  }
+ ],
+ "notes": [],
+ "checked": "2026-12-27"
+}

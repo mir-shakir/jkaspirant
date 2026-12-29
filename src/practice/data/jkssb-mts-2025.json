@@ -1,0 +1,1601 @@
+{
+ "questions": [
+  {
+   "n": 1,
+   "section": "Basic Mathematics",
+   "topic": "Percentage",
+   "text": "The length and the breadth of a rectangle are made to increase and decrease, respectively, by 8% and 10%. What is the percentage increase or decrease in its area?",
+   "options": [
+    "Decrease by 1.8%",
+    "Increase by 1.8%",
+    "Increase by 2.8%",
+    "Decrease by 2.8%"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 2,
+   "section": "Basic Mathematics",
+   "topic": "Ratio and Proportion",
+   "text": "If p is the third proportional to 8, 20 and q is the fourth proportional to 3, 5, 24, then find the value of (2p + q).",
+   "options": [
+    "140",
+    "126",
+    "90",
+    "104"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 3,
+   "section": "Basic Mathematics",
+   "topic": "Time and Work",
+   "text": "X, Y and Z can do a piece of work in 46 days, 92 days and 23 days, respectively. X started the work. Y joined him after 2 days. If Z joined them after 8 days from the beginning, then for how many days did X work?",
+   "options": [
+    "16",
+    "21",
+    "18",
+    "13"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 4,
+   "section": "Basic Mathematics",
+   "topic": "Average",
+   "text": "In the first 10 overs of a cricket game, the run rate was only 7.2. What should be the average run rate in the remaining 40 overs to reach the target of 272 runs?",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 5,
+   "section": "Basic Mathematics",
+   "topic": "Mensuration and Geometry",
+   "text": "The lengths of the three sides of a right-angled triangle are (x-1)cm, (x+1)cm, and (x+3)cm, respectively. The hypotenuse of the right-angled triangle (in cm) is:",
+   "options": [
+    "6",
+    "10",
+    "12",
+    "18"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 6,
+   "section": "Basic Mathematics",
+   "topic": "LCM and HCF",
+   "text": "LCM of two numbers is 56 times their HCF, with the sum of their HCF and LCM being 1710. If one of the two numbers is 240, then what is the other number?",
+   "options": [
+    "57",
+    "171",
+    "1680",
+    "210"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 7,
+   "section": "Basic Mathematics",
+   "topic": "Probability",
+   "text": "A card is removed from a well shuffled pack of 52 cards. A card is now drawn at random from the pack. What is the probability that the drawn card is a king?",
+   "options": [
+    "19/221",
+    "1/13",
+    "15/221",
+    "3/17"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 8,
+   "section": "Basic Mathematics",
+   "topic": "Mensuration and Geometry",
+   "text": "Two similar jugs have their heights of 8 cm and 12 cm, respectively. If the capacity of the smaller jug is 80 cm³, what is the capacity of the bigger jug (in cm³)?",
+   "options": [
+    "120",
+    "192",
+    "216",
+    "270"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 9,
+   "section": "Basic Mathematics",
+   "topic": "Percentage",
+   "text": "The price of an item is reduced by 20%. As a result, customers can get 2 kg more of it for Rs. 360. Find the original price (in Rs.) per kg of the item.",
+   "options": [
+    "40",
+    "45",
+    "48",
+    "36"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 10,
+   "section": "Basic Mathematics",
+   "topic": "Time and Work",
+   "text": "Person A can do one-fifth of the work in 3 days, while B's efficiency is half of that of A. In how many days A and B working together can do half of the work?",
+   "options": [
+    "4",
+    "7",
+    "6",
+    "5"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 11,
+   "section": "Basic Mathematics",
+   "topic": "Time, Speed and Distance",
+   "text": "Two trains are running on parallel tracks in the same direction at the speed of 80 km/h and 90 km/h, respectively. The trains crossed each other in 3 minutes. If the length of one train is 230 m, then what is the length (in m) of the other train?",
+   "options": [
+    "270",
+    "245",
+    "193",
+    "357"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 12,
+   "section": "Basic Mathematics",
+   "topic": "Mensuration and Geometry",
+   "text": "How many small solid spheres each of 5 mm radius can be made out of a metallic solid cone whose base has radius 21 cm and height 30 cm?",
+   "options": [
+    "32000",
+    "18260",
+    "26460",
+    "25000"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 13,
+   "section": "Basic Mathematics",
+   "topic": "LCM and HCF",
+   "text": "Three numbers are in the proportion of 3 : 8 : 15 and their LCM is 8280. What is their HCF?",
+   "options": [
+    "60",
+    "69",
+    "75",
+    "57"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 14,
+   "section": "Basic Mathematics",
+   "topic": "Probability",
+   "text": "A die is rolled twice. What is the probability of getting a sum equal to 9?",
+   "options": [
+    "2/3",
+    "2/9",
+    "1/3",
+    "1/9"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 15,
+   "section": "Basic Mathematics",
+   "topic": "Problems on Ages",
+   "text": "Three years ago, the ratio of the age of father to that of his son was 8 : 3. After 4 years, their ages will be in the ratio 11 : 5. What is the present age (in years) of the father?",
+   "options": [
+    "52",
+    "51",
+    "48",
+    "55"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 16,
+   "section": "Basic Mathematics",
+   "topic": "Mensuration and Geometry",
+   "text": "The area of a cardboard (in cm²) needed to make a closed box of size 20 cm×10 cm×8 cm will be:",
+   "options": [
+    "880",
+    "690",
+    "750",
+    "960"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 17,
+   "section": "Basic Mathematics",
+   "topic": "Probability",
+   "text": "If 8 coins are tossed, what is the chance that one and only one will turn up Head?",
+   "options": [
+    "1/16",
+    "1/32",
+    "3/35",
+    "3/32"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 18,
+   "section": "Basic Mathematics",
+   "topic": "Percentage",
+   "text": "A is 120% of B and B is 65% of C. If the sum of A, B and C is 121.5, then the value of C-2B + A is:",
+   "options": [
+    "14",
+    "35",
+    "24",
+    "39"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 19,
+   "section": "Basic Mathematics",
+   "topic": "Mensuration and Geometry",
+   "text": "The length of a wire (in cm) of 0.1 mm radius that can be drawn from melting a solid copper sphere of diameter 6 cm is:",
+   "options": [
+    "250000",
+    "360000",
+    "440000",
+    "810000"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 20,
+   "section": "Basic Mathematics",
+   "topic": "LCM and HCF",
+   "text": "Six bells begin to toll together and toll, respectively, at intervals of 3, 4, 6, 7, 8 and 12 seconds. After how many seconds, will they toll together again?",
+   "options": [
+    "168",
+    "176",
+    "167",
+    "186"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 21,
+   "section": "Basic Mathematics",
+   "topic": "Mensuration and Geometry",
+   "text": "The perimeter of an isosceles triangle is 80 cm. If the side that is not equal in length to any of the other two sides is 20 cm, find the length of each of the equal sides.",
+   "options": [
+    "25 cm",
+    "20 cm",
+    "40 cm",
+    "30 cm"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 22,
+   "section": "Basic Mathematics",
+   "topic": "Ratio and Proportion",
+   "text": "A, B and C divide an amount of Rs. 10,500 amongst themselves in the ratio 5 : 7 : 9, respectively. If each one gets Rs. 500 more, then what will be the ratio of the amounts with A, B and C?",
+   "options": [
+    "5:7:9",
+    "3:4:5",
+    "7:9:11",
+    "5:6:7"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 23,
+   "section": "Basic Mathematics",
+   "topic": "Average",
+   "text": "Of the three numbers, second is one-third of first and is also three-fourth of the third number. If the average of three numbers is 112, then what is the smallest number?",
+   "options": [
+    "63",
+    "45",
+    "84",
+    "189"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 24,
+   "section": "Basic Mathematics",
+   "topic": "Time, Speed and Distance",
+   "text": "A takes 3 hours more than B to walk 'd' km. If A doubles his speed, then he can make it in 1 hour less than B. How much time (in hours) does A require to walk 'd' km?",
+   "options": [
+    "5",
+    "9",
+    "8",
+    "4"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 25,
+   "section": "Basic Reasoning",
+   "topic": "Analogy and Classification",
+   "text": "Select the option that is related to the fifth term in the same way as the second term is related to the first term and the fourth term is related to the third term.\nNUMBER : UNNYRE :: MOTHER : OMGSRE :: FINGER : ?",
+   "options": [
+    "IFDHRE",
+    "IFGNRE",
+    "IFMTRE",
+    "IFTMRE"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 26,
+   "section": "Basic Reasoning",
+   "topic": "Non-verbal Reasoning",
+   "text": "Select the figure that will replace the question mark (?) in the following figure series.",
+   "options": [
+    "[Figure A]",
+    "[Figure B]",
+    "[Figure C]",
+    "[Figure D]"
+   ],
+   "answer": 2,
+   "figure": "/practice/jkssb-mts-2025/q26.png",
+   "optionFigures": [
+    "/practice/jkssb-mts-2025/q26_A.png",
+    "/practice/jkssb-mts-2025/q26_B.png",
+    "/practice/jkssb-mts-2025/q26_C.png",
+    "/practice/jkssb-mts-2025/q26_D.png"
+   ],
+   "figureNote": "4-box figure series containing symbols (!, #, @, :, ,) moving clockwise/inward inside square frames, followed by a 5th box with '?'. Cropped as q26.png; options A–D are images cropped as q26_A.png, q26_B.png, q26_C.png, q26_D.png."
+  },
+  {
+   "n": 27,
+   "section": "Basic Reasoning",
+   "topic": "Number and Letter Series",
+   "text": "Which of the following numbers will replace the question mark (?) in the given series?\n19, 38, 35, ?, 135, 810",
+   "options": [
+    "146",
+    "142",
+    "137",
+    "140"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 28,
+   "section": "Basic Reasoning",
+   "topic": "Blood Relations",
+   "text": "Pointing to a lady in a photograph, Vijay said, \"Her sister's mother is the sister of my father's daughter.\" How is the lady related to Vijay?",
+   "options": [
+    "Mother",
+    "Sister's daughter",
+    "Daughter",
+    "Sister"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 29,
+   "section": "Basic Reasoning",
+   "topic": "Coding-decoding",
+   "text": "In a certain code language, 'ADVISORY' is written as 'BFYMRMOU', and 'CHAMPION' is written as 'DJDQOGLJ'. How will 'DESIGNER' be written in that language?",
+   "options": [
+    "EGVNFLCN",
+    "EGUMFMCN",
+    "EGVMFLBN",
+    "EGVNFLBN"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 30,
+   "section": "Basic Reasoning",
+   "topic": "Mathematical Operations and Venn Diagrams",
+   "text": "Select the Venn diagram that best represents the relationship between the following classes.\nDoctors, Fathers, Mothers",
+   "options": [
+    "[Figure A]",
+    "[Figure B]",
+    "[Figure C]",
+    "[Figure D]"
+   ],
+   "answer": 1,
+   "optionFigures": [
+    "/practice/jkssb-mts-2025/q30_A.png",
+    "/practice/jkssb-mts-2025/q30_B.png",
+    "/practice/jkssb-mts-2025/q30_C.png",
+    "/practice/jkssb-mts-2025/q30_D.png"
+   ],
+   "figureNote": "Options A–D are Venn diagrams of three circles: A) two concentric circles and one separate circle; B) one middle circle overlapping two separate outer circles; C) three mutually overlapping circles; D) two separate small circles inside one large circle. Cropped as q30_A.png, q30_B.png, q30_C.png, q30_D.png."
+  },
+  {
+   "n": 31,
+   "section": "Basic Reasoning",
+   "topic": "Analogy and Classification",
+   "text": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs EXCEPT one. Find that odd number pair.",
+   "options": [
+    "33 - 24",
+    "54 - 36",
+    "45 - 30",
+    "48 - 32"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 32,
+   "section": "Basic Reasoning",
+   "topic": "Analogy and Classification",
+   "text": "Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 19 : 80 ::23 : 96::16 : ?",
+   "options": [
+    "76",
+    "68",
+    "70",
+    "62"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 33,
+   "section": "Basic Reasoning",
+   "topic": "Non-verbal Reasoning",
+   "text": "Select the figure from among the given option that can replace the question mark (?) in the following series.",
+   "options": [
+    "[Figure A]",
+    "[Figure B]",
+    "[Figure C]",
+    "[Figure D]"
+   ],
+   "answer": 1,
+   "figure": "/practice/jkssb-mts-2025/q33.png",
+   "optionFigures": [
+    "/practice/jkssb-mts-2025/q33_A.png",
+    "/practice/jkssb-mts-2025/q33_B.png",
+    "/practice/jkssb-mts-2025/q33_C.png",
+    "/practice/jkssb-mts-2025/q33_D.png"
+   ],
+   "figureNote": "4-box figure series showing a looped arrow motif rotating across boxes 1, 2 (?), 3, and 4. Cropped as q33.png; options A–D are images cropped as q33_A.png, q33_B.png, q33_C.png, q33_D.png."
+  },
+  {
+   "n": 34,
+   "section": "Basic Reasoning",
+   "topic": "Blood Relations",
+   "text": "Saloni is the daughter of the only son of Kartik. Nirupama is the mother of Deepak. Yamini's only son, Ankit, is married to Nirupama. Kartik is the paternal grandfather of Deepak. How is Kartik related to Ankit?",
+   "options": [
+    "Father",
+    "Paternal uncle",
+    "Son",
+    "Brother"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 35,
+   "section": "Basic Reasoning",
+   "topic": "Seating Arrangement and Puzzles",
+   "text": "Six persons are posing before a camera for a group photograph. P is standing exactly between N and S, while Q is to the immediate left of N. O is at the extreme right, while R is to his immediate left. Who is to the exact right of S?",
+   "options": [
+    "P",
+    "N",
+    "R",
+    "Q"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 36,
+   "section": "Basic Reasoning",
+   "topic": "Coding-decoding",
+   "text": "In a certain code language, 'Read the code' is coded as '18 20 3', 'Decode the code' is coded as '4 20 3' and 'code is easy' is coded as '3 9 5'. How will 'make one code' be coded in that language?",
+   "options": [
+    "19 18 5",
+    "12 13 15",
+    "13 15 3",
+    "1 2 5"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 37,
+   "section": "Basic Reasoning",
+   "topic": "Number and Letter Series",
+   "text": "Which of the following numbers will replace the question mark (?) in the given series?\n2, 22, 32, 42, 57, 87, 162, ?",
+   "options": [
+    "387",
+    "356",
+    "365",
+    "378"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 38,
+   "section": "Basic Reasoning",
+   "topic": "Mathematical Operations and Venn Diagrams",
+   "text": "Select the set of classes the relationship among the best illustrated by the given Venn diagram.",
+   "options": [
+    "Eatables, Plums, Fruits",
+    "Males, Females, Daughters",
+    "Women, Gynecologists, Doctors",
+    "Entrepreneurs, Women, Philanthropists"
+   ],
+   "answer": 3,
+   "figure": "/practice/jkssb-mts-2025/q38.png",
+   "figureNote": "Venn diagram showing three mutually overlapping circles (all pairwise intersections and the central three-way intersection non-empty). Cropped as q38.png."
+  },
+  {
+   "n": 39,
+   "section": "Basic Reasoning",
+   "topic": "Analogy and Classification",
+   "text": "Select the option in which the numbers are related in the same way, as the numbers of the following set.\n98 : 81 : 72",
+   "options": [
+    "76 : 63 : 54",
+    "68 : 56 : 46",
+    "72 : 63 : 55",
+    "68 : 54 : 44"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 40,
+   "section": "Basic Reasoning",
+   "topic": "Analogy and Classification",
+   "text": "Select the option that is related to the third term in the same way as the second term is related to the first term.\nPRACTISE : ACEIPRST :: TECHNOLOGY : ?",
+   "options": [
+    "CEGHLNOOTY",
+    "CEGLHOONTY",
+    "HCETONYGLO",
+    "CEGHLNOPTY"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 41,
+   "section": "Basic Reasoning",
+   "topic": "Non-verbal Reasoning",
+   "text": "Select the figure that will replace the question mark (?) in the following figure series.",
+   "options": [
+    "[Figure A]",
+    "[Figure B]",
+    "[Figure C]",
+    "[Figure D]"
+   ],
+   "answer": 3,
+   "figure": "/practice/jkssb-mts-2025/q41.png",
+   "optionFigures": [
+    "/practice/jkssb-mts-2025/q41_A.png",
+    "/practice/jkssb-mts-2025/q41_B.png",
+    "/practice/jkssb-mts-2025/q41_C.png",
+    "/practice/jkssb-mts-2025/q41_D.png"
+   ],
+   "figureNote": "4-box figure series showing a shaded diamond with crosshairs in the center, a vertical bar shifting sides, and a polygon (hexagon, pentagon, square) moving clockwise across corners, followed by '?'. Cropped as q41.png; options A–D are images cropped as q41_A.png, q41_B.png, q41_C.png, q41_D.png."
+  },
+  {
+   "n": 42,
+   "section": "Basic Reasoning",
+   "topic": "Direction Sense",
+   "text": "Reeta is standing facing south-east. First, she turns 135° clockwise. After that she turns 90° anticlockwise. Then she turns 45° clockwise, followed by a 135° anticlockwise turn. In which direction is she facing now?",
+   "options": [
+    "East",
+    "North-east",
+    "South",
+    "South-east"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 43,
+   "section": "Basic Reasoning",
+   "topic": "Non-verbal Reasoning",
+   "text": "Look at the given figures and find the odd one out. Choose the correct option.",
+   "options": [
+    "B",
+    "C",
+    "D",
+    "A"
+   ],
+   "answer": 0,
+   "figure": "/practice/jkssb-mts-2025/q43.png",
+   "figureNote": "Four inverted triangles labelled (A), (B), (C), (D) with numbers at the three vertices and one vertex circled: (A) 1, 2, 3 (3 circled); (B) 11, 5, 6 (6 circled); (C) 7, 9, 2 (9 circled); (D) 7, 5, 2 (7 circled). Cropped as q43.png."
+  },
+  {
+   "n": 44,
+   "section": "Basic Reasoning",
+   "topic": "Coding-decoding",
+   "text": "In a certain code language, 'CHILD' is written as '6169248' and 'GUEST' is written as '142153840'. How will 'BOOK' be written in that language?",
+   "options": [
+    "2303011",
+    "41522",
+    "4151522",
+    "23011"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 45,
+   "section": "Basic Reasoning",
+   "topic": "Blood Relations",
+   "text": "There are seven members, B, C, D, E, F, G and H, in a family. H is the only daughter-in-law of D. E is the sister of C. C is the only son of F, who is the wife of D. B and G are the sons of H. How is G related to F?",
+   "options": [
+    "Son",
+    "Grandson",
+    "Father",
+    "Brother"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 46,
+   "section": "Basic Reasoning",
+   "topic": "Direction Sense",
+   "text": "Shri Gautam Pahari exits from the backdoor of his north-facing house and walks 25 m straight, then he takes a left turn and walks 36 m, then he turns left and walks 47 m. He turns left again and walks 36 m. How far and in which direction is he from his house now?",
+   "options": [
+    "11 m, South",
+    "11 m, North",
+    "22 m, North",
+    "22 m, South"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 47,
+   "section": "Basic Reasoning",
+   "topic": "Mathematical Operations and Venn Diagrams",
+   "text": "In the following Venn diagram, the oval stands for 'chartered accountants', pentagon stands for 'males' the triangle stands for 'full-time employees', and the square stands for 'tax-payers'. The given numbers represent the number of persons in that particular category.\nHow many male chartered accountants are NEITHER tax-payers NOR full-time employees?",
+   "options": [
+    "17",
+    "8",
+    "22",
+    "14"
+   ],
+   "answer": 2,
+   "figure": "/practice/jkssb-mts-2025/q47.png",
+   "figureNote": "Venn diagram with four overlapping shapes (oval, pentagon, triangle, square) containing region counts: 13, 2, 1, 14, 8, 9, 4, 22, 17, 23, 11, 18, 2, 16. Cropped as q47.png."
+  },
+  {
+   "n": 48,
+   "section": "Basic Reasoning",
+   "topic": "Number and Letter Series",
+   "text": "Select the number from among the given options that can replace the question mark (?) in the following series.\n361, 323, 285, 247, ?",
+   "options": [
+    "215",
+    "227",
+    "209",
+    "232"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 49,
+   "section": "Basic English",
+   "topic": "Articles and Determiners",
+   "text": "Direction for question number (49 to 51): Find the error in one part of the given sentence. If there is no error, the answer is '4' i.e. No error.\nIn a history of Indian (1)/rulers, Harshavardhan's regime of (2)/a few years is one of the best periods. (3)/No error (4)",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 50,
+   "section": "Basic English",
+   "topic": "Prepositions and Conjunctions",
+   "text": "Direction for question number (49 to 51): Find the error in one part of the given sentence. If there is no error, the answer is '4' i.e. No error.\nThey persisted (1)/ on their going (2)/ inspite of rain. (3)/No error (4)",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 51,
+   "section": "Basic English",
+   "topic": "Articles and Determiners",
+   "text": "Direction for question number (49 to 51): Find the error in one part of the given sentence. If there is no error, the answer is '4' i.e. No error.\nNot much (1)/ people realize (2)/ his sincerity. (3)/ No error (4)",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 52,
+   "section": "Basic English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "In the following question, a part of the sentence is printed in BOLD which may need improvement. Alternatives are given at (a), (b) and (c) below, one of which may be a better option. In case no improvement is needed, your answer is (d).\nAlthough he was tired, he [b]went out for playing.[/b]",
+   "options": [
+    "goes out for playing",
+    "goes out to play",
+    "went out to play",
+    "No improvement"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 53,
+   "section": "Basic English",
+   "topic": "Active and Passive Voice",
+   "text": "In the following question, a sentence has been given in Active/Passive Voice. Out of the four alternatives suggested, select the one which best expresses the same sentence in Passive/Active Voice.\nDid he plan an excursion to mountains ?",
+   "options": [
+    "Has an excursion to mountains planned by him ?",
+    "Had an excursion to mountains planned by him?",
+    "Was an excursion to mountains planned by him ?",
+    "Is an excursion to mountains planned by him ?"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 54,
+   "section": "Basic English",
+   "topic": "Reading Comprehension",
+   "text": "In the following passage, some of the words have been left out. First read the passage over and try to understand what it is about. Then fill in the blanks with the help of the alternatives given from the question number (54 to 58).\nOne rainy day I watched a neighbour (54) to push her toddler in a pram with one hand and control her Doberman with the other. The dog didn't want to get its feet wet and was refusing to walk. I was about to put on my jacket and offer (55) help when the trio disappeared (56) some hedges. When they reappeared, she (57) to have sorted out her problem: the toddler, attached to the dog's leash, was (58) running through mud puddles, and the dog was in the pram.\nRefer passage in question number 54.",
+   "options": [
+    "was struggling",
+    "struggling",
+    "to struggle",
+    "being struggle"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 55,
+   "section": "Basic English",
+   "topic": "Reading Comprehension",
+   "text": "In the following passage, some of the words have been left out. First read the passage over and try to understand what it is about. Then fill in the blanks with the help of the alternatives given from the question number (54 to 58).\nOne rainy day I watched a neighbour (54) to push her toddler in a pram with one hand and control her Doberman with the other. The dog didn't want to get its feet wet and was refusing to walk. I was about to put on my jacket and offer (55) help when the trio disappeared (56) some hedges. When they reappeared, she (57) to have sorted out her problem: the toddler, attached to the dog's leash, was (58) running through mud puddles, and the dog was in the pram.\nRefer passage in question number 55.",
+   "options": [
+    "few",
+    "lot",
+    "the",
+    "some"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 56,
+   "section": "Basic English",
+   "topic": "Reading Comprehension",
+   "text": "In the following passage, some of the words have been left out. First read the passage over and try to understand what it is about. Then fill in the blanks with the help of the alternatives given from the question number (54 to 58).\nOne rainy day I watched a neighbour (54) to push her toddler in a pram with one hand and control her Doberman with the other. The dog didn't want to get its feet wet and was refusing to walk. I was about to put on my jacket and offer (55) help when the trio disappeared (56) some hedges. When they reappeared, she (57) to have sorted out her problem: the toddler, attached to the dog's leash, was (58) running through mud puddles, and the dog was in the pram.\nRefer passage in question number 56.",
+   "options": [
+    "behind",
+    "on",
+    "above",
+    "to"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 57,
+   "section": "Basic English",
+   "topic": "Reading Comprehension",
+   "text": "In the following passage, some of the words have been left out. First read the passage over and try to understand what it is about. Then fill in the blanks with the help of the alternatives given from the question number (54 to 58).\nOne rainy day I watched a neighbour (54) to push her toddler in a pram with one hand and control her Doberman with the other. The dog didn't want to get its feet wet and was refusing to walk. I was about to put on my jacket and offer (55) help when the trio disappeared (56) some hedges. When they reappeared, she (57) to have sorted out her problem: the toddler, attached to the dog's leash, was (58) running through mud puddles, and the dog was in the pram.\nRefer passage in question number 57.",
+   "options": [
+    "seem",
+    "was",
+    "seemed",
+    "looked"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 58,
+   "section": "Basic English",
+   "topic": "Reading Comprehension",
+   "text": "In the following passage, some of the words have been left out. First read the passage over and try to understand what it is about. Then fill in the blanks with the help of the alternatives given from the question number (54 to 58).\nOne rainy day I watched a neighbour (54) to push her toddler in a pram with one hand and control her Doberman with the other. The dog didn't want to get its feet wet and was refusing to walk. I was about to put on my jacket and offer (55) help when the trio disappeared (56) some hedges. When they reappeared, she (57) to have sorted out her problem: the toddler, attached to the dog's leash, was (58) running through mud puddles, and the dog was in the pram.\nRefer passage in question number 58.",
+   "options": [
+    "joyously",
+    "generally",
+    "hardly",
+    "fiercely"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 59,
+   "section": "Basic English",
+   "topic": "Spelling and Vocabulary",
+   "text": "Four words are given, out of which only one word is spelt correctly. Choose the correctly spelt word.",
+   "options": [
+    "quintessance",
+    "quintessence",
+    "quaintessence",
+    "quintassence"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 60,
+   "section": "Basic English",
+   "topic": "Synonyms and Antonyms",
+   "text": "In the following questions, choose the word opposite in meaning to the given word.\nNONCONFORMIST",
+   "options": [
+    "conventional",
+    "practical",
+    "fashionable",
+    "nomad"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 61,
+   "section": "Basic English",
+   "topic": "Synonyms and Antonyms",
+   "text": "In the following question, out of the four alternatives, choose the word which best expresses the meaning of the given word.\nOBSEQUIOUS",
+   "options": [
+    "Defiant",
+    "Dishonest",
+    "Servile",
+    "Honest"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 62,
+   "section": "Basic English",
+   "topic": "Synonyms and Antonyms",
+   "text": "In the following questions, choose the word opposite in meaning to the given word.\nCONTENTIOUS",
+   "options": [
+    "precious",
+    "controversial",
+    "benevolent",
+    "extravagant"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 63,
+   "section": "Basic English",
+   "topic": "Synonyms and Antonyms",
+   "text": "In the following questions, out of the four alternatives, choose the one which best expresses the meaning of the given word.\nESPIONAGE",
+   "options": [
+    "hypnotism",
+    "spying",
+    "perception",
+    "detente"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 64,
+   "section": "Basic English",
+   "topic": "Prepositions and Conjunctions",
+   "text": "In the following question, a part of the sentence is printed in bold which may need improvement. Alternatives are given at (a), (b) and (c) below, one of which may be a better option. In case no improvement is needed, your answer is (d).\nIt became clear that the strangers were heading [b]into[/b] a serious disaster.",
+   "options": [
+    "along",
+    "towards",
+    "on",
+    "No improvement"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 65,
+   "section": "Basic English",
+   "topic": "Sentence Correction and Grammar",
+   "text": "In the following questions, some parts of the sentences have errors and some are correct. Find out which part of a sentence has an error. If a sentence is free from errors, your answer is No error.\nThe teachers, who I worked with, were very insensitive towards children's needs.",
+   "options": [
+    "The teachers, who I worked with",
+    "were very insensitive",
+    "towards children's needs",
+    "No error"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 66,
+   "section": "Basic English",
+   "topic": "Active and Passive Voice",
+   "text": "In the following question, a sentence has been given in Active/Passive Voice. Out of the four alternatives suggested, select the one which best expresses the same sentence in Passive/Active Voice.\nI was obliged to leave.",
+   "options": [
+    "Circumstances have obliged me to leave.",
+    "Circumstances obliged me to leave.",
+    "Circumstance will oblige me to leave.",
+    "Circumstance was obliged me to leave."
+   ],
+   "answer": 1
+  },
+  {
+   "n": 67,
+   "section": "Basic English",
+   "topic": "Spelling and Vocabulary",
+   "text": "Four words are given, out of which only one word is spelt correctly. Choose the correctly spelt word.",
+   "options": [
+    "Reconaissance",
+    "Recconaisance",
+    "Reconnaissance",
+    "Reconnaisance"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 68,
+   "section": "Basic English",
+   "topic": "Reading Comprehension",
+   "text": "A passage is given with 5 questions (68-72) following it. Read the passage carefully and choose the best answer to each question out of the four alternatives.\nTo know language is to be able to speak it.even a child who does not yet attend school can speak his or her language. In order to speak a language it is important to listen to it and to read a few pages in it everyday. A child picks up language and learns to talk just as (s) he learns to walk. Walking and talking comes naturally to a child as it grows. In our country, a child may grow up speaking more than one language, if these languages are spoken in the home and in the neighbourhood. We call this multilingualism.\nA child speaks a language or languages much before (s) he starts going to school. To know a language then is first of all to be able to speak it as easily and naturally as a three year old child does. Later on the child will learn to read and write in that language. In order to read and write in a language, one has to speak it. But it is possible to speak a language but not able to read or write in it. A baby does not speak until it is nine months old but it understands a few words at six months of age. It has been listening ever since it was born, and even a little before that. So the first strategy in speaking a language is to listen.\nOne of the activities of a child before it is even born is ______ .",
+   "options": [
+    "seeing",
+    "listening",
+    "understanding",
+    "talking"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 69,
+   "section": "Basic English",
+   "topic": "Reading Comprehension",
+   "text": "A passage is given with 5 questions (68-72) following it. Read the passage carefully and choose the best answer to each question out of the four alternatives.\nTo know language is to be able to speak it.even a child who does not yet attend school can speak his or her language. In order to speak a language it is important to listen to it and to read a few pages in it everyday. A child picks up language and learns to talk just as (s) he learns to walk. Walking and talking comes naturally to a child as it grows. In our country, a child may grow up speaking more than one language, if these languages are spoken in the home and in the neighbourhood. We call this multilingualism.\nA child speaks a language or languages much before (s) he starts going to school. To know a language then is first of all to be able to speak it as easily and naturally as a three year old child does. Later on the child will learn to read and write in that language. In order to read and write in a language, one has to speak it. But it is possible to speak a language but not able to read or write in it. A baby does not speak until it is nine months old but it understands a few words at six months of age. It has been listening ever since it was born, and even a little before that. So the first strategy in speaking a language is to listen.\nIt is necessary for one to ______ the language before (s)he writes in that language.",
+   "options": [
+    "sing",
+    "spell",
+    "speak",
+    "None of the above"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 70,
+   "section": "Basic English",
+   "topic": "Reading Comprehension",
+   "text": "A passage is given with 5 questions (68-72) following it. Read the passage carefully and choose the best answer to each question out of the four alternatives.\nTo know language is to be able to speak it.even a child who does not yet attend school can speak his or her language. In order to speak a language it is important to listen to it and to read a few pages in it everyday. A child picks up language and learns to talk just as (s) he learns to walk. Walking and talking comes naturally to a child as it grows. In our country, a child may grow up speaking more than one language, if these languages are spoken in the home and in the neighbourhood. We call this multilingualism.\nA child speaks a language or languages much before (s) he starts going to school. To know a language then is first of all to be able to speak it as easily and naturally as a three year old child does. Later on the child will learn to read and write in that language. In order to read and write in a language, one has to speak it. But it is possible to speak a language but not able to read or write in it. A baby does not speak until it is nine months old but it understands a few words at six months of age. It has been listening ever since it was born, and even a little before that. So the first strategy in speaking a language is to listen.\nMulti-lingualism means",
+   "options": [
+    "speaking more than one language",
+    "speaking only one language",
+    "speaking any language",
+    "speech"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 71,
+   "section": "Basic English",
+   "topic": "Reading Comprehension",
+   "text": "A passage is given with 5 questions (68-72) following it. Read the passage carefully and choose the best answer to each question out of the four alternatives.\nTo know language is to be able to speak it.even a child who does not yet attend school can speak his or her language. In order to speak a language it is important to listen to it and to read a few pages in it everyday. A child picks up language and learns to talk just as (s) he learns to walk. Walking and talking comes naturally to a child as it grows. In our country, a child may grow up speaking more than one language, if these languages are spoken in the home and in the neighbourhood. We call this multilingualism.\nA child speaks a language or languages much before (s) he starts going to school. To know a language then is first of all to be able to speak it as easily and naturally as a three year old child does. Later on the child will learn to read and write in that language. In order to read and write in a language, one has to speak it. But it is possible to speak a language but not able to read or write in it. A baby does not speak until it is nine months old but it understands a few words at six months of age. It has been listening ever since it was born, and even a little before that. So the first strategy in speaking a language is to listen.\nA child has been ___________ ever since it was born.",
+   "options": [
+    "speaking",
+    "reading",
+    "walking",
+    "listening"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 72,
+   "section": "Basic English",
+   "topic": "Reading Comprehension",
+   "text": "A passage is given with 5 questions (68-72) following it. Read the passage carefully and choose the best answer to each question out of the four alternatives.\nTo know language is to be able to speak it.even a child who does not yet attend school can speak his or her language. In order to speak a language it is important to listen to it and to read a few pages in it everyday. A child picks up language and learns to talk just as (s) he learns to walk. Walking and talking comes naturally to a child as it grows. In our country, a child may grow up speaking more than one language, if these languages are spoken in the home and in the neighbourhood. We call this multilingualism.\nA child speaks a language or languages much before (s) he starts going to school. To know a language then is first of all to be able to speak it as easily and naturally as a three year old child does. Later on the child will learn to read and write in that language. In order to read and write in a language, one has to speak it. But it is possible to speak a language but not able to read or write in it. A baby does not speak until it is nine months old but it understands a few words at six months of age. It has been listening ever since it was born, and even a little before that. So the first strategy in speaking a language is to listen.\nTo know a language one must be able to",
+   "options": [
+    "Speak it as easily and naturally as a three year old child",
+    "Read it well all the time.",
+    "Write it quickly",
+    "Sing in the language"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 73,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "What is the name of the new cooperative-based taxi service being launched by the Indian government?",
+   "options": [
+    "Bharat Taxi",
+    "Sahkar Taxi",
+    "Janata Taxi",
+    "Swadeshi Taxi"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 74,
+   "section": "General Awareness and Science",
+   "topic": "Static GK and Miscellaneous",
+   "text": "When is National Maritime Day observed in India?",
+   "options": [
+    "April 2",
+    "April 5",
+    "May 2",
+    "May 5"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 75,
+   "section": "General Awareness and Science",
+   "topic": "Geography and Economy of J&K",
+   "text": "Purple revolution in Jammu and Kashmir is associated with which crop?",
+   "options": [
+    "Maize",
+    "Saffron",
+    "Brinjal",
+    "Lavender"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 76,
+   "section": "General Awareness and Science",
+   "topic": "Indian History",
+   "text": "Who was the first Indian to be elected to the British Parliament?",
+   "options": [
+    "Dadabhai Naoroji",
+    "Gopala Krishna Gokhale",
+    "Bipin Chandra Pal",
+    "Lala Lajpat Rai"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 77,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "A body moving in a circular path with a constant speed has a",
+   "options": [
+    "constant velocity",
+    "constant acceleration",
+    "constant kinetic energy",
+    "constant displacement"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 78,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "Which company is developing India's first 'Drone City' in Andhra Pradesh?",
+   "options": [
+    "Adani Aerospace",
+    "Reliance Aerospace",
+    "Bharat Drone Industries",
+    "Garuda Aerospace"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 79,
+   "section": "General Awareness and Science",
+   "topic": "History and Culture of J&K",
+   "text": "Who was the Mughal emperor during the annexation of Kashmir to the Mughal Empire?",
+   "options": [
+    "Shah Jahan",
+    "Akbar",
+    "Aurangzeb",
+    "Jahangir"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 80,
+   "section": "General Awareness and Science",
+   "topic": "Indian History",
+   "text": "Which one of the following battles led to the foundation of the Mughal rule at Delhi ?",
+   "options": [
+    "Third Battle of Panipat",
+    "Second Battle of Panipat",
+    "Battle of Haldighati",
+    "First Battle of Panipat"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 81,
+   "section": "General Awareness and Science",
+   "topic": "Indian History",
+   "text": "The famous Dilwara temples of Mount Abu are a sacred pilgrimage place for whom?",
+   "options": [
+    "Buddhists",
+    "Jains",
+    "Sikhs",
+    "Parsis"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 82,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Odontology is the branch of science which deals with the study of",
+   "options": [
+    "Teeth",
+    "Ontogeny",
+    "Bone",
+    "Ageing"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 83,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "The first World Audio Visual and Entertainment Summit (WAVES) was organized by the Government of India from May 1 to 4, 2025 in which city?",
+   "options": [
+    "Mumbai",
+    "New Delhi",
+    "Jaipur",
+    "Chennai"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 84,
+   "section": "General Awareness and Science",
+   "topic": "Geography and Economy of J&K",
+   "text": "Which valley is between Pir Panjal and Himalayas range?",
+   "options": [
+    "Kangra and Kulu Valley",
+    "Kashmir Valley",
+    "Dun Valley",
+    "Chenab Valley"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 85,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "The rock that results from solidification of molten lava from a volcano is an example of which of the following ?",
+   "options": [
+    "Igneous Rock",
+    "Granite Rock",
+    "Basalt Rock",
+    "Magnetite"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 86,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "For immediate energy production in cells, one should take",
+   "options": [
+    "Glucose",
+    "Proteins",
+    "Vitamin C",
+    "Sucrose"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 87,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "Which team won the 90th edition of the Ranji Trophy?",
+   "options": [
+    "Mumbai",
+    "Karnataka",
+    "Vidarbha",
+    "Saurashtra"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 88,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "Highly specialized form of agriculture in which crops like coffee, tea and rubber are cultivated refer to",
+   "options": [
+    "multiple cropping",
+    "plantation agriculture",
+    "terrace farming",
+    "extensive farming"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 89,
+   "section": "General Awareness and Science",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Which of the following is responsible for fostering the development of dance, drama and music in India?",
+   "options": [
+    "Lalit Kala Akademi",
+    "Sangeet Natak Akademi",
+    "National School of Drama",
+    "Sahitya Akademi"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 90,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "Who released the book 'Jammu Kashmir & Ladakh Through the Ages: A Visual Narrative of Continuities and Linkages'?",
+   "options": [
+    "Narendra Modi",
+    "Amit Shah",
+    "President of India",
+    "Nitin Gadkari"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 91,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Which one of the following processes is responsible for the glittering of air bubble rising through water?",
+   "options": [
+    "Reflection of light",
+    "Refraction of light",
+    "Total internal reflection of light",
+    "Scattering of light"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 92,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "What is the name of the military operation launched by India targeting terrorist infrastructure in Pakistan and PoK recently?",
+   "options": [
+    "Operation Shakti",
+    "Operation Trident",
+    "Operation Sindoor",
+    "Operation Strikeback"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 93,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Which of the following is not a chemical reaction?",
+   "options": [
+    "Burning of paper",
+    "Digestion of food",
+    "Burning of coal",
+    "Conversion of water into steam"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 94,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "Which State/Union Territory topped the medal table of the first Khelo India Beach Games 2025?",
+   "options": [
+    "Manipur",
+    "Maharashtra",
+    "Chandigarh",
+    "Haryana"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 95,
+   "section": "General Awareness and Science",
+   "topic": "Geography and Economy of J&K",
+   "text": "Which of the following is the under construction tunnel that will provide all-weather connectivity between Srinagar valley and Leh?",
+   "options": [
+    "Zojila tunnel",
+    "Jelep La tunnel",
+    "Atal tunnel",
+    "Dr. Shyama Prasad Mukherjee Tunnel"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 96,
+   "section": "General Awareness and Science",
+   "topic": "History and Culture of J&K",
+   "text": "Which of the following is also known as the \"sale deed of Kashmir\"?",
+   "options": [
+    "Treaty of Punjab",
+    "Treaty of Amritsar",
+    "Treaty of Srinagar",
+    "Treaty of Jammu"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 97,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "Uneven distribution of insolation on the earth is mainly due to the",
+   "options": [
+    "spherical shape of the earth",
+    "distribution of land and water",
+    "direction of the winds",
+    "presence of pressure belts"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 98,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "RBCs do not perform aerobic respiration because these do not contain",
+   "options": [
+    "Mitochondria",
+    "Nucleus",
+    "Endoplasmic Reticulum",
+    "Lysosomes"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 99,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "Zero Discrimination Day is observed annually on March 1st to promote equality and stand against discrimination in all its forms. What is the theme for Zero Discrimination Day 2025?",
+   "options": [
+    "Equality for All",
+    "We stand together",
+    "No More Discrimination",
+    "Break the Barriers"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 100,
+   "section": "General Awareness and Science",
+   "topic": "History and Culture of J&K",
+   "text": "The dance of Kashmir in which a teenage boy dresses in a female attire resembling that of kathak.",
+   "options": [
+    "Chamb",
+    "Dandaras",
+    "Bhand Jashan",
+    "Baccha Nagma"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 101,
+   "section": "General Awareness and Science",
+   "topic": "Rivers of J&K",
+   "text": "Which of the following power project in J & K is located on Suru river which is also a tributary of the river indus?",
+   "options": [
+    "Bursar Hydroelectric power plant",
+    "Kwar Hydroelectric power plant",
+    "Chutak Hydroelectric power plant",
+    "Uri Hydroelectric power plant"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 102,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Which of the following pairs is correctly matched ?",
+   "options": [
+    "Vitamin-A : Scurvy",
+    "Vitamin-B : Rickets",
+    "Vitamin-C: Nightblindness",
+    "Vitamin-E : Reproduction"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 103,
+   "section": "General Awareness and Science",
+   "topic": "Static GK and Miscellaneous",
+   "text": "Which from the following is a 'classical dance' form ?",
+   "options": [
+    "Kalaripayattu",
+    "Chhobia",
+    "Bhawai",
+    "Kathakali"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 104,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "Which player won the Women's Player of the Year Award for the 2024-25 season at the AIFF Awards 2025?",
+   "options": [
+    "Bala Dev",
+    "Ashalata Devi",
+    "Manisha Kalyan",
+    "Soumya Guguloth"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 105,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Typhoid fever is caused by",
+   "options": [
+    "Bacteria",
+    "Virus",
+    "Protozoa",
+    "Fungi"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 106,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "What is the name of the Sufi music festival praised by Prime Minister Narendra Modi for its 25-year journey?",
+   "options": [
+    "Ruhaniyat",
+    "Jahan-e-Khusrau",
+    "Sufi Sutra",
+    "Qawwali Mahotsav"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 107,
+   "section": "General Awareness and Science",
+   "topic": "Indian Geography",
+   "text": "The layer of the atmosphere in which Radio Waves are reflected back is called ;",
+   "options": [
+    "Ionosphere",
+    "Exosphere",
+    "Stratosphere",
+    "Troposphere"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 108,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "The important metal used with iron to produce stainless steel is",
+   "options": [
+    "Aluminium",
+    "Tin",
+    "Chromium",
+    "Carbon"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 109,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "Who among the following has not been selected for the 2024 Major Dhyan Chand Khel Ratna Award?",
+   "options": [
+    "Sandeep Sangwan",
+    "Gukesh D",
+    "Manu Bhaker",
+    "Praveen Kumar"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 110,
+   "section": "General Awareness and Science",
+   "topic": "History and Culture of J&K",
+   "text": "Which of the following options is INCORRECT with reference to the famous fabrics weaved (under handloom sector) in Union Territory of Jammu and Kashmir?",
+   "options": [
+    "Raffal Shawls",
+    "Kani Shawls",
+    "Pashmina Shawls",
+    "Rabari Shawls"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 111,
+   "section": "General Awareness and Science",
+   "topic": "Indian History",
+   "text": "Mahatma Gandhi's remark, \"A post-dated cheque on a crumbling bank\" is regarding the proposals of",
+   "options": [
+    "Simon Commission",
+    "Cripps Mission",
+    "Cabinet Mission",
+    "Wavell Plan"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 112,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Which vein brings clean blood from the lungs into the heart ?",
+   "options": [
+    "Renal Vein",
+    "Pulmonary Vein",
+    "Vena Cava",
+    "Hepatic Vein"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 113,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "What is the name of the new portal being launched for real-time monitoring of food storage depots, aiming to improve quality, safety, and transparency in warehousing?",
+   "options": [
+    "Grain Guard",
+    "Smart Storage",
+    "Depot Darpan",
+    "Mandi Mitra"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 114,
+   "section": "General Awareness and Science",
+   "topic": "Indian History",
+   "text": "Which one of the following is not included in the 'Eight Fold Path' of Buddhism ?",
+   "options": [
+    "Right Speech",
+    "Right Contemplation",
+    "Right Desire",
+    "Right Conduct"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 115,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "The most commonly used chemicals in the artificial rainmaking is",
+   "options": [
+    "Sodium Chloride (NaCl)",
+    "Dry Ice (Frozen CO₂)",
+    "All of the above",
+    "Silver Iodide (Ag I)"
+   ],
+   "answer": 3
+  },
+  {
+   "n": 116,
+   "section": "General Awareness and Science",
+   "topic": "Current Affairs, Awards and Sports",
+   "text": "What is the name of the application released by the Railway Ministry, a one stop solution offering multiple public-facing services?",
+   "options": [
+    "SwaRail",
+    "RailConnect",
+    "TrainTracker",
+    "RailGuru"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 117,
+   "section": "General Awareness and Science",
+   "topic": "History and Culture of J&K",
+   "text": "A traditional Gondola type light weight rowing boat ride which is famous on the pristine Dal Lake in Kashmir is referred to as:",
+   "options": [
+    "Gondola ride",
+    "Tonga ride",
+    "Shikara ride",
+    "Coracle ride"
+   ],
+   "answer": 2
+  },
+  {
+   "n": 118,
+   "section": "General Awareness and Science",
+   "topic": "Indian History",
+   "text": "Who among the following foreigners was the first to visit India ?",
+   "options": [
+    "Hiuen Tsang",
+    "Magasthenese",
+    "I-Tsing",
+    "Fahien"
+   ],
+   "answer": 1
+  },
+  {
+   "n": 119,
+   "section": "General Awareness and Science",
+   "topic": "General Science",
+   "text": "Alcohol is more volatile than water because _________ is lower than water.",
+   "options": [
+    "its boiling point",
+    "its density",
+    "its viscosity",
+    "its surface tension"
+   ],
+   "answer": 0
+  },
+  {
+   "n": 120,
+   "section": "General Awareness and Science",
+   "topic": "Indian Polity and Constitution",
+   "text": "Maharashtra and Gujarat Day are celebrated annually to mark the establishment of these states. On which date and in which year were the states of Maharashtra and Gujarat officially formed?",
+   "options": [
+    "May 1, 1962",
+    "May 1, 1960",
+    "May 1, 1965",
+    "May 1, 1963"
+   ],
+   "answer": 1
+  }
+ ]
+}
