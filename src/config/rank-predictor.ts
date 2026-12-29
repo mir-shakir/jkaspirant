@@ -51,6 +51,8 @@ export interface RankExamConfig {
   early?: { low: number; high: number; why: string; byCategory?: Record<string, [number, number]>; basis?: string };
   /** Set while JKSSB has given only months, e.g. "August–September 2027"; examDate is then the first day of that window. Remove it when the date comes. */
   examWhen?: string;
+  /** JKSSB postponed the exam and gave no new date: examDate is then the old one, kept only for the year. Remove when the new date comes. */
+  postponed?: boolean;
   /**
    * Set when the tool has run its course (ISO date). The page then shows the frozen
    * results from src/content/rank-snapshots instead of the calculator; isOpen must be false.
@@ -67,7 +69,7 @@ export interface RankExamConfig {
 const JK_CATEGORIES = ["OM", "SC", "ST-1", "ST-2", "OBC", "ALC/IB", "RBA", "EWS"];
 
 /** JK Police Constable 2026 lists: same paper and marking, one entry per merit list. */
-function constable(c: Pick<RankExamConfig, "toolSlug" | "examKey" | "examSlug" | "list" | "name" | "fullName" | "searchName" | "examDate" | "opensOn" | "posts" | "openSeats" | "reserved" | "appeared" | "early"> & { anchorScore: number; uncertainty?: number; isOpen?: boolean; answerKeyReleased?: boolean; answerKeyUrl?: string; closedOn?: string }): RankExamConfig {
+function constable(c: Pick<RankExamConfig, "toolSlug" | "examKey" | "examSlug" | "list" | "name" | "fullName" | "searchName" | "examDate" | "opensOn" | "postponed" | "posts" | "openSeats" | "reserved" | "appeared" | "early"> & { anchorScore: number; uncertainty?: number; isOpen?: boolean; answerKeyReleased?: boolean; answerKeyUrl?: string; closedOn?: string }): RankExamConfig {
   const { anchorScore, uncertainty, isOpen, answerKeyReleased, answerKeyUrl, ...rest } = c;
   return {
     ...rest,
@@ -404,12 +406,14 @@ export const rankExams: RankExamConfig[] = [
     fullName: "JK Police Constable (Telecommunication)",
     searchName: "JKP Constable Telecom",
     examDate: "2026-12-31",
-    opensOn: "31 Dec, after the exam",
+    // Postponed on 29 Dec 2026 (notice JKSSB-COE0EXAM/UT/06/2026-03), new date awaited.
+    postponed: true,
+    opensOn: "after the exam, new date awaited",
     // Advertisement 15 of 2025, Telecommunication: 70 + 13 + 18 + 18 + 14 + 7 + 17 + 17 = 174.
     // Photographer (8 posts, 30 Dec) has no predictor: too few posts and no earlier final list.
     posts: 174,
     openSeats: 70,
-    // LOCKED until the exam is over: update `appeared` if JKSSB gives a figure, then set isOpen.
+    // LOCKED until the exam is over (new date first): update `appeared` if JKSSB gives a figure, then set isOpen.
     // Tuned 26 Dec 2026 from JKSSB's 2024 score sheet (Final_Result_Telecommunications_20012025.pdf)
     // and document verification list (DV_Notice_Telecommunication_04122025.pdf): this year's seats
     // filled from the 2024 candidates, after the women/SPO/VHG quotas, close at about OM 65, RBA 61,

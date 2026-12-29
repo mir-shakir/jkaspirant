@@ -202,6 +202,13 @@ if (spotlight) {
   const other = lastFor(news.filter((n) => n.exam.slug !== about));
   if (near.length === 0 && own && days(own) < -7) say(other > own ? "WARN" : "TODO", "homepage card", `has had no news since ${own}: ${other > own ? "another exam has newer news" : "choose what people need now, or set it to null"} (src/config/spotlight.ts)`);
 }
+// A locked predictor names its exam day: that day must still be in the calendar.
+for (const t of rankExams) {
+  if (t.isOpen || t.closedOn || t.examWhen) continue;
+  const dated = calendarEvents.some((e) => e.kind === "exam" && e.examSlug === t.examSlug && e.date === t.examDate);
+  if (!dated && !t.postponed) say("ERROR", `predictor ${t.toolSlug}`, `says the exam is on ${t.examDate}, which is not in src/content/calendar.ts. Postponed: set postponed: true and opensOn "after the exam, new date awaited". New date: correct examDate and opensOn (src/config/rank-predictor.ts)`);
+  if (t.postponed && calendarEvents.some((e) => e.kind === "exam" && e.examSlug === t.examSlug && days(e.date) >= 0)) say("WARN", `predictor ${t.toolSlug}`, "is marked postponed, but the calendar has a new exam date: set examDate and opensOn, remove postponed");
+}
 for (const w of watch) if (w.status === "open" && days(w.from) < -2) say("WARN", `watch ${w.id}`, `due ${w.from}, still not live: check JKSSB by hand`);
 
 // --- Result pages: one for every exam, before exam day (owner's rule, 28 December 2026) ---------------
