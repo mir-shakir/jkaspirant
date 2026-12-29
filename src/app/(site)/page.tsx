@@ -1,4 +1,5 @@
 import { FocusCard } from "@/components/FocusCard";
+import { FormsList } from "@/components/FormsList";
 import { EventRow } from "@/components/EventRow";
 import { UpdateRow } from "@/components/UpdateRow";
 import { TelegramNudge } from "@/components/TelegramNudge";
@@ -12,7 +13,9 @@ import { QuizCard } from "@/components/QuizCard";
 import { dailyQuiz } from "@/practice/bank";
 import { daysUntil, todayIST, upcomingEvents } from "@/content/calendar";
 import { siteConfig } from "@/config/site";
-import { papersForExam, paperLabel } from "@/practice/papers";
+import { formWindows } from "@/lib/calendar-wall";
+import { ContinueRow } from "@/practice/components/ContinueTest";
+import { paperBriefs, papersForExam, paperLabel } from "@/practice/papers";
 
 export const revalidate = 1800; // ISR: revalidate every 30 minutes
 
@@ -24,11 +27,15 @@ export const metadata = buildMetadata({
   absoluteTitle: true,
 });
 
-// The homepage answers four questions in order, and nothing else:
-// what is happening now, what is coming, what to practise, and what just changed.
+// The homepage answers these questions in order, and nothing else: what is happening now,
+// what is coming, which forms to fill, what to practise, what just changed, and which results are due.
 export default async function HomePage() {
   const [exams, notifications] = await Promise.all([getAllExams(), getLatestNotifications(4)]);
-  const events = upcomingEvents(4);
+  const today = todayIST();
+  // Form dates have their own list below.
+  const events = upcomingEvents().filter((e) => !/applications open|last date to apply/i.test(e.title)).slice(0, 4);
+  // Exams already held: nothing dated ahead, result still to come.
+  const held = exams.filter((exam) => !liveExams[exam.slug]?.awaited && !liveExams[exam.slug]?.unlisted && !upcomingEvents().some((e) => e.kind === "exam" && e.examSlug === exam.slug));
   // Practice papers for the coming exams: one per exam in the next seven days (two at most), else the next exam's.
   // An exam with several papers gets the one named after the post.
   const examPapers = upcomingEvents()
@@ -72,7 +79,7 @@ export default async function HomePage() {
         <PageHeader kicker="JKSSB" title="Every exam update, the day it happens." />
       )}
 
-      <QuizCard date={todayIST()} theme={dailyQuiz(todayIST()).theme} className="mt-4" />
+      <QuizCard date={today} theme={dailyQuiz(today).theme} className="mt-4" />
 
       {events.length > 0 && (
         <Section title="Coming up" action={{ href: "/calendar", label: "Calendar" }} id="coming-up">
@@ -84,13 +91,20 @@ export default async function HomePage() {
         </Section>
       )}
 
+      {formWindows(today).length > 0 && (
+        <Section title="Forms to fill" action={{ href: "/calendar", label: "All dates" }} id="forms">
+          <FormsList today={today} />
+        </Section>
+      )}
+
       <Section title="Mock tests" action={{ href: "/practice", label: "All papers" }} id="mock-tests">
+        <ContinueRow papers={paperBriefs} className="mb-3" />
         <GroupList>
-          {/* The next exam with a paper of its own, then the biggest exam still waiting for a date. */}
+          {/* The next exams with a paper of their own, then the ones people are preparing for now. */}
           {nextPapers.map(({ paper, e }) => (
             <Row key={paper.slug} href={`/practice/${paper.slug}`} title={paperLabel(paper)} sub={`Exam on ${new Date(e.date).toLocaleDateString("en-IN", { day: "numeric", month: "long", timeZone: "Asia/Kolkata" })} · detailed report at the end`} />
           ))}
-          {nextPapers.length === 0 && liveExams["warder"]?.awaited && <Row href={`/practice/${warderTests[0].slug}`} title={paperLabel(warderTests[0])} sub={`${liveExams["warder"].posts} posts · ${warderTests[0].questions.length} questions, answers explained`} />}
+          {liveExams["warder"]?.awaited && warderTests[0] && <Row href={`/practice/${warderTests[0].slug}`} title={paperLabel(warderTests[0])} sub={`${liveExams["warder"].posts} posts · ${warderTests[0].questions.length} questions, answers explained`} />}
           <Row href="/exams/class-iv-mts" title="Class-IV (MTS): syllabus and mock tests" sub={`${liveExams["class-iv-mts"].posts?.toLocaleString("en-IN")} posts · ${papersForExam("class-iv-mts").length} tests`} />
         </GroupList>
       </Section>
@@ -107,10 +121,10 @@ export default async function HomePage() {
         )}
       </Section>
 
-      {exams.length > 0 && (
-        <Section title="Exams" action={{ href: "/exams", label: "All exams" }} id="your-exam">
+      {held.length > 0 && (
+        <Section title="Results awaited" action={{ href: "/exams", label: "All exams" }} id="your-exam">
           <GroupList>
-            {exams.filter((exam) => !liveExams[exam.slug]?.awaited && !liveExams[exam.slug]?.unlisted).map((exam) => (
+            {held.map((exam) => (
               <Row
                 key={exam.id}
                 href={`/exams/${exam.slug}`}

@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { OptionContent, QuestionBody } from "./QuestionText";
-import { clock, elapsed, type Run } from "./Attempt";
+import { clock, elapsed, type Run } from "../run";
 import { LETTERS, accepted, type Paper, paperName } from "../types";
 import { type CutoffList, fmtMarks, scorePaper } from "../score";
 import { advice, readHistory, strongAndWeak, topicStats, type PastAttempt } from "../report";

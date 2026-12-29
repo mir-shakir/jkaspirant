@@ -2,14 +2,16 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { useUnfinished } from "./ContinueTest";
 
 /**
  * A slim bar at the bottom of a paper, for people reading the questions. It appears
  * only after the start card has scrolled away, and stays closed for the visit once closed.
  */
-export function TestBar({ slug, watch }: { slug: string; watch: string }) {
+export function TestBar({ slug, durationMin, watch }: { slug: string; durationMin: number; watch: string }) {
   const [past, setPast] = useState(false);
   const [closed, setClosed] = useState(true);
+  const open = useUnfinished(slug, durationMin);
   useEffect(() => {
     try {
       setClosed(sessionStorage.getItem("practice:bar") === "closed");
@@ -26,9 +28,9 @@ export function TestBar({ slug, watch }: { slug: string; watch: string }) {
   return (
     <div className="reveal fixed inset-x-0 bottom-0 z-40 border-t bg-[hsl(var(--background)/0.96)] pb-[env(safe-area-inset-bottom)] backdrop-blur-md">
       <div className="page-shell flex h-14 max-w-xl items-center gap-2">
-        <span className="min-w-0 flex-1 truncate text-[14.5px] font-medium">Test yourself on this paper</span>
+        <span className="min-w-0 flex-1 truncate text-[14.5px] font-medium">{open ? "Your test is waiting" : "Test yourself on this paper"}</span>
         <Link href={`/practice/${slug}/attempt`} className="inline-flex h-10 items-center rounded-full bg-[hsl(var(--accent-strong))] px-4 text-[14px] font-semibold text-white" data-event="practice_start_click" data-event-label={`${slug}:bar`}>
-          Start test
+          {open ? "Continue" : "Start test"}
         </Link>
         <button
           type="button"
