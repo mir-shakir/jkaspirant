@@ -38,6 +38,7 @@ const SI_ADVT14 = "/notifications/jkp-si-recruitment-2026";
 const CONST_EXEC_ADVT15 = "/notifications/jkp-constable-executive-recruitment-2026";
 const CONST_ARMED_ADVT16 = "/notifications/jkp-constable-armed-sdrf-recruitment-2026";
 const CONST_TELECOM_ADVT17 = "/notifications/jkp-constable-telecom-photographer-recruitment-2026";
+const ADVT18_UPDATE = "/notifications/jkssb-panchayat-secretary-driver-recruitment-2026";
 
 export const calendarEvents: CalendarEvent[] = [
   { date: "2026-11-15", title: "Accounts Assistant (Finance) exam", board: "JKSSB", kind: "exam", examSlug: "finance-accounts-assistant", href: "/notifications/jkssb-faa-exam-held-answer-key-awaited-2026" },
@@ -83,6 +84,8 @@ export const calendarEvents: CalendarEvent[] = [
   { date: "2027-02-28", title: "Constable (Telecom & Photographer): last date to apply", board: "JKSSB", kind: "deadline", note: "Advt 17 of 2026", examSlug: "jkp-constable-2027", href: CONST_TELECOM_ADVT17 },
   { date: "2027-03-09", title: "Constable (Executive): last date to apply", board: "JKSSB", kind: "deadline", note: "Advt 15 of 2026", examSlug: "jkp-constable-2027", href: CONST_EXEC_ADVT15 },
   { date: "2027-03-16", title: "Constable (Armed & SDRF): last date to apply", board: "JKSSB", kind: "deadline", note: "Advt 16 of 2026", examSlug: "jkp-constable-2027", href: CONST_ARMED_ADVT16 },
+  { date: "2027-02-22", title: "Panchayat Secretary, Driver & more (132 posts): applications open", board: "JKSSB", kind: "deadline", note: "Advt 18 of 2026", href: ADVT18_UPDATE },
+  { date: "2027-03-23", title: "Panchayat Secretary, Driver & more: last date to apply", board: "JKSSB", kind: "deadline", note: "Advt 18 of 2026", href: ADVT18_UPDATE },
 ];
 
 /** Today's date in IST as YYYY-MM-DD. */
