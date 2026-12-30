@@ -103,6 +103,11 @@ export interface ExamFacts {
     /** rows: [category, main-list cut-off, women's cut-off or null] */
     tables: { label: string; rows: [string, number | null, number | null][] }[];
   } | null;
+  /**
+   * Police exams: the lowest marks JKSSB called for the physical test last time (six times the posts in
+   * each category), counted from its own shortlist. Rows: [category, lowest]. Never call these cut-offs.
+   */
+  physicalCall?: { year: string; outOf: number; source: string; pdf: string; rows: [string, number][]; women: number; spo: number; note: string } | null;
   /** Last exam's marks of the people called for document verification (about three per post), while no final list is out. Rows: [category, lowest, highest]. Never call these cut-offs. */
   lastShortlist?: { held: string; outOf: number; rows: [string, number | null, number | null][] } | null;
   papers: { title: string; url: string }[];

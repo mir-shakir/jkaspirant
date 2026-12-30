@@ -1,4 +1,5 @@
 import { CutoffCard } from "@/components/rank/CutoffCard";
+import { PhysicalTestNote, physicalTest } from "@/components/exam/PhysicalCall";
 import { expectedWomen } from "@/lib/women-cutoff";
 import { CategoryTable, roundCut } from "@/components/rank/CutoffSections";
 import type { MeritListOption } from "@/components/rank/MeritLists";
@@ -45,6 +46,7 @@ export async function meritListOptions(lists: RankExamConfig[]) {
         categories: r.t.categories,
         model: r.t.model,
         answerKeyReleased: r.t.answerKeyReleased,
+        physicalTest: physicalTest(r.t.examSlug),
       },
       cutoffs: (
         <>
@@ -59,6 +61,7 @@ export async function meritListOptions(lists: RankExamConfig[]) {
             outOf={max}
             women={expectedWomen(r.t, omNumber(r))}
           />
+          <PhysicalTestNote examSlug={r.t.examSlug} />
           <CategoryTable exam={r.t} data={r.data} cutoffs={r.cutoffs} headingId={`table-${r.t.examKey}`} />
         </>
       ),

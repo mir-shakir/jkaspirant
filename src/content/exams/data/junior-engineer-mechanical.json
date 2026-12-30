@@ -1,6 +1,8 @@
 {
  "slug": "junior-engineer-mechanical",
  "title": "Junior Engineer (Mechanical)",
+ "seoTitle": "JKSSB JE Mechanical 2027: 127 Posts, Syllabus, 2023 Paper & Exam Date",
+ "seoDescription": "JKSSB Junior Engineer (Mechanical): 127 posts, exam May–June 2027. Expected syllabus topic by topic (120 marks) and the 2023 paper as a free test.",
  "board": "JKSSB",
  "advert": {
   "no": "10 of 2026",
@@ -85,6 +87,115 @@
  "pattern": null,
  "negativeText": "One-fourth of the marks of the question for each wrong answer",
  "syllabusNote": "To be notified",
+ "expectedSyllabus": {
+  "intro": "JKSSB hasn't published the syllabus for these 127 posts yet. This is its official syllabus for the last Junior Engineer (Mechanical) exam, held on 1 October 2023. The new one will replace it here the day it is out.",
+  "source": "JKSSB syllabus for Junior Engineer (Mechanical), notice of 14 August 2023",
+  "pdf": "https://jkssb.nic.in/Pdf/Advance_Notice_Examinations_14082023.pdf",
+  "pdfLabel": "2023 syllabus notice (PDF)",
+  "paper": "120 marks · 2 hours",
+  "sections": [
+   {
+    "name": "Theory of Machines and Machine Design",
+    "marks": 15,
+    "topics": [
+     "Four bar linkage and link motion",
+     "flywheels and fluctuation of energy",
+     "power transmission by V-belts and flat belts",
+     "types of gears, gear profile and gear ratio",
+     "cams",
+     "governors",
+     "design of keys, shafts, riveted joints, couplings"
+    ]
+   },
+   {
+    "name": "Engineering Mechanics and Strength of Materials",
+    "marks": 15,
+    "topics": [
+     "Laws and equilibrium of forces",
+     "moment of inertia",
+     "laws of motion",
+     "friction",
+     "simple machines, MA, VR and efficiency",
+     "stress and strain, elastic limit and constants",
+     "bending moment and shear force diagrams",
+     "stress in composite bars",
+     "torsion in circular shafts",
+     "columns: Euler's and Rankine's theories",
+     "thin-walled pressure vessels"
+    ]
+   },
+   {
+    "name": "Thermal Engineering, Refrigeration and Air-conditioning",
+    "marks": 20,
+    "topics": [
+     "Heat, work and temperature",
+     "first and second laws of thermodynamics",
+     "Carnot, Rankine, Otto and Diesel cycles",
+     "P-v and P-T diagrams of water",
+     "saturated, wet and superheated steam, dryness fraction",
+     "simple Rankine cycle and its efficiency",
+     "COP, vapour compression cycle",
+     "refrigerants",
+     "psychrometry, DBT, WBT, DPT"
+    ]
+   },
+   {
+    "name": "Fluid Mechanics and Machinery",
+    "marks": 15,
+    "topics": [
+     "Properties and classification of fluids",
+     "Newton's law of viscosity",
+     "fluid statics, manometers",
+     "stream line, laminar and turbulent flow",
+     "continuity equation",
+     "Bernoulli's equation, total, velocity and pressure head",
+     "venturi meter, pitot tube, orifice meter",
+     "hydraulic turbines and centrifugal pumps"
+    ]
+   },
+   {
+    "name": "Material Science and Production Engineering",
+    "marks": 20,
+    "topics": [
+     "Structure of metals, space lattice, unit cell, BCC, FCC",
+     "iron carbon diagram",
+     "mild and alloy steels",
+     "heat treatment",
+     "arc, gas and resistance welding, TIG, MIG",
+     "brazing and soldering",
+     "welding defects and testing",
+     "foundry and casting",
+     "forging and extrusion",
+     "metal cutting principles and tools",
+     "lathe, milling, drilling, shaping, grinding"
+    ]
+   },
+   {
+    "name": "Metrology and Automobile Engineering",
+    "marks": 15,
+    "topics": [
+     "Linear and angular measurement",
+     "surface finish",
+     "limits, fits and tolerance, error",
+     "classification of automobiles",
+     "transmission, steering, braking, suspension",
+     "IC engine performance and combustion",
+     "cooling and lubrication in IC engines"
+    ]
+   },
+   {
+    "name": "Industrial Management and CAD/CAM",
+    "marks": 20,
+    "topics": [
+     "Planning, organizing, leading, controlling",
+     "inventory control",
+     "inspection and quality control",
+     "basic concepts of CAD/CAM",
+     "NC, DNC and CNC machines"
+    ]
+   }
+  ]
+ },
  "selection": [
   "Written/OMR merit only"
  ],
@@ -121,5 +232,5 @@
   }
  ],
  "notes": [],
- "checked": "2026-12-22"
+ "checked": "2026-12-30"
 }

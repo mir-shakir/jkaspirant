@@ -16,6 +16,7 @@ import { getRankSnapshot, type RankSnapshot } from "@/content/rank-snapshots";
 import { getResultForExam, resultName, resultState } from "@/content/results";
 import { CATEGORIES, getExamFacts } from "@/content/exams";
 import { CategoryTable as FactsTable } from "@/components/exam/ExamFactsView";
+import { PhysicalTestNote, physicalFaq } from "@/components/exam/PhysicalCall";
 import { WomenCutoffs, womenAnswer, type WomenExpected } from "@/components/exam/WomenCutoffs";
 import { expectedWomen } from "@/lib/women-cutoff";
 import { OpensIn } from "@/components/rank/OpensIn";
@@ -94,6 +95,19 @@ function BiggerExamRow({ exam }: { exam: RankExamConfig }) {
   );
 }
 
+/** What changes once the provisional key is out: the next thing to wait for is the result. */
+const keyNudge = (t: RankExamConfig) =>
+  t.answerKeyReleased ? { title: "Get the result the day it's out", sub: "Final key, result and cut-offs, on Telegram" } : { title: "Get the answer key the day it's out", sub: "Answer keys, results and cut-offs, on Telegram" };
+const keyAnswer = (t: RankExamConfig) =>
+  t.answerKeyReleased
+    ? "A little. JKSSB's provisional answer key is out, and people are correcting their scores against it. The final key can still change some answers."
+    : "Usually a little. Once JKSSB releases the provisional answer key, people recheck their answers and correct their scores, and the expected cut-off is recalculated from the corrected scores.";
+
+/** "Will I be called for the physical test?", after the first question. */
+function addPhysicalFaq(faqs: { q: string; a: string }[], examSlug: string, lists: RankExamConfig[]) {
+  faqs.splice(1, 0, ...physicalFaq(examSlug, lists.map((t) => ({ label: lists.length > 1 ? listLabel(t) : undefined, om: t.openSeats, st1: t.reserved["ST-1"]?.posts }))));
+}
+
 const searchName = (t: RankExamConfig) => t.searchName ?? `${t.board} ${t.name}`;
 /** Heading form: drop the board prefix ("JKSSB SI" -> "SI"). */
 const shortName = (t: RankExamConfig) => searchName(t).replace(/^JKSSB /, "");
@@ -159,7 +173,7 @@ export default async function ExpectedCutoffPage({ params }: { params: { slug: s
     },
     {
       q: "Will the cut-off change after the answer key?",
-      a: "Usually a little. Once JKSSB releases the provisional answer key, people recheck their answers and correct their scores, and the expected cut-off is recalculated from the corrected scores.",
+      a: keyAnswer(exam),
     },
     {
       q: `How many posts are there in each category?`,
@@ -174,6 +188,7 @@ export default async function ExpectedCutoffPage({ params }: { params: { slug: s
   const women = expectedWomen(exam, womenOm === undefined ? undefined : roundCut(womenOm));
   const womenExpected: WomenExpected = women ? [{ range: women }] : [];
   addWomenFaq(faqs, exam.examSlug, womenExpected);
+  addPhysicalFaq(faqs, exam.examSlug, lists);
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -201,6 +216,7 @@ export default async function ExpectedCutoffPage({ params }: { params: { slug: s
         <p className="mt-2 text-[13px] leading-5 text-[hsl(var(--muted))]">
           Updated {updated} IST{shared > 0 ? ` from ${shared.toLocaleString("en-IN")} shared scores` : ""}. It sharpens as more aspirants share.
         </p>
+        <PhysicalTestNote examSlug={exam.examSlug} />
       </div>
 
       <Link href={`/tools/${exam.toolSlug}`} className="btn-primary mt-5 w-full" data-event="cutoff_to_predictor">
@@ -230,7 +246,7 @@ export default async function ExpectedCutoffPage({ params }: { params: { slug: s
         <AwaitedResultRows examSlug={exam.examSlug} />
       </GroupList>
 
-      <TelegramNudge className="mt-4" title="Get the answer key the day it's out" sub="Answer keys, results and cut-offs, on Telegram" />
+      <TelegramNudge className="mt-4" {...keyNudge(exam)} />
 
       <section className="mt-9">
         <h2 className="text-[21px]">Common questions</h2>
@@ -302,6 +318,7 @@ function Locked({ exam, lists }: { exam: RankExamConfig; lists: RankExamConfig[]
     },
   ];
   addWomenFaq(faqs, exam.examSlug);
+  addPhysicalFaq(faqs, exam.examSlug, lists);
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -339,6 +356,8 @@ function Locked({ exam, lists }: { exam: RankExamConfig; lists: RankExamConfig[]
           </p>
         )}
       </section>
+
+      {exam.early && <PhysicalTestNote examSlug={exam.examSlug} />}
 
       {byCat && (
         <section className="mt-7" aria-labelledby="early-by-category">
@@ -461,7 +480,7 @@ async function OpenLists({ exam, lists }: { exam: RankExamConfig; lists: RankExa
     },
     {
       q: "Will the cut-off change after the answer key?",
-      a: "Usually a little. Once JKSSB releases the provisional answer key, people recheck their answers and correct their scores, and the expected cut-off is recalculated from the corrected scores.",
+      a: keyAnswer(exam),
     },
     {
       q: "How is the expected cut-off worked out?",
@@ -470,6 +489,7 @@ async function OpenLists({ exam, lists }: { exam: RankExamConfig; lists: RankExa
   ];
   const womenExpected: WomenExpected = omByList.flatMap((l) => (l.women ? [{ name: l.label, range: l.women }] : []));
   addWomenFaq(faqs, exam.examSlug, womenExpected);
+  addPhysicalFaq(faqs, exam.examSlug, lists);
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -508,7 +528,7 @@ async function OpenLists({ exam, lists }: { exam: RankExamConfig; lists: RankExa
         <AwaitedResultRows examSlug={exam.examSlug} />
       </GroupList>
 
-      <TelegramNudge className="mt-4" title="Get the answer key the day it's out" sub="Answer keys, results and cut-offs, on Telegram" />
+      <TelegramNudge className="mt-4" {...keyNudge(exam)} />
 
       <section className="mt-9">
         <h2 className="text-[21px]">Common questions</h2>
@@ -572,6 +592,7 @@ function ClosedLists({ exam, lists }: { exam: RankExamConfig; lists: RankExamCon
     return range ? [{ name: listLabel(t), range }] : [];
   });
   addWomenFaq(faqs, exam.examSlug, womenExpected);
+  addPhysicalFaq(faqs, exam.examSlug, lists);
   const jsonLd = [
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
     {

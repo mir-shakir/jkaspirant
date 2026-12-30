@@ -4,6 +4,7 @@ import { SavedRank } from "@/components/rank/SavedRank";
 import type { RankExamConfig } from "@/config/rank-predictor";
 import type { RankSnapshot } from "@/content/rank-snapshots";
 import { expectedCutoffs, predict } from "@/lib/rank";
+import { PhysicalTestNote } from "@/components/exam/PhysicalCall";
 import { expectedWomen } from "@/lib/women-cutoff";
 
 /**
@@ -41,6 +42,7 @@ export function ClosedResults({ exam, snap }: { exam: RankExamConfig; snap: Rank
         <p className="mt-2 text-[13px] leading-5 text-[hsl(var(--muted))]">
           Open merit most likely between {omPred.cutoff.low} and {omPred.cutoff.high}.
         </p>
+        <PhysicalTestNote examSlug={exam.examSlug} />
       </div>
 
       <section className="mt-8" aria-labelledby={`spread-${exam.examKey}`}>
