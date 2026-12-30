@@ -9,6 +9,7 @@ import { EarlyCheck } from "@/components/rank/EarlyCheck";
 import { liveExams } from "@/config/exams";
 import { OpensIn } from "@/components/rank/OpensIn";
 import { CategoryTable, PaperSection, SpreadSection } from "@/components/rank/CutoffSections";
+import { physicalTest } from "@/components/exam/PhysicalCall";
 import { ClosedResults } from "@/components/rank/ClosedResults";
 import { getResultForExam, resultName, resultState } from "@/content/results";
 import { getRankSnapshot, type RankSnapshot } from "@/content/rank-snapshots";
@@ -165,6 +166,7 @@ export default async function RankToolPage({ params }: PageProps) {
             categories: exam.categories,
             model: exam.model,
             answerKeyReleased: exam.answerKeyReleased,
+            physicalTest: physicalTest(exam.examSlug),
           }}
           aboveBoard={
             cutoffs && cutoffData ? (

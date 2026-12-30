@@ -175,6 +175,18 @@ for (const f of facts) {
   if (!f.syllabus && !f.expectedSyllabus && !f.pattern && live?.awaited && !live.parts) say("TODO", at, "has no syllabus or pattern: add JKSSB's, or the closest earlier one as expectedSyllabus");
 }
 
+// --- Police exams: the cut-off is not the only line ------------------------------------------------
+// JKSSB calls six times the posts for the physical test. On 30 December 2026 our cut-off pages said nothing about it.
+for (const f of facts) {
+  const six = (f.selection ?? []).some((x) => /6x vacancies|six times the posts/i.test(x));
+  if (f.physical && !six) say("WARN", `exam ${f.slug}`, 'has a physical test, but "How selection works" does not say how many are called (six times the posts?): check the advertisement');
+  if (six && f.pastCutoffs && !f.physicalCall) say("TODO", `exam ${f.slug}`, "has past cut-offs but not the lowest marks called for the physical test: count them from JKSSB's shortlist (physicalCall)");
+  if (f.physicalCall) for (const [c, m] of f.physicalCall.rows) {
+    const selected = f.pastCutoffs?.tables.map((t) => t.rows.find((r) => r[0] === c)?.[1]).filter((v) => typeof v === "number") ?? [];
+    if (selected.some((v) => v < m)) say("ERROR", `exam ${f.slug}`, `${c}: ${m} called for the physical test is above the marks selected (${Math.min(...selected)}): one of the two is wrong`);
+  }
+}
+
 // --- Things that go stale by themselves ------------------------------------------------------------
 function stale(where, text, year = today.slice(0, 4)) {
   for (const m of text.matchAll(/(objections from|admit card(?: from)?|last date|Apply until|closes?|exams? on|moved to|·|Apply) (\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*(?: (20\d\d))?/gi)) {
