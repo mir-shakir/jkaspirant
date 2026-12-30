@@ -23,6 +23,8 @@ export interface RankPredictorExam extends PredictExam {
   registered: number;
   categories: string[];
   answerKeyReleased?: boolean;
+  /** Police exams: six times the posts are called for a physical test, so "below the line" is not the end. */
+  physicalTest?: { when: string | null } | null;
 }
 
 /** The score on record for this phone. `local` means the server has not saved it (yet). */
@@ -417,6 +419,17 @@ function verdictNote(p: Prediction) {
   return `You are ${where}. On what we know so far that is beyond the line.`;
 }
 
+/**
+ * Police exams, near or below the line: the estimate is about final selection, the physical test
+ * comes first. "You may still be called" only when the likely rank is within six times the posts.
+ */
+function physicalNote(exam: RankPredictorExam, p: Prediction) {
+  if (!exam.physicalTest || (p.verdict !== "edge" && p.verdict !== "unlikely")) return null;
+  const when = exam.physicalTest.when ? `, planned for ${exam.physicalTest.when}` : "";
+  const reach = p.rank.mid <= p.openSeats * 6 || (!!p.category && p.category.rank.mid <= p.category.seats * 6);
+  return `This is about final selection. JKSSB calls six times the posts in each category for the physical test${when}${reach ? ", so you may still be called" : ""}.`;
+}
+
 const confidenceCopy = {
   early: { bars: 1, label: "Early estimate" },
   improving: { bars: 2, label: "Getting sharper" },
@@ -426,6 +439,7 @@ const confidenceCopy = {
 function Result({ exam, prediction: p, stats, mine }: { exam: RankPredictorExam; prediction: Prediction; stats: ShareStats | null; mine: Mine }) {
   const verdict = verdictCopy[p.verdict];
   const conf = confidenceCopy[p.confidence];
+  const toPhysical = physicalNote(exam, p);
 
   return (
     <section id="rank-result" className="reveal scroll-mt-20" aria-live="polite">
@@ -446,6 +460,7 @@ function Result({ exam, prediction: p, stats, mine }: { exam: RankPredictorExam;
             <span className={`rounded-full px-2.5 py-0.5 text-[13px] font-semibold ${verdict.tone}`}>{verdict.label}</span>
             <span>{verdictNote(p)}</span>
           </p>
+          {toPhysical && <p className="mt-2.5 text-[14.5px] leading-6">{toPhysical}</p>}
 
           <Runway exam={exam} prediction={p} />
         </div>

@@ -2,9 +2,10 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { CategoryTable } from "@/components/exam/ExamFactsView";
+import { PhysicalCallSection } from "@/components/exam/PhysicalCall";
 import { TelegramNudge } from "@/components/TelegramNudge";
 import { GroupList, PageHeader, Row } from "@/components/ui";
-import { cutoffPageLists, rankExams, toolHref } from "@/config/rank-predictor";
+import { cutoffPageLists, examStage, rankExams, toolHref } from "@/config/rank-predictor";
 import { CATEGORIES, examFacts, getExamFacts, type ExamFacts } from "@/content/exams";
 import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
 import { papersForExam, paperLabel } from "@/practice/papers";
@@ -59,6 +60,10 @@ export default function PreviousCutoffPage({ params }: { params: { slug: string 
   const name = searchName(f);
   const year = pastYear(f);
   const tool = cutoffPageLists(f.slug)[0];
+  const call = f.physicalCall;
+  // Exam over (open or closed predictor): the admit card and the answer key are behind us.
+  const stage = examStage(f.slug);
+  const over = stage === "key" || !!tool?.closedOn;
   const hasWomen = pc.tables.some((t) => t.rows.some((r) => r[2] !== null));
   const om = (t: (typeof pc.tables)[number]) => t.rows.find((r) => r[0] === "OM")?.[1];
 
@@ -79,6 +84,9 @@ export default function PreviousCutoffPage({ params }: { params: { slug: string 
     },
     ...(hasWomen
       ? [{ q: "Was there a separate cut-off for women?", a: "Yes. Women had their own lists, and their cut-offs are shown under \"Women's list\" for each category." }]
+      : []),
+    ...(call
+      ? [{ q: "What were the lowest marks called for the physical test?", a: `In the ${call.year} recruitment: ${call.rows.map(([c, m]) => `${c} ${m}`).join(", ")}, out of ${call.outOf}. JKSSB calls about six people for each post. Women's list: from ${call.women}. ${call.note}` }]
       : []),
     ...(pc.note ? [{ q: "Will the cut-off be the same this time?", a: pc.note }] : []),
     {
@@ -143,6 +151,8 @@ export default function PreviousCutoffPage({ params }: { params: { slug: string 
 
       {pc.note && <p className="mt-3 text-[13.5px] leading-5 text-[hsl(var(--muted))]">{pc.note}</p>}
 
+      <PhysicalCallSection facts={f} />
+
       <GroupList className="mt-8">
         {papersForExam(f.slug).map((pp) => (
           <Row key={pp.slug} href={`/practice/${pp.slug}`} title={`${pp.mock ? paperLabel(pp) : `Practise the ${paperLabel(pp)}`}`} sub="Timed test, then see your score against these cut-offs" />
@@ -152,7 +162,7 @@ export default function PreviousCutoffPage({ params }: { params: { slug: string 
         <Row href={`/exams/${f.slug}`} title={`${f.title} exam page`} sub="Exam date, posts, syllabus and official notices" />
       </GroupList>
 
-      <TelegramNudge className="mt-4" title="Get the admit card and answer key the day they're out" sub="JKSSB updates on Telegram" />
+      <TelegramNudge className="mt-4" title={over ? "Get the result the day it's out" : "Get the admit card and answer key the day they're out"} sub={over ? "Final key, result and cut-offs, on Telegram" : "JKSSB updates on Telegram"} />
 
       <section className="mt-9">
         <h2 className="text-[21px]">Common questions</h2>

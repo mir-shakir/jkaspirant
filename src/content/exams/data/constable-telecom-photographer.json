@@ -407,6 +407,49 @@
    }
   ]
  },
+ "physicalCall": {
+  "year": "2024",
+  "outOf": 100,
+  "source": "JKSSB shortlist for the physical test, 26 November 2025",
+  "pdf": "https://jkssb.nic.in/Pdf/Shortlisting_of_candidates_Constable_Telecommunication_26112025.pdf",
+  "rows": [
+   [
+    "OM",
+    51.75
+   ],
+   [
+    "SC",
+    40.25
+   ],
+   [
+    "ST-1",
+    38.75
+   ],
+   [
+    "ST-2",
+    42.5
+   ],
+   [
+    "OBC",
+    41.5
+   ],
+   [
+    "RBA",
+    47.5
+   ],
+   [
+    "ALC/IB",
+    41
+   ],
+   [
+    "EWS",
+    31.25
+   ]
+  ],
+  "women": 34.25,
+  "spo": 24,
+  "note": "Constable (Telecommunication): 502 posts in 2024, 174 now, so expect higher marks."
+ },
  "papers": [
   {
    "title": "Constable (Telecommunication) 2024, Set A",

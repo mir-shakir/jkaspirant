@@ -290,6 +290,49 @@
    }
   ]
  },
+ "physicalCall": {
+  "year": "2024",
+  "outOf": 100,
+  "source": "JKSSB shortlist for the physical test, 29 July 2025",
+  "pdf": "https://jkssb.nic.in/Pdf/Notice_PET_PST_29072025.pdf",
+  "rows": [
+   [
+    "OM",
+    48.5
+   ],
+   [
+    "SC",
+    33
+   ],
+   [
+    "ST-1",
+    28.75
+   ],
+   [
+    "ST-2",
+    30.5
+   ],
+   [
+    "OBC",
+    27.75
+   ],
+   [
+    "RBA",
+    38.75
+   ],
+   [
+    "ALC/IB",
+    29.5
+   ],
+   [
+    "EWS",
+    15
+   ]
+  ],
+  "women": 22.75,
+  "spo": 16,
+  "note": "One list for all 3,478 Constable posts of 2024: Executive, Armed, IRP and SDRF together. There are fewer posts this time, so expect higher marks."
+ },
  "papers": [
   {
    "title": "Constable (Executive/Armed/IRP/SDRF) 2024, Set A",

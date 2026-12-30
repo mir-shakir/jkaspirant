@@ -1,6 +1,8 @@
 {
  "slug": "junior-engineer-civil",
  "title": "Junior Engineer (Civil)",
+ "seoTitle": "JKSSB JE Civil 2027: 458 Posts, Syllabus, Previous Papers, Cut-off & Exam Date",
+ "seoDescription": "JKSSB Junior Engineer (Civil): 458 posts, exam May–June 2027. Expected syllabus topic by topic (120 marks), 2025 and 2023 papers as free tests, last cut-off.",
  "board": "JKSSB",
  "advert": {
   "no": "11 of 2026",
@@ -94,6 +96,187 @@
  "pattern": null,
  "negativeText": "One-fourth of the marks of the question for each wrong answer",
  "syllabusNote": "To be notified",
+ "expectedSyllabus": {
+  "intro": "JKSSB hasn't published the syllabus for these 458 posts yet. This is its last official syllabus for Junior Engineer (Civil), from October 2023, and the 2025 paper kept to the same subjects. The new one will replace it here the day it is out.",
+  "source": "JKSSB syllabus for Junior Engineer (Civil), notice of 18 October 2023",
+  "pdf": "https://jkssb.nic.in/Pdf/JE_Civil_Notice_18102023.pdf",
+  "pdfLabel": "2023 syllabus notice (PDF)",
+  "paper": "120 marks · 2 hours",
+  "sections": [
+   {
+    "name": "Surveying",
+    "marks": 10,
+    "topics": [
+     "Importance of surveying, principles and classifications",
+     "measurement of distances and directions",
+     "chain surveying",
+     "compass surveying",
+     "levelling",
+     "tachometry",
+     "theodolite",
+     "traversing",
+     "contouring",
+     "plane table surveying",
+     "curves"
+    ]
+   },
+   {
+    "name": "Mechanics and Structural Analysis",
+    "marks": 15,
+    "topics": [
+     "Rigid body, scalar and vector quantities",
+     "laws of force, moment, friction",
+     "centre of gravity",
+     "simple machines",
+     "torsion",
+     "properties of material",
+     "bending moment and shear force in statically determinate beams",
+     "simple stress and strain",
+     "stress and strain in two dimensions, principal stresses, stress transformation",
+     "simple bending theory, flexural and shear stresses",
+     "unsymmetrical bending, shear centre",
+     "thin-walled pressure vessels",
+     "uniform torsion",
+     "buckling of columns",
+     "combined and direct bending stresses",
+     "slope and deflection",
+     "analysis of trusses"
+    ]
+   },
+   {
+    "name": "RCC Structures",
+    "marks": 15,
+    "topics": [
+     "Concrete technology, ingredients of concrete, water cement ratio, workability",
+     "admixtures, special concretes",
+     "non-destructive tests",
+     "basics of mix design",
+     "working stress and limit state design concepts",
+     "ultimate load capacity and design of members in flexure, shear, compression and torsion by limit state methods",
+     "basic elements of pre-stressed concrete, beam sections at transfer and service loads",
+     "one-way and two-way slabs"
+    ]
+   },
+   {
+    "name": "Soil Mechanics",
+    "marks": 10,
+    "topics": [
+     "Origin and properties of soils",
+     "soil classification",
+     "three phase system, definitions and relationships",
+     "flow of water through soils, permeability and seepage",
+     "effective stress principle",
+     "deformation of soils, consolidation, compaction",
+     "shear strength",
+     "plate load test, SPT",
+     "density control, field density by core cutter and sand replacement",
+     "soil exploration",
+     "bearing capacity and its methods"
+    ]
+   },
+   {
+    "name": "Fluid Mechanics and Hydraulics",
+    "marks": 15,
+    "topics": [
+     "Properties of fluids",
+     "hydrostatic pressure, measurement of pressure",
+     "flow measurements",
+     "flow through pipes and open channels",
+     "hydraulic pumps",
+     "conservation of mass, momentum and energy",
+     "potential flow",
+     "momentum and Bernoulli's equation",
+     "laminar and turbulent flow",
+     "pipe networks",
+     "boundary layer and its growth",
+     "uniform, critical and gradually varied flow in channels",
+     "specific energy, hydraulic jump",
+     "forces on immersed bodies",
+     "flow measurements in channels, tanks and pipes",
+     "dimensional analysis and hydraulic modelling",
+     "kinematics of flow"
+    ]
+   },
+   {
+    "name": "Irrigation Engineering",
+    "marks": 10,
+    "topics": [
+     "Water requirement of crops",
+     "hydrological cycle",
+     "dams",
+     "canals, canal head works and regulatory works",
+     "cross drainage works",
+     "hydraulic structures",
+     "river training works",
+     "water-logging, drainage",
+     "ground water recharge",
+     "well hydraulics"
+    ]
+   },
+   {
+    "name": "Water Supply and Waste Water Engineering",
+    "marks": 10,
+    "topics": [
+     "Quantity and quality of water",
+     "water treatment",
+     "conveyance of water, laying out of pipes",
+     "building water supply, fixtures and installation",
+     "plumbing",
+     "sewerage system, laying and construction of sewers",
+     "sewage characteristics, methods of disposal, sewage treatment",
+     "building drainage",
+     "air and noise pollution"
+    ]
+   },
+   {
+    "name": "Highway Engineering",
+    "marks": 10,
+    "topics": [
+     "History of highway development and planning",
+     "terms used in highway engineering",
+     "methods of road construction",
+     "IRC classification",
+     "highway surveys and plans",
+     "geometric design",
+     "road materials, binders",
+     "types of pavement",
+     "CBR method",
+     "sub grade preparation, WBM, WMM",
+     "bituminous macadam, dense bituminous macadam",
+     "special problems in hill roads"
+    ]
+   },
+   {
+    "name": "Railway Engineering",
+    "marks": 10,
+    "topics": [
+     "History of Indian railways",
+     "gauges used",
+     "permanent way and its components",
+     "types of rails, creep, welding",
+     "rail fixtures and fastenings",
+     "signalling",
+     "points and crossings",
+     "bridge terminology, classification, components, foundations"
+    ]
+   },
+   {
+    "name": "Construction Planning and Management",
+    "marks": 15,
+    "topics": [
+     "Network diagrams, PERT-CPM",
+     "cost optimization",
+     "contracts, tenders",
+     "depreciation, valuation",
+     "organization, measurement books, cash book",
+     "functions of management",
+     "construction planning",
+     "quality control, inventory control",
+     "estimation and costing, methods and types of estimates"
+    ]
+   }
+  ]
+ },
  "selection": [
   "Written/OMR merit only"
  ],
@@ -217,5 +400,5 @@
  "notes": [
   "Maximum marks of the 2025 paper: 120 (confirmed by the owner)."
  ],
- "checked": "2026-11-16"
+ "checked": "2026-12-30"
 }
