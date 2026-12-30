@@ -34,6 +34,61 @@ const HOME_EXAMS_NOTICE = `${PDF}/notice_01082026.pdf`;
 
 export const contentNotifications: ContentNotification[] = [
   {
+    slug: "jkssb-panchayat-secretary-driver-recruitment-2026",
+    title: "JKSSB Panchayat Secretary & Driver Recruitment 2026: 132 Posts, Apply from 22 February",
+    category: "notification",
+    published_at: "2026-12-30T18:53:00+05:30",
+    summary:
+      "JKSSB has advertised 132 posts (Advertisement 18 of 2026): 55 Driver, 51 Panchayat Secretary, and 26 Welfare Organiser and Junior Assistant posts for ex-servicemen. Apply online from 22 February to 23 March 2027.",
+    body: `
+<p>JKSSB has advertised <strong>132 divisional and district cadre posts</strong> (Advertisement Notification No. 18 of 2026, dated 30.12.2026): <strong>106 in Rural Development and Panchayati Raj</strong> and <strong>26 in Sainik Welfare, Home Department</strong>.</p>
+<h2>Key dates</h2>
+<ul>
+  <li><strong>Apply online:</strong> 22.02.2027 to 23.03.2027</li>
+  <li><strong>Exam:</strong> date to be notified</li>
+</ul>
+<h2>Posts</h2>
+<ul>
+  <li><strong>Driver (55):</strong> OM 32 · SC 15 · ST-1 4 · ST-2 1 · OBC 1 · RBA 1 · EWS 1. Pay Level-2 (19900–63200)</li>
+  <li><strong>Panchayat Secretary (51):</strong> OM 21 · SC 6 · ST-1 6 · ST-2 6 · OBC 4 · ALC/IB 1 · RBA 4 · EWS 3. Pay Level-4 (25500–81100)</li>
+  <li><strong>Welfare Organiser (23, ex-servicemen):</strong> OM 13 · SC 5 · ST-1 1 · ST-2 1 · OBC 1 · RBA 1 · EWS 1. Pay Level-2 (19900–63200)</li>
+  <li><strong>Junior Assistant, Sainik Welfare (3, ex-servicemen):</strong> OM 3. Pay Level-4 (25500–81100)</li>
+</ul>
+<h2>Posts by district</h2>
+<ul>
+  <li><strong>Panchayat Secretary:</strong> Bandipora 19, Ganderbal 9, Anantnag 8, Budgam 6, Kulgam 5, Shopian 3, Baramulla 1</li>
+  <li><strong>Driver, Rural Development Jammu (25):</strong> Jammu division cadre 10, Kishtwar 3, Reasi 3, Samba 3, Doda 2, Ramban 2, Poonch 1, Rajouri 1</li>
+  <li><strong>Driver, Rural Development Kashmir (30):</strong> Bandipora 4, Kulgam 4, Shopian 4, Anantnag 3, Baramulla 3, Budgam 3, Ganderbal 3, Kupwara 2, Pulwama 2, Srinagar 1, Kashmir division cadre 1</li>
+  <li><strong>Welfare Organiser:</strong> Jammu 10, Kathua 2, Rajouri 2, Samba 2, Srinagar 2, Baramulla 1, Doda 1, Poonch 1, Reasi 1, Udhampur 1</li>
+  <li><strong>Junior Assistant, Sainik Welfare:</strong> Doda 1, Kupwara 1, Udhampur 1</li>
+</ul>
+<h2>Who can apply</h2>
+<ul>
+  <li><strong>Panchayat Secretary:</strong> Graduate.</li>
+  <li><strong>Driver:</strong> Middle pass with a valid hill driving licence. Persons with benchmark disabilities are not eligible.</li>
+  <li><strong>Welfare Organiser:</strong> ex-servicemen retired as JCO/NCO from the Army, or equivalent from the Navy or Air Force. Graduate (or deemed graduate from the Defence forces), typing at 35 words per minute, a six-month computer certificate, exemplary character at retirement and medical category AYE (SHAPE-I).</li>
+  <li><strong>Junior Assistant, Sainik Welfare:</strong> ex-servicemen retired as JCO/NCO. Graduate (or deemed graduate from the Defence forces), typing at 35 words per minute and exemplary character at retirement.</li>
+  <li><strong>Age on 01.01.2026:</strong> at least 18 (born on or before 01.01.2008). Maximum 40 for OM; 43 for SC, ST-1, ST-2, RBA, ALC/IB, EWS and OBC; 42 for physically challenged.</li>
+  <li><strong>Age for the Sainik Welfare posts:</strong> 25 to 52 years on 1 January of the year applications are invited. The minimum age does not apply to ex-servicemen on regular pension (with PPO).</li>
+  <li><strong>Domicile:</strong> a valid J&amp;K domicile certificate by the last date, 23.03.2027.</li>
+  <li><strong>Fee for Panchayat Secretary and Driver (one-stage exam):</strong> ₹600; ₹500 for SC, ST-1, ST-2, EWS and PwBD.</li>
+  <li><strong>Fee for Welfare Organiser and Junior Assistant (two-stage exam):</strong> ₹700; ₹600 for SC, ST-1, ST-2, EWS and PwBD.</li>
+</ul>
+<h2>Selection</h2>
+<ul>
+  <li><strong>Panchayat Secretary:</strong> merit in the written OMR exam only.</li>
+  <li><strong>Driver:</strong> a driving test first; those who pass sit the written OMR exam, which decides the merit.</li>
+  <li><strong>Welfare Organiser and Junior Assistant:</strong> written OMR exam of 80 marks, then a type test of 20 marks.</li>
+  <li><strong>Question paper:</strong> objective questions in English, one-fourth mark cut for each wrong answer.</li>
+  <li>The syllabus and the online application steps will be notified separately.</li>
+</ul>
+<p>Panchayat Secretary and Driver question papers from earlier JKSSB exams: <a href="/previous-papers">previous papers</a>.</p>
+<p>Other exams and their months: <a href="/calendar">JKSSB exam calendar 2027</a>.</p>
+<p><a href="${PDF}/Advertisement_18OF2026_30122026.pdf">Official advertisement (PDF, 31 pages)</a></p>
+<p>Notice No. JKSSB-PLAN/15/2024-03 (E-7597568), dated 30.12.2026.</p>`,
+    source_url: `${PDF}/Advertisement_18OF2026_30122026.pdf`,
+  },
+  {
     slug: "jkp-constable-telecom-photographer-exam-postponed-2026",
     title: "JKP Constable Telecom & Photographer Exam 2026 Postponed: New Date Awaited",
     category: "notification",

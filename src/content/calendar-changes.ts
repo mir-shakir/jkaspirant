@@ -11,6 +11,7 @@ export interface CalendarChange {
 }
 
 export const calendarChanges: CalendarChange[] = [
+  { date: "2026-12-30", text: "Panchayat Secretary, Driver and more: 132 new posts, forms open 22 February", href: "/notifications/jkssb-panchayat-secretary-driver-recruitment-2026" },
   { date: "2026-12-29", text: "Constable Photographer (30 December) and Telecom (31 December) exams postponed, new dates awaited", href: "/notifications/jkp-constable-telecom-photographer-exam-postponed-2026", examSlug: "constable-telecom-photographer" },
   { date: "2026-12-28", text: "2,644 new Constable posts: first forms open 30 January", href: "/exams/jkp-constable-2027", examSlug: "jkp-constable-2027" },
   { date: "2026-12-28", text: "Constable Telecom admit card is out", href: "/notifications/jkp-constable-telecom-admit-card-2026", examSlug: "constable-telecom-photographer" },
