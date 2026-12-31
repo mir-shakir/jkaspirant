@@ -5,7 +5,9 @@ import { CategoryTable } from "@/components/exam/ExamFactsView";
 import { PhysicalCallSection } from "@/components/exam/PhysicalCall";
 import { TelegramNudge } from "@/components/TelegramNudge";
 import { GroupList, PageHeader, Row } from "@/components/ui";
+import { liveExams } from "@/config/exams";
 import { cutoffPageLists, examStage, rankExams, toolHref } from "@/config/rank-predictor";
+import { calendarEvents, todayIST } from "@/content/calendar";
 import { CATEGORIES, examFacts, getExamFacts, type ExamFacts } from "@/content/exams";
 import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
 import { papersForExam, paperLabel } from "@/practice/papers";
@@ -34,6 +36,24 @@ function searchName(f: ExamFacts) {
 
 /** Year of the past recruitment, e.g. "Advt 01 of 2024" -> "2024". */
 const pastYear = (f: ExamFacts) => f.pastCutoffs?.source.match(/of (20\d\d)/)?.[1] ?? f.pastCutoffs?.source.match(/20\d\d/)?.[0] ?? "";
+
+/** The recruitment that follows this one (`next` in the exam config), with the dates of the form for these posts. */
+function nextRecruitment(f: ExamFacts) {
+  const slug = liveExams[f.slug]?.next;
+  const next = slug ? liveExams[slug] : undefined;
+  if (!slug || !next) return null;
+  // "Constable (Armed & SDRF): last date to apply" belongs to "JK Police Constable (Armed/IRP & SDRF)".
+  const mine = calendarEvents.filter((e) => e.examSlug === slug && f.title.includes(e.title.match(/\((\w+)/)?.[1] ?? "-"));
+  const opens = mine.find((e) => /applications open/i.test(e.title));
+  const closes = mine.find((e) => /last date to apply/i.test(e.title));
+  const day = (iso: string) => new Date(iso).toLocaleDateString("en-IN", { day: "numeric", month: "long", timeZone: "UTC" });
+  const list = closes?.title.match(/\(([^),]+)/)?.[1];
+  return {
+    href: `/exams/${slug}`,
+    title: `New recruitment: ${(next.posts ?? 0).toLocaleString("en-IN")} ${next.title.replace(/^JK Police |: new recruitment$/g, "")} posts`,
+    sub: opens && closes && closes.date >= todayIST() ? `${list} forms from ${day(opens.date)} to ${day(closes.date)}` : "Posts, syllabus and exam date",
+  };
+}
 
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const f = getExamFacts(params.slug);
@@ -65,6 +85,8 @@ export default function PreviousCutoffPage({ params }: { params: { slug: string 
   const stage = examStage(f.slug);
   const over = stage === "key" || !!tool?.closedOn;
   const hasWomen = pc.tables.some((t) => t.rows.some((r) => r[2] !== null));
+  const womenGap = hasWomen && pc.tables.some((t) => t.rows.some((r) => r[2] === null));
+  const next = nextRecruitment(f);
   const om = (t: (typeof pc.tables)[number]) => t.rows.find((r) => r[0] === "OM")?.[1];
 
   const breadcrumbItems = [
@@ -88,7 +110,8 @@ export default function PreviousCutoffPage({ params }: { params: { slug: string 
     ...(call
       ? [{ q: "What were the lowest marks called for the physical test?", a: `In the ${call.year} recruitment: ${call.rows.map(([c, m]) => `${c} ${m}`).join(", ")}, out of ${call.outOf}. JKSSB calls about six people for each post. Women's list: from ${call.women}. ${call.note}` }]
       : []),
-    ...(pc.note ? [{ q: "Will the cut-off be the same this time?", a: pc.note }] : []),
+    ...(pc.thisTime ? [{ q: "Will the cut-off be the same this time?", a: pc.thisTime }] : []),
+    ...(pc.faqs ?? []).map(([q, a]) => ({ q, a })),
     {
       q: "Where do these numbers come from?",
       a: `From JKSSB's ${pc.source.replace(/^Final/, "final")}. They are the lowest marks selected in each category.`,
@@ -123,29 +146,38 @@ export default function PreviousCutoffPage({ params }: { params: { slug: string 
         </div>
       )}
 
-      {tool && (
+      {(tool || next) && (
         <GroupList className="mt-3">
-          <Row
+          {tool && <Row
             href={`/exams/${f.slug}/expected-cut-off`}
             title={`${name.replace(/^JKSSB /, "")} expected cut-off ${tool.examDate.slice(0, 4)}`}
             sub={tool.closedOn ? "This year's final estimates, category-wise" : tool.isOpen ? "This year, category-wise, updated through the day" : tool.early ? "Our early estimate for this year" : `Opens ${tool.opensOn ?? "after the exam"}`}
-          />
+          />}
+          {next && <Row href={next.href} title={next.title} sub={next.sub} />}
         </GroupList>
       )}
 
       <section className="mt-8" aria-labelledby="by-category">
-        <h2 id="by-category" className="mb-3 text-[21px]">
-          By category
-        </h2>
+        <div className="mb-3 flex items-center justify-between gap-3">
+          <h2 id="by-category" className="text-[21px]">
+            By category
+          </h2>
+          {hasWomen && (
+            <a href="#women" className="chip">
+              Women&apos;s list
+            </a>
+          )}
+        </div>
         <CategoryTable columns={pc.tables.map((t) => t.label.replace(/^Division /, ""))} values={pc.tables.map((t) => CATEGORIES.map((c) => t.rows.find((r) => r[0] === c)?.[1] ?? null))} />
       </section>
 
       {hasWomen && (
         <section className="mt-8" aria-labelledby="women">
-          <h2 id="women" className="mb-3 text-[21px]">
+          <h2 id="women" className="mb-3 scroll-mt-20 text-[21px]">
             Women&apos;s list
           </h2>
           <CategoryTable columns={pc.tables.map((t) => t.label.replace(/^Division /, ""))} values={pc.tables.map((t) => CATEGORIES.map((c) => t.rows.find((r) => r[0] === c)?.[2] ?? null))} />
+          {womenGap && <p className="mt-2 text-[13.5px] leading-5 text-[hsl(var(--muted))]">– means no woman was selected on that list.</p>}
         </section>
       )}
 

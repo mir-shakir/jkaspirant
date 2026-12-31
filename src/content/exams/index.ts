@@ -100,6 +100,10 @@ export interface ExamFacts {
     pdf: string;
     outOf: number | string;
     note?: string | null;
+    /** Answer to "Will the cut-off be the same this time?", with the post counts then and now. Without it the question is left out. */
+    thisTime?: string | null;
+    /** More questions for the previous cut-off page: [question, answer]. */
+    faqs?: Pair[] | null;
     /** rows: [category, main-list cut-off, women's cut-off or null] */
     tables: { label: string; rows: [string, number | null, number | null][] }[];
   } | null;

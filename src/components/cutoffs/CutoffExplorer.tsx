@@ -34,7 +34,7 @@ export function CutoffExplorer({ groups, categories }: { groups: CutoffGroup[]; 
     <div>
       <div className="sticky top-14 z-30 -mx-4 border-b bg-[hsl(var(--background)/0.95)] px-4 py-2 backdrop-blur-md sm:-mx-6 sm:px-6">
         <p className="mb-1.5 text-[12px] text-[hsl(var(--muted))]">Your category</p>
-        <div className="no-scrollbar flex gap-1.5 overflow-x-auto">
+        <div className="flex flex-wrap gap-1.5">
           {categories.map((c) => (
             <button
               key={c}
@@ -54,7 +54,7 @@ export function CutoffExplorer({ groups, categories }: { groups: CutoffGroup[]; 
       <div className="mt-4 space-y-5">
         {groups.map((g) => (
           <section key={g.examSlug} className="surface-card overflow-hidden">
-            <Link href={`/exams/${g.examSlug}#cut-offs`} className="row border-b">
+            <Link href={`/exams/${g.examSlug}/previous-cut-off`} className="row border-b">
               <span className="min-w-0 flex-1">
                 <span className="block text-[15.5px] font-semibold leading-snug">{g.exam}</span>
                 <span className="mt-0.5 block text-[12.5px] text-[hsl(var(--muted))]">{g.source}</span>
