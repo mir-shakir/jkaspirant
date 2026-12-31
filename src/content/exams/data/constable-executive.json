@@ -196,7 +196,11 @@
   "source": "Final selection list, Advt 01 of 2024 (20.02.2026)",
   "pdf": "https://jkssb.nic.in/Pdf/Final_Selection_list_Constable_20022026.pdf",
   "outOf": 100,
-  "note": "Lowest total (written + NCC bonus) selected in each category list. Women's and SPO/VHG/ex-servicemen sub-quotas had their own lower cut-offs.",
+  "note": "Lowest total (written + NCC bonus) selected on each list. The women's list was lower in most categories, but slightly higher in a few. SPOs, VHGs and ex-servicemen had their own cut-offs.",
+  "thisTime": "Probably not. The number of posts changes it most. In 2024 there were 1,249 Executive posts in Jammu division and 440 in Kashmir division. The December 2026 exam has 934 and 881, and the new recruitment has 1,204 and 142. Fewer posts usually mean a higher cut-off.",
+  "faqs": [
+   ["Why do some sites say 62.75 or 48?", "62.75 was the open merit cut-off for Constable (Armed/IRP), a separate list. 48.5 was the lowest open merit mark called for the physical test, not the lowest mark selected."]
+  ],
   "tables": [
    {
     "label": "Division Jammu",

@@ -32,6 +32,7 @@ import ophthalmic2026 from "./data/jkssb-junior-ophthalmic-technician-2026.json"
 import theatre2026 from "./data/jkssb-junior-theatre-technician-2026.json";
 import paramedical2026 from "./data/jkssb-paramedical-assistant-2026.json";
 import stenographer2024 from "./data/jkssb-junior-stenographer-2024.json";
+import nursingAid2026 from "./data/jkssb-nursing-aid-2026.json";
 import storeClerk2026 from "./data/jkssb-junior-store-clerk-2026.json";
 
 import { paperLabel, type Paper, type Question } from "./types";
@@ -271,6 +272,10 @@ export const papers: Paper[] = [
     ],
     forExams: [],
     group: "Driver",
+    openings: [
+      { title: "Driver, Rural Development: 55 posts", sub: "Forms from 22 February to 23 March 2027", href: "/notifications/jkssb-panchayat-secretary-driver-recruitment-2026" },
+      { title: "Driver, five departments: 46 posts", sub: "Forms from 19 January to 17 February 2027", href: "/notifications/jkssb-advt-12-2026-notification" },
+    ],
     cutoffs: [],
     questions: driver2026.questions as Question[],
   },
@@ -456,6 +461,24 @@ export const papers: Paper[] = [
     questions: juniorStaffNurse2026.questions as Question[],
   },
   {
+    slug: "jkssb-nursing-aid-2026",
+    searchName: "JKSSB Nursing Aid",
+    title: "JKSSB Nursing Aid (CSSD Attendant) 2026 question paper",
+    post: "CSSD Attendant / Nursing Aid Grade-III, Health & Medical Education Department (Advt 07 of 2025)",
+    year: 2026,
+    heldOn: "2026-10-25",
+    ...constableCommon,
+    sections: sectionsOf(nursingAid2026.questions as Question[]),
+    questionPdf: "https://jkssb.nic.in/Pdf/CSSD_Attendant_Nursing_GIII_2026.pdf",
+    answerKeys: [
+      { label: "Provisional answer key (25.10.2026)", url: "https://jkssb.nic.in/Pdf/PROVANSKEY_25102026.pdf" },
+      { label: "Final answer key (06.11.2026)", url: "https://jkssb.nic.in/Pdf/Final_Answer_Key_25102026.pdf" },
+    ],
+    forExams: ["nursing-aid"],
+    cutoffs: [],
+    questions: nursingAid2026.questions as Question[],
+  },
+  {
     slug: "jkssb-mphw-2026",
     searchName: "JKSSB MPHW",
     title: "JKSSB MPHW (FMPHW and MMPHW) 2026 question paper",
@@ -621,7 +644,7 @@ export const papers: Paper[] = [
 ];
 
 /** Bump when papers or answers change (sitemap lastModified). */
-export const practiceUpdated = new Date("2026-12-28");
+export const practiceUpdated = new Date("2026-12-31");
 
 export const getPaper = (slug: string) => papers.find((p) => p.slug === slug) ?? null;
 /** What the "continue your test" row needs to know about each paper. */
