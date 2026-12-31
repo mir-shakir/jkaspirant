@@ -70,6 +70,8 @@ const WORDS = [
   [/not (an )?official|unofficial|the notice always wins|please note that/i, "has a caveat we don't use"],
   [/stay tuned|don't miss|hurry|golden opportunity|exciting/i, "has marketing copy"],
 ];
+/** Papers that belong to no exam page: { slug, post: "Driver" }. */
+const loosePapers = papersSrc.split(/\n  \{\n/).filter((b) => /forExams: \[\]/.test(b)).map((b) => ({ slug: b.match(/slug: "([^"]+)"/)?.[1], post: b.match(/searchName: "JKSSB ([^"]+)"/)?.[1]?.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") })).filter((p) => p.slug && p.post);
 const seen = new Set();
 for (const n of contentNotifications) {
   const at = `update ${n.slug}`;
@@ -101,6 +103,10 @@ for (const n of contentNotifications) {
     const f = facts.find((x) => x.slug === n.exam.slug);
     const planned = f?.dates.find(([k]) => k === "Exam date")?.[1];
     if (/exam( date)?:<\/strong> not announced/i.test(n.body) && planned && !/not announced|to be notified$/i.test(planned.split("(")[0])) say("WARN", at, `says the exam date is not announced, but the exam page has: ${planned}`);
+  }
+  // A new advertisement for a post whose paper we have as a test, but no exam page (Driver, 31 December 2026).
+  if (n.category === "notification" && /recruitment|posts/i.test(n.title)) for (const p of loosePapers) {
+    if (new RegExp(`\\b${p.post}\\b`).test(n.title) && !n.body.includes(`/practice/${p.slug}`)) say("WARN", at, `names ${p.post}, and we have that paper as a test: link /practice/${p.slug} in the body`);
   }
   if (n.category === "admit_card") {
     const href = `/notifications/${n.slug}`;
@@ -185,6 +191,17 @@ for (const f of facts) {
     const selected = f.pastCutoffs?.tables.map((t) => t.rows.find((r) => r[0] === c)?.[1]).filter((v) => typeof v === "number") ?? [];
     if (selected.some((v) => v < m)) say("ERROR", `exam ${f.slug}`, `${c}: ${m} called for the physical test is above the marks selected (${Math.min(...selected)}): one of the two is wrong`);
   }
+}
+
+// --- What a cut-off note says about women -----------------------------------------------------------
+// On 31 December 2026 a note said the women's cut-offs were lower, while our own table had five higher ones.
+for (const f of facts) {
+  const pc = f.pastCutoffs;
+  if (!pc) continue;
+  const higher = pc.tables.flatMap((t) => t.rows.filter(([, m, w]) => m !== null && w !== null && w > m).map(([c]) => `${t.label} ${c}`));
+  const says = (pc.note ?? "").split(/(?<=\.)\s/).find((s) => /wom[ae]n/i.test(s) && /lower/i.test(s) && !/most|higher/i.test(s));
+  if (says && higher.length) say("ERROR", `exam ${f.slug}`, `"${says}", but the women's list is higher for ${higher.join(", ")}`);
+  if (liveExams[f.slug]?.next && !pc.thisTime) say("WARN", `exam ${f.slug}`, "a new recruitment is out: add pastCutoffs.thisTime (posts then and now), the answer to \"Will the cut-off be the same this time?\"");
 }
 
 // --- Things that go stale by themselves ------------------------------------------------------------

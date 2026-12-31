@@ -33,6 +33,8 @@ const TOPIC = {
   "Geography, Rivers and Economy of J&K": "Geography and Economy of J&K",
   "Operating Systems, Software and MS Office": "Office Software and Shortcuts",
   "Current Affairs, Awards and Static GK": "Current Affairs, Awards and Sports",
+  "Simple and Compound Interest": "Arithmetic and Word Problems",
+  "World Geography and Solar System": "Static GK and Miscellaneous",
   "Arithmetic and Financial Mathematics": "Arithmetic and Word Problems",
 };
 const d = JSON.parse(fs.readFileSync(src, "utf8"));

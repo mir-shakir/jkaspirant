@@ -54,6 +54,8 @@ export type Paper = {
   forExams: string[];
   /** Heading in the practice list when no exam on the site matches, e.g. "Forest department". */
   group?: string;
+  /** New recruitments for the same post that have no exam page yet: rows to our updates. */
+  openings?: { title: string; sub: string; href: string }[];
   /** One plain line about the paper itself, e.g. pages missing from JKSSB's scan. */
   note?: string;
   /** A test put together from questions of other official papers (scripts/practice-mocks.mjs), not a paper itself. */

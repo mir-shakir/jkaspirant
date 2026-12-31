@@ -47,7 +47,7 @@ const START = Date.UTC(2026, 11, 23);
  * each subject's list, so the days already played never change and nothing comes round early.
  * Add every new official paper's slug to the END of this list.
  */
-const LATER = ["jkssb-junior-assistant-2026", "jkssb-staff-nurse-2026", "jkssb-junior-staff-nurse-2026", "jkssb-mphw-2026", "jkssb-technician-lab-2026", "jkssb-sanitary-inspector-2026", "jkssb-health-educator-2026", "jkssb-junior-ophthalmic-technician-2026", "jkssb-junior-theatre-technician-2026", "jkssb-paramedical-assistant-2026", "jkssb-junior-store-clerk-2026", "jkssb-junior-stenographer-2024"];
+const LATER = ["jkssb-junior-assistant-2026", "jkssb-staff-nurse-2026", "jkssb-junior-staff-nurse-2026", "jkssb-mphw-2026", "jkssb-technician-lab-2026", "jkssb-sanitary-inspector-2026", "jkssb-health-educator-2026", "jkssb-junior-ophthalmic-technician-2026", "jkssb-junior-theatre-technician-2026", "jkssb-paramedical-assistant-2026", "jkssb-junior-store-clerk-2026", "jkssb-junior-stenographer-2024", "jkssb-nursing-aid-2026"];
 const LAUNCH_PAPERS = 15;
 if (papers.filter((p) => !p.mock && !LATER.includes(p.slug)).length !== LAUNCH_PAPERS) throw new Error("New paper: add its slug to the end of LATER in src/practice/bank.ts, so the daily quiz keeps its order.");
 const batches = [(q: BankQuestion) => !LATER.includes(q.paper), ...LATER.map((slug) => (q: BankQuestion) => q.paper === slug && !/planned|20[2-9]\d/.test(q.text))];

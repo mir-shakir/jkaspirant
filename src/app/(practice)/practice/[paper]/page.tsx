@@ -237,10 +237,11 @@ export default function PaperPage({ params }: { params: { paper: string } }) {
         </>
       )}
 
-      {exams.length + tools.length > 0 && (
+      {exams.length + tools.length + (p.openings?.length ?? 0) > 0 && (
         <>
-      <h2 className="mt-10 text-[21px]">For this year&apos;s exam</h2>
+      <h2 className="mt-10 text-[21px]">{p.openings ? "New posts to apply for" : "For this year\u2019s exam"}</h2>
       <GroupList className="mt-3">
+        {p.openings?.map((o) => <Row key={o.href} href={o.href} title={o.title} sub={o.sub} />)}
         {exams.map((e) => (
           <Row key={e.slug} href={`/exams/${e.slug}`} title={e.title} sub="Exam date, admit card and official notices" />
         ))}

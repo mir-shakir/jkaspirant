@@ -82,7 +82,8 @@ export const contentNotifications: ContentNotification[] = [
   <li><strong>Question paper:</strong> objective questions in English, one-fourth mark cut for each wrong answer.</li>
   <li>The syllabus and the online application steps will be notified separately.</li>
 </ul>
-<p>Panchayat Secretary and Driver question papers from earlier JKSSB exams: <a href="/previous-papers">previous papers</a>.</p>
+<p>Practise for Driver: <a href="/practice/jkssb-driver-2026">JKSSB Driver 2026 paper, as a free timed test with answers</a>.</p>
+<p>Panchayat Secretary question papers from earlier JKSSB exams: <a href="/previous-papers">previous papers</a>.</p>
 <p>Other exams and their months: <a href="/calendar">JKSSB exam calendar 2027</a>.</p>
 <p><a href="${PDF}/Advertisement_18OF2026_30122026.pdf">Official advertisement (PDF, 31 pages)</a></p>
 <p>Notice No. JKSSB-PLAN/15/2024-03 (E-7597568), dated 30.12.2026.</p>`,
@@ -822,7 +823,8 @@ export const contentNotifications: ContentNotification[] = [
   <li><strong>Fee:</strong> ₹600; ₹500 for SC, ST-1, ST-2, EWS and PwBD.</li>
   <li><strong>Exam:</strong> objective OMR, English only, with negative marking of one-fourth per wrong answer. Syllabus will be notified separately.</li>
   <li><strong>Drivers:</strong> driver posts need a valid HGV/PSV licence, and candidates must pass a driving test before the written exam.</li>
-</ul>`,
+</ul>
+<p>Practise for Driver: <a href="/practice/jkssb-driver-2026">JKSSB Driver 2026 paper, as a free timed test with answers</a>.</p>`,
     source_url: `${PDF}/ADVT_12OF2026_02122026.pdf`,
   },
   {
