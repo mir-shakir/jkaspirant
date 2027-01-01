@@ -8,8 +8,13 @@
 //   node scripts/seo-check.mjs                         # check https://jkaspirant.in
 //   node scripts/seo-check.mjs --base http://localhost:3007 --sitemap-from https://jkaspirant.in
 //   node scripts/seo-check.mjs --only /calendar,/exams      # just these pages (after a small deploy)
+//   node scripts/seo-check.mjs --all                   # also every test and topic page of the live site
 //   node scripts/seo-check.mjs --out tmp/seo-before.json
 //   node scripts/seo-check.mjs --diff tmp/seo-before.json tmp/seo-after.json
+//
+// On the live site a normal run reads a seventh of the test and topic pages, a different part each
+// day, because they are large and every read counts towards the free plan's ISR limit (a full run is
+// about 5,000 of 1,000,000 units a month). Use --all only before and after a risky change.
 //
 // Exit code 1 when a page is broken (non-200 without a redirect, missing title,
 // canonical or H1, an "Application error", or a script file that fails to load).
@@ -79,7 +84,14 @@ async function main() {
       process.exit(2);
     }
   }
-  const paths = only.length ? only : [...new Set([...[...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname), ...extra])];
+  let paths = only.length ? only : [...new Set([...[...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname), ...extra])];
+  if (!only.length && !local && !args.includes("--all")) {
+    const day = Math.floor(Date.now() / 864e5);
+    const heavy = paths.filter((p) => /^\/practice\/./.test(p)).sort();
+    const skip = new Set(heavy.filter((_, n) => n % 7 !== day % 7));
+    paths = paths.filter((p) => !skip.has(p));
+    console.log(`${skip.size} of ${heavy.length} test and topic pages left for other days (--all reads them all).`);
+  }
   const pages = {};
   const scripts = new Set();
   let i = 0;

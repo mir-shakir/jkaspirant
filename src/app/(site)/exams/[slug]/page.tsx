@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { Metadata } from "next";
 import { ExamHeader, examBreadcrumbs } from "@/components/ExamHeader";
 import { UpdateRow } from "@/components/UpdateRow";
