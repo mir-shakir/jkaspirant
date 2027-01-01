@@ -24,7 +24,7 @@ async function loadSource(source) {
   return import("data:text/javascript;base64," + Buffer.from(js).toString("base64"));
 }
 
-const [{ contentNotifications }, { calendarEvents }, { annualCalendar }, { liveExams }, { rankExams }, { spotlight }] = await Promise.all(
+const [{ contentNotifications }, { calendarEvents }, { annualCalendar }, { liveExams, examStatus }, { rankExams }, { spotlight }] = await Promise.all(
   ["src/content/notifications.ts", "src/content/calendar.ts", "src/content/annual-calendar.ts", "src/config/exams.ts", "src/config/rank-predictor.ts", "src/config/spotlight.ts"].map(load),
 );
 const dataDir = "src/content/exams/data/";
@@ -215,9 +215,19 @@ function stale(where, text, year = today.slice(0, 4)) {
     if (gap < -grace) say("WARN", where, `"${m[0]}" has passed: "${text}"`);
   }
 }
-for (const [slug, e] of Object.entries(liveExams)) stale(`status of ${slug}`, e.status);
+for (const [slug, e] of Object.entries(liveExams)) {
+  stale(`status of ${slug}`, examStatus(e, today).replace(/closed \d{1,2} [A-Z][a-z]+ · /, ""));
+  // The form dates in the status line move on by themselves from `apply` (1 January 2027: a typed "last date 1 Jan" would have been wrong at midnight).
+  if (/appl(y|ications)|last date/i.test(e.status) && !e.parts && slug !== "jkp-constable-2027" && slug !== "class-iv-mts") say("WARN", `status of ${slug}`, "has form dates as fixed text: put them in `apply: { from, until }` and leave them out of `status`");
+  const f = facts.find((x) => x.slug === slug);
+  const date = (name) => { const m = f?.dates.find(([k]) => k === name)?.[1].match(/^(\d{1,2}) ([A-Z][a-z]{2}) (\d{4})/); return m ? isoOf(m[1], m[2], m[3]) : null; };
+  for (const [name, iso] of [["Applications open", e.apply?.from], ["Last date to apply", e.apply?.until]]) if (iso && f && date(name) !== iso) say("ERROR", `status of ${slug}`, `\`apply\` in src/config/exams.ts has ${iso}, the exam page's "${name}" has ${date(name)}: change both`);
+  if (calendarEvents.some((c) => c.examSlug === slug && /last date to apply/i.test(c.title) && days(c.date) >= 0) && f && !f.needs) say("WARN", `exam ${slug}`, "the form is open or coming: add `needs` (who can apply, in a few words) to the facts, for the age checker and the \"Can I apply?\" row");
+}
 if (spotlight) {
   stale("homepage card", spotlight.detail);
+  const form = liveExams[spotlight.examSlug]?.apply;
+  if (/apply|forms/i.test(spotlight.headline) && form && days(form.until) < 0) say("WARN", "homepage card", `is about a form that closed on ${form.until} (src/config/spotlight.ts)`);
   checkLink("homepage card", spotlight.primaryCta.href);
   checkLink("homepage card", spotlight.secondaryCta?.href);
   // The card is about the exam people come for today: one in the next three days, else the latest news.

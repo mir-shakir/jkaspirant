@@ -355,6 +355,12 @@ export const contentNotifications: ContentNotification[] = [
   <li><strong>Domicile:</strong> a valid J&amp;K domicile certificate by the last date, 03.02.2027.</li>
   <li><strong>Fee:</strong> ₹700; ₹600 for SC, ST-1, ST-2, EWS and PwBD. Online only.</li>
 </ul>
+<h2>Before you apply</h2>
+<ul>
+  <li><strong>Final-year students can't apply:</strong> you must have your degree by 03.02.2027, the last date to apply.</li>
+  <li><strong>Category certificate:</strong> it is uploaded with the form, and JKSSB gives no second chance.</li>
+  <li><strong>No refund, no changes:</strong> the fee is not returned, and you can't change the form or your order of posts after you submit it.</li>
+</ul>
 <h2>Selection</h2>
 <ul>
   <li><strong>Stage I:</strong> OMR written exam, 80 marks, objective questions in English, one-fourth mark cut for each wrong answer.</li>
@@ -362,7 +368,8 @@ export const contentNotifications: ContentNotification[] = [
   <li>Syllabus and the online application steps will be notified separately.</li>
   <li>You choose the items you apply for; posts are allotted on merit and your preferences.</li>
 </ul>
-<p>Expected syllabus, type test marks and previous papers: <a href="/exams/junior-assistant">JKSSB Junior Assistant</a>.</p>
+<p>What your typing speed is worth, and the marks that were enough last time: <a href="/exams/junior-assistant#selection">how selection works</a>.</p>
+<p>Expected syllabus and previous papers: <a href="/exams/junior-assistant">JKSSB Junior Assistant</a>.</p>
 <p>Other exams and their months: <a href="/calendar">JKSSB exam calendar 2027</a>.</p>
 <p><a href="${PDF}/ADVT_13OF2026_24122026.pdf">Official advertisement (PDF, 23 pages)</a></p>
 <p>Notice No. JKSSB-PLAN/9/2026-06 (E-7927546), dated 24.12.2026.</p>`,

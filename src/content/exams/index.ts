@@ -55,6 +55,10 @@ export interface ExamFacts {
   pay?: string | null;
   cadre?: string | null;
   qualification?: Pair[] | null;
+  /** Who can apply, in a few words, for the age checker and the "Can I apply?" row. */
+  needs?: string | null;
+  /** Read in the advertisement: qualification by the last date, category certificate uploaded with the form, no refund, no changes (clauses 5b, 6b, 8c, 17 in Advt 05, 11 and 13 to 17 of 2026). */
+  standardRules?: boolean;
   age?: { asOn: string; rows: Pair[] | null; min?: number | null; note?: string | null } | null;
   fee?: Pair[] | null;
   /** "What's official so far": dated official events, each linking its notice or our update about it. */

@@ -49,6 +49,8 @@
    "3-year diploma in Civil Engineering, or degree in Civil Engineering, or AMIE (Sections A & B)"
   ]
  ],
+ "needs": "Diploma or degree in Civil Engineering",
+ "standardRules": true,
  "age": {
   "asOn": "1 Jan 2026",
   "rows": [

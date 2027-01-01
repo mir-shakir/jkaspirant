@@ -19,6 +19,7 @@ import driver2026 from "./data/jkssb-driver-2026.json";
 import classIvMock1 from "./data/jkssb-class-iv-mock-1.json";
 import classIvMock2 from "./data/jkssb-class-iv-mock-2.json";
 import warderMock1 from "./data/jkssb-warder-mock-1.json";
+import juniorPharmacistMock1 from "./data/jkssb-junior-pharmacist-mock-1.json";
 import matric2023 from "./data/jkssb-matric-level-2023.json";
 import matric19May2024 from "./data/jkssb-matric-level-19-may-2024.json";
 import matric23May2024 from "./data/jkssb-matric-level-23-may-2024.json";
@@ -299,6 +300,27 @@ export const papers: Paper[] = [
     forExams: ["warder"],
     cutoffs: [],
     questions: warderMock1.questions as Question[],
+  },
+  {
+    slug: "jkssb-junior-pharmacist-mock-test-1",
+    searchName: "JKSSB Junior Pharmacist Mock Test 1",
+    title: "JKSSB Junior Pharmacist Mock Test 1",
+    post: "Junior Pharmacist",
+    year: 2027,
+    heldOn: "2027-01-01",
+    mock: true,
+    written: {
+      syllabus: "JKSSB's Junior Pharmacist syllabus",
+      why: "JKSSB hasn't published the syllabus for the 211 new posts yet. This test follows its official Junior Pharmacist syllabus of August 2025, with the same marks for each section.",
+      keywords: ["JKSSB Junior Pharmacist mock test", "JKSSB Pharmacist question paper", "Junior Pharmacist practice test JKSSB", "JKSSB Junior Pharmacist previous paper"],
+    },
+    ...constableCommon,
+    sections: sectionsOf(juniorPharmacistMock1.questions as Question[]),
+    questionPdf: "",
+    answerKeys: [],
+    forExams: ["junior-pharmacist"],
+    cutoffs: [],
+    questions: juniorPharmacistMock1.questions as Question[],
   },
   {
     slug: "jkp-constable-2024",

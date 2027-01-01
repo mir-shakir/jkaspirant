@@ -3,7 +3,7 @@ import { Breadcrumb } from "@/components/Breadcrumb";
 import { GroupList, PageHeader, Row, Section } from "@/components/ui";
 import { buildMetadata, buildBreadcrumbJsonLd } from "@/lib/seo";
 import { getAllExams } from "@/lib/queries/exams";
-import { liveExams } from "@/config/exams";
+import { examStatus, liveExams } from "@/config/exams";
 import { getResultForExam, resultState } from "@/content/results";
 import { todayIST, upcomingEvents } from "@/content/calendar";
 import { formWindows } from "@/lib/calendar-wall";
@@ -41,7 +41,7 @@ export default async function ExamsPage() {
       key={exam.id}
       href={`/exams/${exam.slug}`}
       title={exam.title}
-      sub={liveExams[exam.slug]?.status}
+      sub={examStatus(liveExams[exam.slug])}
       meta={exam.vacancy_count ? `${exam.vacancy_count.toLocaleString("en-IN")} posts` : undefined}
     />
   );

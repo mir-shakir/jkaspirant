@@ -13,8 +13,10 @@ export interface LiveExam {
   board: "JKSSB" | "JKPSC";
   /** Confirmed number of posts. Leave out if not confirmed. */
   posts?: number;
-  /** Where things stand, in a few words. Update when a stage moves. */
+  /** Where things stand, in a few words. Update when a stage moves. With `apply` set, leave the form dates out: show it with examStatus(). */
   status: string;
+  /** One application form: first and last day (ISO). The status line then says "Apply ...", "Applications open" or "Applications closed" by itself. */
+  apply?: { from: string; until: string };
   /** True when the advertisement is out but no exam date has been announced. */
   awaited?: boolean;
   /** A hub page that groups other exams (shown as rows on its page). */
@@ -45,7 +47,8 @@ export const liveExams: Record<string, LiveExam> = {
     title: "JK Police SI: new recruitment",
     board: "JKSSB",
     posts: 274,
-    status: "Apply 22 Jan to 20 Feb 2027 · exam August–September 2027",
+    status: "exam August–September 2027",
+    apply: { from: "2027-01-22", until: "2027-02-20" },
     awaited: true,
   },
   "jkp-constable-2027": {
@@ -105,7 +108,8 @@ export const liveExams: Record<string, LiveExam> = {
     title: "Junior Assistant",
     board: "JKSSB",
     posts: 409,
-    status: "Apply 5 Jan to 3 Feb 2027 · exam November–December 2027",
+    status: "exam November–December 2027",
+    apply: { from: "2027-01-05", until: "2027-02-03" },
     awaited: true,
   },
   "advt-08-2026": {
@@ -128,7 +132,8 @@ export const liveExams: Record<string, LiveExam> = {
     title: "Warder (Prisons)",
     board: "JKSSB",
     posts: 288,
-    status: "Matric to 10+2 only, not graduates · apply until 22 Jan 2027 · exam February–March 2027",
+    status: "Matric to 10+2 only, not graduates · exam February–March 2027",
+    apply: { from: "2026-12-24", until: "2027-01-22" },
     awaited: true,
   },
   "junior-stenographer": {
@@ -142,7 +147,7 @@ export const liveExams: Record<string, LiveExam> = {
     title: "Junior Pharmacist",
     board: "JKSSB",
     posts: 211,
-    status: "Exam February–March 2027 · syllabus",
+    status: "Exam February–March 2027 · syllabus and mock test",
     awaited: true,
     unlisted: true,
   },
@@ -214,7 +219,7 @@ export const liveExams: Record<string, LiveExam> = {
     title: "Nursing Aid Grade-III",
     board: "JKSSB",
     posts: 59,
-    status: "Exam February–March 2027 · official syllabus",
+    status: "Exam February–March 2027 · official syllabus and 2026 paper",
     awaited: true,
     unlisted: true,
   },
@@ -222,17 +227,29 @@ export const liveExams: Record<string, LiveExam> = {
     title: "Junior Engineer (Civil)",
     board: "JKSSB",
     posts: 458,
-    status: "Applications open · last date 8 Jan · exam May–June 2027",
+    status: "exam May–June 2027",
+    apply: { from: "2026-11-30", until: "2027-01-08" },
     awaited: true,
   },
   "junior-engineer-mechanical": {
     title: "Junior Engineer (Mechanical)",
     board: "JKSSB",
     posts: 127,
-    status: "Applications open · last date 1 Jan · exam May–June 2027",
+    status: "exam May–June 2027",
+    apply: { from: "2026-11-23", until: "2027-01-01" },
     awaited: true,
   },
 };
+
+const shortDay = (iso: string, year = false) => new Date(iso).toLocaleDateString("en-IN", { day: "numeric", month: "short", ...(year ? { year: "numeric" } : {}), timeZone: "Asia/Kolkata" });
+
+/** The status line to show today. The form part moves on by itself, so it can't be wrong the day after the last date. */
+export function examStatus(exam: LiveExam | undefined, today = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata" }).format(new Date())) {
+  if (!exam?.apply) return exam?.status;
+  const { from, until } = exam.apply;
+  const form = today < from ? `Apply ${shortDay(from)} to ${shortDay(until, true)}` : today <= until ? `Applications open · last date ${shortDay(until)}` : `Applications closed ${shortDay(until)}`;
+  return `${form} · ${exam.status}`;
+}
 
 export const liveExamSlugs = Object.keys(liveExams);
 

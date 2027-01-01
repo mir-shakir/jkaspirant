@@ -1,4 +1,5 @@
 import { womenAnswer } from "@/components/exam/WomenCutoffs";
+import { applyRules } from "@/components/exam/ExamFactsView";
 import type { ExamFacts } from "./index";
 import { fmtDuration } from "@/practice/types";
 
@@ -83,6 +84,8 @@ export function examFaqJsonLd(f: ExamFacts) {
     qa.push([`What is the syllabus for ${f.title}?`, `JKSSB has not published it yet. ${x.source.split(",")[0].replace("JKSSB notice", "The closest official syllabus, from JKSSB's notice")}, has ${x.paper.replace(" · ", " and ")}: ${x.sections.map((s) => `${s.name} (${s.marks} marks)`).join(", ")}.`]);
   }
   if (f.qualification?.length) qa.push([`What is the qualification for ${f.title}?`, f.qualification.map(([k, v]) => (k ? `${k}: ${v}` : v)).join(" ")]);
+  const rules = applyRules(f);
+  if (rules.length) qa.push([`Can I apply for ${f.title} if my result is awaited?`, `No. ${rules[0]}`]);
   if (f.age?.rows?.length) qa.push([`What is the age limit for ${f.title}?`, `As on ${f.age.asOn}: ${f.age.rows.map(([k, v]) => `maximum ${v} for ${k}`).join("; ")}${f.age.min ? `; minimum ${f.age.min}` : ""}.`]);
   if (f.fee?.length) qa.push([`What is the application fee for ${f.title}?`, f.fee.map(([k, v]) => `${v} for ${k}`).join(", ") + "."]);
   const sl = f.lastShortlist?.rows.find((r) => r[0] === "OM");
