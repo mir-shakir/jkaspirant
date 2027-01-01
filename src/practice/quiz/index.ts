@@ -5,6 +5,7 @@
 
 import weekend20261226 from "./2026-12-26.json";
 import week20261228 from "./2026-12-28.json";
+import week20270104 from "./2027-01-04.json";
 
 export interface PlannedQuestion {
   subject: string;
@@ -21,7 +22,7 @@ export interface PlannedDay {
   questions: PlannedQuestion[];
 }
 
-const weeks: { days: PlannedDay[] }[] = [weekend20261226, week20261228];
+const weeks: { days: PlannedDay[] }[] = [weekend20261226, week20261228, week20270104];
 
 export const plannedDay = (date: string): PlannedDay | null => weeks.flatMap((w) => w.days).find((d) => d.date === date) ?? null;
 
