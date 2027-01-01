@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import { GroupList, Row } from "@/components/ui";
 import { SiteChrome } from "@/components/SiteChrome";
 import { buildMetadata } from "@/lib/seo";

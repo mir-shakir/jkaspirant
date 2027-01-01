@@ -41,6 +41,11 @@ const days = (iso) => Math.round((Date.parse(iso) - Date.parse(today)) / 86_400_
 const out = [];
 const say = (level, where, what) => out.push({ level, where, what });
 
+// next/link loads every link on the screen in advance, which ran up the free plan's ISR reads.
+for (const f of readdirSync("src", { recursive: true }).map(String)) {
+  if (/\.tsx?$/.test(f) && f !== "components/Link.tsx" && /from "next\/link"/.test(readFileSync(`src/${f}`, "utf8"))) say("ERROR", `src/${f}`, 'import Link from "@/components/Link", not "next/link"');
+}
+
 // --- Links -----------------------------------------------------------------------------------------
 const updateSlugs = new Set(contentNotifications.map((n) => n.slug));
 const paperSlugs = new Set([...papersSrc.matchAll(/^\s+slug: "([^"]+)"/gm)].map((m) => m[1]));

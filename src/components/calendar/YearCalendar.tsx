@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { track } from "@/lib/analytics";
 import type { WallBlock, WallKind } from "@/lib/calendar-wall";

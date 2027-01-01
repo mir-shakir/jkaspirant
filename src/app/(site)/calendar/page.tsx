@@ -1,5 +1,5 @@
 import { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { EventRow } from "@/components/EventRow";
 import { EmptyState, GroupList, Row, Section } from "@/components/ui";
