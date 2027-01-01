@@ -34,15 +34,57 @@ const HOME_EXAMS_NOTICE = `${PDF}/notice_01082026.pdf`;
 
 export const contentNotifications: ContentNotification[] = [
   {
+    slug: "jkssb-health-posts-exam-dates-february-2027",
+    title: "JKSSB Exam Dates February 2027: Staff Nurse, MPHW, Lab Technician, Stenographer",
+    category: "notification",
+    published_at: "2027-01-01T22:18:00+05:30",
+    summary:
+      "JKSSB has set tentative exam dates for 32 posts, from 1 to 13 February 2027: Staff Nurse, FMPHW/MMPHW, Lab Technician, Nursing Aid, Health Educator, Stenographer and more. Admit cards come 3 days before each exam.",
+    body: `
+<p>JKSSB has announced a <strong>tentative date and shift for 32 posts</strong>, from <strong>1 to 13 February 2027</strong>. All are OMR-based written exams. The posts are from Advertisements 01 of 2026 (SKIMS), 08 of 2026, 07 of 2025 and 08 of 2025.</p>
+<ul>
+  <li><strong>Admit cards:</strong> 3 days before each exam, so the first ones are due on 29 January</li>
+  <li><strong>Two of your exams on the same date?</strong> Write to the Board within 3 working days of the notice, which is dated 1 January 2027</li>
+</ul>
+<h2>Exam dates</h2>
+<ul>
+  <li><strong>1 February, Shift I:</strong> <a href="/exams/junior-ophthalmic-technician">Junior Ophthalmic Technician</a>, <a href="/practice/jkssb-technician-lab-2026">Technician G-II (Lab Group)</a>, Assistant Cook G-II, Chest Physiotherapist, Vocational Counsellor, Refrigerator Mechanic</li>
+  <li><strong>1 February, Shift II:</strong> Technician G-II (Theatre Group)</li>
+  <li><strong>2 February, Shift I:</strong> <a href="/exams/junior-theatre-technician">Junior Theatre Technician</a>, Junior Occupational Therapist, Technician G-II (Perfusionist), Barber G-III, Service Engineer</li>
+  <li><strong>2 February, Shift II:</strong> <a href="/exams/mphw">FMPHW / MMPHW</a>, Junior Basic Physiotherapist G-II, Library Assistant G-II, Speech Therapist, Warden</li>
+  <li><strong>3 February, Shift I:</strong> Attendant General Cadre G-II</li>
+  <li><strong>3 February, Shift II:</strong> Junior Pharmacist G-II (SKIMS, Advt 01 of 2026)</li>
+  <li><strong>4 February, Shift I:</strong> <a href="/exams/health-educator">Health Educator</a></li>
+  <li><strong>4 February, Shift II:</strong> Extension Educator</li>
+  <li><strong>5 February, Shift I:</strong> <a href="/exams/nursing-aid">Nursing Aid G-III</a></li>
+  <li><strong>5 February, Shift II:</strong> <a href="/practice/jkssb-junior-store-clerk-2026">Junior Store Clerk</a></li>
+  <li><strong>8 February, Shift I:</strong> Medical Record Assistant</li>
+  <li><strong>8 February, Shift II:</strong> <a href="/exams/staff-nurse-grade-2">Staff Nurse G-II</a></li>
+  <li><strong>9 February, Shift I:</strong> Insect Collector</li>
+  <li><strong>9 February, Shift II:</strong> <a href="/exams/junior-staff-nurse">Junior Staff Nurse</a></li>
+  <li><strong>10 February, Shift I:</strong> <a href="/exams/junior-lab-technician">Junior Lab Technician</a></li>
+  <li><strong>10 February, Shift II:</strong> <a href="/exams/sanitary-inspector">Sanitary Inspector</a></li>
+  <li><strong>12 February, Shift I:</strong> <a href="/exams/junior-stenographer">Junior Scale Stenographer / Junior Stenographer</a></li>
+  <li><strong>12 February, Shift II:</strong> <a href="/practice/jkssb-paramedical-assistant-2026">Para Medical Assistant</a></li>
+  <li><strong>13 February, Shift I:</strong> Junior Laboratory Assistant (Higher Education)</li>
+</ul>
+<h2>Not in this notice</h2>
+<p><a href="/exams/junior-pharmacist">Junior Pharmacist</a> of Advertisement 08 of 2026 (211 posts) and <a href="/exams/warder">Warder</a> have no exact date yet. JKSSB's calendar plans both for February–March 2027.</p>
+<p>Notice No. JKSSB-COE0EXAM(UT)/47/2023-03(7202120), dated 01.01.2027.</p>`,
+    source_url: `${PDF}/ADVANCE_NOTICE_FEB_2027_01012027.pdf`,
+    exam: { slug: "advt-08-2026", title: "Junior Pharmacist, Staff Nurse, Lab Assistant & more" },
+  },
+  {
     slug: "jkssb-health-posts-lab-assistant-syllabus-2027",
     title: "JKSSB Syllabus 2027: Staff Nurse, MPHW, Lab Technician, Lab Assistant & More",
     category: "notification",
     published_at: "2027-01-01T22:01:00+05:30",
+    updated_at: "2027-01-01T22:18:00+05:30",
     summary:
       "JKSSB has published the official syllabus for nine posts of Advertisement 08 of 2026, including Junior Staff Nurse, FMPHW/MMPHW, Junior Lab Technician and Junior Laboratory Assistant. 120 questions, 120 marks, 2 hours.",
     body: `
 <p>JKSSB has published the <strong>official syllabus for nine posts (258 vacancies)</strong> of Advertisement Notification No. 08 of 2026. Every paper is an OMR test of <strong>120 multiple-choice questions, 120 marks, 2 hours</strong>, with one-fourth of a question's marks cut for each wrong answer.</p>
-<p>For the eight health posts the syllabus is the <strong>same as last time</strong> (JKSSB's August 2025 notice), so the last papers are the right ones to practise. The exams are planned for <strong>February–March 2027</strong> in JKSSB's calendar; exact dates are to be notified.</p>
+<p>For the eight health posts the syllabus is the <strong>same as last time</strong> (JKSSB's August 2025 notice), so the last papers are the right ones to practise. The exams are on <strong>1 to 13 February 2027</strong>: <a href="/notifications/jkssb-health-posts-exam-dates-february-2027">date and shift of each post</a>.</p>
 <h2>Marks by section</h2>
 <ul>
   <li><strong><a href="/exams/junior-staff-nurse">Junior Staff Nurse</a>:</strong> Fundamentals of Nursing 25, Midwifery 20, Nutrition 5, and 10 each for Anatomy and Physiology, Community Health Nursing I and II, Medical Surgical Nursing I and II, Paediatric Nursing, and Mental Health and Psychiatric Nursing</li>
@@ -348,7 +390,7 @@ export const contentNotifications: ContentNotification[] = [
 <h2>Main months</h2>
 <ul>
   <li><strong>March 2027 (PET/PST):</strong> Sub-Inspector, Constable (Executive Police), Constable (Armed/IRP), Sub-Inspector (Telecommunication), Constable (Telecommunication), Constable (Photographer), Warder</li>
-  <li><strong>February–March 2027 (written):</strong> <a href="/exams/junior-stenographer">Junior Stenographer</a> (Advt 08 of 2025), the Health posts of Advt 01 of 2026 (Staff Nurse G-II, Junior Pharmacist G-II, Technician G-II and more), Junior Pharmacist, Junior Staff Nurse, Lab Technician, MPHW and more (Advt 08 of 2026), Warder written exam</li>
+  <li><strong>February–March 2027 (written):</strong> <a href="/exams/junior-stenographer">Junior Stenographer</a> (Advt 08 of 2025), the Health posts of Advt 01 of 2026 (Staff Nurse G-II, Junior Pharmacist G-II, Technician G-II and more), Junior Pharmacist, Junior Staff Nurse, Lab Technician, MPHW and more (Advt 08 of 2026), Warder written exam. Dates set since for 32 of these posts: <a href="/notifications/jkssb-health-posts-exam-dates-february-2027">1 to 13 February 2027</a></li>
   <li><strong>April–May 2027:</strong> Stock Assistant, Fisheries, Supervisor, Transport posts (Advt 13 of 2025), Veterinary Pharmacist, Assistant Compiler, Draftsman Civil (Jal Shakti)</li>
   <li><strong>May–June 2027:</strong> Class-IV (MTS) and Sanitation Worker, Junior Engineer (Civil), Junior Engineer (Mechanical), DMRRR posts, Horticulture Technician Grade-IV</li>
   <li><strong>July–August 2027:</strong> the posts of Advt 04 of 2026 (Machineman, Binder, Head Weaver, Computer Assistant and more)</li>

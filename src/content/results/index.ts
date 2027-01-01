@@ -169,6 +169,167 @@ export const allResultSheets: ResultSheet[] = [
     },
     about: { posts: 104, selection: "Written exam merit (plus NCC bonus marks). Six times the posts in each category are called for the physical tests (PST/PET), which are qualifying, then document verification and medical." },
   },
+  {
+    slug: "jkssb-junior-ophthalmic-technician-2027",
+    title: "JKSSB Junior Ophthalmic Technician 2027",
+    examDate: "1 Feb 2027",
+    outOf: 120,
+    pdf: "",
+    examSlug: "junior-ophthalmic-technician",
+    rows: [],
+    timeline: {
+      done: [
+        ["Exam held", "1 Feb 2027"],
+      ],
+      next: ["Provisional answer key and objections", "Final answer key", "Result (score sheet)", "Document verification"],
+    },
+    about: { posts: 17, selection: "Selection is on written exam marks only, then document verification." },
+  },
+  {
+    slug: "jkssb-junior-theatre-technician-2027",
+    title: "JKSSB Junior Theatre Technician 2027",
+    examDate: "2 Feb 2027",
+    outOf: 120,
+    pdf: "",
+    examSlug: "junior-theatre-technician",
+    rows: [],
+    timeline: {
+      done: [
+        ["Exam held", "2 Feb 2027"],
+      ],
+      next: ["Provisional answer key and objections", "Final answer key", "Result (score sheet)", "Document verification"],
+    },
+    about: { posts: 10, selection: "Selection is on written exam marks only, then document verification." },
+  },
+  {
+    slug: "jkssb-mphw-2027",
+    title: "JKSSB Multi-Purpose Health Worker (FMPHW, MMPHW) 2027",
+    searchName: "JKSSB MPHW",
+    examDate: "2 Feb 2027",
+    outOf: 120,
+    pdf: "",
+    examSlug: "mphw",
+    rows: [],
+    timeline: {
+      done: [
+        ["Exam held", "2 Feb 2027"],
+      ],
+      next: ["Provisional answer key and objections", "Final answer key", "Result (score sheet)", "Document verification"],
+    },
+    about: { posts: 65, selection: "Selection is on written exam marks only, then document verification." },
+  },
+  {
+    slug: "jkssb-health-educator-2027",
+    title: "JKSSB Health Educator 2027",
+    examDate: "4 Feb 2027",
+    outOf: 120,
+    pdf: "",
+    examSlug: "health-educator",
+    rows: [],
+    timeline: {
+      done: [
+        ["Exam held", "4 Feb 2027"],
+      ],
+      next: ["Provisional answer key and objections", "Final answer key", "Result (score sheet)", "Document verification"],
+    },
+    about: { posts: 15, selection: "Selection is on written exam marks only, then document verification." },
+  },
+  {
+    slug: "jkssb-nursing-aid-2027",
+    title: "JKSSB Nursing Aid Grade-III 2027",
+    examDate: "5 Feb 2027",
+    outOf: 120,
+    pdf: "",
+    examSlug: "nursing-aid",
+    rows: [],
+    timeline: {
+      done: [
+        ["Exam held", "5 Feb 2027"],
+      ],
+      next: ["Provisional answer key and objections", "Final answer key", "Result (score sheet)", "Document verification"],
+    },
+    about: { posts: 59, selection: "Selection is on written exam marks only, then document verification." },
+  },
+  {
+    slug: "jkssb-staff-nurse-grade-2-2027",
+    title: "JKSSB Staff Nurse Grade-II 2027",
+    examDate: "8 Feb 2027",
+    outOf: 120,
+    pdf: "",
+    examSlug: "staff-nurse-grade-2",
+    rows: [],
+    timeline: {
+      done: [
+        ["Exam held", "8 Feb 2027"],
+      ],
+      next: ["Provisional answer key and objections", "Final answer key", "Result (score sheet)", "Document verification"],
+    },
+    about: { posts: 20, selection: "Selection is on written exam marks only, then document verification." },
+  },
+  {
+    slug: "jkssb-junior-staff-nurse-2027",
+    title: "JKSSB Junior Staff Nurse 2027",
+    examDate: "9 Feb 2027",
+    outOf: 120,
+    pdf: "",
+    examSlug: "junior-staff-nurse",
+    rows: [],
+    timeline: {
+      done: [
+        ["Exam held", "9 Feb 2027"],
+      ],
+      next: ["Provisional answer key and objections", "Final answer key", "Result (score sheet)", "Document verification"],
+    },
+    about: { posts: 48, selection: "Selection is on written exam marks only, then document verification." },
+  },
+  {
+    slug: "jkssb-junior-lab-technician-2027",
+    title: "JKSSB Junior Lab Technician 2027",
+    examDate: "10 Feb 2027",
+    outOf: 120,
+    pdf: "",
+    examSlug: "junior-lab-technician",
+    rows: [],
+    timeline: {
+      done: [
+        ["Exam held", "10 Feb 2027"],
+      ],
+      next: ["Provisional answer key and objections", "Final answer key", "Result (score sheet)", "Document verification"],
+    },
+    about: { posts: 40, selection: "Selection is on written exam marks only, then document verification." },
+  },
+  {
+    slug: "jkssb-sanitary-inspector-2027",
+    title: "JKSSB Sanitary Inspector 2027",
+    examDate: "10 Feb 2027",
+    outOf: 120,
+    pdf: "",
+    examSlug: "sanitary-inspector",
+    rows: [],
+    timeline: {
+      done: [
+        ["Exam held", "10 Feb 2027"],
+      ],
+      next: ["Provisional answer key and objections", "Final answer key", "Result (score sheet)", "Document verification"],
+    },
+    about: { posts: 14, selection: "Selection is on written exam marks only, then document verification." },
+  },
+  {
+    slug: "jkssb-junior-stenographer-2027",
+    title: "JKSSB Junior Stenographer 2027",
+    examDate: "12 Feb 2027",
+    outOf: 60,
+    pdf: "",
+    examSlug: "junior-stenographer",
+    rows: [],
+    timeline: {
+      done: [
+        ["Exam held", "12 Feb 2027"],
+      ],
+      next: ["Provisional answer key and objections", "Final answer key", "Result (score sheet)", "Document verification"],
+    },
+    about: { posts: 19, selection: "The written exam carries 60 of the 100 points and the skill test the other 40. Then document verification, and posts are allotted on merit and the order of preference in your form." },
+  },
 ];
 
 /**

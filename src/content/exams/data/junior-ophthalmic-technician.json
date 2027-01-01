@@ -3,7 +3,7 @@
  "title": "Junior Ophthalmic Technician",
  "board": "JKSSB",
  "seoTitle": "JKSSB Junior Ophthalmic Technician 2027: Syllabus & Question Paper",
- "seoDescription": "JKSSB Junior Ophthalmic Technician: 17 posts (Advt 08 of 2026). Exam planned for February–March 2027. Syllabus of the last exam with marks for each section, the 2026 question paper with answers, posts by category and eligibility.",
+ "seoDescription": "JKSSB Junior Ophthalmic Technician: 17 posts (Advt 08 of 2026). Exam on 1 February 2027. Syllabus of the last exam with marks for each section, the 2026 question paper with answers, posts by category and eligibility.",
  "advert": {
   "no": "08 of 2026",
   "date": "4 Aug 2026",
@@ -100,7 +100,11 @@
   ],
   [
    "Exam date",
-   "February–March 2027 (JKSSB calendar 2027); exact date to be notified"
+   "1 Feb 2027 (Shift I)"
+  ],
+  [
+   "Admit card",
+   "29 Jan 2027, 3 days before the exam"
   ]
  ],
  "status": null,
@@ -246,8 +250,12 @@
   {
    "label": "Exam calendar 2027 (PDF)",
    "url": "https://jkssb.nic.in/Pdf/Annual_Calendar_2027_24122026.pdf"
+  },
+  {
+   "label": "Exam date notice, 1 January 2027 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/ADVANCE_NOTICE_FEB_2027_01012027.pdf"
   }
  ],
  "notes": [],
- "checked": "2026-12-27"
+ "checked": "2027-01-01"
 }
