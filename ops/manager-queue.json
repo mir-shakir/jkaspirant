@@ -6,6 +6,12 @@
    "what": "When JKSSB gives new dates for Constable (Telecommunication) and (Photographer): move the two entries in postponedResultSheets back into allResultSheets with the new examDate (src/content/results/index.ts), and remove `awaited` in src/config/exams.ts; set examDate and opensOn and remove `postponed` for the Telecom predictor in src/config/rank-predictor.ts. The cloud job that was to open that predictor on 31 December is paused: tell the owner it needs a new time, and that the Telegram and X posts need a new yes.",
    "source": "https://jkssb.nic.in/Pdf/POSTPONEMENT_NOTICE_COSNTABLE_29122026.pdf",
    "why": "Result pages go public on their exam date, so both were parked while there is no date."
+  },
+  {
+   "added": "2027-01-01",
+   "what": "Put the official syllabus on the seven exam pages of Advt 08 of 2026 (health-educator, sanitary-inspector, junior-theatre-technician, junior-ophthalmic-technician, junior-lab-technician, junior-staff-nurse, mphw): fill `syllabus` and `pattern`, then set `expectedSyllabus` to null. The notice's text for these posts is word for word the 2025 one (07 of 2025), so the sections, marks and topics already in `expectedSyllabus` are right. Until then the heading still says \"Expected syllabus\" and the page's FAQ data (seo.ts) says JKSSB has not published it. Also decide whether Junior Laboratory Assistant (48 posts, new syllabus in Annexure I, sections 30/40/30/20 marks) gets its own page. Junior Pharmacist is not in this notice: leave its expected syllabus.",
+   "source": "https://jkssb.nic.in/Pdf/SYLLABUS_08OF2026_01012027.pdf",
+   "why": "Syllabus on exam pages is the manager's work; the sync only corrected the lines that said it was not published."
   }
  ]
 }

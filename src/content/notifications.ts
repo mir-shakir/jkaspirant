@@ -34,6 +34,40 @@ const HOME_EXAMS_NOTICE = `${PDF}/notice_01082026.pdf`;
 
 export const contentNotifications: ContentNotification[] = [
   {
+    slug: "jkssb-health-posts-lab-assistant-syllabus-2027",
+    title: "JKSSB Syllabus 2027: Staff Nurse, MPHW, Lab Technician, Lab Assistant & More",
+    category: "notification",
+    published_at: "2027-01-01T22:01:00+05:30",
+    summary:
+      "JKSSB has published the official syllabus for nine posts of Advertisement 08 of 2026, including Junior Staff Nurse, FMPHW/MMPHW, Junior Lab Technician and Junior Laboratory Assistant. 120 questions, 120 marks, 2 hours.",
+    body: `
+<p>JKSSB has published the <strong>official syllabus for nine posts (258 vacancies)</strong> of Advertisement Notification No. 08 of 2026. Every paper is an OMR test of <strong>120 multiple-choice questions, 120 marks, 2 hours</strong>, with one-fourth of a question's marks cut for each wrong answer.</p>
+<p>For the eight health posts the syllabus is the <strong>same as last time</strong> (JKSSB's August 2025 notice), so the last papers are the right ones to practise. The exams are planned for <strong>February–March 2027</strong> in JKSSB's calendar; exact dates are to be notified.</p>
+<h2>Marks by section</h2>
+<ul>
+  <li><strong><a href="/exams/junior-staff-nurse">Junior Staff Nurse</a>:</strong> Fundamentals of Nursing 25, Midwifery 20, Nutrition 5, and 10 each for Anatomy and Physiology, Community Health Nursing I and II, Medical Surgical Nursing I and II, Paediatric Nursing, and Mental Health and Psychiatric Nursing</li>
+  <li><strong><a href="/exams/mphw">FMPHW / MMPHW</a>:</strong> Science, Fundamentals of Nursing I and II, and Community Health Nursing I, II and III, 20 each</li>
+  <li><strong><a href="/exams/junior-lab-technician">Junior Lab Technician</a>:</strong> Basic Laboratory Techniques 42, Body Structure and Function 28, Clinical Duties 23, Technical and Administrative Duties 17, Patient Care 10</li>
+  <li><strong><a href="/exams/junior-ophthalmic-technician">Junior Ophthalmic Technician</a>:</strong> Optics 25, Equipment, Eye Investigations and Surgical Procedures 25, Anatomy and Physiology of the Eye 20, Physics, Chemistry, Pharmacology and Pathology of the Eye 20, Nutrition, Statistics and Community Welfare 20, Human Biology and Diseases 10</li>
+  <li><strong><a href="/exams/junior-theatre-technician">Junior Theatre Technician</a>:</strong> Surgical Instruments and Procedures 50, Surgical Procedures and Monitoring 40, Anatomy and Physiology 20, Anaesthesia 10</li>
+  <li><strong><a href="/exams/health-educator">Health Educator</a>:</strong> General English, General Knowledge and Current Affairs, General Knowledge of J&amp;K, General Science, Mental Ability, and Computer Applications, 20 each</li>
+  <li><strong><a href="/exams/sanitary-inspector">Sanitary Inspector</a>:</strong> Community Medicine 40, then 10 each for Nutrition, Sanitation and Hygiene, and MCH and Family Planning, and 5 each for ten smaller topics</li>
+  <li><strong><a href="/practice/jkssb-paramedical-assistant-2026">Para Medical Assistant</a>:</strong> 15 each for First Aid and Emergency Care, Clinical and Practical Training, Hospital and Patient Care, and Laboratory Techniques; 10 each for Basic Medical Foundation, Pathology and Microbiology, Clinical Biochemistry, Medical Terminology, Radiology Basics, and Communication Skills and Ethics</li>
+</ul>
+<h2>Junior Laboratory Assistant (Higher Education, 48 posts)</h2>
+<ul>
+  <li><strong>General Laboratory Knowledge (30):</strong> lab safety, apparatus and glassware, solutions and reagents, measurement, instruments, cleaning and waste disposal, records and stock registers</li>
+  <li><strong>Chemistry and Chemical Laboratory Techniques (40):</strong> basic chemistry, solutions and concentration, acids, bases and pH, titration, qualitative and quantitative analysis, separation techniques, lab instruments, organic and inorganic chemistry, chemical storage</li>
+  <li><strong>Applied Laboratory Practices (30):</strong> basic lab physics, electrical equipment and safety, optical instruments, basic biology, microscopy, sterilization and culture media, botany and zoology techniques, environmental science and lab waste</li>
+  <li><strong>General (20):</strong> general science, basic mathematics, scientific calculations, computer fundamentals, MS Word and Excel, data recording</li>
+</ul>
+<h2>Not in this notice</h2>
+<p>The syllabus for <a href="/exams/junior-pharmacist">Junior Pharmacist</a> (211 posts), Horticulture Technician Grade-IV, Senior Canning Attendant and Supervisor is still to be notified.</p>
+<p>Notice No. JKSSB-COE0EXAM(UT)/47/2023-03(7202120), dated 01.01.2027.</p>`,
+    source_url: `${PDF}/SYLLABUS_08OF2026_01012027.pdf`,
+    exam: { slug: "advt-08-2026", title: "Junior Pharmacist, Staff Nurse, Lab Assistant & more" },
+  },
+  {
     slug: "jkssb-panchayat-secretary-driver-recruitment-2026",
     title: "JKSSB Panchayat Secretary & Driver Recruitment 2026: 132 Posts, Apply from 22 February",
     category: "notification",

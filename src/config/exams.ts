@@ -116,7 +116,7 @@ export const liveExams: Record<string, LiveExam> = {
     title: "Junior Pharmacist, Staff Nurse, Lab Assistant & more",
     board: "JKSSB",
     posts: 518,
-    status: "Advt 08 of 2026 · JKSSB calendar: health posts Feb–March, others May–June 2027",
+    status: "Advt 08 of 2026 · syllabus out for nine posts · health posts Feb–March, others May–June 2027",
     awaited: true,
     parts: ["junior-pharmacist", "mphw", "junior-staff-nurse", "junior-lab-technician", "junior-ophthalmic-technician", "health-educator", "sanitary-inspector", "junior-theatre-technician"],
   },
