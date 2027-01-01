@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 
 type TabKey = "overview" | "syllabus" | "previous-papers" | "cut-offs" | "important-dates";
 

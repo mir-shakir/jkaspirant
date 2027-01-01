@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useEffect, useMemo, useState } from "react";
 import { OptionContent, QuestionBody } from "./QuestionText";
 import { clock, elapsed, type Run } from "../run";

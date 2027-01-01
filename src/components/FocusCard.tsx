@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import type { Spotlight } from "@/config/spotlight";
 
 /** The single loudest thing on the homepage: what is happening now, and one action. */

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 
 // Shared building blocks. The rule across the site: anything tappable is either
 // a Row inside a grouped list, a button, or a chip. Nothing else is a link.

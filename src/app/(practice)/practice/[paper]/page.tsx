@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import { siteConfig } from "@/config/site";
 import { StartTest } from "@/practice/components/ContinueTest";
 import { TestBar } from "@/practice/components/TestBar";

@@ -123,7 +123,8 @@ Every public page meets these. Most are built into the templates; a new page typ
 - **A result page for every exam, before exam day** (owner's rule, 28 Dec 2026): people search for the result the same evening, and a page needs weeks to rank. Add it to `src/content/results/index.ts` as soon as the exam date is announced; it goes public by itself at 4 PM on the exam day and stays at one address: awaited, declared, search. Separate papers get separate pages.
 - **No dead ends**: every page offers a next step on our own site beside the official link. An official link is the main button only where the reader must act there (log in, admit card, apply), never for content we have ourselves.
 - **Every mistake becomes a rule**: when something wrong reaches the site, fix it and add a check to `scripts/content-check.mjs` (content) or `scripts/seo-check.mjs` (rendered pages) so it can't happen twice. Prefer making the template do it over telling a job to remember it.
-- **After every deploy**: `node scripts/seo-check.mjs` (exit 0, no new warnings) and `node scripts/indexnow.mjs <changed paths>`. Before a risky change, save a snapshot with `--out tmp/seo-before.json` and compare with `--diff`: every difference must be one you meant.
+- **Free plan reads**: Vercel allows 1,000,000 ISR read units in 30 days. Links use `@/components/Link` (loads a page ahead only on touch or hover), never `next/link`; no script may crawl the whole live site (check a local build, or `--only` on the live one).
+- **After every deploy**: `node scripts/seo-check.mjs --only <changed paths>` (exit 0, no new warnings; the whole site is checked on the local build) and `node scripts/indexnow.mjs <changed paths>`. Before a risky change, save a snapshot with `--out tmp/seo-before.json` and compare with `--diff`: every difference must be one you meant.
 
 ## Operations (how the site is maintained)
 
