@@ -3,7 +3,7 @@
  "title": "Staff Nurse Grade-II",
  "board": "JKSSB",
  "seoTitle": "JKSSB Staff Nurse 2027: Syllabus, Question Paper & Exam Date",
- "seoDescription": "JKSSB Staff Nurse Grade-II: 20 posts (Advt 01 of 2026). Exam planned for February–March 2027. Official syllabus with marks for each section, the 2026 question paper with answers, posts by category and eligibility.",
+ "seoDescription": "JKSSB Staff Nurse Grade-II: 20 posts (Advt 01 of 2026). Exam on 8 February 2027. Official syllabus with marks for each section, the 2026 question paper with answers, posts by category and eligibility.",
  "advert": {
   "no": "01 of 2026",
   "date": "23 Jan 2026",
@@ -71,7 +71,11 @@
   ],
   [
    "Exam date",
-   "February–March 2027 (JKSSB calendar 2027); exact date to be notified"
+   "8 Feb 2027 (Shift II)"
+  ],
+  [
+   "Admit card",
+   "5 Feb 2027, 3 days before the exam"
   ]
  ],
  "status": null,
@@ -315,8 +319,12 @@
   {
    "label": "Exam calendar 2027 (PDF)",
    "url": "https://jkssb.nic.in/Pdf/Annual_Calendar_2027_24122026.pdf"
+  },
+  {
+   "label": "Exam date notice, 1 January 2027 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/ADVANCE_NOTICE_FEB_2027_01012027.pdf"
   }
  ],
  "notes": [],
- "checked": "2026-12-27"
+ "checked": "2027-01-01"
 }
