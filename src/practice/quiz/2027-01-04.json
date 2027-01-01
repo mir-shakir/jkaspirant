@@ -1,0 +1,893 @@
+{
+ "days": [
+  {
+   "date": "2027-01-04",
+   "theme": "Wild and green",
+   "line": "Animals, birds and trees around us",
+   "questions": [
+    {
+     "subject": "J&K",
+     "text": "Dachigam National Park is close to which city?",
+     "options": [
+      "Srinagar",
+      "Jammu",
+      "Udhampur",
+      "Kathua"
+     ],
+     "answer": 0,
+     "note": "The name means \"ten villages\", after the ten villages that were moved to make the park."
+    },
+    {
+     "subject": "Science",
+     "text": "Which of these is a mammal?",
+     "options": [
+      "Penguin",
+      "Crocodile",
+      "Bat",
+      "Shark"
+     ],
+     "answer": 2,
+     "note": "It is the only mammal that can truly fly. Flying squirrels only glide."
+    },
+    {
+     "subject": "English",
+     "text": "A group of lions is called a:",
+     "options": [
+      "Herd",
+      "Pride",
+      "Flock",
+      "Swarm"
+     ],
+     "answer": 1,
+     "note": "Stranger ones exist: a murder of crows and a parliament of owls."
+    },
+    {
+     "subject": "GK",
+     "text": "What is India's national tree?",
+     "options": [
+      "Peepal",
+      "Neem",
+      "Mango",
+      "Banyan"
+     ],
+     "answer": 3,
+     "note": "Its hanging roots reach the ground and turn into new trunks, so one old tree can look like a small forest."
+    },
+    {
+     "subject": "J&K",
+     "text": "Which tree do Kashmiris call booune (bouin)?",
+     "options": [
+      "Walnut",
+      "Chinar",
+      "Deodar",
+      "Willow"
+     ],
+     "answer": 1,
+     "note": "Its leaves turn from green to red and amber in autumn, and one tree can live for centuries."
+    },
+    {
+     "subject": "Reasoning",
+     "text": "Odd one out:",
+     "options": [
+      "Ant",
+      "Bee",
+      "Spider",
+      "Butterfly"
+     ],
+     "answer": 2,
+     "note": "Count the legs. Insects have six, a spider has eight."
+    },
+    {
+     "subject": "Science",
+     "text": "Which living bird lays the largest egg?",
+     "options": [
+      "Ostrich",
+      "Emu",
+      "Peacock",
+      "Eagle"
+     ],
+     "answer": 0,
+     "note": "It can't fly, but it is the fastest runner on two legs: about 70 km/h in short bursts."
+    },
+    {
+     "subject": "J&K",
+     "text": "Hokersar, near Srinagar, is best known for its:",
+     "options": [
+      "Hot springs",
+      "Saffron fields",
+      "Ski slopes",
+      "Migratory birds"
+     ],
+     "answer": 3,
+     "note": "Ducks and geese that breed as far away as Siberia stop here. It is a Ramsar site, a wetland of world importance."
+    },
+    {
+     "subject": "J&K",
+     "text": "Camera traps in Kishtwar's high-altitude national park have photographed which big cat?",
+     "options": [
+      "Lion",
+      "Snow leopard",
+      "Cheetah",
+      "Jaguar"
+     ],
+     "answer": 1,
+     "note": "Unlike a lion or a tiger, it cannot roar. Its vocal folds are too short."
+    },
+    {
+     "subject": "J&K",
+     "text": "The markhor of the Pir Panjal is a wild:",
+     "options": [
+      "Deer",
+      "Sheep",
+      "Goat",
+      "Yak"
+     ],
+     "answer": 2,
+     "note": "Look for the corkscrew horns. It is also the national animal of Pakistan."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "theme": "One word for it",
+   "line": "Say more with less",
+   "questions": [
+    {
+     "subject": "English",
+     "text": "A person who cannot read or write is:",
+     "options": [
+      "Illegible",
+      "Illiterate",
+      "Illegal",
+      "Illogical"
+     ],
+     "answer": 1,
+     "note": "Illegible is the one exams swap it with: it means writing that can't be read."
+    },
+    {
+     "subject": "English",
+     "text": "The story of your life, written by you, is an:",
+     "options": [
+      "Anthology",
+      "Encyclopaedia",
+      "Epilogue",
+      "Autobiography"
+     ],
+     "answer": 3,
+     "note": "Three Greek parts: auto is self, bio is life, graph is write. Drop auto and someone else wrote it."
+    },
+    {
+     "subject": "J&K",
+     "text": "In place names like Verinag and Kokernag, \"nag\" means a:",
+     "options": [
+      "Spring",
+      "Bridge",
+      "Garden",
+      "Fort"
+     ],
+     "answer": 0,
+     "note": "Anantnag is often explained as the land of countless springs."
+    },
+    {
+     "subject": "Computers",
+     "text": "The word \"blog\" is short for:",
+     "options": [
+      "Backlog",
+      "Big log",
+      "Weblog",
+      "Book log"
+     ],
+     "answer": 2,
+     "note": "In 1999 a writer jokingly split weblog into \"we blog\", and the short form stuck."
+    },
+    {
+     "subject": "English",
+     "text": "Birds are kept in an:",
+     "options": [
+      "Aviary",
+      "Apiary",
+      "Aquarium",
+      "Orchard"
+     ],
+     "answer": 0,
+     "note": "One letter matters: an apiary is for bees, from apis, Latin for bee."
+    },
+    {
+     "subject": "English",
+     "text": "A person who uses both hands equally well is:",
+     "options": [
+      "Ambiguous",
+      "Ambitious",
+      "Amphibious",
+      "Ambidextrous"
+     ],
+     "answer": 3,
+     "note": "The Latin parts mean \"both right\", as if the person had two right hands."
+    },
+    {
+     "subject": "GK",
+     "text": "The word \"democracy\" comes from which language?",
+     "options": [
+      "Latin",
+      "French",
+      "Greek",
+      "Arabic"
+     ],
+     "answer": 2,
+     "note": "Demos is people and kratos is power or rule."
+    },
+    {
+     "subject": "J&K",
+     "text": "According to legend, who founded the city of Jammu?",
+     "options": [
+      "Raja Hari Singh",
+      "Raja Jambu Lochan",
+      "Lalitaditya",
+      "Zorawar Singh"
+     ],
+     "answer": 1,
+     "note": "The story goes that he saw a tiger and a goat drinking side by side, and chose that peaceful spot."
+    },
+    {
+     "subject": "English",
+     "text": "Fear of heights is called:",
+     "options": [
+      "Hydrophobia",
+      "Claustrophobia",
+      "Photophobia",
+      "Acrophobia"
+     ],
+     "answer": 3,
+     "note": "Hydrophobia, fear of water, is also an old name for rabies."
+    },
+    {
+     "subject": "English",
+     "text": "Someone who knows everything is:",
+     "options": [
+      "Omniscient",
+      "Omnipotent",
+      "Omnivorous",
+      "Omnipresent"
+     ],
+     "answer": 0,
+     "note": "Omni means all. Even bus comes from it: it is short for omnibus, Latin for \"for all\"."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "theme": "Inside your body",
+   "line": "You carry the answers with you",
+   "questions": [
+    {
+     "subject": "Science",
+     "text": "Which blood cells fight germs?",
+     "options": [
+      "Red blood cells",
+      "Platelets",
+      "White blood cells",
+      "Stem cells"
+     ],
+     "answer": 2,
+     "note": "Red cells carry oxygen and platelets help a cut to clot."
+    },
+    {
+     "subject": "Science",
+     "text": "How many bones does an adult usually have?",
+     "options": [
+      "206",
+      "106",
+      "306",
+      "412"
+     ],
+     "answer": 0,
+     "note": "A newborn has more. Some of them join together as a child grows."
+    },
+    {
+     "subject": "English",
+     "text": "If something \"costs an arm and a leg\", it is:",
+     "options": [
+      "Dangerous",
+      "Painful",
+      "Free",
+      "Very expensive"
+     ],
+     "answer": 3,
+     "note": "The opposite is \"dirt cheap\"."
+    },
+    {
+     "subject": "Science",
+     "text": "Which part gives your eye its colour?",
+     "options": [
+      "Retina",
+      "Iris",
+      "Cornea",
+      "Lens"
+     ],
+     "answer": 1,
+     "note": "It is named after the Greek goddess of the rainbow."
+    },
+    {
+     "subject": "Science",
+     "text": "Too little iron in food can cause:",
+     "options": [
+      "Scurvy",
+      "Goitre",
+      "Rickets",
+      "Anaemia"
+     ],
+     "answer": 3,
+     "note": "Scurvy comes from too little vitamin C, goitre from too little iodine and rickets from too little vitamin D."
+    },
+    {
+     "subject": "J&K",
+     "text": "AIIMS Jammu stands in which district?",
+     "options": [
+      "Samba",
+      "Jammu",
+      "Reasi",
+      "Udhampur"
+     ],
+     "answer": 0,
+     "note": "It is at Vijaypur. The site for the Valley's own AIIMS is Awantipora."
+    },
+    {
+     "subject": "Science",
+     "text": "The smallest bone in your body is in your:",
+     "options": [
+      "Nose",
+      "Ear",
+      "Little finger",
+      "Little toe"
+     ],
+     "answer": 1,
+     "note": "It is the stapes, Latin for stirrup, because it looks like one."
+    },
+    {
+     "subject": "J&K",
+     "text": "Which lake is known as the twin of Mansar?",
+     "options": [
+      "Manasbal",
+      "Nigeen",
+      "Surinsar",
+      "Sanasar"
+     ],
+     "answer": 2,
+     "note": "The two lie about 9 km apart, with a wildlife sanctuary between them."
+    },
+    {
+     "subject": "Science",
+     "text": "Which organ makes insulin?",
+     "options": [
+      "Pancreas",
+      "Liver",
+      "Kidney",
+      "Spleen"
+     ],
+     "answer": 0,
+     "note": "Insulin comes from insula, Latin for island: it is made in tiny cell clusters called islets."
+    },
+    {
+     "subject": "Science",
+     "text": "What is the hardest substance in the human body?",
+     "options": [
+      "Thigh bone",
+      "Tooth enamel",
+      "Fingernail",
+      "Skull bone"
+     ],
+     "answer": 1,
+     "note": "It has no living cells, so once it is lost it can't grow back."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "theme": "India on the map",
+   "line": "States, rivers, tunnels and borders",
+   "questions": [
+    {
+     "subject": "GK",
+     "text": "Which is India's largest state by area?",
+     "options": [
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Uttar Pradesh",
+      "Rajasthan"
+     ],
+     "answer": 3,
+     "note": "Goa is the smallest. More than 90 Goas would fit inside Rajasthan."
+    },
+    {
+     "subject": "GK",
+     "text": "Land with water on three sides is called a:",
+     "options": [
+      "Island",
+      "Peninsula",
+      "Strait",
+      "Plateau"
+     ],
+     "answer": 1,
+     "note": "The Latin parts mean \"almost an island\"."
+    },
+    {
+     "subject": "J&K",
+     "text": "The Salal dam is built on which river?",
+     "options": [
+      "Jhelum",
+      "Ravi",
+      "Chenab",
+      "Tawi"
+     ],
+     "answer": 2,
+     "note": "It is in Reasi district. Baglihar, in Ramban, is on the same river."
+    },
+    {
+     "subject": "GK",
+     "text": "Which state is not one of the \"Seven Sisters\"?",
+     "options": [
+      "Sikkim",
+      "Tripura",
+      "Mizoram",
+      "Nagaland"
+     ],
+     "answer": 0,
+     "note": "It is often called their brother. A strip of West Bengal separates it from the seven."
+    },
+    {
+     "subject": "Reasoning",
+     "text": "You face north, turn right, then turn right again. You now face:",
+     "options": [
+      "East",
+      "West",
+      "South",
+      "North"
+     ],
+     "answer": 2,
+     "note": "Two right turns are always an about-turn, whichever way you started."
+    },
+    {
+     "subject": "J&K",
+     "text": "The Mughal Road joins Shopian with which district?",
+     "options": [
+      "Kishtwar",
+      "Poonch",
+      "Doda",
+      "Reasi"
+     ],
+     "answer": 1,
+     "note": "It follows an old Mughal-era route and crosses the mountains at Peer Ki Gali, about 3,500 metres up."
+    },
+    {
+     "subject": "GK",
+     "text": "Which of these rivers flows into the Arabian Sea?",
+     "options": [
+      "Godavari",
+      "Krishna",
+      "Mahanadi",
+      "Narmada"
+     ],
+     "answer": 3,
+     "note": "It runs west through a rift valley, between the Vindhya and Satpura ranges, and forms no delta."
+    },
+    {
+     "subject": "J&K",
+     "text": "The Jawahar Tunnel passes under which mountain range?",
+     "options": [
+      "Pir Panjal",
+      "Zanskar",
+      "Karakoram",
+      "Shivalik"
+     ],
+     "answer": 0,
+     "note": "It opened in 1956. A newer, much longer tunnel now joins Banihal and Qazigund lower down."
+    },
+    {
+     "subject": "English",
+     "text": "\"At sea\", used as an idiom, means:",
+     "options": [
+      "On holiday",
+      "Confused",
+      "Very rich",
+      "Fast asleep"
+     ],
+     "answer": 1,
+     "note": "It comes from sailors out of sight of land, with nothing to tell them where they were."
+    },
+    {
+     "subject": "GK",
+     "text": "The Tropic of Cancer passes through how many Indian states?",
+     "options": [
+      "6",
+      "7",
+      "8",
+      "10"
+     ],
+     "answer": 2,
+     "note": "West to east: Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "theme": "Freedom and our Republic",
+   "line": "The stories behind the dates",
+   "questions": [
+    {
+     "subject": "GK",
+     "text": "26 January 1950 is the day our Constitution:",
+     "options": [
+      "Came into force",
+      "Was first drafted",
+      "Was first amended",
+      "Was printed"
+     ],
+     "answer": 0,
+     "note": "The date was picked because Congress had marked 26 January 1930 as Purna Swaraj day."
+    },
+    {
+     "subject": "GK",
+     "text": "What did Gandhi make at Dandi in 1930 to break the law?",
+     "options": [
+      "Cloth",
+      "Sugar",
+      "Salt",
+      "Paper"
+     ],
+     "answer": 2,
+     "note": "He walked there from Sabarmati in 24 days."
+    },
+    {
+     "subject": "GK",
+     "text": "Who said \"Swaraj is my birthright and I shall have it\"?",
+     "options": [
+      "Bhagat Singh",
+      "Subhas Chandra Bose",
+      "Lala Lajpat Rai",
+      "Bal Gangadhar Tilak"
+     ],
+     "answer": 3,
+     "note": "His newspaper was Kesari, \"lion\". Articles in it got him six years in a Burma jail."
+    },
+    {
+     "subject": "J&K",
+     "text": "Who signed J&K's Instrument of Accession to India?",
+     "options": [
+      "Sheikh Abdullah",
+      "Maharaja Hari Singh",
+      "Karan Singh",
+      "Maharaja Pratap Singh"
+     ],
+     "answer": 1,
+     "note": "It is dated 26 October 1947. Lord Mountbatten accepted it the next day."
+    },
+    {
+     "subject": "English",
+     "text": "A \"unanimous\" decision is one that:",
+     "options": [
+      "Everyone agrees on",
+      "Nobody likes",
+      "Is kept secret",
+      "Is taken in a hurry"
+     ],
+     "answer": 0,
+     "note": "Here \"un\" doesn't mean not. It comes from the Latin for \"one mind\"."
+    },
+    {
+     "subject": "GK",
+     "text": "Who chaired the committee that drafted our Constitution?",
+     "options": [
+      "Rajendra Prasad",
+      "Jawaharlal Nehru",
+      "B.R. Ambedkar",
+      "Vallabhbhai Patel"
+     ],
+     "answer": 2,
+     "note": "Exams swap him with Rajendra Prasad, who was president of the whole Constituent Assembly."
+    },
+    {
+     "subject": "J&K",
+     "text": "In which year did J&K become a Union Territory?",
+     "options": [
+      "2014",
+      "2019",
+      "2016",
+      "2021"
+     ],
+     "answer": 1,
+     "note": "It was on 31 October, the birthday of Sardar Patel."
+    },
+    {
+     "subject": "Reasoning",
+     "text": "If 26 January is a Monday, 2 February is a:",
+     "options": [
+      "Sunday",
+      "Tuesday",
+      "Wednesday",
+      "Monday"
+     ],
+     "answer": 3,
+     "note": "January has 31 days, so the gap is exactly seven days."
+    },
+    {
+     "subject": "J&K",
+     "text": "Who led the Quit Kashmir movement of 1946?",
+     "options": [
+      "Sheikh Abdullah",
+      "Ghulam Abbas",
+      "Prem Nath Bazaz",
+      "Mirwaiz Yusuf Shah"
+     ],
+     "answer": 0,
+     "note": "When he was arrested, Nehru set out for Kashmir to help him and was detained too."
+    },
+    {
+     "subject": "GK",
+     "text": "The right to free education under Article 21A covers which ages?",
+     "options": [
+      "3 to 10",
+      "5 to 18",
+      "6 to 14",
+      "10 to 16"
+     ],
+     "answer": 2,
+     "note": "It was not in the original Constitution. The 86th Amendment of 2002 added it."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "theme": "Phones, files and keys",
+   "line": "Computer questions from daily life",
+   "questions": [
+    {
+     "subject": "Computers",
+     "text": "You deleted a line in Word by mistake. Which keys bring it back?",
+     "options": [
+      "Ctrl + X",
+      "Ctrl + Z",
+      "Ctrl + D",
+      "Ctrl + B"
+     ],
+     "answer": 1,
+     "note": "Undid too much? Ctrl + Y does it again."
+    },
+    {
+     "subject": "Computers",
+     "text": "Which of these is an input device?",
+     "options": [
+      "Printer",
+      "Speaker",
+      "Projector",
+      "Scanner"
+     ],
+     "answer": 3,
+     "note": "Your phone's touchscreen is both: it takes your touch in and shows the picture out."
+    },
+    {
+     "subject": "Computers",
+     "text": "What does the P in PDF stand for?",
+     "options": [
+      "Portable",
+      "Printed",
+      "Personal",
+      "Public"
+     ],
+     "answer": 0,
+     "note": "Portable Document Format. Adobe made it in 1993 so a page looks the same on every machine."
+    },
+    {
+     "subject": "J&K",
+     "text": "A car's number plate begins with JK01. Where was it registered?",
+     "options": [
+      "Jammu",
+      "Anantnag",
+      "Srinagar",
+      "Baramulla"
+     ],
+     "answer": 2,
+     "note": "JK02 is Jammu. Ladakh's plates now start with LA."
+    },
+    {
+     "subject": "Computers",
+     "text": "Which is the largest?",
+     "options": [
+      "1 GB",
+      "1 MB",
+      "1 KB",
+      "1 TB"
+     ],
+     "answer": 3,
+     "note": "T is for tera, from the Greek word for monster."
+    },
+    {
+     "subject": "J&K",
+     "text": "Which city of J&K is called the City of Temples?",
+     "options": [
+      "Srinagar",
+      "Jammu",
+      "Sopore",
+      "Poonch"
+     ],
+     "answer": 1,
+     "note": "Its best known is the Raghunath temple, begun by Gulab Singh and finished by his son Ranbir Singh."
+    },
+    {
+     "subject": "Reasoning",
+     "text": "A, C, E, G, ?",
+     "options": [
+      "H",
+      "J",
+      "I",
+      "K"
+     ],
+     "answer": 2,
+     "note": "For letter questions remember EJOTY: E is 5, J is 10, O is 15, T is 20 and Y is 25."
+    },
+    {
+     "subject": "Computers",
+     "text": "A file name ends in .xlsx. Which program made it?",
+     "options": [
+      "Excel",
+      "Word",
+      "PowerPoint",
+      "Paint"
+     ],
+     "answer": 0,
+     "note": "It is really a zip file. The new format came in with Office 2007; older Excel files end in .xls."
+    },
+    {
+     "subject": "English",
+     "text": "The opposite of \"expand\" is:",
+     "options": [
+      "Extend",
+      "Stretch",
+      "Contract",
+      "Explain"
+     ],
+     "answer": 2,
+     "note": "Same spelling, two stresses: conTRACT is to shrink, CONtract is a written agreement."
+    },
+    {
+     "subject": "Computers",
+     "text": "Why do websites ask you to solve a CAPTCHA?",
+     "options": [
+      "To test your eyesight",
+      "To check that you are human",
+      "To speed up the page",
+      "To save your password"
+     ],
+     "answer": 1,
+     "note": "The T stands for Turing, the scientist who suggested a test to tell machines from people."
+    }
+   ]
+  },
+  {
+   "date": "2027-01-10",
+   "theme": "Ten for the brave",
+   "line": "Mixed, and a little harder",
+   "questions": [
+    {
+     "subject": "J&K",
+     "text": "Bhaderwah is in which district?",
+     "options": [
+      "Ramban",
+      "Kishtwar",
+      "Doda",
+      "Rajouri"
+     ],
+     "answer": 2,
+     "note": "Its green valley has earned it the name Chota Kashmir, or little Kashmir."
+    },
+    {
+     "subject": "English",
+     "text": "He has been ill ___ Monday.",
+     "options": [
+      "since",
+      "for",
+      "from",
+      "by"
+     ],
+     "answer": 0,
+     "note": "Since takes a starting point, for takes a length of time: since Monday, for three days."
+    },
+    {
+     "subject": "Science",
+     "text": "Why does ice float on water?",
+     "options": [
+      "It is colder than water",
+      "It has air blown into it",
+      "It is harder than water",
+      "It is less dense than water"
+     ],
+     "answer": 3,
+     "note": "Water swells by about 9% as it freezes. So lakes freeze from the top, and fish live on below."
+    },
+    {
+     "subject": "GK",
+     "text": "The Radcliffe Line divides India and:",
+     "options": [
+      "China",
+      "Pakistan",
+      "Nepal",
+      "Myanmar"
+     ],
+     "answer": 1,
+     "note": "Cyril Radcliffe had never been to India before. He was given five weeks to draw it."
+    },
+    {
+     "subject": "Computers",
+     "text": "In Windows, Shift + Delete on a file will:",
+     "options": [
+      "Rename it",
+      "Make a copy of it",
+      "Move it to the desktop",
+      "Delete it, skipping the Recycle Bin"
+     ],
+     "answer": 3,
+     "note": "Plain Delete only moves the file to the Recycle Bin, where you can still get it back."
+    },
+    {
+     "subject": "J&K",
+     "text": "Which Sultan of Kashmir is remembered as Budshah?",
+     "options": [
+      "Zain-ul-Abidin",
+      "Sikandar",
+      "Shah Mir",
+      "Yousuf Shah Chak"
+     ],
+     "answer": 0,
+     "note": "It means \"great king\". He ruled for about fifty years in the 15th century."
+    },
+    {
+     "subject": "Science",
+     "text": "Baking soda is the common name of:",
+     "options": [
+      "Sodium carbonate",
+      "Sodium bicarbonate",
+      "Sodium chloride",
+      "Calcium carbonate"
+     ],
+     "answer": 1,
+     "note": "Heat makes it give off carbon dioxide, which puffs up a cake. Sodium carbonate is washing soda."
+    },
+    {
+     "subject": "GK",
+     "text": "Which Article did Ambedkar call the very soul of the Constitution?",
+     "options": [
+      "Article 14",
+      "Article 19",
+      "Article 32",
+      "Article 21"
+     ],
+     "answer": 2,
+     "note": "It lets you go straight to the Supreme Court if a fundamental right is taken away."
+    },
+    {
+     "subject": "J&K",
+     "text": "Which king built the Martand Sun Temple?",
+     "options": [
+      "Avantivarman",
+      "Harsha",
+      "Jayasimha",
+      "Lalitaditya Muktapida"
+     ],
+     "answer": 3,
+     "note": "Its ruins stand at Mattan, near Anantnag. Avantivarman built the temples at Awantipora."
+    },
+    {
+     "subject": "Reasoning",
+     "text": "5 machines make 5 toys in 5 minutes. How long do 100 machines take for 100 toys?",
+     "options": [
+      "5 minutes",
+      "100 minutes",
+      "20 minutes",
+      "1 minute"
+     ],
+     "answer": 0,
+     "note": "Each machine makes one toy in 5 minutes. With 100 machines, 100 toys come out together."
+    }
+   ]
+  }
+ ]
+}
