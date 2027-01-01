@@ -39,6 +39,7 @@ const CONST_EXEC_ADVT15 = "/notifications/jkp-constable-executive-recruitment-20
 const CONST_ARMED_ADVT16 = "/notifications/jkp-constable-armed-sdrf-recruitment-2026";
 const CONST_TELECOM_ADVT17 = "/notifications/jkp-constable-telecom-photographer-recruitment-2026";
 const ADVT18_UPDATE = "/notifications/jkssb-panchayat-secretary-driver-recruitment-2026";
+const FEB_EXAMS = "/notifications/jkssb-health-posts-exam-dates-february-2027";
 
 export const calendarEvents: CalendarEvent[] = [
   { date: "2026-11-15", title: "Accounts Assistant (Finance) exam", board: "JKSSB", kind: "exam", examSlug: "finance-accounts-assistant", href: "/notifications/jkssb-faa-exam-held-answer-key-awaited-2026" },
@@ -86,6 +87,21 @@ export const calendarEvents: CalendarEvent[] = [
   { date: "2027-03-16", title: "Constable (Armed & SDRF): last date to apply", board: "JKSSB", kind: "deadline", note: "Advt 16 of 2026", examSlug: "jkp-constable-2027", href: CONST_ARMED_ADVT16 },
   { date: "2027-02-22", title: "Panchayat Secretary, Driver & more (132 posts): applications open", board: "JKSSB", kind: "deadline", note: "Advt 18 of 2026", href: ADVT18_UPDATE },
   { date: "2027-03-23", title: "Panchayat Secretary, Driver & more: last date to apply", board: "JKSSB", kind: "deadline", note: "Advt 18 of 2026", href: ADVT18_UPDATE },
+  { date: "2027-02-01", title: "Junior Ophthalmic Technician exam", board: "JKSSB", kind: "exam", note: "Shift I · tentative · Advt 08 of 2026", examSlug: "junior-ophthalmic-technician", href: FEB_EXAMS },
+  { date: "2027-02-01", title: "SKIMS Technician (Lab, Theatre), Assistant Cook & more exam", board: "JKSSB", kind: "exam", note: "Shift I and II · tentative · Advt 01 of 2026", examSlug: "advt-01-2026", href: FEB_EXAMS },
+  { date: "2027-02-02", title: "Junior Theatre Technician exam", board: "JKSSB", kind: "exam", note: "Shift I · tentative · Advt 08 of 2026", examSlug: "junior-theatre-technician", href: FEB_EXAMS },
+  { date: "2027-02-02", title: "Multi-Purpose Health Worker (FMPHW, MMPHW) exam", board: "JKSSB", kind: "exam", note: "Shift II · tentative · Advt 08 of 2026", examSlug: "mphw", href: FEB_EXAMS },
+  { date: "2027-02-02", title: "SKIMS Library Assistant, Physiotherapist, Barber & more exam", board: "JKSSB", kind: "exam", note: "Shift I and II · tentative · Advt 01 of 2026", examSlug: "advt-01-2026", href: FEB_EXAMS },
+  { date: "2027-02-03", title: "SKIMS Attendant and Junior Pharmacist G-II exam", board: "JKSSB", kind: "exam", note: "Shift I and II · tentative · Advt 01 of 2026", examSlug: "advt-01-2026", href: FEB_EXAMS },
+  { date: "2027-02-04", title: "Health Educator exam", board: "JKSSB", kind: "exam", note: "Shift I · tentative · Advt 08 of 2026", examSlug: "health-educator", href: FEB_EXAMS },
+  { date: "2027-02-05", title: "Nursing Aid Grade-III exam", board: "JKSSB", kind: "exam", note: "Shift I · tentative · Advt 01 of 2026", examSlug: "nursing-aid", href: FEB_EXAMS },
+  { date: "2027-02-05", title: "SKIMS Junior Store Clerk exam", board: "JKSSB", kind: "exam", note: "Shift II · tentative · Advt 01 of 2026", examSlug: "advt-01-2026", href: FEB_EXAMS },
+  { date: "2027-02-08", title: "SKIMS Medical Record Assistant exam", board: "JKSSB", kind: "exam", note: "Shift I · tentative · Advt 01 of 2026", examSlug: "advt-01-2026", href: FEB_EXAMS },
+  { date: "2027-02-08", title: "Staff Nurse Grade-II exam", board: "JKSSB", kind: "exam", note: "Shift II · tentative · Advt 01 of 2026", examSlug: "staff-nurse-grade-2", href: FEB_EXAMS },
+  { date: "2027-02-09", title: "Junior Staff Nurse exam", board: "JKSSB", kind: "exam", note: "Shift II · tentative · Advt 08 of 2026", examSlug: "junior-staff-nurse", href: FEB_EXAMS },
+  { date: "2027-02-10", title: "Junior Lab Technician exam", board: "JKSSB", kind: "exam", note: "Shift I · tentative · Advt 08 of 2026", examSlug: "junior-lab-technician", href: FEB_EXAMS },
+  { date: "2027-02-10", title: "Sanitary Inspector exam", board: "JKSSB", kind: "exam", note: "Shift II · tentative · Advt 08 of 2026", examSlug: "sanitary-inspector", href: FEB_EXAMS },
+  { date: "2027-02-12", title: "Junior Stenographer exam", board: "JKSSB", kind: "exam", note: "Shift I · tentative · Advt 08 of 2025", examSlug: "junior-stenographer", href: FEB_EXAMS },
 ];
 
 /** Today's date in IST as YYYY-MM-DD. */

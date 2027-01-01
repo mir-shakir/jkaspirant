@@ -209,6 +209,11 @@
           "at": "2027-01-01T16:36:35.294Z",
           "sent": true,
           "message_id": 58
+        },
+        "jkssb-health-posts-exam-dates-february-2027": {
+          "at": "2027-01-01T16:52:55.458Z",
+          "sent": true,
+          "message_id": 59
         }
       },
       "announced": {
@@ -434,6 +439,11 @@
           "at": "2027-01-01T16:36:36.166Z",
           "sent": true,
           "message_id": 2322
+        },
+        "jkssb-health-posts-exam-dates-february-2027": {
+          "at": "2027-01-01T16:52:56.243Z",
+          "sent": true,
+          "message_id": 2323
         }
       },
       "announced": {
