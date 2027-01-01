@@ -20,7 +20,7 @@ function lastDate(text: string) {
 }
 
 export default function AgeCheckerPage() {
-  const today = new Date(new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata" }).format(new Date()));
+  const today = new Date(`${new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata" }).format(new Date())}T00:00:00`);
   const hubParts = new Set(Object.entries(liveExams).flatMap(([slug, e]) => (examFacts[slug] ? e.parts ?? [] : [])));
   const rules: AgeRule[] = Object.values(examFacts)
     // A post of a bigger advertisement has the same dates and age limit as its hub page: list the hub once.
@@ -54,6 +54,7 @@ export default function AgeCheckerPage() {
         rows: f.age!.rows!,
         applyStatus,
         applyText,
+        needs: f.needs,
       };
     });
   const breadcrumbItems = [
@@ -64,12 +65,12 @@ export default function AgeCheckerPage() {
     <div className="page-shell max-w-xl py-4 sm:py-8">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(buildBreadcrumbJsonLd(breadcrumbItems)) }} />
       <Breadcrumb items={breadcrumbItems} />
-      <PageHeader title="Can you apply?" lede="Check your age against each JKSSB advertisement's limit, as on the date the advertisement fixes." />
+      <PageHeader title="Does your age allow it?" lede="Your age against each JKSSB advertisement's limit, with the qualification each one asks for." />
       <div className="mt-5">
         <AgeChecker rules={rules} />
       </div>
       <p className="mt-5 text-[12.5px] leading-5 text-[hsl(var(--muted))]">
-        Age only. Qualification, domicile and the exact relaxation rules (ex-servicemen, SPOs, casual workers) are in each advertisement. When the minimum isn&apos;t stated separately we use 18.
+        The tick is for age only. Domicile and the exact relaxation rules (ex-servicemen, SPOs, casual workers) are in each advertisement. When the minimum isn&apos;t stated separately we use 18.
       </p>
     </div>
   );

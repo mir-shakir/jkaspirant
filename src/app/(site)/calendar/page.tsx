@@ -13,7 +13,7 @@ import { calendarChanges } from "@/content/calendar-changes";
 import calendarPdf from "@/content/calendar-pdf.json";
 import { daysUntil, relativeDay, todayIST, upcomingEvents } from "@/content/calendar";
 import { resultName, resultSheets, resultState } from "@/content/results";
-import { liveExams } from "@/config/exams";
+import { examStatus, liveExams } from "@/config/exams";
 import { siteConfig } from "@/config/site";
 import { formWindows, yearWall } from "@/lib/calendar-wall";
 
@@ -305,7 +305,7 @@ export default function CalendarPage() {
         <Section title="Exam date awaited">
           <GroupList>
             {awaitingDate.map(([slug, e]) => (
-              <Row key={slug} href={`/exams/${slug}`} title={e.title} sub={`${e.posts ? `${e.posts.toLocaleString("en-IN")} posts · ` : ""}${e.status}`} />
+              <Row key={slug} href={`/exams/${slug}`} title={e.title} sub={`${e.posts ? `${e.posts.toLocaleString("en-IN")} posts · ` : ""}${examStatus(e)}`} />
             ))}
           </GroupList>
         </Section>

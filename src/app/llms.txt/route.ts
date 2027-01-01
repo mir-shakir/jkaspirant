@@ -1,5 +1,5 @@
 import { siteConfig } from "@/config/site";
-import { liveExams } from "@/config/exams";
+import { examStatus, liveExams } from "@/config/exams";
 import { examStage, rankExams, cutoffPageExams, cutoffPageLists, toolHref } from "@/config/rank-predictor";
 import { examFacts } from "@/content/exams";
 import { resultName, resultSheets, resultState } from "@/content/results";
@@ -27,7 +27,7 @@ export async function GET() {
     "## Exams",
     ...exams.map(([slug, e]) => {
       const stage = examStage(slug);
-      return `- [${e.title}](${u(`/exams/${slug}`)}): ${e.status}${e.posts ? `. ${e.posts.toLocaleString("en-IN")} posts` : ""}${stage ? `. ${stageWords[stage]}` : ""}`;
+      return `- [${e.title}](${u(`/exams/${slug}`)}): ${examStatus(e)}${e.posts ? `. ${e.posts.toLocaleString("en-IN")} posts` : ""}${stage ? `. ${stageWords[stage]}` : ""}`;
     }),
     "",
     "## Expected cut-offs and rank predictors",

@@ -119,6 +119,8 @@
    "Graduation from a recognised university, with typing at 35 words per minute or more and accuracy of 90% or above"
   ]
  ],
+ "needs": "Graduates, typing 35 words a minute",
+ "standardRules": true,
  "age": {
   "asOn": "1 Jan 2026",
   "rows": [
@@ -252,11 +254,11 @@
  "extras": [
   [
    "Type test marks last time",
-   "20 × your net speed ÷ the fastest net speed in the test, which was 93 words per minute. So 35 wpm earned about 7.5 marks, 45 wpm about 9.7 and 60 wpm about 12.9."
+   "20 × your net speed ÷ the fastest net speed in the test, which was 93 words per minute. So 35 wpm earned about 7.5 marks, 45 wpm about 9.7 and 60 wpm about 12.9. Going from 35 to 60 wpm was worth about 5 marks. The next type test is planned for January 2028, so there is a year to practise."
   ],
   [
    "Last exam, 19 Apr 2026",
-   "58,423 candidates in the written result, 12,498 called for the type test, 5,555 qualified it. Highest written score: 59.25 out of 80."
+   "58,423 candidates in the written result, 12,498 called for the type test, 5,555 qualified it. Highest written score: 59.25 out of 80. About 30 marks out of 80 was enough for a type test call: 12,604 people scored 30 or more. JKSSB gave no marks by category, so yours may have been different."
   ]
  ],
  "weightage": null,
@@ -294,5 +296,5 @@
   }
  ],
  "notes": [],
- "checked": "2026-12-25"
+ "checked": "2027-01-01"
 }

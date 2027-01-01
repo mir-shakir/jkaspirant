@@ -13,9 +13,10 @@ import { getResultForExam, getResultsForExam, resultName, resultState } from "@/
 import { getExamFacts } from "@/content/exams";
 import { fmtDuration, papers as practicePapers, paperLabel, paperName } from "@/practice/papers";
 import { examFaqJsonLd, examSeoDescription, examAwaitingResultSeo, examSeoTitle } from "@/content/exams/seo";
-import { liveExams } from "@/config/exams";
+import { examStatus, liveExams } from "@/config/exams";
+import { formWindows } from "@/lib/calendar-wall";
 import { listLabel } from "@/components/rank/meritListOptions";
-import { AtAGlance, ExamFactsView } from "@/components/exam/ExamFactsView";
+import { applyLine, AtAGlance, ExamFactsView } from "@/components/exam/ExamFactsView";
 import { WomenCutoffs } from "@/components/exam/WomenCutoffs";
 
 export const revalidate = 1800; // "Today", "Tomorrow" and the next event move on by themselves
@@ -48,7 +49,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       : facts
       ? examSeoDescription(facts, examStage(exam.slug))
       : live?.parts
-        ? `${exam.title}: ${live.status}. Posts, exam pattern, eligibility and past cut-offs for each exam.`
+        ? `${exam.title}: ${examStatus(live)}. Posts, exam pattern, eligibility and past cut-offs for each exam.`
         : `${exam.title}: latest updates, exam dates and tools for J&K aspirants.`,
     canonicalPath: `/exams/${exam.slug}`,
     keywords: exam.seo_keywords || undefined,
@@ -92,6 +93,16 @@ export default async function ExamOverviewPage({ params }: PageProps) {
   // Before the exam the papers sit near the top; once it is over they move to "Prepare".
   const examAhead = !!liveExams[exam.slug]?.awaited || upcomingEvents().some((e) => e.kind === "exam" && e.examSlug && covered.includes(e.examSlug));
   const nextEvent = nextEventForExam(exam.slug);
+  // Forms open or coming: "Can I apply?" leads, and the last exam's result moves below the practice papers.
+  const canApply = !!facts?.needs && formWindows().some((w) => w.examSlug === exam.slug);
+  const resultRows = results.map((r) => (
+        <Row
+          key={r.slug}
+          href={`/results/${r.slug}`}
+          title={resultState(r) === "out" ? (results.length > 1 ? `${resultName(r)} result: search by roll number or name` : "Result: search by roll number or name") : `${resultName(r)} result ${r.examDate.slice(-4)}`}
+          sub={resultState(r) === "awaited" ? "Not declared yet · where it stands" : resultState(r) === "declared" ? "Declared · official PDF" : `${r.title.replace(/^JKSSB /, "")} exam · your marks and rank`}
+        />
+  ));
   // A new recruitment has no cut-off of its own yet: link those of the last exams for the same posts.
   const lastExams = facts?.pastCutoffs ? [] : Object.entries(liveExams).filter(([s, e]) => e.next === exam.slug && getExamFacts(s)?.pastCutoffs);
   const latestCutoffYear = cutoffs.length > 0 ? Math.max(...cutoffs.map((c) => c.year)) : null;
@@ -149,18 +160,12 @@ export default async function ExamOverviewPage({ params }: PageProps) {
         </Link>
       ))}
 
-      {((rankTool && !rankTool.closedOn) || facts?.pastCutoffs || result || expectedSyllabus) && (
+      {(canApply || (rankTool && !rankTool.closedOn) || facts?.pastCutoffs || result || expectedSyllabus) && (
         <GroupList className="mt-3">
+          {canApply && <Row href="#eligibility" title="Can I apply?" sub={applyLine(facts!)} />}
           {facts?.syllabus && examAhead && <Row href="#syllabus" title="Syllabus, topic by topic" sub={facts.syllabus.sections[0].name.startsWith("Technical") ? "With the 40-mark technical part" : "Every section with its marks"} />}
           {expectedSyllabus && <Row href="#expected-syllabus" title="Expected syllabus" sub={`${expectedSyllabus.paper} · topic by topic`} />}
-          {results.map((r) => (
-            <Row
-              key={r.slug}
-              href={`/results/${r.slug}`}
-              title={resultState(r) === "out" ? (results.length > 1 ? `${resultName(r)} result: search by roll number or name` : "Result: search by roll number or name") : `${resultName(r)} result ${r.examDate.slice(-4)}`}
-              sub={resultState(r) === "awaited" ? "Not declared yet · where it stands" : resultState(r) === "declared" ? "Declared · official PDF" : `${r.title.replace(/^JKSSB /, "")} exam · your marks and rank`}
-            />
-          ))}
+          {!canApply && resultRows}
           {stage === "key" && rankTool?.answerKeyUrl && (
             <Row href={rankTool.answerKeyUrl} external title="Official answer key (PDF)" sub="Check your answers, then your rank" />
           )}
@@ -177,7 +182,7 @@ export default async function ExamOverviewPage({ params }: PageProps) {
 
       {liveExams[exam.slug]?.next && (
         <GroupList className="mt-5">
-          <Row href={`/exams/${liveExams[exam.slug].next}`} title={liveExams[liveExams[exam.slug].next!].title} sub={`${liveExams[liveExams[exam.slug].next!].posts?.toLocaleString("en-IN")} posts · ${liveExams[liveExams[exam.slug].next!].status}`} />
+          <Row href={`/exams/${liveExams[exam.slug].next}`} title={liveExams[liveExams[exam.slug].next!].title} sub={`${liveExams[liveExams[exam.slug].next!].posts?.toLocaleString("en-IN")} posts · ${examStatus(liveExams[liveExams[exam.slug].next!])}`} />
         </GroupList>
       )}
 
@@ -214,6 +219,8 @@ export default async function ExamOverviewPage({ params }: PageProps) {
         </section>
       )}
 
+      {canApply && resultRows.length > 0 && <GroupList className="mt-6">{resultRows}</GroupList>}
+
       {facts && <AtAGlance facts={facts} />}
 
       {lastExams.length > 0 && (
@@ -234,7 +241,7 @@ export default async function ExamOverviewPage({ params }: PageProps) {
                 key={slug}
                 href={`/exams/${slug}`}
                 title={liveExams[slug].title.replace("JK Police ", "")}
-                sub={liveExams[slug].status}
+                sub={examStatus(liveExams[slug])}
                 meta={liveExams[slug].posts ? `${liveExams[slug].posts!.toLocaleString("en-IN")} posts` : undefined}
               />
             ))}

@@ -6,7 +6,7 @@ import { TelegramNudge } from "@/components/TelegramNudge";
 import { EmptyState, GroupList, PageHeader, Row, Section } from "@/components/ui";
 import { buildMetadata } from "@/lib/seo";
 import { getAllExams } from "@/lib/queries/exams";
-import { liveExams } from "@/config/exams";
+import { examStatus, liveExams } from "@/config/exams";
 import { getLatestNotifications } from "@/lib/queries/notifications";
 import { spotlight } from "@/config/spotlight";
 import { QuizCard } from "@/components/QuizCard";
@@ -129,7 +129,7 @@ export default async function HomePage() {
                 key={exam.id}
                 href={`/exams/${exam.slug}`}
                 title={exam.title}
-                sub={liveExams[exam.slug]?.status}
+                sub={examStatus(liveExams[exam.slug])}
                 meta={exam.vacancy_count ? `${exam.vacancy_count.toLocaleString("en-IN")} posts` : undefined}
               />
             ))}

@@ -58,7 +58,7 @@ The page templates do the rest by themselves: next-step buttons, practice paper 
 | Date change or postponement | New update, and correct every place that has the old date: calendar event (date, note), the exam's `dates` in `src/content/exams/data/`, `status`, homepage card, and the older updates' key dates. If the exam has a locked rank predictor, also set its `examDate` and `opensOn` in `src/config/rank-predictor.ts`; with no new date, set `postponed: true` and `opensOn: "after the exam, new date awaited"` (nothing else in that file). The calendar's admit card event keeps opening the admit card update, never the postponement notice. |
 | Admit card notice | One update per post (title forms in step 7), a calendar event of kind `admit_card` whose `href` is that update, a watch list item. Give "two days before the exam" and similar as a real date. |
 | Exam held, answer key, objections | Step 7b of the routine and "When an exam moves a stage" in CLAUDE.md. Status says "Objections closed" from the day after the last day. |
-| Last date extended | Update, calendar event, `Last date to apply` row, `status`. |
+| Last date extended | Update, calendar event, `Last date to apply` row, and `apply.until` in `src/config/exams.ts` (never type form dates into `status`: the line moves from "Apply" to "open" to "closed" by itself). |
 | Syllabus published | Update, and a `manager-queue` item: the manager puts the syllabus on the exam page. |
 | New question papers | `jkssb-papers.mjs` adds the links. If a paper is for an exam in `src/config/exams.ts`, add a `manager-queue` item. |
 

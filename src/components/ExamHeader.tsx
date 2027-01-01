@@ -2,7 +2,7 @@ import { Breadcrumb } from "@/components/Breadcrumb";
 import { ExamSubNav } from "@/components/ExamSubNav";
 import type { Exam } from "@/lib/types/database";
 import { getExamSections } from "@/lib/queries/exams";
-import { liveExams } from "@/config/exams";
+import { examStatus, liveExams } from "@/config/exams";
 
 type Tab = "overview" | "syllabus" | "previous-papers" | "cut-offs" | "important-dates";
 
@@ -45,7 +45,7 @@ export async function ExamHeader({ exam, tab }: { exam: Pick<Exam, "id" | "slug"
   const facts = [
     exam.department,
     exam.vacancy_count ? `${exam.vacancy_count.toLocaleString("en-IN")} posts` : null,
-    tab === "overview" ? liveExams[exam.slug]?.status : null,
+    tab === "overview" ? examStatus(liveExams[exam.slug]) : null,
   ].filter(Boolean);
 
   return (
