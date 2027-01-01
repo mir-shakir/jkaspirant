@@ -11,6 +11,8 @@ export interface AgeRule {
   rows: [string, string][]; // [who, max years]
   applyStatus: "open" | "soon" | "closed";
   applyText: string;
+  /** Qualification in a few words, shown while the form is open or coming. */
+  needs?: string | null;
 }
 
 const CATS = ["OM", "SC", "ST-1", "ST-2", "OBC", "ALC/IB", "RBA", "EWS"];
@@ -122,6 +124,7 @@ export function AgeChecker({ rules }: { rules: AgeRule[] }) {
                 <span className="min-w-0 flex-1">
                   <span className="block text-[15px] font-medium leading-snug">{r.title}</span>
                   <span className="mt-0.5 block text-[12.5px] leading-snug text-[hsl(var(--muted))]">{v.text}</span>
+                  {r.needs && r.applyStatus !== "closed" && <span className="mt-0.5 block text-[12.5px] font-medium leading-snug">{r.needs}</span>}
                   <span className={`mt-0.5 block text-[12px] ${r.applyStatus === "open" ? "font-semibold text-[hsl(var(--accent))]" : "text-[hsl(var(--muted))]"}`}>{r.applyText}</span>
                 </span>
               </Link>

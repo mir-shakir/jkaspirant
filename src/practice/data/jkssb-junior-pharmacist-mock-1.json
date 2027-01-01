@@ -1,0 +1,1684 @@
+{
+ "questions": [
+  {
+   "n": 1,
+   "section": "Anatomy, Physiology and Health Programmes",
+   "topic": "Anatomy and Physiology",
+   "text": "Which is the longest bone in the human body?",
+   "options": [
+    "Tibia",
+    "Humerus",
+    "Fibula",
+    "Femur"
+   ],
+   "answer": 3,
+   "note": "The femur is the thigh bone. The humerus is in the upper arm; the tibia and fibula are in the lower leg."
+  },
+  {
+   "n": 2,
+   "section": "Anatomy, Physiology and Health Programmes",
+   "topic": "Anatomy and Physiology",
+   "text": "How many cervical vertebrae are there in the human neck?",
+   "options": [
+    "5",
+    "7",
+    "12",
+    "14"
+   ],
+   "answer": 1,
+   "note": "There are 7 cervical, 12 thoracic and 5 lumbar vertebrae."
+  },
+  {
+   "n": 3,
+   "section": "Anatomy, Physiology and Health Programmes",
+   "topic": "Anatomy and Physiology",
+   "text": "What type of joint is the shoulder joint?",
+   "options": [
+    "Gliding joint",
+    "Hinge joint",
+    "Pivot joint",
+    "Ball and socket joint"
+   ],
+   "answer": 3,
+   "note": "The round head of the humerus sits in a shallow socket, so the arm moves in all directions. The hip is of the same type."
+  },
+  {
+   "n": 4,
+   "section": "Anatomy, Physiology and Health Programmes",
+   "topic": "Anatomy and Physiology",
+   "text": "Which tissue joins a muscle to a bone?",
+   "options": [
+    "Tendon",
+    "Cartilage",
+    "Fascia",
+    "Ligament"
+   ],
+   "answer": 0,
+   "note": "Tendon joins muscle to bone. Ligament joins bone to bone."
+  },
+  {
+   "n": 5,
+   "section": "Anatomy, Physiology and Health Programmes",
+   "topic": "Anatomy and Physiology",
+   "text": "About how long does a red blood cell live in the human body?",
+   "options": [
+    "7 days",
+    "30 days",
+    "120 days",
+    "365 days"
+   ],
+   "answer": 2,
+   "note": "Old red cells are broken down mainly in the spleen and liver."
+  },
+  {
+   "n": 6,
+   "section": "Anatomy, Physiology and Health Programmes",
+   "topic": "Anatomy and Physiology",
+   "text": "Which blood cells help most in the clotting of blood?",
+   "options": [
+    "Platelets",
+    "Lymphocytes",
+    "Neutrophils",
+    "Red blood cells"
+   ],
+   "answer": 0,
+   "note": "Platelets gather at a cut and form a plug. Lymphocytes and neutrophils fight infection."
+  },
+  {
+   "n": 7,
+   "section": "Anatomy, Physiology and Health Programmes",
+   "topic": "Anatomy and Physiology",
+   "text": "Which part of the heart is called its natural pacemaker?",
+   "options": [
+    "Sinoatrial (SA) node",
+    "Left ventricle",
+    "Mitral valve",
+    "Aorta"
+   ],
+   "answer": 0,
+   "note": "The SA node is in the wall of the right atrium and starts every normal heartbeat."
+  },
+  {
+   "n": 8,
+   "section": "Anatomy, Physiology and Health Programmes",
+   "topic": "Anatomy and Physiology",
+   "text": "Which artery carries blood that is low in oxygen?",
+   "options": [
+    "Femoral artery",
+    "Renal artery",
+    "Carotid artery",
+    "Pulmonary artery"
+   ],
+   "answer": 3,
+   "note": "It takes blood from the right side of the heart to the lungs. All the other arteries named carry oxygen-rich blood."
+  },
+  {
+   "n": 9,
+   "section": "Anatomy, Physiology and Health Programmes",
+   "topic": "Anatomy and Physiology",
+   "text": "Where in the lungs does the exchange of oxygen and carbon dioxide take place?",
+   "options": [
+    "Alveoli",
+    "Pleura",
+    "Bronchi",
+    "Trachea"
+   ],
+   "answer": 0,
+   "note": "Alveoli are tiny air sacs with very thin walls, wrapped in capillaries."
+  },
+  {
+   "n": 10,
+   "section": "Anatomy, Physiology and Health Programmes",
+   "topic": "Anatomy and Physiology",
+   "text": "Which organ makes bile?",
+   "options": [
+    "Gall bladder",
+    "Stomach",
+    "Pancreas",
+    "Liver"
+   ],
+   "answer": 3,
+   "note": "The liver makes bile; the gall bladder only stores it. Bile helps to digest fats."
+  },
+  {
+   "n": 11,
+   "section": "Anatomy, Physiology and Health Programmes",
+   "topic": "Anatomy and Physiology",
+   "text": "Which cells of the pancreas make insulin?",
+   "options": [
+    "Alpha cells",
+    "Beta cells",
+    "Delta cells",
+    "Acinar cells"
+   ],
+   "answer": 1,
+   "note": "Alpha cells make glucagon, which raises blood sugar. Acinar cells make digestive juice."
+  },
+  {
+   "n": 12,
+   "section": "Anatomy, Physiology and Health Programmes",
+   "topic": "Anatomy and Physiology",
+   "text": "What is the functional unit of the kidney called?",
+   "options": [
+    "Neuron",
+    "Lobule",
+    "Ureter",
+    "Nephron"
+   ],
+   "answer": 3,
+   "note": "Each nephron filters blood and forms urine. A neuron is a nerve cell."
+  },
+  {
+   "n": 13,
+   "section": "Anatomy, Physiology and Health Programmes",
+   "topic": "Anatomy and Physiology",
+   "text": "Which part of the brain controls balance and the smooth working of muscles?",
+   "options": [
+    "Medulla oblongata",
+    "Hypothalamus",
+    "Cerebrum",
+    "Cerebellum"
+   ],
+   "answer": 3,
+   "note": "The medulla controls breathing and heartbeat. The cerebrum is for thinking and memory."
+  },
+  {
+   "n": 14,
+   "section": "Anatomy, Physiology and Health Programmes",
+   "topic": "Anatomy and Physiology",
+   "text": "Which part of the ear changes sound vibrations into nerve signals?",
+   "options": [
+    "Eustachian tube",
+    "Eardrum",
+    "Pinna",
+    "Cochlea"
+   ],
+   "answer": 3,
+   "note": "The cochlea is the spiral part of the inner ear. The Eustachian tube keeps air pressure equal on both sides of the eardrum."
+  },
+  {
+   "n": 15,
+   "section": "Anatomy, Physiology and Health Programmes",
+   "topic": "Anatomy and Physiology",
+   "text": "Where in the female reproductive system does fertilisation normally take place?",
+   "options": [
+    "Cervix",
+    "Ovary",
+    "Fallopian tube",
+    "Uterus"
+   ],
+   "answer": 2,
+   "note": "The fertilised egg then travels to the uterus and settles in its wall."
+  },
+  {
+   "n": 16,
+   "section": "Anatomy, Physiology and Health Programmes",
+   "topic": "Anatomy and Physiology",
+   "text": "What is the normal pH of human arterial blood?",
+   "options": [
+    "6.35 to 6.45",
+    "6.85 to 6.95",
+    "7.35 to 7.45",
+    "8.35 to 8.45"
+   ],
+   "answer": 2,
+   "note": "Blood is slightly alkaline. Below 7.35 is acidosis and above 7.45 is alkalosis."
+  },
+  {
+   "n": 17,
+   "section": "Anatomy, Physiology and Health Programmes",
+   "topic": "Anatomy and Physiology",
+   "text": "The masseter is a muscle used for which action?",
+   "options": [
+    "Breathing",
+    "Swallowing",
+    "Blinking",
+    "Chewing"
+   ],
+   "answer": 3,
+   "note": "The masseter closes the lower jaw. You can feel it at the angle of the jaw when you clench your teeth."
+  },
+  {
+   "n": 18,
+   "section": "Anatomy, Physiology and Health Programmes",
+   "topic": "National Health Programmes",
+   "text": "What is DOTS, used in India's tuberculosis programme?",
+   "options": [
+    "A machine that finds resistance to drugs",
+    "A vaccine given to newborn babies",
+    "A blood test to find tuberculosis early",
+    "Treatment taken under the direct observation of a trained person"
+   ],
+   "answer": 3,
+   "note": "DOTS stands for Directly Observed Treatment, Short-course. It makes sure that the patient takes every dose."
+  },
+  {
+   "n": 19,
+   "section": "Anatomy, Physiology and Health Programmes",
+   "topic": "National Health Programmes",
+   "text": "The Janani Suraksha Yojana gives cash help to encourage",
+   "options": [
+    "regular blood donation",
+    "delivery of babies in a health facility",
+    "school health check-ups",
+    "adoption of small families"
+   ],
+   "answer": 1,
+   "note": "The scheme began in 2005 to reduce deaths of mothers and newborns."
+  },
+  {
+   "n": 20,
+   "section": "Anatomy, Physiology and Health Programmes",
+   "topic": "National Health Programmes",
+   "text": "What is the aim of Mission Indradhanush?",
+   "options": [
+    "To give free dialysis to kidney patients",
+    "To provide free spectacles to school children",
+    "To immunise children and pregnant women who missed vaccines",
+    "To treat cataract in old people"
+   ],
+   "answer": 2,
+   "note": "It was launched in December 2014 to reach the unvaccinated and partly vaccinated."
+  },
+  {
+   "n": 21,
+   "section": "Public Health and Hygiene",
+   "topic": "Public Health",
+   "text": "Which committee of 1946 laid the base of India's primary health care system?",
+   "options": [
+    "Bhore Committee",
+    "Kothari Commission",
+    "Mudaliar Committee",
+    "Kartar Singh Committee"
+   ],
+   "answer": 0,
+   "note": "The Health Survey and Development Committee was led by Sir Joseph Bhore. The Mudaliar Committee reported in 1962."
+  },
+  {
+   "n": 22,
+   "section": "Public Health and Hygiene",
+   "topic": "Public Health",
+   "text": "Health is a state of complete physical, mental and social well-being, and not merely the absence of disease. Which organisation gave this definition?",
+   "options": [
+    "World Health Organization",
+    "UNICEF",
+    "Indian Council of Medical Research",
+    "International Red Cross"
+   ],
+   "answer": 0,
+   "note": "It is in the WHO constitution, in force since 7 April 1948. 7 April is World Health Day."
+  },
+  {
+   "n": 23,
+   "section": "Public Health and Hygiene",
+   "topic": "Public Health",
+   "text": "The Alma-Ata Declaration of 1978 is about which subject?",
+   "options": [
+    "Primary health care",
+    "Safety of blood",
+    "Control of tobacco",
+    "Essential medicines only"
+   ],
+   "answer": 0,
+   "note": "It was adopted at a conference in Almaty, now in Kazakhstan, with the goal \"Health for All\"."
+  },
+  {
+   "n": 24,
+   "section": "Public Health and Hygiene",
+   "topic": "Public Health",
+   "text": "One Primary Health Centre in a plain area is planned for how many people?",
+   "options": [
+    "5,000",
+    "20,000",
+    "30,000",
+    "1,20,000"
+   ],
+   "answer": 2,
+   "note": "It is 30,000 in the plains and 20,000 in hilly and tribal areas. A sub-centre covers 5,000 and a Community Health Centre 1,20,000 in the plains."
+  },
+  {
+   "n": 25,
+   "section": "Public Health and Hygiene",
+   "topic": "Public Health",
+   "text": "Which of these is the first contact point between the public health system and a village?",
+   "options": [
+    "Sub-centre",
+    "Medical college",
+    "Community Health Centre",
+    "District hospital"
+   ],
+   "answer": 0,
+   "note": "Above it come the Primary Health Centre, the Community Health Centre and the district hospital."
+  },
+  {
+   "n": 26,
+   "section": "Public Health and Hygiene",
+   "topic": "Public Health",
+   "text": "In which year did India's First Five-Year Plan begin?",
+   "options": [
+    "1947",
+    "1950",
+    "1951",
+    "1956"
+   ],
+   "answer": 2,
+   "note": "It ran from 1951 to 1956, with farming first. The Second Plan began in 1956."
+  },
+  {
+   "n": 27,
+   "section": "Public Health and Hygiene",
+   "topic": "Epidemiology",
+   "text": "A disease that is always present at a usual level in an area is called",
+   "options": [
+    "sporadic",
+    "endemic",
+    "epidemic",
+    "pandemic"
+   ],
+   "answer": 1,
+   "note": "An epidemic is a sudden rise above the usual level. A pandemic spreads over many countries."
+  },
+  {
+   "n": 28,
+   "section": "Public Health and Hygiene",
+   "topic": "Epidemiology",
+   "text": "The number of NEW cases of a disease in a population during a given period is its",
+   "options": [
+    "virulence",
+    "incidence",
+    "mortality",
+    "prevalence"
+   ],
+   "answer": 1,
+   "note": "Prevalence counts all cases, old and new. Mortality counts deaths."
+  },
+  {
+   "n": 29,
+   "section": "Public Health and Hygiene",
+   "topic": "Epidemiology",
+   "text": "Who traced a cholera outbreak in London in 1854 to a water pump?",
+   "options": [
+    "Joseph Lister",
+    "Edward Jenner",
+    "John Snow",
+    "Robert Koch"
+   ],
+   "answer": 2,
+   "note": "He mapped the cases around the Broad Street pump, and is called a father of modern epidemiology."
+  },
+  {
+   "n": 30,
+   "section": "Public Health and Hygiene",
+   "topic": "Epidemiology",
+   "text": "The time between the entry of a germ into the body and the first symptoms is called the",
+   "options": [
+    "incubation period",
+    "convalescent period",
+    "quarantine period",
+    "infectious period"
+   ],
+   "answer": 0,
+   "note": "It helps to decide how long the contacts of a patient must be watched."
+  },
+  {
+   "n": 31,
+   "section": "Public Health and Hygiene",
+   "topic": "Epidemiology",
+   "text": "Keeping apart healthy people who may have been exposed to a disease is called",
+   "options": [
+    "quarantine",
+    "sterilization",
+    "isolation",
+    "immunisation"
+   ],
+   "answer": 0,
+   "note": "Quarantine is for exposed people who are still well. Isolation is for people who are already ill."
+  },
+  {
+   "n": 32,
+   "section": "Public Health and Hygiene",
+   "topic": "Epidemiology",
+   "text": "In an outbreak, a graph that shows the number of new cases by date of onset is called",
+   "options": [
+    "an epidemic curve",
+    "a growth chart",
+    "a temperature chart",
+    "a partograph"
+   ],
+   "answer": 0,
+   "note": "Its shape can show whether all fell ill from one source or passed the disease on."
+  },
+  {
+   "n": 33,
+   "section": "Public Health and Hygiene",
+   "topic": "Communicable Diseases",
+   "text": "Which mosquito spreads malaria?",
+   "options": [
+    "Male Anopheles",
+    "Female Culex",
+    "Female Anopheles",
+    "Female Aedes"
+   ],
+   "answer": 2,
+   "note": "Only female mosquitoes bite. Aedes spreads dengue and chikungunya; Culex spreads filariasis and Japanese encephalitis."
+  },
+  {
+   "n": 34,
+   "section": "Public Health and Hygiene",
+   "topic": "Communicable Diseases",
+   "text": "Kala-azar is spread by the bite of which insect?",
+   "options": [
+    "Housefly",
+    "Sandfly",
+    "Rat flea",
+    "Tsetse fly"
+   ],
+   "answer": 1,
+   "note": "Kala-azar is visceral leishmaniasis. The rat flea spreads plague and the tsetse fly sleeping sickness."
+  },
+  {
+   "n": 35,
+   "section": "Public Health and Hygiene",
+   "topic": "Communicable Diseases",
+   "text": "Which of these diseases spreads mainly through contaminated water?",
+   "options": [
+    "Measles",
+    "Tetanus",
+    "Rabies",
+    "Cholera"
+   ],
+   "answer": 3,
+   "note": "Measles spreads through the air, tetanus through wounds, and rabies through the bite of an infected animal."
+  },
+  {
+   "n": 36,
+   "section": "Public Health and Hygiene",
+   "topic": "Communicable Diseases",
+   "text": "BCG vaccine protects against which disease?",
+   "options": [
+    "Polio",
+    "Typhoid",
+    "Tetanus",
+    "Tuberculosis"
+   ],
+   "answer": 3,
+   "note": "In India it is given at birth or as early as possible after it."
+  },
+  {
+   "n": 37,
+   "section": "Public Health and Hygiene",
+   "topic": "Hygiene and Environment",
+   "text": "Which substance is most commonly used to disinfect a town's drinking water?",
+   "options": [
+    "Chlorine",
+    "Copper sulphate",
+    "Alum",
+    "Common salt"
+   ],
+   "answer": 0,
+   "note": "Chlorine kills germs. Alum only makes the dirt settle."
+  },
+  {
+   "n": 38,
+   "section": "Public Health and Hygiene",
+   "topic": "Hygiene and Environment",
+   "text": "To which group of insecticides does DDT belong?",
+   "options": [
+    "Carbamates",
+    "Organochlorines",
+    "Pyrethroids",
+    "Organophosphates"
+   ],
+   "answer": 1,
+   "note": "Malathion is an organophosphate and permethrin a pyrethroid. Many mosquitoes are now resistant to DDT."
+  },
+  {
+   "n": 39,
+   "section": "Public Health and Hygiene",
+   "topic": "Hygiene and Environment",
+   "text": "What happens in pasteurisation of milk?",
+   "options": [
+    "Water is removed to make powder",
+    "It is frozen to stop all germs",
+    "It is passed through a fine cloth",
+    "It is heated for a set time to kill harmful germs"
+   ],
+   "answer": 3,
+   "note": "Milk is heated to about 72 °C for 15 seconds, or 63 °C for 30 minutes, and cooled. It is not sterile, so it must still be kept cold."
+  },
+  {
+   "n": 40,
+   "section": "Public Health and Hygiene",
+   "topic": "Hygiene and Environment",
+   "text": "Lack of iodine in food causes which disease?",
+   "options": [
+    "Rickets",
+    "Beriberi",
+    "Goitre",
+    "Scurvy"
+   ],
+   "answer": 2,
+   "note": "Iodised salt prevents it. Scurvy comes from lack of vitamin C, rickets from vitamin D and beriberi from vitamin B1."
+  },
+  {
+   "n": 41,
+   "section": "Basic Medical Information, Drugs and Antibiotics",
+   "topic": "Prescriptions and Abbreviations",
+   "text": "A prescription says \"1 tab t.i.d.\". How often is the tablet taken?",
+   "options": [
+    "Once a day",
+    "Twice a day",
+    "Three times a day",
+    "Four times a day"
+   ],
+   "answer": 2,
+   "note": "t.i.d. is from the Latin \"ter in die\". b.i.d. is twice and q.i.d. four times a day."
+  },
+  {
+   "n": 42,
+   "section": "Basic Medical Information, Drugs and Antibiotics",
+   "topic": "Prescriptions and Abbreviations",
+   "text": "What does \"p.c.\" mean on a prescription?",
+   "options": [
+    "At bedtime",
+    "Before meals",
+    "After meals",
+    "When needed"
+   ],
+   "answer": 2,
+   "note": "p.c. is \"post cibum\". a.c. is before meals, h.s. at bedtime and p.r.n. when needed."
+  },
+  {
+   "n": 43,
+   "section": "Basic Medical Information, Drugs and Antibiotics",
+   "topic": "Prescriptions and Abbreviations",
+   "text": "Which abbreviation means that a medicine is taken only when needed?",
+   "options": [
+    "o.d.",
+    "p.r.n.",
+    "a.c.",
+    "stat."
+   ],
+   "answer": 1,
+   "note": "p.r.n. is \"pro re nata\". \"Stat.\" means at once."
+  },
+  {
+   "n": 44,
+   "section": "Basic Medical Information, Drugs and Antibiotics",
+   "topic": "Prescriptions and Abbreviations",
+   "text": "What does the symbol ℞ at the start of a prescription mean?",
+   "options": [
+    "Restrict",
+    "Take",
+    "Repeat",
+    "Refill"
+   ],
+   "answer": 1,
+   "note": "It is from the Latin \"recipe\", which means \"take\". It tells the pharmacist to take the items listed."
+  },
+  {
+   "n": 45,
+   "section": "Basic Medical Information, Drugs and Antibiotics",
+   "topic": "Dose Calculation",
+   "text": "One teaspoonful of a liquid medicine is taken as how many millilitres?",
+   "options": [
+    "2 mL",
+    "5 mL",
+    "10 mL",
+    "15 mL"
+   ],
+   "answer": 1,
+   "note": "A tablespoonful is 15 mL. A measuring cup or spoon is safer than one from the kitchen."
+  },
+  {
+   "n": 46,
+   "section": "Basic Medical Information, Drugs and Antibiotics",
+   "topic": "Dose Calculation",
+   "text": "A tablet has 250 mg of a drug. The dose is 500 mg three times a day for 5 days. How many tablets are needed?",
+   "options": [
+    "15",
+    "20",
+    "30",
+    "45"
+   ],
+   "answer": 2,
+   "note": "2 tablets × 3 times × 5 days = 30."
+  },
+  {
+   "n": 47,
+   "section": "Basic Medical Information, Drugs and Antibiotics",
+   "topic": "Dose Calculation",
+   "text": "A syrup has 125 mg of a drug in 5 mL. How much syrup gives a dose of 200 mg?",
+   "options": [
+    "6 mL",
+    "8 mL",
+    "10 mL",
+    "12 mL"
+   ],
+   "answer": 1,
+   "note": "125 mg in 5 mL is 25 mg in 1 mL. 200 ÷ 25 = 8 mL."
+  },
+  {
+   "n": 48,
+   "section": "Basic Medical Information, Drugs and Antibiotics",
+   "topic": "Dose Calculation",
+   "text": "How much sodium chloride is there in 500 mL of a 0.9% w/v solution?",
+   "options": [
+    "0.9 g",
+    "1.8 g",
+    "4.5 g",
+    "9 g"
+   ],
+   "answer": 2,
+   "note": "0.9% w/v means 0.9 g in 100 mL. In 500 mL it is 0.9 × 5 = 4.5 g."
+  },
+  {
+   "n": 49,
+   "section": "Basic Medical Information, Drugs and Antibiotics",
+   "topic": "Dose Calculation",
+   "text": "By Young's formula, what is the dose for a child of 4 years if the adult dose is 400 mg?",
+   "options": [
+    "50 mg",
+    "100 mg",
+    "133 mg",
+    "200 mg"
+   ],
+   "answer": 1,
+   "note": "Young's formula: age ÷ (age + 12) × adult dose. 4 ÷ 16 × 400 = 100 mg."
+  },
+  {
+   "n": 50,
+   "section": "Basic Medical Information, Drugs and Antibiotics",
+   "topic": "Dose Calculation",
+   "text": "How much 90% alcohol is needed to make 450 mL of 60% alcohol?",
+   "options": [
+    "200 mL",
+    "270 mL",
+    "300 mL",
+    "400 mL"
+   ],
+   "answer": 2,
+   "note": "Volume × strength stays the same: 450 × 60 ÷ 90 = 300 mL. Water makes up the rest."
+  },
+  {
+   "n": 51,
+   "section": "Basic Medical Information, Drugs and Antibiotics",
+   "topic": "Pharmaceutical Processes and Preparations",
+   "text": "What is trituration?",
+   "options": [
+    "Heating a drug until it melts",
+    "Passing a liquid through filter paper",
+    "Drying a drug under vacuum",
+    "Grinding a drug to a fine powder in a mortar"
+   ],
+   "answer": 3,
+   "note": "A mortar and pestle are used. The word is also used for mixing a strong drug with a powder to dilute it."
+  },
+  {
+   "n": 52,
+   "section": "Basic Medical Information, Drugs and Antibiotics",
+   "topic": "Pharmaceutical Processes and Preparations",
+   "text": "Cocoa butter is used as a base for suppositories because it",
+   "options": [
+    "dissolves quickly in cold water",
+    "melts at body temperature",
+    "makes the drug stronger",
+    "kills bacteria"
+   ],
+   "answer": 1,
+   "note": "Cocoa butter (theobroma oil) is solid in a cool room and melts at about 34 °C, just below body temperature."
+  },
+  {
+   "n": 53,
+   "section": "Basic Medical Information, Drugs and Antibiotics",
+   "topic": "Pharmaceutical Processes and Preparations",
+   "text": "A pessary is a solid medicine that is put into the",
+   "options": [
+    "vagina",
+    "nose",
+    "ear",
+    "rectum"
+   ],
+   "answer": 0,
+   "note": "A suppository is for the rectum and a bougie for a passage such as the urethra."
+  },
+  {
+   "n": 54,
+   "section": "Basic Medical Information, Drugs and Antibiotics",
+   "topic": "Pharmaceutical Processes and Preparations",
+   "text": "Which preparation is made of two liquids that don't mix, with one spread as tiny drops in the other?",
+   "options": [
+    "Syrup",
+    "Suspension",
+    "Tincture",
+    "Emulsion"
+   ],
+   "answer": 3,
+   "note": "A suspension has solid particles in a liquid. A tincture is usually made with alcohol."
+  },
+  {
+   "n": 55,
+   "section": "Basic Medical Information, Drugs and Antibiotics",
+   "topic": "Pharmaceutical Processes and Preparations",
+   "text": "Why does the label of a suspension say \"Shake well before use\"?",
+   "options": [
+    "The liquid evaporates quickly",
+    "The solid drug settles at the bottom",
+    "The sugar in it turns sour",
+    "The drug is damaged by light"
+   ],
+   "answer": 1,
+   "note": "Without shaking, the first doses are too weak and the last ones too strong."
+  },
+  {
+   "n": 56,
+   "section": "Basic Medical Information, Drugs and Antibiotics",
+   "topic": "Pharmaceutical Processes and Preparations",
+   "text": "Which gum is commonly used to make emulsions and to bind tablets?",
+   "options": [
+    "Camphor",
+    "Gum acacia",
+    "Shellac",
+    "Beeswax"
+   ],
+   "answer": 1,
+   "note": "Gum acacia (gum arabic) comes from acacia trees and dissolves in water."
+  },
+  {
+   "n": 57,
+   "section": "Basic Medical Information, Drugs and Antibiotics",
+   "topic": "Drugs and Antibiotics",
+   "text": "How does penicillin act on bacteria?",
+   "options": [
+    "It stops them from making folic acid",
+    "It breaks up their DNA",
+    "It stops them from making their cell wall",
+    "It takes away their oxygen"
+   ],
+   "answer": 2,
+   "note": "Without a strong wall the cell bursts. Sulphonamides are the drugs that block folic acid."
+  },
+  {
+   "n": 58,
+   "section": "Basic Medical Information, Drugs and Antibiotics",
+   "topic": "Drugs and Antibiotics",
+   "text": "Which medicine is given as an antidote in paracetamol poisoning?",
+   "options": [
+    "Acetylcysteine",
+    "Vitamin K",
+    "Atropine",
+    "Naloxone"
+   ],
+   "answer": 0,
+   "note": "Atropine is for organophosphate poisoning, naloxone for opioids and vitamin K for warfarin."
+  },
+  {
+   "n": 59,
+   "section": "Basic Medical Information, Drugs and Antibiotics",
+   "topic": "Drugs and Antibiotics",
+   "text": "When an acid and a bicarbonate are mixed in a liquid medicine, gas comes out. What kind of incompatibility is this?",
+   "options": [
+    "Therapeutic",
+    "Physiological",
+    "Chemical",
+    "Physical"
+   ],
+   "answer": 2,
+   "note": "The two react and form carbon dioxide, a new substance, so it is a chemical change."
+  },
+  {
+   "n": 60,
+   "section": "Basic Medical Information, Drugs and Antibiotics",
+   "topic": "Drugs and Antibiotics",
+   "text": "Isabgol (psyllium husk), sold in the bazaar, is mainly used for",
+   "options": [
+    "sore eyes",
+    "headache",
+    "fever",
+    "constipation"
+   ],
+   "answer": 3,
+   "note": "The husk of Plantago ovata swells in water and makes the stool soft and bulky. It is taken with plenty of water."
+  },
+  {
+   "n": 61,
+   "section": "Record Keeping",
+   "topic": "Stores and Records",
+   "text": "Which record, kept beside each item in a store, shows what came in, what went out and what is left?",
+   "options": [
+    "Bin card",
+    "Case sheet",
+    "Pay slip",
+    "Cash book"
+   ],
+   "answer": 0,
+   "note": "It is checked against a physical count of the stock. A difference must be looked into and the balance corrected."
+  },
+  {
+   "n": 62,
+   "section": "Record Keeping",
+   "topic": "Stores and Records",
+   "text": "Which rule is best for giving out medicines from a store?",
+   "options": [
+    "Costliest first",
+    "First expiry, first out",
+    "Last in, first out",
+    "Largest pack first"
+   ],
+   "answer": 1,
+   "note": "The pack that expires soonest goes out first (FEFO), so less stock is wasted."
+  },
+  {
+   "n": 63,
+   "section": "Record Keeping",
+   "topic": "Stores and Records",
+   "text": "A written request from a hospital ward to the main store for medicines is called",
+   "options": [
+    "an invoice",
+    "a voucher",
+    "a receipt",
+    "an indent"
+   ],
+   "answer": 3,
+   "note": "An invoice is the seller's bill and a receipt is proof of payment."
+  },
+  {
+   "n": 64,
+   "section": "Record Keeping",
+   "topic": "Stores and Records",
+   "text": "In ABC analysis of a drug store, items of group A are those that",
+   "options": [
+    "use the largest share of the money",
+    "are the cheapest to buy",
+    "are never used",
+    "need no record"
+   ],
+   "answer": 0,
+   "note": "Group A has few items but takes most of the budget, so it gets the closest control."
+  },
+  {
+   "n": 65,
+   "section": "Record Keeping",
+   "topic": "Stores and Records",
+   "text": "At what temperature are most vaccines kept in a health centre's refrigerator?",
+   "options": [
+    "Below −18 °C",
+    "2 °C to 8 °C",
+    "15 °C to 25 °C",
+    "30 °C to 37 °C"
+   ],
+   "answer": 1,
+   "note": "Many vaccines, such as those against tetanus and hepatitis B, are spoiled by freezing as well as by heat."
+  },
+  {
+   "n": 66,
+   "section": "First Aid",
+   "topic": "First Aid and Emergency Care",
+   "text": "In CPR for an adult, what is the ratio of chest compressions to rescue breaths?",
+   "options": [
+    "5 : 1",
+    "15 : 2",
+    "30 : 2",
+    "50 : 2"
+   ],
+   "answer": 2,
+   "note": "30 compressions are followed by 2 breaths. A person not trained in rescue breaths can give compressions only."
+  },
+  {
+   "n": 67,
+   "section": "First Aid",
+   "topic": "First Aid and Emergency Care",
+   "text": "At what rate are chest compressions given to an adult in CPR?",
+   "options": [
+    "40 to 60 a minute",
+    "70 to 90 a minute",
+    "100 to 120 a minute",
+    "150 to 170 a minute"
+   ],
+   "answer": 2,
+   "note": "Press the middle of the chest 5 to 6 cm deep and let it rise fully each time."
+  },
+  {
+   "n": 68,
+   "section": "First Aid",
+   "topic": "First Aid and Emergency Care",
+   "text": "Bright red blood comes out of a wound in spurts. What kind of bleeding is it?",
+   "options": [
+    "Capillary",
+    "Internal",
+    "Venous",
+    "Arterial"
+   ],
+   "answer": 3,
+   "note": "Blood from an artery is under high pressure. Blood from a vein is darker and flows steadily."
+  },
+  {
+   "n": 69,
+   "section": "First Aid",
+   "topic": "First Aid and Emergency Care",
+   "text": "What is the first thing to do for heavy bleeding from a cut on the arm?",
+   "options": [
+    "Give the person tea or milk",
+    "Wash the wound with hot water",
+    "Put cotton wool and powder in it",
+    "Press firmly on the wound with a clean cloth"
+   ],
+   "answer": 3,
+   "note": "Direct pressure stops most bleeding. If blood soaks through, add more cloth and keep pressing."
+  },
+  {
+   "n": 70,
+   "section": "First Aid",
+   "topic": "First Aid and Emergency Care",
+   "text": "A person has a nosebleed. How should they sit?",
+   "options": [
+    "Lean forward and pinch the soft part of the nose",
+    "Tilt the head back and pinch the bridge",
+    "Lie flat on the back",
+    "Lie down with the legs raised"
+   ],
+   "answer": 0,
+   "note": "Leaning forward keeps the blood out of the throat. Pinch for about 10 minutes without letting go."
+  },
+  {
+   "n": 71,
+   "section": "First Aid",
+   "topic": "First Aid and Emergency Care",
+   "text": "What is the first step in helping a person who is stuck to a live electric wire?",
+   "options": [
+    "Pull the person away with your hands",
+    "Start CPR at once",
+    "Pour water on the wire",
+    "Switch off the current"
+   ],
+   "answer": 3,
+   "note": "Touching the person can give you the shock too. If the switch is out of reach, use a dry wooden stick."
+  },
+  {
+   "n": 72,
+   "section": "First Aid",
+   "topic": "First Aid and Emergency Care",
+   "text": "What should be done first for a small burn on the hand?",
+   "options": [
+    "Rub ice on it",
+    "Put butter or toothpaste on it",
+    "Break the blisters",
+    "Hold it under cool running water"
+   ],
+   "answer": 3,
+   "note": "About 20 minutes of cool water limits the damage. Ice can harm the skin further."
+  },
+  {
+   "n": 73,
+   "section": "First Aid",
+   "topic": "First Aid and Emergency Care",
+   "text": "What is the right first aid for a snake bite on the leg?",
+   "options": [
+    "Tie a very tight cord above the bite",
+    "Rub ice on the bite and make the person walk",
+    "Cut the wound and suck out the poison",
+    "Keep the person still and take them to hospital quickly"
+   ],
+   "answer": 3,
+   "note": "Cutting, sucking and tight cords cause more harm. The treatment is anti-snake venom given in hospital."
+  },
+  {
+   "n": 74,
+   "section": "First Aid",
+   "topic": "First Aid and Emergency Care",
+   "text": "A dog has bitten a child. What should be done first?",
+   "options": [
+    "Wash the wound well with soap and running water",
+    "Stitch the wound at once",
+    "Put chilli or lime on the wound",
+    "Cover it tightly and wait ten days"
+   ],
+   "answer": 0,
+   "note": "Washing for about 15 minutes removes much of the virus. Then go for the anti-rabies vaccine without delay."
+  },
+  {
+   "n": 75,
+   "section": "First Aid",
+   "topic": "First Aid and Emergency Care",
+   "text": "What should you NOT do when a person has an epileptic fit?",
+   "options": [
+    "Put something soft under the head",
+    "Move hard objects away",
+    "Put a spoon between the teeth",
+    "Turn the person on the side after the fit"
+   ],
+   "answer": 2,
+   "note": "Anything pushed into the mouth can break teeth or block breathing."
+  },
+  {
+   "n": 76,
+   "section": "First Aid",
+   "topic": "First Aid and Emergency Care",
+   "text": "How are a person's legs placed in first aid for fainting?",
+   "options": [
+    "Bent and tied together",
+    "Hanging down from the bed",
+    "Crossed at the knees",
+    "Raised above the level of the heart"
+   ],
+   "answer": 3,
+   "note": "Raising the legs sends more blood to the brain. Loosen tight clothes and allow fresh air."
+  },
+  {
+   "n": 77,
+   "section": "First Aid",
+   "topic": "First Aid and Emergency Care",
+   "text": "What is the main purpose of a splint on a broken bone?",
+   "options": [
+    "To stop the broken part from moving",
+    "To stop swelling completely",
+    "To warm the injured part",
+    "To push the bone back into place"
+   ],
+   "answer": 0,
+   "note": "Moving the ends of the bone causes pain and can damage nerves and blood vessels."
+  },
+  {
+   "n": 78,
+   "section": "First Aid",
+   "topic": "First Aid and Emergency Care",
+   "text": "In which fracture does the skin break, so that the wound leads to the bone?",
+   "options": [
+    "Open (compound) fracture",
+    "Hairline fracture",
+    "Closed (simple) fracture",
+    "Greenstick fracture"
+   ],
+   "answer": 0,
+   "note": "The danger is infection. Greenstick fractures are seen in children, whose bones bend."
+  },
+  {
+   "n": 79,
+   "section": "First Aid",
+   "topic": "First Aid and Emergency Care",
+   "text": "A person has swallowed a strong acid. What should NOT be done?",
+   "options": [
+    "Make the person vomit",
+    "Check the breathing",
+    "Call a doctor",
+    "Keep the bottle to show in hospital"
+   ],
+   "answer": 0,
+   "note": "The acid burns the food pipe a second time when it comes up."
+  },
+  {
+   "n": 80,
+   "section": "First Aid",
+   "topic": "First Aid and Emergency Care",
+   "text": "What should be done for frostbitten fingers?",
+   "options": [
+    "Hold them close to a fire",
+    "Dip them in very hot water",
+    "Warm them slowly in warm water and don't rub them",
+    "Rub them hard with snow"
+   ],
+   "answer": 2,
+   "note": "Rubbing damages the frozen tissue, and numb skin burns easily near a fire. Warm them only when they can't freeze again."
+  },
+  {
+   "n": 81,
+   "section": "Home Nursing",
+   "topic": "Nursing Care",
+   "text": "What is the normal temperature of the human body, measured in the mouth?",
+   "options": [
+    "35 °C",
+    "37 °C",
+    "39 °C",
+    "41 °C"
+   ],
+   "answer": 1,
+   "note": "37 °C is 98.6 °F. A reading under the arm is a little lower."
+  },
+  {
+   "n": 82,
+   "section": "Home Nursing",
+   "topic": "Nursing Care",
+   "text": "What is the normal pulse rate of an adult at rest?",
+   "options": [
+    "30 to 50 a minute",
+    "60 to 100 a minute",
+    "110 to 130 a minute",
+    "140 to 160 a minute"
+   ],
+   "answer": 1,
+   "note": "It is faster in children, in fever and after exercise."
+  },
+  {
+   "n": 83,
+   "section": "Home Nursing",
+   "topic": "Nursing Care",
+   "text": "How are bedsores best prevented in a patient who can't move?",
+   "options": [
+    "Keep the patient on the back all day",
+    "Change the position about every two hours",
+    "Use a rough bed sheet",
+    "Give less water to drink"
+   ],
+   "answer": 1,
+   "note": "Bedsores come from long pressure on one place. Skin must be kept clean and dry too."
+  },
+  {
+   "n": 84,
+   "section": "Home Nursing",
+   "topic": "Nursing Care",
+   "text": "In which position does a patient sit up in bed, with the back raised?",
+   "options": [
+    "Fowler's position",
+    "Prone position",
+    "Supine position",
+    "Trendelenburg position"
+   ],
+   "answer": 0,
+   "note": "It makes breathing easier. Prone is lying face down; in the Trendelenburg position the head is lower than the feet."
+  },
+  {
+   "n": 85,
+   "section": "Home Nursing",
+   "topic": "Nursing Care",
+   "text": "Which blood group can be given to almost anyone in an emergency?",
+   "options": [
+    "AB positive",
+    "A positive",
+    "O negative",
+    "B negative"
+   ],
+   "answer": 2,
+   "note": "O negative red cells have no A, B or RhD antigen. AB positive people can receive red cells of any group."
+  },
+  {
+   "n": 86,
+   "section": "Home Nursing",
+   "topic": "Nursing Care",
+   "text": "What is colostrum?",
+   "options": [
+    "A drug that starts labour",
+    "The water around a baby in the womb",
+    "The first milk of a mother after childbirth",
+    "The first stool of a newborn"
+   ],
+   "answer": 2,
+   "note": "It is thick and yellow, rich in antibodies, and should be given to the baby. The first stool is called meconium."
+  },
+  {
+   "n": 87,
+   "section": "Home Nursing",
+   "topic": "Nursing Care",
+   "text": "The Apgar score is used to check the condition of",
+   "options": [
+    "a patient after dialysis",
+    "a newborn baby",
+    "a patient with burns",
+    "an unconscious adult"
+   ],
+   "answer": 1,
+   "note": "Skin colour, pulse, reflexes, muscle tone and breathing are scored at 1 and 5 minutes after birth."
+  },
+  {
+   "n": 88,
+   "section": "Home Nursing",
+   "topic": "Nursing Care",
+   "text": "What should a diabetic patient on insulin be given at once if they become sweaty, shaky and confused?",
+   "options": [
+    "Nothing by mouth for six hours",
+    "Sugar or a sweet drink",
+    "A salt tablet",
+    "An extra dose of insulin"
+   ],
+   "answer": 1,
+   "note": "These are signs of low blood sugar. If the person is unconscious, give nothing by mouth and call for help."
+  },
+  {
+   "n": 89,
+   "section": "Home Nursing",
+   "topic": "Nursing Care",
+   "text": "Oral rehydration solution (ORS) is given mainly to a patient with",
+   "options": [
+    "a fracture",
+    "high blood pressure",
+    "asthma",
+    "diarrhoea"
+   ],
+   "answer": 3,
+   "note": "It replaces the water and salts lost. The glucose in it helps the gut to take in sodium."
+  },
+  {
+   "n": 90,
+   "section": "Home Nursing",
+   "topic": "Nursing Care",
+   "text": "What does \"barrier nursing\" prevent?",
+   "options": [
+    "The spread of infection from one patient to others",
+    "The loss of a patient's records",
+    "The fall of a patient from the bed",
+    "The loss of body heat"
+   ],
+   "answer": 0,
+   "note": "Staff use gloves, gowns and masks, and separate articles are kept for the patient."
+  },
+  {
+   "n": 91,
+   "section": "Health Education",
+   "topic": "Health Education",
+   "text": "Which method of health education is best for teaching mothers how to prepare ORS at home?",
+   "options": [
+    "Wall poster",
+    "Newspaper article",
+    "Demonstration",
+    "Radio talk"
+   ],
+   "answer": 2,
+   "note": "People learn a skill best by watching it and then doing it themselves."
+  },
+  {
+   "n": 92,
+   "section": "Health Education",
+   "topic": "Health Education",
+   "text": "Which of these is a mass method of health education?",
+   "options": [
+    "Home visit",
+    "Group discussion",
+    "Personal talk in a clinic",
+    "Television"
+   ],
+   "answer": 3,
+   "note": "Mass methods reach very many people at once, but there is little chance to ask questions."
+  },
+  {
+   "n": 93,
+   "section": "Health Education",
+   "topic": "Health Education",
+   "text": "What should a health educator find out first when planning a programme for a village?",
+   "options": [
+    "Who will give the closing speech",
+    "Which film is the longest",
+    "What the people need and already know",
+    "How many posters can be printed"
+   ],
+   "answer": 2,
+   "note": "Planning starts with the needs of the people. Then come the aims, the methods and, at the end, checking the result."
+  },
+  {
+   "n": 94,
+   "section": "Health Education",
+   "topic": "Health Education",
+   "text": "A group discussion in health education works best when",
+   "options": [
+    "everyone takes part",
+    "no questions are allowed",
+    "only the leader speaks",
+    "the group has hundreds of people"
+   ],
+   "answer": 0,
+   "note": "A small group, often of 6 to 12 people, gives each one a chance to speak."
+  },
+  {
+   "n": 95,
+   "section": "Health Education",
+   "topic": "Health Education",
+   "text": "A villager tells a health worker about an illness in private. What does the ethics of health education require?",
+   "options": [
+    "Putting the name on a poster",
+    "Informing the neighbours",
+    "Keeping it confidential",
+    "Telling the village meeting"
+   ],
+   "answer": 2,
+   "note": "People share problems only when they trust that their privacy is safe."
+  },
+  {
+   "n": 96,
+   "section": "Sterilization and Disinfection",
+   "topic": "Sterilization and Disinfection",
+   "text": "What is the difference between sterilization and disinfection?",
+   "options": [
+    "Disinfection also kills bacterial spores",
+    "Sterilization also kills bacterial spores",
+    "Disinfection always needs steam",
+    "Sterilization is only for skin"
+   ],
+   "answer": 1,
+   "note": "Sterilization removes all forms of life. Disinfection lowers the number of harmful germs, but spores may survive."
+  },
+  {
+   "n": 97,
+   "section": "Sterilization and Disinfection",
+   "topic": "Sterilization and Disinfection",
+   "text": "At which temperature and time does an autoclave commonly sterilize at 15 psi?",
+   "options": [
+    "100 °C for 5 minutes",
+    "121 °C for 15 minutes",
+    "160 °C for 2 minutes",
+    "200 °C for 1 hour"
+   ],
+   "answer": 1,
+   "note": "Steam under pressure gets hotter than boiling water, and that kills spores."
+  },
+  {
+   "n": 98,
+   "section": "Sterilization and Disinfection",
+   "topic": "Sterilization and Disinfection",
+   "text": "Which method is most suitable for sterilizing dry glassware such as test tubes and flasks?",
+   "options": [
+    "Refrigeration",
+    "Hot air oven",
+    "Boiling water",
+    "Washing with soap"
+   ],
+   "answer": 1,
+   "note": "Dry heat, for example 160 °C for 2 hours, does not wet the glass. It is also used for oils and powders."
+  },
+  {
+   "n": 99,
+   "section": "Sterilization and Disinfection",
+   "topic": "Sterilization and Disinfection",
+   "text": "Which organism is used to check that an autoclave is working properly?",
+   "options": [
+    "Candida albicans",
+    "Vibrio cholerae",
+    "Escherichia coli",
+    "Geobacillus stearothermophilus"
+   ],
+   "answer": 3,
+   "note": "Its spores resist heat very strongly. If they are dead after a cycle, the load is taken as sterile."
+  },
+  {
+   "n": 100,
+   "section": "Sterilization and Disinfection",
+   "topic": "Sterilization and Disinfection",
+   "text": "How is a liquid that is spoiled by heat, such as serum, sterilized?",
+   "options": [
+    "By passing it through a very fine filter",
+    "By boiling it for an hour",
+    "By adding common salt",
+    "By keeping it in a hot air oven"
+   ],
+   "answer": 0,
+   "note": "A membrane filter with 0.22 micrometre pores holds back bacteria. Most viruses can pass through it."
+  },
+  {
+   "n": 101,
+   "section": "Sterilization and Disinfection",
+   "topic": "Sterilization and Disinfection",
+   "text": "Which gas is used to sterilize heat-sensitive articles such as plastic syringes and tubes?",
+   "options": [
+    "Nitrogen",
+    "Ethylene oxide",
+    "Helium",
+    "Carbon dioxide"
+   ],
+   "answer": 1,
+   "note": "Ethylene oxide is poisonous and catches fire easily, so the articles must be aired well afterwards."
+  },
+  {
+   "n": 102,
+   "section": "Sterilization and Disinfection",
+   "topic": "Sterilization and Disinfection",
+   "text": "Which chemical solution is commonly used for high-level disinfection of endoscopes?",
+   "options": [
+    "3% boric acid",
+    "0.9% sodium chloride",
+    "5% glucose",
+    "2% glutaraldehyde"
+   ],
+   "answer": 3,
+   "note": "The instrument is cleaned first, soaked for the full time and then rinsed with sterile water."
+  },
+  {
+   "n": 103,
+   "section": "Sterilization and Disinfection",
+   "topic": "Biomedical Waste",
+   "text": "Into which colour container do used needles and scalpel blades go under India's biomedical waste rules?",
+   "options": [
+    "Yellow",
+    "White, puncture-proof",
+    "Black",
+    "Red"
+   ],
+   "answer": 1,
+   "note": "White is for sharps. Yellow is for body parts and soiled waste, red for plastic such as tubing, and blue for glass."
+  },
+  {
+   "n": 104,
+   "section": "Sterilization and Disinfection",
+   "topic": "Biomedical Waste",
+   "text": "Cotton and dressings soaked with blood go into which bag under India's biomedical waste rules?",
+   "options": [
+    "Blue",
+    "Yellow",
+    "White",
+    "Red"
+   ],
+   "answer": 1,
+   "note": "Soiled waste goes in the yellow bag, mostly for incineration. Red is for plastic waste that can be recycled after treatment."
+  },
+  {
+   "n": 105,
+   "section": "Sterilization and Disinfection",
+   "topic": "Sterilization and Disinfection",
+   "text": "Which chemical is commonly used to disinfect a spill of blood on the floor?",
+   "options": [
+    "Sodium hypochlorite solution",
+    "Glycerine",
+    "Common salt solution",
+    "Calamine lotion"
+   ],
+   "answer": 0,
+   "note": "Hypochlorite is bleach. Cover the spill, pour the solution, wait, and wipe it up with gloves on."
+  },
+  {
+   "n": 106,
+   "section": "Surgical Instruments and Patient Care",
+   "topic": "Surgical Instruments",
+   "text": "Which instrument is used to make a cut in the skin at the start of an operation?",
+   "options": [
+    "Retractor",
+    "Scalpel",
+    "Probe",
+    "Curette"
+   ],
+   "answer": 1,
+   "note": "The blade is thrown away after use and the handle is sterilized."
+  },
+  {
+   "n": 107,
+   "section": "Surgical Instruments and Patient Care",
+   "topic": "Surgical Instruments",
+   "text": "What is an artery forceps (haemostat) used for?",
+   "options": [
+    "Holding the wound open",
+    "Measuring blood pressure",
+    "Cutting bone",
+    "Clamping a bleeding vessel"
+   ],
+   "answer": 3,
+   "note": "Its handles lock, so the vessel stays closed until it is tied."
+  },
+  {
+   "n": 108,
+   "section": "Surgical Instruments and Patient Care",
+   "topic": "Surgical Instruments",
+   "text": "Which instrument holds back the edges of a wound so that the surgeon can see inside?",
+   "options": [
+    "Retractor",
+    "Needle holder",
+    "Trocar",
+    "Scalpel"
+   ],
+   "answer": 0,
+   "note": "Some are held by an assistant; others stay in place by themselves."
+  },
+  {
+   "n": 109,
+   "section": "Surgical Instruments and Patient Care",
+   "topic": "Surgical Instruments",
+   "text": "Which instrument is used to look at the vocal cords and to help pass a breathing tube?",
+   "options": [
+    "Otoscope",
+    "Proctoscope",
+    "Laryngoscope",
+    "Ophthalmoscope"
+   ],
+   "answer": 2,
+   "note": "An otoscope is for the ear, an ophthalmoscope for the inside of the eye and a proctoscope for the rectum."
+  },
+  {
+   "n": 110,
+   "section": "Surgical Instruments and Patient Care",
+   "topic": "Surgical Instruments",
+   "text": "A tonometer is used to measure pressure in the",
+   "options": [
+    "eye",
+    "lungs",
+    "brain",
+    "bladder"
+   ],
+   "answer": 0,
+   "note": "High pressure in the eye is a sign of risk for glaucoma."
+  },
+  {
+   "n": 111,
+   "section": "Surgical Instruments and Patient Care",
+   "topic": "Surgical Instruments",
+   "text": "For which use is a Foley catheter made?",
+   "options": [
+    "Feeding through the stomach wall",
+    "Removing wax from the ear",
+    "Draining urine from the bladder",
+    "Giving oxygen through the nose"
+   ],
+   "answer": 2,
+   "note": "A small balloon near its tip is filled with sterile water and keeps it inside the bladder."
+  },
+  {
+   "n": 112,
+   "section": "Surgical Instruments and Patient Care",
+   "topic": "Surgical Instruments",
+   "text": "Which instrument is used to scrape the lining of the uterus in a D&C operation?",
+   "options": [
+    "Trephine",
+    "Rib spreader",
+    "Osteotome",
+    "Curette"
+   ],
+   "answer": 3,
+   "note": "D&C is dilatation and curettage: the cervix is widened with dilators and the lining is scraped. An osteotome cuts bone."
+  },
+  {
+   "n": 113,
+   "section": "Surgical Instruments and Patient Care",
+   "topic": "Surgical Instruments",
+   "text": "Which instrument is a rod with a sharp point that is used inside a tube (cannula) to enter a body cavity?",
+   "options": [
+    "Trocar",
+    "Speculum",
+    "Tongue depressor",
+    "Tuning fork"
+   ],
+   "answer": 0,
+   "note": "The rod is taken out and the tube stays, as in keyhole surgery of the abdomen."
+  },
+  {
+   "n": 114,
+   "section": "Surgical Instruments and Patient Care",
+   "topic": "Surgical Instruments",
+   "text": "Which instrument is used to widen the vagina for examination?",
+   "options": [
+    "Haemostat",
+    "Laryngoscope",
+    "Bone rongeur",
+    "Speculum"
+   ],
+   "answer": 3,
+   "note": "Sims' and Cusco's are two common types."
+  },
+  {
+   "n": 115,
+   "section": "Surgical Instruments and Patient Care",
+   "topic": "Care Before and After an Operation",
+   "text": "Why is a patient kept without food for some hours before general anaesthesia?",
+   "options": [
+    "To make the skin easier to cut",
+    "To lower the body temperature",
+    "To prevent stomach contents from entering the lungs",
+    "To make the blood thinner"
+   ],
+   "answer": 2,
+   "note": "Reflexes that protect the airway stop working under anaesthesia, so vomited food can go into the lungs."
+  },
+  {
+   "n": 116,
+   "section": "Surgical Instruments and Patient Care",
+   "topic": "Care Before and After an Operation",
+   "text": "When are sponges, needles and instruments counted in an operation?",
+   "options": [
+    "Only once, after the patient goes to the ward",
+    "Only when the surgeon asks",
+    "Only in operations on the heart",
+    "Before the operation and again before the wound is closed"
+   ],
+   "answer": 3,
+   "note": "The counts must match, so that nothing is left inside the patient."
+  },
+  {
+   "n": 117,
+   "section": "Surgical Instruments and Patient Care",
+   "topic": "Care Before and After an Operation",
+   "text": "What must be obtained from a patient before a planned operation?",
+   "options": [
+    "A fitness certificate from the employer",
+    "A blood donation card",
+    "Informed written consent",
+    "A photograph of the wound"
+   ],
+   "answer": 2,
+   "note": "The surgeon explains the operation, its risks and the choices. For a child, a parent or guardian signs."
+  },
+  {
+   "n": 118,
+   "section": "Surgical Instruments and Patient Care",
+   "topic": "Care Before and After an Operation",
+   "text": "What is the first thing to watch in a patient just brought out of general anaesthesia?",
+   "options": [
+    "The airway and breathing",
+    "The appetite",
+    "The eyesight",
+    "The hair and nails"
+   ],
+   "answer": 0,
+   "note": "The tongue can fall back and block the airway while the patient is still drowsy."
+  },
+  {
+   "n": 119,
+   "section": "Surgical Instruments and Patient Care",
+   "topic": "Safety in the Operation Theatre",
+   "text": "What do staff wear to protect themselves from X-rays in an operation theatre?",
+   "options": [
+    "Plastic apron",
+    "Cotton gown",
+    "Lead apron",
+    "Rubber gloves only"
+   ],
+   "answer": 2,
+   "note": "Lead stops most scattered rays. Standing farther away and staying for a shorter time also help."
+  },
+  {
+   "n": 120,
+   "section": "Surgical Instruments and Patient Care",
+   "topic": "Safety in the Operation Theatre",
+   "text": "What is the safe way to lift a heavy box from the floor?",
+   "options": [
+    "Twist the body while lifting",
+    "Bend the knees and keep the back straight",
+    "Keep the knees straight and bend the back",
+    "Hold the box far from the body"
+   ],
+   "answer": 1,
+   "note": "The strong leg muscles then do the work. Hold the load close to the body."
+  }
+ ]
+}

@@ -19,17 +19,17 @@ export interface Spotlight {
 }
 
 export const spotlight: Spotlight | null = {
-  exam: "JKP Constable Telecom & Photographer 2026",
-  examSlug: "constable-telecom-photographer",
-  headline: "Constable Telecom and Photographer exams are postponed.",
-  detail: "No exam on 30 or 31 December · new dates awaited",
+  exam: "JKSSB Junior Assistant 2027",
+  examSlug: "junior-assistant",
+  // Right before, on and after 5 January, until the forms close on 3 February.
+  headline: "Junior Assistant: apply from 5 January to 3 February.",
+  detail: "409 posts · graduates who can type · exam November–December 2027",
   stages: [
-    { label: "Admit card", status: "done" },
-    { label: "New date", status: "current" },
-    { label: "Exam", status: "upcoming" },
-    { label: "Answer key", status: "upcoming" },
-    { label: "Result", status: "upcoming" },
+    { label: "Forms", status: "current" },
+    { label: "Written exam", status: "upcoming" },
+    { label: "Type test", status: "upcoming" },
+    { label: "Selection", status: "upcoming" },
   ],
-  primaryCta: { href: "/notifications/jkp-constable-telecom-photographer-exam-postponed-2026", label: "Read the notice" },
-  secondaryCta: { href: "/practice/jkp-constable-telecom-2024", label: "Practise the 2024 paper" },
+  primaryCta: { href: "/exams/junior-assistant#eligibility", label: "Can I apply?" },
+  secondaryCta: { href: "/practice/jkssb-junior-assistant-2026", label: "Practise the 2026 paper" },
 };

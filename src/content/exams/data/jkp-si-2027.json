@@ -52,6 +52,8 @@
    "4-year B.E./B.Tech in Computer Science, Electronics & Communication, Telecommunication, IT, Mechatronics, Data Science, Electrical & Electronics, AI & ML, or Cyber Security"
   ]
  ],
+ "needs": "Graduates; SI Telecom needs a B.E. or B.Tech",
+ "standardRules": true,
  "age": {
   "asOn": "1 Jan 2026",
   "rows": [

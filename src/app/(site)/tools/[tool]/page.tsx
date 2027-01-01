@@ -6,7 +6,7 @@ import { CutoffCard } from "@/components/rank/CutoffCard";
 import { expectedCutoffs } from "@/lib/rank";
 import { getCutoffStats } from "@/lib/queries/rank";
 import { EarlyCheck } from "@/components/rank/EarlyCheck";
-import { liveExams } from "@/config/exams";
+import { examStatus, liveExams } from "@/config/exams";
 import { OpensIn } from "@/components/rank/OpensIn";
 import { CategoryTable, PaperSection, SpreadSection } from "@/components/rank/CutoffSections";
 import { physicalTest } from "@/components/exam/PhysicalCall";
@@ -465,7 +465,7 @@ function Closed({ exam, year, snap }: { exam: NonNullable<ReturnType<typeof getR
 
       {next && (
         <GroupList className="mt-5">
-          <Row href={getToolsForExamSlug(next).length > 0 ? `/exams/${next}/expected-cut-off` : `/exams/${next}`} title={getToolsForExamSlug(next).length > 0 ? `${liveExams[next].title}: expected cut-off` : liveExams[next].title} sub={`${liveExams[next].posts?.toLocaleString("en-IN")} posts · ${liveExams[next].status}`} />
+          <Row href={getToolsForExamSlug(next).length > 0 ? `/exams/${next}/expected-cut-off` : `/exams/${next}`} title={getToolsForExamSlug(next).length > 0 ? `${liveExams[next].title}: expected cut-off` : liveExams[next].title} sub={`${liveExams[next].posts?.toLocaleString("en-IN")} posts · ${examStatus(liveExams[next])}`} />
         </GroupList>
       )}
 

@@ -33,6 +33,8 @@
    "Minimum Matric, maximum 10+2, from a recognized Board"
   ]
  ],
+ "needs": "Matric to 10+2. Graduates can't apply",
+ "standardRules": true,
  "age": {
   "asOn": "1 Jan 2026",
   "rows": [

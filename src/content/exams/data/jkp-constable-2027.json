@@ -133,6 +133,8 @@
    "10+2 with Science, a six-month computer course, and two years of experience in photography or videography, both from a recognised institute"
   ]
  ],
+ "needs": "Matric; Telecom and Photographer need 10+2 with Science",
+ "standardRules": true,
  "age": {
   "asOn": "1 Jan 2026",
   "rows": [

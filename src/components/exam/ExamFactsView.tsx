@@ -77,6 +77,27 @@ function upcoming(value: string) {
   return new Date(m[m.length - 1]) >= today;
 }
 
+/** While a form is open or coming: the conditions that cancel an application, in plain words. */
+export function applyRules(facts: ExamFacts): string[] {
+  const last = facts.dates.find(([k]) => k === "Last date to apply")?.[1];
+  if (!facts.standardRules || !last || !upcoming(last)) return [];
+  const dates = last.replace(/\([^)]*\)/g, "").match(/\d{1,2} [A-Z][a-z]{2} \d{4}/g) ?? [];
+  const by = dates.length === 1 ? `${dates[0]}, the last date to apply` : "the last date of the form you fill";
+  return [
+    `You must have the qualification by ${by}. If your final result comes later, you can't apply this time.`,
+    "Keep your category certificate ready: it is uploaded with the form, and JKSSB gives no second chance.",
+    "The fee is not refunded, and you can't change the form or your preferences after you submit it.",
+  ];
+}
+
+/** "Graduates, typing 35 words a minute · age up to 40, reserved 43 · ₹700" */
+export function applyLine(facts: ExamFacts) {
+  const max = (re: RegExp) => facts.age?.rows?.find(([k]) => re.test(k))?.[1];
+  const om = max(/^OM$|all categories/i);
+  const reserved = max(/^SC/);
+  return [facts.needs, om && `age up to ${om}${reserved ? `, reserved ${reserved}` : ""}`, facts.fee?.[0]?.[1]].filter(Boolean).join(" · ");
+}
+
 export function AtAGlance({ facts }: { facts: ExamFacts }) {
   const lastDate = facts.dates.find(([k, v]) => (k === "Last date to apply" || k === "Applications open") && upcoming(v));
   const examDate = facts.dates.filter(([k]) => k.startsWith("Exam"));
@@ -97,6 +118,7 @@ export function AtAGlance({ facts }: { facts: ExamFacts }) {
 
 export function ExamFactsView({ facts }: { facts: ExamFacts }) {
   const p = facts.pattern;
+  const rules = applyRules(facts);
   const sectionTotal = p ? p.sections.reduce((s, [, n]) => s + n, 0) : 0;
 
   return (
@@ -147,6 +169,16 @@ export function ExamFactsView({ facts }: { facts: ExamFacts }) {
             ]}
           />
           {facts.age?.note && <p className="mt-3 border-t pt-3 text-[13px] text-[hsl(var(--muted))]">{facts.age.note}</p>}
+          {rules.length > 0 && (
+            <div className="mt-3 border-t pt-3">
+              <h3 className="text-[15px] font-semibold">Before you apply</h3>
+              <ul className="mt-1.5 list-disc space-y-1.5 pl-5 text-[14.5px]">
+                {rules.map((r) => (
+                  <li key={r}>{r}</li>
+                ))}
+              </ul>
+            </div>
+          )}
         </Card>
       </Section>
 
