@@ -25,6 +25,7 @@ import nursingAid from "./data/nursing-aid.json";
 import juniorOphthalmicTechnician from "./data/junior-ophthalmic-technician.json";
 import healthEducator from "./data/health-educator.json";
 import sanitaryInspector from "./data/sanitary-inspector.json";
+import juniorLaboratoryAssistant from "./data/junior-laboratory-assistant.json";
 import juniorTheatreTechnician from "./data/junior-theatre-technician.json";
 import advt012026 from "./data/advt-01-2026.json";
 import warder from "./data/warder.json";
@@ -80,6 +81,10 @@ export interface ExamFacts {
   /** Topic-by-topic syllabus copied from the official syllabus notice (wording kept close to the notice). */
   syllabus?: {
     source: string;
+    /** Pages of this post in a notice that covers many, e.g. "36 to 41": adds a button to the PDF (`source`). */
+    pages?: string | null;
+    /** Replaces the line above the sections, e.g. whether it is the same as last time. */
+    intro?: string | null;
     sections: { name: string; questions: number; marks: number; topics: [string | null, string][] }[];
     note?: string | null;
   } | null;
@@ -124,7 +129,7 @@ export interface ExamFacts {
   checked: string;
 }
 
-const all = [subInspector, subInspectorTelecom, constableExecutive, constableArmed, constableTelecom, faa, mts, advt08, jeCivil, jeMech, juniorAssistant, juniorPharmacist, juniorStaffNurse, staffNurseGrade2, mphw, juniorLabTechnician, nursingAid, juniorOphthalmicTechnician, healthEducator, sanitaryInspector, juniorTheatreTechnician, advt012026, warder, juniorStenographer, jkpSi2027, jkpConstable2027] as unknown as ExamFacts[];
+const all = [subInspector, subInspectorTelecom, constableExecutive, constableArmed, constableTelecom, faa, mts, advt08, jeCivil, jeMech, juniorAssistant, juniorPharmacist, juniorStaffNurse, staffNurseGrade2, mphw, juniorLabTechnician, nursingAid, juniorOphthalmicTechnician, healthEducator, sanitaryInspector, juniorTheatreTechnician, juniorLaboratoryAssistant, advt012026, warder, juniorStenographer, jkpSi2027, jkpConstable2027] as unknown as ExamFacts[];
 
 export const examFacts: Record<string, ExamFacts> = Object.fromEntries(all.map((e) => [e.slug, e]));
 

@@ -50,6 +50,6 @@ export function scorePaper(paper: Paper, answers: Answers): Score {
   };
 }
 
-export type { CutoffList } from "./cutoffs";
+export type { CalledMarks, CutoffList } from "./cutoffs";
 
 export const fmtMarks = (n: number) => (Number.isInteger(n) ? String(n) : n.toFixed(2).replace(/0$/, ""));

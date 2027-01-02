@@ -1,0 +1,315 @@
+{
+ "slug": "junior-laboratory-assistant",
+ "title": "Junior Laboratory Assistant",
+ "board": "JKSSB",
+ "seoTitle": "JKSSB Junior Laboratory Assistant 2027: Syllabus, Exam Date & 48 Posts",
+ "seoDescription": "JKSSB Junior Laboratory Assistant (Higher Education): 48 posts (Advt 08 of 2026). Exam on 13 February 2027. Official syllabus with marks for every topic, posts by category and eligibility.",
+ "advert": {
+  "no": "08 of 2026",
+  "date": "4 Aug 2026",
+  "items": "179-180"
+ },
+ "postsTotal": 48,
+ "postsNote": "Posts are in government colleges, under the Higher Education Department (Director Colleges).",
+ "postTables": [
+  {
+   "label": "Jammu division",
+   "counts": [
+    9,
+    1,
+    3,
+    3,
+    1,
+    2,
+    1,
+    1
+   ]
+  },
+  {
+   "label": "Kashmir division",
+   "counts": [
+    12,
+    3,
+    2,
+    2,
+    2,
+    1,
+    2,
+    3
+   ]
+  }
+ ],
+ "postList": null,
+ "pay": "Level-2 (19900-63200)",
+ "cadre": null,
+ "qualification": [
+  [
+   "",
+   "Graduate in Science: a B.Sc. in Physics, Chemistry, Biology (Zoology and Botany) or Mathematics, or their derivative subjects. Between people with equal marks, a Post Graduate Diploma of at least one year in a Professional Laboratory Course comes first."
+  ]
+ ],
+ "age": {
+  "asOn": "1 Jan 2026",
+  "rows": [
+   [
+    "OM",
+    "40"
+   ],
+   [
+    "SC/ST-1/ST-2/RBA/ALC-IB/EWS/OBC",
+    "43"
+   ],
+   [
+    "PwBD",
+    "42"
+   ]
+  ],
+  "min": null,
+  "note": null
+ },
+ "fee": [
+  [
+   "general",
+   "₹600"
+  ],
+  [
+   "SC/ST-1/ST-2/EWS/PwBD",
+   "₹500"
+  ]
+ ],
+ "dates": [
+  [
+   "Applications",
+   "10 Sep 2026 – 24 Oct 2026 (closed)"
+  ],
+  [
+   "Exam date",
+   "13 Feb 2027 (Shift I)"
+  ],
+  [
+   "Admit card",
+   "10 Feb 2027, 3 days before the exam"
+  ]
+ ],
+ "status": null,
+ "pattern": {
+  "questions": 120,
+  "marksEach": 1,
+  "total": 120,
+  "negative": 0.25,
+  "durationMin": 120,
+  "sections": [
+   [
+    "General Laboratory Knowledge",
+    30
+   ],
+   [
+    "Chemistry and Chemical Laboratory Techniques",
+    40
+   ],
+   [
+    "Applied Laboratory Practices",
+    30
+   ],
+   [
+    "General",
+    20
+   ]
+  ],
+  "sectionUnit": "marks"
+ },
+ "negativeText": null,
+ "syllabusNote": null,
+ "syllabus": {
+  "source": "https://jkssb.nic.in/Pdf/SYLLABUS_08OF2026_01012027.pdf",
+  "pages": "42 to 43",
+  "intro": "JKSSB's official syllabus of 1 January 2027, with the marks for every topic. Chemistry is the biggest part: 40 of the 120 marks.",
+  "sections": [
+   {
+    "name": "General Laboratory Knowledge",
+    "questions": 30,
+    "marks": 30,
+    "topics": [
+     [
+      null,
+      "Laboratory safety, precautions and good laboratory practices (5 marks)"
+     ],
+     [
+      null,
+      "Laboratory apparatus and glassware: identification, handling and uses (5 marks)"
+     ],
+     [
+      null,
+      "Preparing solutions, reagents, indicators and standard solutions (5 marks)"
+     ],
+     [
+      null,
+      "Measuring mass, volume, temperature and other physical quantities (4 marks)"
+     ],
+     [
+      null,
+      "Laboratory instruments: working principles, uses and maintenance (5 marks)"
+     ],
+     [
+      null,
+      "Cleaning, sterilization, disinfection and waste disposal (3 marks)"
+     ],
+     [
+      null,
+      "Laboratory records, stock registers, inventory and equipment management (3 marks)"
+     ]
+    ]
+   },
+   {
+    "name": "Chemistry and Chemical Laboratory Techniques",
+    "questions": 40,
+    "marks": 40,
+    "topics": [
+     [
+      null,
+      "Atoms, molecules, elements, compounds and chemical reactions (5 marks)"
+     ],
+     [
+      null,
+      "Solutions, concentration, molarity, molality, normality and dilution (5 marks)"
+     ],
+     [
+      null,
+      "Acids, bases, salts, pH, buffers and indicators (5 marks)"
+     ],
+     [
+      null,
+      "Volumetric analysis: titration, standardization and calculations (6 marks)"
+     ],
+     [
+      null,
+      "Qualitative and quantitative chemical analysis (4 marks)"
+     ],
+     [
+      null,
+      "Separation: filtration, distillation, crystallization, sublimation and chromatography (4 marks)"
+     ],
+     [
+      null,
+      "pH meter, colorimeter, spectrophotometer, analytical balance and centrifuge (5 marks)"
+     ],
+     [
+      null,
+      "Organic and inorganic chemistry: basic reactions, functional groups, identifying compounds (3 marks)"
+     ],
+     [
+      null,
+      "Chemical storage, labelling, handling and hazardous chemicals (3 marks)"
+     ]
+    ]
+   },
+   {
+    "name": "Applied Laboratory Practices",
+    "questions": 30,
+    "marks": 30,
+    "topics": [
+     [
+      null,
+      "Laboratory physics: measurement, units, errors and precision (4 marks)"
+     ],
+     [
+      null,
+      "Electrical and electronic laboratory equipment, basic electrical safety (4 marks)"
+     ],
+     [
+      null,
+      "Optical instruments: microscope, telescope and related apparatus (4 marks)"
+     ],
+     [
+      null,
+      "Basic biology: cells, tissues, micro-organisms and biological specimens (4 marks)"
+     ],
+     [
+      null,
+      "Microscopy: types, parts, working principles and maintenance (4 marks)"
+     ],
+     [
+      null,
+      "Sterilization, disinfection, culture media and aseptic techniques (4 marks)"
+     ],
+     [
+      null,
+      "Basic laboratory techniques in botany and zoology (3 marks)"
+     ],
+     [
+      null,
+      "Environmental science, biological and laboratory waste management (3 marks)"
+     ]
+    ]
+   },
+   {
+    "name": "General",
+    "questions": 20,
+    "marks": 20,
+    "topics": [
+     [
+      null,
+      "General science and scientific principles (4 marks)"
+     ],
+     [
+      null,
+      "Basic mathematics, ratios, percentages and unit conversions (4 marks)"
+     ],
+     [
+      null,
+      "Scientific calculations, significant figures and numerical accuracy (3 marks)"
+     ],
+     [
+      null,
+      "Computer fundamentals and operating systems (3 marks)"
+     ],
+     [
+      null,
+      "MS Word, MS Excel and basic data management (3 marks)"
+     ],
+     [
+      null,
+      "Recording laboratory data, documentation and digital records (3 marks)"
+     ]
+    ]
+   }
+  ],
+  "note": null
+ },
+ "expectedSyllabus": null,
+ "selection": [
+  "Written test (OMR), objective type, in English. Selection is on written marks only",
+  "Document verification"
+ ],
+ "physical": null,
+ "extras": [],
+ "weightage": null,
+ "pastCutoffs": null,
+ "lastShortlist": null,
+ "papers": [
+  {
+   "title": "Laboratory Assistant, 6 March 2025, Set A (similar level)",
+   "url": "https://jkssb.nic.in/Pdf/QP%20Series-A%20Lab%20Assistant%20%20%2006-03-2025.pdf"
+  }
+ ],
+ "docs": [
+  {
+   "label": "Advertisement 08 of 2026 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Advertisement_08OF2026_04082026.pdf"
+  },
+  {
+   "label": "Official syllabus, January 2027 (PDF, pages 42 to 43)",
+   "url": "https://jkssb.nic.in/Pdf/SYLLABUS_08OF2026_01012027.pdf"
+  },
+  {
+   "label": "Exam calendar 2027 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/Annual_Calendar_2027_24122026.pdf"
+  },
+  {
+   "label": "Exam date notice, 1 January 2027 (PDF)",
+   "url": "https://jkssb.nic.in/Pdf/ADVANCE_NOTICE_FEB_2027_01012027.pdf"
+  }
+ ],
+ "notes": [],
+ "checked": "2027-01-02"
+}

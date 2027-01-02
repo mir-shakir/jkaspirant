@@ -102,6 +102,7 @@ export const calendarEvents: CalendarEvent[] = [
   { date: "2027-02-10", title: "Junior Lab Technician exam", board: "JKSSB", kind: "exam", note: "Shift I · tentative · Advt 08 of 2026", examSlug: "junior-lab-technician", href: FEB_EXAMS },
   { date: "2027-02-10", title: "Sanitary Inspector exam", board: "JKSSB", kind: "exam", note: "Shift II · tentative · Advt 08 of 2026", examSlug: "sanitary-inspector", href: FEB_EXAMS },
   { date: "2027-02-12", title: "Junior Stenographer exam", board: "JKSSB", kind: "exam", note: "Shift I · tentative · Advt 08 of 2025", examSlug: "junior-stenographer", href: FEB_EXAMS },
+  { date: "2027-02-13", title: "Junior Laboratory Assistant exam", board: "JKSSB", kind: "exam", note: "Shift I · tentative · Advt 08 of 2026", examSlug: "junior-laboratory-assistant", href: FEB_EXAMS },
 ];
 
 /** Today's date in IST as YYYY-MM-DD. */

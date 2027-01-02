@@ -3,7 +3,7 @@
  "title": "Junior Theatre Technician",
  "board": "JKSSB",
  "seoTitle": "JKSSB Junior Theatre Technician 2027: Syllabus, Paper & Exam Date",
- "seoDescription": "JKSSB Junior Theatre Technician: 10 posts (Advt 08 of 2026). Exam on 2 February 2027. Syllabus of the last exam with marks for each section, the 2026 question paper with answers, posts by category and eligibility.",
+ "seoDescription": "JKSSB Junior Theatre Technician: 10 posts (Advt 08 of 2026). Exam on 2 February 2027. Official syllabus with marks for each section, the 2026 question paper with answers, posts by category and eligibility.",
  "advert": {
   "no": "08 of 2026",
   "date": "4 Aug 2026",
@@ -100,62 +100,87 @@
   ]
  ],
  "status": null,
- "pattern": null,
- "negativeText": "One-fourth of the marks of the question for each wrong answer",
- "syllabusNote": "120 questions, 120 marks, 2 hours, on an OMR sheet. JKSSB published the official syllabus on 1 January 2027.",
- "syllabus": null,
- "expectedSyllabus": {
-  "intro": "JKSSB published the official syllabus for this post on 1 January 2027. It is the same as the one for the last exam, held on 29 October 2026: same sections, same marks, same topics, listed here.",
-  "source": "JKSSB syllabus for Advertisement 07 of 2025, 30 August 2025",
-  "pdf": "https://jkssb.nic.in/Pdf/Syllabi_07OF2025_30082025.pdf",
-  "pdfLabel": "Syllabus notice, August 2025 (PDF)",
-  "paper": "120 marks · 2 hours",
+ "pattern": {
+  "questions": 120,
+  "marksEach": 1,
+  "total": 120,
+  "negative": 0.25,
+  "durationMin": 120,
+  "sections": [
+   [
+    "Anatomy and Physiology",
+    20
+   ],
+   [
+    "Surgical Instruments and Surgical Procedures",
+    50
+   ],
+   [
+    "Anaesthesia",
+    10
+   ],
+   [
+    "Surgical Procedures and Monitoring",
+    40
+   ]
+  ],
+  "sectionUnit": "marks"
+ },
+ "negativeText": null,
+ "syllabusNote": null,
+ "syllabus": {
+  "source": "https://jkssb.nic.in/Pdf/SYLLABUS_08OF2026_01012027.pdf",
+  "pages": "11 to 18",
+  "intro": "JKSSB's official syllabus of 1 January 2027. It is the same as for the last exam (29 October 2026), so the 2026 paper is the right one to practise.",
   "sections": [
    {
     "name": "Anatomy and Physiology",
+    "questions": 20,
     "marks": 20,
     "topics": [
-     "Elementary physics and chemistry",
-     "Living matter and tissues",
-     "Bones, joints and muscles",
-     "Blood, heart and circulation",
-     "Lymphatic, respiratory, digestive, urinary and nervous systems",
-     "Endocrine and exocrine glands",
-     "Ear, eye, skin and reproductive system"
+     [
+      null,
+      "Elementary physics and chemistry; Living matter and tissues; Bones, joints and muscles; Blood, heart and circulation; Lymphatic, respiratory, digestive, urinary and nervous systems; Endocrine and exocrine glands; Ear, eye, skin and reproductive system."
+     ]
     ]
    },
    {
     "name": "Surgical Instruments and Surgical Procedures",
+    "questions": 50,
     "marks": 50,
     "topics": [
-     "Pre-operative care and patient protection",
-     "Instruments for each type of surgery",
-     "General, gastrointestinal and gynaecologic surgery",
-     "Genitourinary, thoracic and cardiovascular surgery",
-     "Orthopaedic and neurological surgery",
-     "Plastic, ENT, ophthalmic and pediatric surgery"
+     [
+      null,
+      "Pre-operative care and patient protection; Instruments for each type of surgery; General, gastrointestinal and gynaecologic surgery; Genitourinary, thoracic and cardiovascular surgery; Orthopaedic and neurological surgery; Plastic, ENT, ophthalmic and pediatric surgery."
+     ]
     ]
    },
    {
     "name": "Anaesthesia",
+    "questions": 10,
     "marks": 10,
     "topics": [
-     "General anaesthesia",
-     "Conduction anaesthesia: spinal, epidural, caudal, regional, local, topical",
-     "Preparing the patient"
+     [
+      null,
+      "General anaesthesia; Conduction anaesthesia: spinal, epidural, caudal, regional, local, topical; Preparing the patient."
+     ]
     ]
    },
    {
     "name": "Surgical Procedures and Monitoring",
+    "questions": 40,
     "marks": 40,
     "topics": [
-     "Safety for operation room staff",
-     "Radiation, infection and chemical hazards",
-     "Preparation of instrument trays for each type of surgery"
+     [
+      null,
+      "Safety for operation room staff; Radiation, infection and chemical hazards; Preparation of instrument trays for each type of surgery."
+     ]
     ]
    }
-  ]
+  ],
+  "note": null
  },
+ "expectedSyllabus": null,
  "selection": [
   "Written test (OMR), objective type, in English. Selection is on written marks only",
   "Document verification"
@@ -217,7 +242,7 @@
    "url": "https://jkssb.nic.in/Pdf/Advertisement_08OF2026_04082026.pdf"
   },
   {
-   "label": "Official syllabus, January 2027 (PDF)",
+   "label": "Official syllabus, January 2027 (PDF, pages 11 to 18)",
    "url": "https://jkssb.nic.in/Pdf/SYLLABUS_08OF2026_01012027.pdf"
   },
   {
@@ -230,5 +255,5 @@
   }
  ],
  "notes": [],
- "checked": "2027-01-01"
+ "checked": "2027-01-02"
 }

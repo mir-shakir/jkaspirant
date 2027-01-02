@@ -59,7 +59,7 @@ The page templates do the rest by themselves: next-step buttons, practice paper 
 | Admit card notice | One update per post (title forms in step 7), a calendar event of kind `admit_card` whose `href` is that update, a watch list item. Give "two days before the exam" and similar as a real date. |
 | Exam held, answer key, objections | Step 7b of the routine and "When an exam moves a stage" in CLAUDE.md. Status says "Objections closed" from the day after the last day. |
 | Last date extended | Update, calendar event, `Last date to apply` row, and `apply.until` in `src/config/exams.ts` (never type form dates into `status`: the line moves from "Apply" to "open" to "closed" by itself). |
-| Syllabus published | Update, and a `manager-queue` item: the manager puts the syllabus on the exam page. |
+| Syllabus published | Update, and a `manager-queue` item: the manager puts the syllabus on the exam page. About several posts: after each post link its own paper (`/practice/...`) if we have it, as in the update of 1 January 2027; the same in an exam date update. |
 | New question papers | `jkssb-papers.mjs` adds the links. If a paper is for an exam in `src/config/exams.ts`, add a `manager-queue` item. |
 
 In `dates`, the rows are named exactly `Applications open` and `Last date to apply` (the age checker reads them), one date each; history goes in brackets, e.g. "1 Jan 2027 (extended from 22 Dec 2026)".

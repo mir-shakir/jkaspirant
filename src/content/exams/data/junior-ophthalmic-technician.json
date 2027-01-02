@@ -3,7 +3,7 @@
  "title": "Junior Ophthalmic Technician",
  "board": "JKSSB",
  "seoTitle": "JKSSB Junior Ophthalmic Technician 2027: Syllabus & Question Paper",
- "seoDescription": "JKSSB Junior Ophthalmic Technician: 17 posts (Advt 08 of 2026). Exam on 1 February 2027. Syllabus of the last exam with marks for each section, the 2026 question paper with answers, posts by category and eligibility.",
+ "seoDescription": "JKSSB Junior Ophthalmic Technician: 17 posts (Advt 08 of 2026). Exam on 1 February 2027. Official syllabus with marks for each section, the 2026 question paper with answers, posts by category and eligibility.",
  "advert": {
   "no": "08 of 2026",
   "date": "4 Aug 2026",
@@ -108,81 +108,117 @@
   ]
  ],
  "status": null,
- "pattern": null,
- "negativeText": "One-fourth of the marks of the question for each wrong answer",
- "syllabusNote": "120 questions, 120 marks, 2 hours, on an OMR sheet. JKSSB published the official syllabus on 1 January 2027.",
- "syllabus": null,
- "expectedSyllabus": {
-  "intro": "JKSSB published the official syllabus for this post on 1 January 2027. It is the same as the one for the last exam, held on 9 July 2026: same sections, same marks, same topics, listed here.",
-  "source": "JKSSB syllabus for Advertisement 07 of 2025, 30 August 2025",
-  "pdf": "https://jkssb.nic.in/Pdf/Syllabi_07OF2025_30082025.pdf",
-  "pdfLabel": "Syllabus notice, August 2025 (PDF)",
-  "paper": "120 marks · 2 hours",
+ "pattern": {
+  "questions": 120,
+  "marksEach": 1,
+  "total": 120,
+  "negative": 0.25,
+  "durationMin": 120,
+  "sections": [
+   [
+    "Human Biology and Diseases",
+    10
+   ],
+   [
+    "Anatomy and Physiology of the Eye",
+    20
+   ],
+   [
+    "Physics, Chemistry, Pharmacology and Pathology of the Eye",
+    20
+   ],
+   [
+    "Optics and Mechanical Optics",
+    25
+   ],
+   [
+    "Equipment, Eye Investigations and Surgical Procedures",
+    25
+   ],
+   [
+    "Nutrition, Statistics and Community Welfare",
+    20
+   ]
+  ],
+  "sectionUnit": "marks"
+ },
+ "negativeText": null,
+ "syllabusNote": null,
+ "syllabus": {
+  "source": "https://jkssb.nic.in/Pdf/SYLLABUS_08OF2026_01012027.pdf",
+  "pages": "19 to 27",
+  "intro": "JKSSB's official syllabus of 1 January 2027. It is the same as for the last exam (9 July 2026), so the 2026 paper is the right one to practise.",
   "sections": [
    {
     "name": "Human Biology and Diseases",
+    "questions": 10,
     "marks": 10,
     "topics": [
-     "Infectious diseases and immunity",
-     "Tissues, organs and body systems",
-     "Basic pathology",
-     "Cell biology and genetics"
+     [
+      null,
+      "Infectious diseases and immunity; Tissues, organs and body systems; Basic pathology; Cell biology and genetics."
+     ]
     ]
    },
    {
     "name": "Anatomy and Physiology of the Eye",
+    "questions": 20,
     "marks": 20,
     "topics": [
-     "Parts, muscles, nerves and circulation of the eye",
-     "Visual pathway and pupillary reflexes",
-     "Convergence and accommodation",
-     "Visual acuity, colour sense and night vision",
-     "Eye movements"
+     [
+      null,
+      "Parts, muscles, nerves and circulation of the eye; Visual pathway and pupillary reflexes; Convergence and accommodation; Visual acuity, colour sense and night vision; Eye movements."
+     ]
     ]
    },
    {
     "name": "Physics, Chemistry, Pharmacology and Pathology of the Eye",
+    "questions": 20,
     "marks": 20,
     "topics": [
-     "Waves, electricity and magnetism",
-     "Basic physical, inorganic and organic chemistry",
-     "Eye drugs, anaesthetics and antibiotics",
-     "Common eye diseases and injuries"
+     [
+      null,
+      "Waves, electricity and magnetism; Basic physical, inorganic and organic chemistry; Eye drugs, anaesthetics and antibiotics; Common eye diseases and injuries."
+     ]
     ]
    },
    {
     "name": "Optics and Mechanical Optics",
+    "questions": 25,
     "marks": 25,
     "topics": [
-     "Lenses, prisms and aberrations",
-     "Refractive errors and retinoscopy",
-     "Keratometer and pachometer",
-     "Grinding, bifocals, protective and special lenses"
+     [
+      null,
+      "Lenses, prisms and aberrations; Refractive errors and retinoscopy; Keratometer and pachometer; Grinding, bifocals, protective and special lenses."
+     ]
     ]
    },
    {
     "name": "Equipment, Eye Investigations and Surgical Procedures",
+    "questions": 25,
     "marks": 25,
     "topics": [
-     "Care of ophthalmic equipment and instruments",
-     "Routine and special eye investigations",
-     "Orthoptics, squint and amblyopia",
-     "Preparing the patient"
+     [
+      null,
+      "Care of ophthalmic equipment and instruments; Routine and special eye investigations; Orthoptics, squint and amblyopia; Preparing the patient."
+     ]
     ]
    },
    {
     "name": "Nutrition, Statistics and Community Welfare",
+    "questions": 20,
     "marks": 20,
     "topics": [
-     "Nutrition and eye diseases",
-     "Industrial hazards",
-     "Statistics and probability",
-     "Vision aids, contact lenses and protective glasses",
-     "Eye screening programmes"
+     [
+      null,
+      "Nutrition and eye diseases; Industrial hazards; Statistics and probability; Vision aids, contact lenses and protective glasses; Eye screening programmes."
+     ]
     ]
    }
-  ]
+  ],
+  "note": null
  },
+ "expectedSyllabus": null,
  "selection": [
   "Written test (OMR), objective type, in English. Selection is on written marks only",
   "Document verification"
@@ -244,7 +280,7 @@
    "url": "https://jkssb.nic.in/Pdf/Advertisement_08OF2026_04082026.pdf"
   },
   {
-   "label": "Official syllabus, January 2027 (PDF)",
+   "label": "Official syllabus, January 2027 (PDF, pages 19 to 27)",
    "url": "https://jkssb.nic.in/Pdf/SYLLABUS_08OF2026_01012027.pdf"
   },
   {
@@ -257,5 +293,5 @@
   }
  ],
  "notes": [],
- "checked": "2027-01-01"
+ "checked": "2027-01-02"
 }

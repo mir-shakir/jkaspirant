@@ -13,6 +13,8 @@ import { OptionContent, QuestionBody } from "@/practice/components/QuestionText"
 import { LETTERS, accepted, fmtDuration, getPaper, papers, paperLabel, paperName, relatedPapers } from "@/practice/papers";
 import { cutoffLists } from "@/practice/cutoffs";
 import { fmtMarks } from "@/practice/score";
+import { oneSection, topicCounts } from "@/practice/topics";
+import { TopicCounts } from "@/components/exam/TopicCounts";
 
 // The paper as an HTML page: every question with its official answer (behind
 // "Show answer"), so it can be read, searched and found, plus one button to
@@ -126,6 +128,7 @@ export default function PaperPage({ params }: { params: { paper: string } }) {
     },
   ];
 
+  const topics = topicCounts(p);
   const more = relatedPapers(p).slice(0, 3);
   const sections = p.sections.map(([name]) => {
     const qs = p.questions.filter((q) => q.section === name);
@@ -152,6 +155,20 @@ export default function PaperPage({ params }: { params: { paper: string } }) {
         <StartTest slug={p.slug} questions={p.questions.length} durationMin={p.durationMin} />
       </div>
 
+      {oneSection(p) ? (
+        <details className="group mt-6 border-y">
+          <summary className="flex min-h-[56px] cursor-pointer list-none items-center justify-between gap-3 py-2 [&::-webkit-details-marker]:hidden">
+            <span>
+              <span className="block text-[15px] font-medium leading-snug">What it asked, by topic</span>
+              <span className="block text-[13px] text-[hsl(var(--muted))]">{topics.slice(0, 3).map((t) => `${t.topic} ${t.n}`).join(" · ")}</span>
+            </span>
+            <span className="text-xl leading-none text-[hsl(var(--muted))] transition-transform group-open:rotate-45">+</span>
+          </summary>
+          <div className="pb-4">
+            <TopicCounts counts={topics} />
+          </div>
+        </details>
+      ) : (
       <nav aria-label="Sections" className="no-scrollbar -mx-4 mt-6 flex gap-2 overflow-x-auto px-4">
         {sections.map((s, i) => (
           <a key={s.name} href={`#s${i + 1}`} className="chip">
@@ -159,6 +176,7 @@ export default function PaperPage({ params }: { params: { paper: string } }) {
           </a>
         ))}
       </nav>
+      )}
 
       {sections.map((s, i) => (
         <section key={s.name} id={`s${i + 1}`} className="mt-8 scroll-mt-20" aria-labelledby={`h${i + 1}`}>

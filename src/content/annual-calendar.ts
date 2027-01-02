@@ -103,7 +103,7 @@ export const annualCalendar: {
             { name: "Junior Staff Nurse", href: "/exams/junior-staff-nurse" },
             { name: "Female Multi-Purpose Health Worker", aka: "fmphw mphw", href: "/exams/mphw" },
             { name: "Male Multi-Purpose Health Worker", aka: "mmphw mphw", href: "/exams/mphw" },
-            { name: "Junior Laboratory Assistant", aka: "lab" },
+            { name: "Junior Laboratory Assistant", aka: "lab", href: "/exams/junior-laboratory-assistant" },
           ],
         },
         {
