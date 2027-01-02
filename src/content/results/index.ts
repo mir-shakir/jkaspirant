@@ -330,6 +330,151 @@ export const allResultSheets: ResultSheet[] = [
     },
     about: { posts: 19, selection: "The written exam carries 60 of the 100 points and the skill test the other 40. Then document verification, and posts are allotted on merit and the order of preference in your form." },
   },
+  {
+    slug: "jkssb-junior-laboratory-assistant-2027",
+    title: "JKSSB Junior Laboratory Assistant 2027",
+    examDate: "13 Feb 2027",
+    outOf: 120,
+    pdf: "",
+    examSlug: "junior-laboratory-assistant",
+    rows: [],
+    timeline: {
+      done: [
+        ["Exam held", "13 Feb 2027"],
+      ],
+      next: ["Provisional answer key and objections", "Final answer key", "Result (score sheet)", "Document verification"],
+    },
+    about: { posts: 48, selection: "Selection is on written exam marks only, then document verification." },
+  },
+  // SKIMS posts of Advt 01 of 2026 without an exam page of their own.
+  {
+    slug: "jkssb-skims-technician-lab-2027",
+    title: "JKSSB Technician G-II Lab Group (SKIMS) 2027",
+    examDate: "1 Feb 2027",
+    outOf: 120,
+    pdf: "",
+    examSlug: "advt-01-2026",
+    rows: [],
+    timeline: {
+      done: [
+        ["Exam held", "1 Feb 2027"],
+      ],
+      next: ["Provisional answer key and objections", "Final answer key", "Result (score sheet)", "Document verification"],
+    },
+    about: { posts: 32, selection: "Selection is on written exam marks only, then document verification." },
+  },
+  {
+    slug: "jkssb-skims-technician-theatre-2027",
+    title: "JKSSB Technician G-II Theatre Group (SKIMS) 2027",
+    examDate: "1 Feb 2027",
+    outOf: 120,
+    pdf: "",
+    examSlug: "advt-01-2026",
+    rows: [],
+    timeline: {
+      done: [
+        ["Exam held", "1 Feb 2027"],
+      ],
+      next: ["Provisional answer key and objections", "Final answer key", "Result (score sheet)", "Document verification"],
+    },
+    about: { posts: 17, selection: "Selection is on written exam marks only, then document verification." },
+  },
+  {
+    slug: "jkssb-skims-assistant-cook-2027",
+    title: "JKSSB Assistant Cook (SKIMS) 2027",
+    examDate: "1 Feb 2027",
+    outOf: 120,
+    pdf: "",
+    examSlug: "advt-01-2026",
+    rows: [],
+    timeline: {
+      done: [
+        ["Exam held", "1 Feb 2027"],
+      ],
+      next: ["Provisional answer key and objections", "Final answer key", "Result (score sheet)", "Document verification"],
+    },
+    about: { posts: 16, selection: "Selection is on written exam marks only, then document verification." },
+  },
+  {
+    slug: "jkssb-skims-physiotherapist-library-assistant-barber-2027",
+    title: "JKSSB Physiotherapist, Library Assistant, Barber (SKIMS) 2027",
+    examDate: "2 Feb 2027",
+    outOf: 120,
+    pdf: "",
+    examSlug: "advt-01-2026",
+    rows: [],
+    timeline: {
+      done: [
+        ["Exam held", "2 Feb 2027"],
+      ],
+      next: ["Provisional answer key and objections", "Final answer key", "Result (score sheet)", "Document verification"],
+    },
+    about: { posts: 10, selection: "Six small posts, each with its own paper: Junior Basic Physiotherapist (3), Speech Therapist (2), Barber (2), Junior Occupational Therapist, Library Assistant and Perfusionist (1 each). Selection is on written exam marks only, then document verification." },
+  },
+  {
+    slug: "jkssb-skims-attendant-general-cadre-2027",
+    title: "JKSSB Attendant General Cadre (SKIMS) 2027",
+    examDate: "3 Feb 2027",
+    outOf: 120,
+    pdf: "",
+    examSlug: "advt-01-2026",
+    rows: [],
+    timeline: {
+      done: [
+        ["Exam held", "3 Feb 2027"],
+      ],
+      next: ["Provisional answer key and objections", "Final answer key", "Result (score sheet)", "Document verification"],
+    },
+    about: { posts: 25, selection: "Selection is on written exam marks only, then document verification." },
+  },
+  {
+    slug: "jkssb-skims-junior-pharmacist-2027",
+    title: "JKSSB Junior Pharmacist G-II (SKIMS) 2027",
+    examDate: "3 Feb 2027",
+    outOf: 120,
+    pdf: "",
+    examSlug: "advt-01-2026",
+    rows: [],
+    timeline: {
+      done: [
+        ["Exam held", "3 Feb 2027"],
+      ],
+      next: ["Provisional answer key and objections", "Final answer key", "Result (score sheet)", "Document verification"],
+    },
+    about: { posts: 7, selection: "Selection is on written exam marks only, then document verification." },
+  },
+  {
+    slug: "jkssb-skims-junior-store-clerk-2027",
+    title: "JKSSB Junior Store Clerk (SKIMS) 2027",
+    examDate: "5 Feb 2027",
+    outOf: 120,
+    pdf: "",
+    examSlug: "advt-01-2026",
+    rows: [],
+    timeline: {
+      done: [
+        ["Exam held", "5 Feb 2027"],
+      ],
+      next: ["Provisional answer key and objections", "Final answer key", "Result (score sheet)", "Document verification"],
+    },
+    about: { posts: 8, selection: "Selection is on written exam marks only, then document verification." },
+  },
+  {
+    slug: "jkssb-skims-medical-record-assistant-2027",
+    title: "JKSSB Medical Record Assistant (SKIMS) 2027",
+    examDate: "8 Feb 2027",
+    outOf: 120,
+    pdf: "",
+    examSlug: "advt-01-2026",
+    rows: [],
+    timeline: {
+      done: [
+        ["Exam held", "8 Feb 2027"],
+      ],
+      next: ["Provisional answer key and objections", "Final answer key", "Result (score sheet)", "Document verification"],
+    },
+    about: { posts: 7, selection: "Selection is on written exam marks only, then document verification." },
+  },
 ];
 
 /**

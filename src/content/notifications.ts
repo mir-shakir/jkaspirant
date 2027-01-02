@@ -38,6 +38,7 @@ export const contentNotifications: ContentNotification[] = [
     title: "JKSSB Exam Dates February 2027: Staff Nurse, MPHW, Lab Technician, Stenographer",
     category: "notification",
     published_at: "2027-01-01T22:18:00+05:30",
+    updated_at: "2027-01-02T06:30:00+05:30",
     summary:
       "JKSSB has set tentative exam dates for 32 posts, from 1 to 13 February 2027: Staff Nurse, FMPHW/MMPHW, Lab Technician, Nursing Aid, Health Educator, Stenographer and more. Admit cards come 3 days before each exam.",
     body: `
@@ -48,25 +49,25 @@ export const contentNotifications: ContentNotification[] = [
 </ul>
 <h2>Exam dates</h2>
 <ul>
-  <li><strong>1 February, Shift I:</strong> <a href="/exams/junior-ophthalmic-technician">Junior Ophthalmic Technician</a>, <a href="/practice/jkssb-technician-lab-2026">Technician G-II (Lab Group)</a>, Assistant Cook G-II, Chest Physiotherapist, Vocational Counsellor, Refrigerator Mechanic</li>
+  <li><strong>1 February, Shift I:</strong> <a href="/exams/junior-ophthalmic-technician">Junior Ophthalmic Technician</a> (<a href="/practice/jkssb-junior-ophthalmic-technician-2026">2026 paper</a>), Technician G-II (Lab Group) (<a href="/practice/jkssb-technician-lab-2026">2026 paper</a>), Assistant Cook G-II, Chest Physiotherapist, Vocational Counsellor, Refrigerator Mechanic</li>
   <li><strong>1 February, Shift II:</strong> Technician G-II (Theatre Group)</li>
-  <li><strong>2 February, Shift I:</strong> <a href="/exams/junior-theatre-technician">Junior Theatre Technician</a>, Junior Occupational Therapist, Technician G-II (Perfusionist), Barber G-III, Service Engineer</li>
-  <li><strong>2 February, Shift II:</strong> <a href="/exams/mphw">FMPHW / MMPHW</a>, Junior Basic Physiotherapist G-II, Library Assistant G-II, Speech Therapist, Warden</li>
+  <li><strong>2 February, Shift I:</strong> <a href="/exams/junior-theatre-technician">Junior Theatre Technician</a> (<a href="/practice/jkssb-junior-theatre-technician-2026">2026 paper</a>), Junior Occupational Therapist, Technician G-II (Perfusionist), Barber G-III, Service Engineer</li>
+  <li><strong>2 February, Shift II:</strong> <a href="/exams/mphw">FMPHW / MMPHW</a> (<a href="/practice/jkssb-mphw-2026">2026 paper</a>), Junior Basic Physiotherapist G-II, Library Assistant G-II, Speech Therapist, Warden</li>
   <li><strong>3 February, Shift I:</strong> Attendant General Cadre G-II</li>
   <li><strong>3 February, Shift II:</strong> Junior Pharmacist G-II (SKIMS, Advt 01 of 2026)</li>
-  <li><strong>4 February, Shift I:</strong> <a href="/exams/health-educator">Health Educator</a></li>
+  <li><strong>4 February, Shift I:</strong> <a href="/exams/health-educator">Health Educator</a> (<a href="/practice/jkssb-health-educator-2026">2026 paper</a>)</li>
   <li><strong>4 February, Shift II:</strong> Extension Educator</li>
-  <li><strong>5 February, Shift I:</strong> <a href="/exams/nursing-aid">Nursing Aid G-III</a></li>
-  <li><strong>5 February, Shift II:</strong> <a href="/practice/jkssb-junior-store-clerk-2026">Junior Store Clerk</a></li>
+  <li><strong>5 February, Shift I:</strong> <a href="/exams/nursing-aid">Nursing Aid G-III</a> (<a href="/practice/jkssb-nursing-aid-2026">2026 paper</a>)</li>
+  <li><strong>5 February, Shift II:</strong> Junior Store Clerk (<a href="/practice/jkssb-junior-store-clerk-2026">2026 paper</a>)</li>
   <li><strong>8 February, Shift I:</strong> Medical Record Assistant</li>
-  <li><strong>8 February, Shift II:</strong> <a href="/exams/staff-nurse-grade-2">Staff Nurse G-II</a></li>
+  <li><strong>8 February, Shift II:</strong> <a href="/exams/staff-nurse-grade-2">Staff Nurse G-II</a> (<a href="/practice/jkssb-staff-nurse-2026">2026 paper</a>)</li>
   <li><strong>9 February, Shift I:</strong> Insect Collector</li>
-  <li><strong>9 February, Shift II:</strong> <a href="/exams/junior-staff-nurse">Junior Staff Nurse</a></li>
+  <li><strong>9 February, Shift II:</strong> <a href="/exams/junior-staff-nurse">Junior Staff Nurse</a> (<a href="/practice/jkssb-junior-staff-nurse-2026">2026 paper</a>)</li>
   <li><strong>10 February, Shift I:</strong> <a href="/exams/junior-lab-technician">Junior Lab Technician</a></li>
-  <li><strong>10 February, Shift II:</strong> <a href="/exams/sanitary-inspector">Sanitary Inspector</a></li>
-  <li><strong>12 February, Shift I:</strong> <a href="/exams/junior-stenographer">Junior Scale Stenographer / Junior Stenographer</a></li>
-  <li><strong>12 February, Shift II:</strong> <a href="/practice/jkssb-paramedical-assistant-2026">Para Medical Assistant</a></li>
-  <li><strong>13 February, Shift I:</strong> Junior Laboratory Assistant (Higher Education)</li>
+  <li><strong>10 February, Shift II:</strong> <a href="/exams/sanitary-inspector">Sanitary Inspector</a> (<a href="/practice/jkssb-sanitary-inspector-2026">2026 paper</a>)</li>
+  <li><strong>12 February, Shift I:</strong> <a href="/exams/junior-stenographer">Junior Scale Stenographer / Junior Stenographer</a> (<a href="/practice/jkssb-junior-stenographer-2024">2024 paper</a>)</li>
+  <li><strong>12 February, Shift II:</strong> Para Medical Assistant (<a href="/practice/jkssb-paramedical-assistant-2026">2026 paper</a>)</li>
+  <li><strong>13 February, Shift I:</strong> <a href="/exams/junior-laboratory-assistant">Junior Laboratory Assistant</a> (Higher Education)</li>
 </ul>
 <h2>Not in this notice</h2>
 <p><a href="/exams/junior-pharmacist">Junior Pharmacist</a> of Advertisement 08 of 2026 (211 posts) and <a href="/exams/warder">Warder</a> have no exact date yet. JKSSB's calendar plans both for February–March 2027.</p>
@@ -79,7 +80,7 @@ export const contentNotifications: ContentNotification[] = [
     title: "JKSSB Syllabus 2027: Staff Nurse, MPHW, Lab Technician, Lab Assistant & More",
     category: "notification",
     published_at: "2027-01-01T22:01:00+05:30",
-    updated_at: "2027-01-01T22:18:00+05:30",
+    updated_at: "2027-01-02T06:30:00+05:30",
     summary:
       "JKSSB has published the official syllabus for nine posts of Advertisement 08 of 2026, including Junior Staff Nurse, FMPHW/MMPHW, Junior Lab Technician and Junior Laboratory Assistant. 120 questions, 120 marks, 2 hours.",
     body: `
@@ -87,16 +88,17 @@ export const contentNotifications: ContentNotification[] = [
 <p>For the eight health posts the syllabus is the <strong>same as last time</strong> (JKSSB's August 2025 notice), so the last papers are the right ones to practise. The exams are on <strong>1 to 13 February 2027</strong>: <a href="/notifications/jkssb-health-posts-exam-dates-february-2027">date and shift of each post</a>.</p>
 <h2>Marks by section</h2>
 <ul>
-  <li><strong><a href="/exams/junior-staff-nurse">Junior Staff Nurse</a>:</strong> Fundamentals of Nursing 25, Midwifery 20, Nutrition 5, and 10 each for Anatomy and Physiology, Community Health Nursing I and II, Medical Surgical Nursing I and II, Paediatric Nursing, and Mental Health and Psychiatric Nursing</li>
-  <li><strong><a href="/exams/mphw">FMPHW / MMPHW</a>:</strong> Science, Fundamentals of Nursing I and II, and Community Health Nursing I, II and III, 20 each</li>
+  <li><strong><a href="/exams/junior-staff-nurse">Junior Staff Nurse</a>:</strong> Fundamentals of Nursing 25, Midwifery 20, Nutrition 5, and 10 each for Anatomy and Physiology, Community Health Nursing I and II, Medical Surgical Nursing I and II, Paediatric Nursing, and Mental Health and Psychiatric Nursing. <a href="/practice/jkssb-junior-staff-nurse-2026">2026 paper as a test</a></li>
+  <li><strong><a href="/exams/mphw">FMPHW / MMPHW</a>:</strong> Science, Fundamentals of Nursing I and II, and Community Health Nursing I, II and III, 20 each. <a href="/practice/jkssb-mphw-2026">2026 paper as a test</a></li>
   <li><strong><a href="/exams/junior-lab-technician">Junior Lab Technician</a>:</strong> Basic Laboratory Techniques 42, Body Structure and Function 28, Clinical Duties 23, Technical and Administrative Duties 17, Patient Care 10</li>
-  <li><strong><a href="/exams/junior-ophthalmic-technician">Junior Ophthalmic Technician</a>:</strong> Optics 25, Equipment, Eye Investigations and Surgical Procedures 25, Anatomy and Physiology of the Eye 20, Physics, Chemistry, Pharmacology and Pathology of the Eye 20, Nutrition, Statistics and Community Welfare 20, Human Biology and Diseases 10</li>
-  <li><strong><a href="/exams/junior-theatre-technician">Junior Theatre Technician</a>:</strong> Surgical Instruments and Procedures 50, Surgical Procedures and Monitoring 40, Anatomy and Physiology 20, Anaesthesia 10</li>
-  <li><strong><a href="/exams/health-educator">Health Educator</a>:</strong> General English, General Knowledge and Current Affairs, General Knowledge of J&amp;K, General Science, Mental Ability, and Computer Applications, 20 each</li>
-  <li><strong><a href="/exams/sanitary-inspector">Sanitary Inspector</a>:</strong> Community Medicine 40, then 10 each for Nutrition, Sanitation and Hygiene, and MCH and Family Planning, and 5 each for ten smaller topics</li>
-  <li><strong><a href="/practice/jkssb-paramedical-assistant-2026">Para Medical Assistant</a>:</strong> 15 each for First Aid and Emergency Care, Clinical and Practical Training, Hospital and Patient Care, and Laboratory Techniques; 10 each for Basic Medical Foundation, Pathology and Microbiology, Clinical Biochemistry, Medical Terminology, Radiology Basics, and Communication Skills and Ethics</li>
+  <li><strong><a href="/exams/junior-ophthalmic-technician">Junior Ophthalmic Technician</a>:</strong> Optics 25, Equipment, Eye Investigations and Surgical Procedures 25, Anatomy and Physiology of the Eye 20, Physics, Chemistry, Pharmacology and Pathology of the Eye 20, Nutrition, Statistics and Community Welfare 20, Human Biology and Diseases 10. <a href="/practice/jkssb-junior-ophthalmic-technician-2026">2026 paper as a test</a></li>
+  <li><strong><a href="/exams/junior-theatre-technician">Junior Theatre Technician</a>:</strong> Surgical Instruments and Procedures 50, Surgical Procedures and Monitoring 40, Anatomy and Physiology 20, Anaesthesia 10. <a href="/practice/jkssb-junior-theatre-technician-2026">2026 paper as a test</a></li>
+  <li><strong><a href="/exams/health-educator">Health Educator</a>:</strong> General English, General Knowledge and Current Affairs, General Knowledge of J&amp;K, General Science, Mental Ability, and Computer Applications, 20 each. <a href="/practice/jkssb-health-educator-2026">2026 paper as a test</a></li>
+  <li><strong><a href="/exams/sanitary-inspector">Sanitary Inspector</a>:</strong> Community Medicine 40, then 10 each for Nutrition, Sanitation and Hygiene, and MCH and Family Planning, and 5 each for ten smaller topics. <a href="/practice/jkssb-sanitary-inspector-2026">2026 paper as a test</a></li>
+  <li><strong>Para Medical Assistant:</strong> 15 each for First Aid and Emergency Care, Clinical and Practical Training, Hospital and Patient Care, and Laboratory Techniques; 10 each for Basic Medical Foundation, Pathology and Microbiology, Clinical Biochemistry, Medical Terminology, Radiology Basics, and Communication Skills and Ethics. <a href="/practice/jkssb-paramedical-assistant-2026">2026 paper as a test</a></li>
 </ul>
 <h2>Junior Laboratory Assistant (Higher Education, 48 posts)</h2>
+<p>This syllabus is new. <a href="/exams/junior-laboratory-assistant">Marks for every topic, posts and eligibility</a>.</p>
 <ul>
   <li><strong>General Laboratory Knowledge (30):</strong> lab safety, apparatus and glassware, solutions and reagents, measurement, instruments, cleaning and waste disposal, records and stock registers</li>
   <li><strong>Chemistry and Chemical Laboratory Techniques (40):</strong> basic chemistry, solutions and concentration, acids, bases and pH, titration, qualitative and quantitative analysis, separation techniques, lab instruments, organic and inorganic chemistry, chemical storage</li>

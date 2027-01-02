@@ -5,7 +5,7 @@ import { useEffect, useMemo, useState } from "react";
 import { OptionContent, QuestionBody } from "./QuestionText";
 import { clock, elapsed, type Run } from "../run";
 import { LETTERS, accepted, type Paper, paperName } from "../types";
-import { type CutoffList, fmtMarks, scorePaper } from "../score";
+import { type CalledMarks, type CutoffList, fmtMarks, scorePaper } from "../score";
 import { advice, readHistory, strongAndWeak, topicStats, type PastAttempt } from "../report";
 
 /** Right, wrong and blank as one thin bar. */
@@ -52,7 +52,7 @@ export function Analysing({ questions, cutoffs, onDone }: { questions: number; c
 /** Another paper for the same exam. */
 export type MorePaper = { slug: string; title: string; sub: string };
 
-export function Report({ paper, run, lists, more, onRestart }: { paper: Paper; run: Run; lists: CutoffList[]; more: MorePaper[]; onRestart: () => void }) {
+export function Report({ paper, run, lists, called, more, onRestart }: { paper: Paper; run: Run; lists: CutoffList[]; called: CalledMarks | null; more: MorePaper[]; onRestart: () => void }) {
   const s = useMemo(() => scorePaper(paper, run.answers), [paper, run.answers]);
   const [list, setList] = useState(0);
   const [filter, setFilter] = useState<"wrong" | "skipped" | "all">("wrong");
@@ -197,6 +197,42 @@ export function Report({ paper, run, lists, more, onRestart }: { paper: Paper; r
           </div>
           <p className="mt-2 text-[12.5px] leading-5 text-[hsl(var(--muted))]">
             Lowest marks selected in each category ({cl.source}).{cl.note ? ` ${cl.note}` : ""} This year&apos;s cut-off will differ with the number of posts.
+          </p>
+        </section>
+      )}
+
+      {!cl && called && called.rows.length > 0 && s.correct + s.wrong > 0 && (
+        <section className="mt-8" aria-labelledby="vs-called">
+          <h2 id="vs-called" className="text-[21px]">
+            Against the marks called last time
+          </h2>
+          <div className="surface-card mt-3 overflow-hidden">
+            <table className="w-full text-[14px]">
+              <thead>
+                <tr className="border-b text-left text-[12px] text-[hsl(var(--muted))]">
+                  <th className="px-3 py-2 font-medium">Category</th>
+                  <th className="px-3 py-2 text-right font-medium">Lowest called</th>
+                  <th className="px-3 py-2 text-right font-medium">You</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y">
+                {called.rows.map((r) => {
+                  const gap = s.total - r.lowest;
+                  return (
+                    <tr key={r.category}>
+                      <td className="px-3 py-2 font-medium">{r.category === "OM" ? "OM (open merit)" : r.category}</td>
+                      <td className="px-3 py-2 text-right font-mono-num">{fmtMarks(r.lowest)}</td>
+                      <td className={`px-3 py-2 text-right font-mono-num font-semibold ${gap >= 0 ? "text-emerald-700 dark:text-emerald-400" : "text-[hsl(var(--muted))]"}`}>
+                        {gap >= 0 ? `+${fmtMarks(gap)}` : `−${fmtMarks(-gap)}`}
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-2 text-[12.5px] leading-5 text-[hsl(var(--muted))]">
+            Lowest marks JKSSB called for document verification in this exam, about three people for each post. The final cut-off will be higher.
           </p>
         </section>
       )}

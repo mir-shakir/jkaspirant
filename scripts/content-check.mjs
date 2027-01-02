@@ -113,6 +113,9 @@ for (const n of contentNotifications) {
   if (n.category === "notification" && /recruitment|posts/i.test(n.title)) for (const p of loosePapers) {
     if (new RegExp(`\\b${p.post}\\b`).test(n.title) && !n.body.includes(`/practice/${p.slug}`)) say("WARN", at, `names ${p.post}, and we have that paper as a test: link /practice/${p.slug} in the body`);
   }
+  // An update about many posts offers two papers of the whole advertisement unless it links each post's own (2 January 2027: a pharmacist test on a syllabus without pharmacists).
+  const papersNamed = [...new Set([...n.body.matchAll(/href="\/exams\/([^"#/]+)"/g)].map((m) => m[1]))].filter((s) => new RegExp(`forExams: \\["${s}"`).test(papersSrc));
+  if (liveExams[n.exam?.slug]?.parts && papersNamed.length >= 3 && !n.body.includes('href="/practice/')) say("WARN", at, `names ${papersNamed.length} posts whose papers we have as tests: link each one's /practice page beside its name`);
   if (n.category === "admit_card") {
     const href = `/notifications/${n.slug}`;
     if (!calendarEvents.some((e) => e.kind === "admit_card" && e.href === href)) say("ERROR", at, `no admit_card event in src/content/calendar.ts opens this update (href: "${href}")`);
@@ -183,6 +186,12 @@ for (const f of facts) {
   const year = exam.match(/20\d\d/)?.[0];
   if (live?.awaited && year && f.seoTitle && !f.seoTitle.includes(year) && !f.seoTitle.includes(`-${year.slice(2)}`)) say("WARN", at, `title doesn't have the exam year ${year}: "${f.seoTitle}"`);
   if (f.seoTitle && f.seoTitle.length > 95) say("WARN", at, `title is ${f.seoTitle.length} characters`);
+  // 2 January 2027: seven pages still said "Expected syllabus" above the official one.
+  if (f.expectedSyllabus && f.docs.some((d) => /official syllabus/i.test(d.label))) say("TODO", at, "the official syllabus is out, but the page still shows it as expected: fill `syllabus` and `pattern`, set `expectedSyllabus` to null");
+  if (f.pattern && f.syllabus) for (const [n, m] of f.pattern.sections) {
+    const s = f.syllabus.sections.find((x) => x.name === n);
+    if (s && f.pattern.sectionUnit === "marks" && s.marks !== m) say("ERROR", at, `${n}: ${m} marks in the pattern, ${s.marks} in the syllabus`);
+  }
   if (!f.syllabus && !f.expectedSyllabus && !f.pattern && live?.awaited && !live.parts) say("TODO", at, "has no syllabus or pattern: add JKSSB's, or the closest earlier one as expectedSyllabus");
 }
 

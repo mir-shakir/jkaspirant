@@ -17,6 +17,8 @@ import { examStatus, liveExams } from "@/config/exams";
 import { formWindows } from "@/lib/calendar-wall";
 import { listLabel } from "@/components/rank/meritListOptions";
 import { applyLine, AtAGlance, ExamFactsView } from "@/components/exam/ExamFactsView";
+import { TopicCounts } from "@/components/exam/TopicCounts";
+import { mainTopics, ownPaper, topicCounts } from "@/practice/topics";
 import { WomenCutoffs } from "@/components/exam/WomenCutoffs";
 
 export const revalidate = 1800; // "Today", "Tomorrow" and the next event move on by themselves
@@ -92,6 +94,10 @@ export default async function ExamOverviewPage({ params }: PageProps) {
     .sort((a, b) => Number(b.forExams[0] === exam.slug) - Number(a.forExams[0] === exam.slug));
   // Before the exam the papers sit near the top; once it is over they move to "Prepare".
   const examAhead = !!liveExams[exam.slug]?.awaited || upcomingEvents().some((e) => e.kind === "exam" && e.examSlug && covered.includes(e.examSlug));
+  // What the post's own last paper asked, by topic: the syllabus gives marks by section, not where to begin.
+  const asked = facts?.syllabus ? ownPaper(practice, exam.slug) : null;
+  const askedCounts = asked ? topicCounts(asked) : [];
+  const askedMain = mainTopics(askedCounts);
   const nextEvent = nextEventForExam(exam.slug);
   // Forms open or coming: "Can I apply?" leads, and the last exam's result moves below the practice papers.
   const canApply = !!facts?.needs && formWindows().some((w) => w.examSlug === exam.slug);
@@ -160,10 +166,11 @@ export default async function ExamOverviewPage({ params }: PageProps) {
         </Link>
       ))}
 
-      {(canApply || (rankTool && !rankTool.closedOn) || facts?.pastCutoffs || result || expectedSyllabus) && (
+      {(canApply || (rankTool && !rankTool.closedOn) || facts?.pastCutoffs || result || expectedSyllabus || (facts?.syllabus && examAhead)) && (
         <GroupList className="mt-3">
           {canApply && <Row href="#eligibility" title="Can I apply?" sub={applyLine(facts!)} />}
           {facts?.syllabus && examAhead && <Row href="#syllabus" title="Syllabus, topic by topic" sub={facts.syllabus.sections[0].name.startsWith("Technical") ? "With the 40-mark technical part" : "Every section with its marks"} />}
+          {asked && askedMain && examAhead && <Row href="#asked" title="What to study first" sub={`The ${askedMain.k} topics that made up ${askedMain.sum} of the ${askedMain.all} questions in ${asked.year}`} />}
           {expectedSyllabus && <Row href="#expected-syllabus" title="Expected syllabus" sub={`${expectedSyllabus.paper} · topic by topic`} />}
           {!canApply && resultRows}
           {stage === "key" && rankTool?.answerKeyUrl && (
@@ -280,7 +287,27 @@ export default async function ExamOverviewPage({ params }: PageProps) {
         </Section>
       )}
 
-      {facts && <ExamFactsView facts={facts} />}
+      {facts && (
+        <ExamFactsView
+          facts={facts}
+          afterSyllabus={
+            asked && (
+              <Section title={`What the ${asked.year} paper asked`} id="asked">
+                <p className="mb-2 text-[14.5px] leading-6">
+                  {askedMain
+                    ? `Start with the first ${askedMain.k}: they were ${askedMain.sum} of the ${askedMain.all} questions in ${new Date(asked.heldOn).toLocaleDateString("en-IN", { month: "long", year: "numeric" })}. The next paper can be different, so don't skip the rest.`
+                    : `The ${askedCounts.reduce((s, t) => s + t.n, 0)} questions were spread over ${askedCounts.length} topics, so give every section its time.`}
+                </p>
+                <TopicCounts counts={askedCounts} />
+                <p className="mt-2 text-[13px] text-[hsl(var(--muted))]">Questions per topic, counted by us in JKSSB&apos;s paper.</p>
+                <GroupList className="mt-3">
+                  <Row href={`/practice/${asked.slug}`} title={`Practise the ${paperLabel(asked)}`} sub="Timed test with answers and a report by topic" />
+                </GroupList>
+              </Section>
+            )
+          }
+        />
+      )}
       <WomenCutoffs facts={facts} />
 
     </div>

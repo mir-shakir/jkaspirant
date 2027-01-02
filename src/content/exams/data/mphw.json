@@ -3,7 +3,7 @@
  "title": "Female & Male Multi-Purpose Health Worker (FMPHW, MMPHW)",
  "board": "JKSSB",
  "seoTitle": "JKSSB MPHW 2027: FMPHW & MMPHW Syllabus, Question Paper, Exam Date",
- "seoDescription": "JKSSB Female and Male Multi-Purpose Health Worker: 65 posts (Advt 08 of 2026). Exam on 2 February 2027. Syllabus of the last exam, the 2026 question paper with answers, posts and eligibility.",
+ "seoDescription": "JKSSB Female and Male Multi-Purpose Health Worker: 65 posts (Advt 08 of 2026). Exam on 2 February 2027. Official syllabus, the 2026 question paper with answers, posts and eligibility.",
  "advert": {
   "no": "08 of 2026",
   "date": "4 Aug 2026",
@@ -137,77 +137,185 @@
   ]
  ],
  "status": null,
- "pattern": null,
- "negativeText": "One-fourth of the marks of the question for each wrong answer",
- "syllabusNote": "120 questions, 120 marks, 2 hours, on an OMR sheet. JKSSB published the official syllabus on 1 January 2027.",
- "syllabus": null,
- "expectedSyllabus": {
-  "intro": "JKSSB published the official syllabus for this post on 1 January 2027. It is the same as the one for the last exam, held on 11 October 2026: same sections, same marks, same topics, listed here.",
-  "source": "JKSSB syllabus for Advertisement 07 of 2025, 30 August 2025",
-  "pdf": "https://jkssb.nic.in/Pdf/Syllabi_07OF2025_30082025.pdf",
-  "pdfLabel": "Syllabus notice, August 2025 (PDF)",
-  "paper": "120 marks · 2 hours",
+ "pattern": {
+  "questions": 120,
+  "marksEach": 1,
+  "total": 120,
+  "negative": 0.25,
+  "durationMin": 120,
+  "sections": [
+   [
+    "Science",
+    20
+   ],
+   [
+    "Fundamentals of Nursing I",
+    20
+   ],
+   [
+    "Fundamentals of Nursing II",
+    20
+   ],
+   [
+    "Community Health Nursing I",
+    20
+   ],
+   [
+    "Community Health Nursing II",
+    20
+   ],
+   [
+    "Community Health Nursing III",
+    20
+   ]
+  ],
+  "sectionUnit": "marks"
+ },
+ "negativeText": null,
+ "syllabusNote": null,
+ "syllabus": {
+  "source": "https://jkssb.nic.in/Pdf/SYLLABUS_08OF2026_01012027.pdf",
+  "pages": "36 to 41",
+  "intro": "JKSSB's official syllabus of 1 January 2027. It is the same as for the last exam (11 October 2026), so the 2026 paper is the right one to practise.",
   "sections": [
    {
     "name": "Science",
+    "questions": 20,
     "marks": 20,
     "topics": [
-     "Anatomy and physiology",
-     "Microbiology",
-     "Psychology",
-     "Sociology",
-     "Hygiene",
-     "Nutrition"
+     [
+      "Anatomy",
+      "skeleton, bones and joints; muscles; structure of the heart; respiratory system; reproductive system and embryology"
+     ],
+     [
+      "Physiology",
+      "cells, tissues and skin; muscles; nervous system; special senses; blood, blood groups and circulation; digestive and excretory systems; endocrine glands; human reproduction"
+     ],
+     [
+      "Microbiology",
+      "kinds of micro-organisms, useful ones, sources and modes of infection, disease-causing organisms, collecting specimens"
+     ],
+     [
+      "Psychology",
+      "life stages, emotions, defence mechanisms, social behaviour, learning and motivation"
+     ],
+     [
+      "Sociology",
+      "groups, social processes and control, marriage and family, rural and urban community"
+     ],
+     [
+      "Hygiene",
+      "physical and mental hygiene at each age, periodic health examination, health in the home"
+     ],
+     [
+      "Nutrition",
+      "food groups and nutrients, food values, balanced and modified diets, cooking and preserving food, food hygiene, malnutrition and deficiency diseases"
+     ]
     ]
    },
    {
     "name": "Fundamentals of Nursing I",
+    "questions": 20,
     "marks": 20,
     "topics": [
-     "Introduction to nursing and nursing procedures",
-     "Nursing techniques",
-     "First aid and emergency nursing"
+     [
+      "Introduction to nursing and nursing procedures",
+      "organizing care by the patient's need, supplies and equipment, records and reports, clean and healthy surroundings, waste disposal"
+     ],
+     [
+      "Nursing techniques",
+      "hygiene and comfort: care of skin, hair, hands, eyes and mouth, nutrition, elimination, exercise"
+     ],
+     [
+      null,
+      "First aid and emergency nursing"
+     ]
     ]
    },
    {
     "name": "Fundamentals of Nursing II",
+    "questions": 20,
     "marks": 20,
     "topics": [
-     "Child health",
-     "Maternal health",
-     "Family and community health"
+     [
+      null,
+      "Child health"
+     ],
+     [
+      "Maternal health",
+      "maternal health factors, social and economic factors"
+     ],
+     [
+      "Family and community health",
+      "the family as a unit of health services, preventing communicable diseases, home visits, environmental health and sanitation, school health services"
+     ]
     ]
    },
    {
     "name": "Community Health Nursing I",
+    "questions": 20,
     "marks": 20,
     "topics": [
-     "Domiciliary midwifery",
-     "Midwifery and maternity nursing",
-     "Family planning and family welfare"
+     [
+      "Domiciliary midwifery",
+      "contacting antenatal mothers, home delivery, postnatal care, records"
+     ],
+     [
+      "Midwifery and maternity nursing",
+      "reproductive system, growth of the foetus, pregnancy, labour, normal puerperium, complications of pregnancy and labour, obstetric operations, drugs used in obstetrics"
+     ],
+     [
+      "Family planning and family welfare",
+      "national family welfare programme, organizing the work, family planning methods"
+     ]
     ]
    },
    {
     "name": "Community Health Nursing II",
+    "questions": 20,
     "marks": 20,
     "topics": [
-     "Nutrition education",
-     "Health education",
-     "Communication skills and audio-visual aids"
+     [
+      "Nutrition education",
+      "mother and child nutrition, methods and media"
+     ],
+     [
+      "Health education",
+      "the teaching and learning process, approaches, planning activities, community resources"
+     ],
+     [
+      "Communication skills and audio-visual aids",
+      "communication for health work; choosing, preparing and using aids"
+     ]
     ]
    },
    {
     "name": "Community Health Nursing III",
+    "questions": 20,
     "marks": 20,
     "topics": [
-     "Basic medicine and pharmacology",
-     "Health problems and plans",
-     "Communicable diseases",
-     "Mental diseases"
+     [
+      null,
+      "Basic medicine and pharmacology"
+     ],
+     [
+      "Health problems and plans",
+      "health problems, structure of health services, health planning and programmes"
+     ],
+     [
+      "Communicable diseases",
+      "immunity and immunization, care of infected patients; malaria, filaria, dengue, typhoid, cholera, hepatitis, gastroenteritis, dysentery, smallpox, chickenpox, mumps, measles, diphtheria, trachoma, conjunctivitis, worm infections, amoebiasis, rabies, tuberculosis, whooping cough"
+     ],
+     [
+      "Mental diseases",
+      "prevention and early detection of mental illness, family, school and primary health centre services"
+     ]
     ]
    }
-  ]
+  ],
+  "note": null
  },
+ "expectedSyllabus": null,
  "selection": [
   "Written test (OMR), objective type, in English. Selection is on written marks only",
   "Document verification"
@@ -269,7 +377,7 @@
    "url": "https://jkssb.nic.in/Pdf/Advertisement_08OF2026_04082026.pdf"
   },
   {
-   "label": "Official syllabus, January 2027 (PDF)",
+   "label": "Official syllabus, January 2027 (PDF, pages 36 to 41)",
    "url": "https://jkssb.nic.in/Pdf/SYLLABUS_08OF2026_01012027.pdf"
   },
   {
@@ -282,5 +390,5 @@
   }
  ],
  "notes": [],
- "checked": "2027-01-01"
+ "checked": "2027-01-02"
 }

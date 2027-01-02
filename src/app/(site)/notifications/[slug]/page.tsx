@@ -101,6 +101,8 @@ export default async function NotificationDetailPage({ params }: PageProps) {
   // Before the exam, point to its previous paper as a timed test.
   const examAhead = upcomingEvents().some((e) => e.kind === "exam" && e.examSlug && covered.includes(e.examSlug));
   const practice = examAhead ? practicePapers.filter((pp) => pp.forExams.some((s) => covered.includes(s))).slice(0, 2) : [];
+  // An update about many posts that links each post's own paper: two papers picked from the whole advertisement would be the wrong ones for most readers.
+  const linksOwnPapers = covered.length > 1 && /href="\/practice\//.test(notification.body ?? "");
   // An admit card update whose card is not on JKSSB yet: say so, and give a practice test meanwhile.
   // The hourly sync adds `action` (the download button) once the card is up, which ends this.
   const cardEvent = calendarEvents.find((e) => e.kind === "admit_card" && e.href === `/notifications/${notification.slug}`);
@@ -206,7 +208,7 @@ export default async function NotificationDetailPage({ params }: PageProps) {
       )}
 
       <GroupList className="mt-8">
-        {practice.map((pp) => (
+        {(linksOwnPapers ? [] : practice).map((pp) => (
           <Row key={pp.slug} href={`/practice/${pp.slug}`} title={`${pp.mock ? paperLabel(pp) : `Practise the ${paperLabel(pp)}`}`} sub="Before the exam: timed test with answers and your score" />
         ))}
         {notification.exam && (

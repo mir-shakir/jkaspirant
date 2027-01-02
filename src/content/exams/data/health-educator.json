@@ -3,7 +3,7 @@
  "title": "Health Educator",
  "board": "JKSSB",
  "seoTitle": "JKSSB Health Educator 2027: Syllabus, Question Paper & Exam Date",
- "seoDescription": "JKSSB Health Educator: 15 posts (Advt 08 of 2026). Exam on 4 February 2027. Syllabus of the last exam with marks for each section, the 2026 question paper with answers, posts by category and eligibility.",
+ "seoDescription": "JKSSB Health Educator: 15 posts (Advt 08 of 2026). Exam on 4 February 2027. Official syllabus with marks for each section, the 2026 question paper with answers, posts by category and eligibility.",
  "advert": {
   "no": "08 of 2026",
   "date": "4 Aug 2026",
@@ -79,113 +79,117 @@
   ]
  ],
  "status": null,
- "pattern": null,
- "negativeText": "One-fourth of the marks of the question for each wrong answer",
- "syllabusNote": "120 questions, 120 marks, 2 hours, on an OMR sheet. JKSSB published the official syllabus on 1 January 2027.",
- "syllabus": null,
- "expectedSyllabus": {
-  "intro": "JKSSB published the official syllabus for this post on 1 January 2027. It is the same as the one for the last exam, held on 1 November 2026: same sections, same marks, same topics, listed here.",
-  "source": "JKSSB syllabus for Advertisement 07 of 2025, 30 August 2025",
-  "pdf": "https://jkssb.nic.in/Pdf/Syllabi_07OF2025_30082025.pdf",
-  "pdfLabel": "Syllabus notice, August 2025 (PDF)",
-  "paper": "120 marks · 2 hours",
+ "pattern": {
+  "questions": 120,
+  "marksEach": 1,
+  "total": 120,
+  "negative": 0.25,
+  "durationMin": 120,
+  "sections": [
+   [
+    "General English",
+    20
+   ],
+   [
+    "General Knowledge and Current Affairs",
+    20
+   ],
+   [
+    "General Knowledge of J&K",
+    20
+   ],
+   [
+    "General Science",
+    20
+   ],
+   [
+    "Mental Ability",
+    20
+   ],
+   [
+    "Computer Applications",
+    20
+   ]
+  ],
+  "sectionUnit": "marks"
+ },
+ "negativeText": null,
+ "syllabusNote": null,
+ "syllabus": {
+  "source": "https://jkssb.nic.in/Pdf/SYLLABUS_08OF2026_01012027.pdf",
+  "pages": "3 to 5",
+  "intro": "JKSSB's official syllabus of 1 January 2027. It is the same as for the last exam (1 November 2026), so the 2026 paper is the right one to practise.",
   "sections": [
    {
     "name": "General English",
+    "questions": 20,
     "marks": 20,
     "topics": [
-     "Tenses",
-     "Rearranging jumbled sentences",
-     "Narration",
-     "Modals",
-     "Articles",
-     "Comprehension with blanks (phrases, pronouns, homonyms)",
-     "Clauses",
-     "Synonyms and antonyms",
-     "Pairs of words",
-     "Idioms and phrases",
-     "Prepositions",
-     "Active and passive voice"
+     [
+      null,
+      "Tenses; Rearranging jumbled sentences; Narration; Modals; Articles; Comprehension with blanks (phrases, pronouns, homonyms); Clauses; Synonyms and antonyms; Pairs of words; Idioms and phrases; Prepositions; Active and passive voice."
+     ]
     ]
    },
    {
     "name": "General Knowledge and Current Affairs",
+    "questions": 20,
     "marks": 20,
     "topics": [
-     "Indian history and the freedom struggle",
-     "Firsts in the world and in India",
-     "Popular personalities",
-     "Newspapers of India",
-     "Languages and culture",
-     "International and regional organisations",
-     "Sustainable Development Goals",
-     "Communicable diseases; COVID-19 guidelines",
-     "Awards and sports",
-     "Climate, crops, rivers and lakes of India",
-     "Political and physical divisions",
-     "Economy: agriculture, industry, trade, inflation, RBI, taxes",
-     "Atomic research and power plants",
-     "Current events"
+     [
+      null,
+      "Indian history and the freedom struggle; Firsts in the world and in India; Popular personalities; Newspapers of India; Languages and culture; International and regional organisations; Sustainable Development Goals; Communicable diseases, COVID-19 guidelines; Awards and sports; Climate, crops, rivers and lakes of India; Political and physical divisions; Economy: agriculture, industry, trade, inflation, RBI, taxes; Atomic research and power plants; Current events."
+     ]
     ]
    },
    {
     "name": "General Knowledge of J&K",
+    "questions": 20,
     "marks": 20,
     "topics": [
-     "Personalities",
-     "Weather, climate, crops and transport",
-     "History, economy and culture",
-     "Flora and fauna",
-     "Rivers and lakes",
-     "Tourist destinations",
-     "J&K Panchayati Raj Act 1989; 73rd and 74th Amendments",
-     "J&K Reorganisation Act 2019"
+     [
+      null,
+      "Personalities; Weather, climate, crops and transport; History, economy and culture; Flora and fauna; Rivers and lakes; Tourist destinations; J&K Panchayati Raj Act 1989, 73rd and 74th Amendments; J&K Reorganisation Act 2019."
+     ]
     ]
    },
    {
     "name": "General Science",
+    "questions": 20,
     "marks": 20,
     "topics": [
-     "Conventional and non-conventional energy",
-     "Mechanics and Newton's laws",
-     "Voltage, current, resistance, power",
-     "Waves, light and sound",
-     "Structure of the atom",
-     "Solids, liquids and gases",
-     "Life processes in plants and nutrition",
-     "Vitamins and deficiency diseases",
-     "Pollution, ecosystem, ozone layer, greenhouse effect",
-     "Importance of water"
+     [
+      null,
+      "Conventional and non-conventional energy; Mechanics and Newton's laws; Voltage, current, resistance, power; Waves, light and sound; Structure of the atom; Solids, liquids and gases; Life processes in plants and nutrition; Vitamins and deficiency diseases; Pollution, ecosystem, ozone layer, greenhouse effect; Importance of water."
+     ]
     ]
    },
    {
     "name": "Mental Ability",
+    "questions": 20,
     "marks": 20,
     "topics": [
-     "Number and letter series",
-     "Coding-decoding",
-     "Direction sense",
-     "Blood relations",
-     "Mathematical reasoning",
-     "Speed, distance and time",
-     "Statements and conclusions",
-     "Logical and mental reasoning"
+     [
+      null,
+      "Number and letter series; Coding-decoding; Direction sense; Blood relations; Mathematical reasoning; Speed, distance and time; Statements and conclusions; Logical and mental reasoning."
+     ]
     ]
    },
    {
     "name": "Computer Applications",
+    "questions": 20,
     "marks": 20,
     "topics": [
-     "Fundamentals",
-     "Hardware and software",
-     "Input and output devices",
-     "Operating system",
-     "MS Word, Excel, Access and PowerPoint",
-     "Email and internet"
+     [
+      null,
+      "Fundamentals; Hardware and software; Input and output devices; Operating system; MS Word, Excel, Access and PowerPoint; Email and internet."
+     ]
     ]
    }
-  ]
+  ],
+  "note": null
  },
+ "expectedSyllabus": null,
  "selection": [
   "Written test (OMR), objective type, in English. Selection is on written marks only",
   "Document verification"
@@ -247,7 +251,7 @@
    "url": "https://jkssb.nic.in/Pdf/Advertisement_08OF2026_04082026.pdf"
   },
   {
-   "label": "Official syllabus, January 2027 (PDF)",
+   "label": "Official syllabus, January 2027 (PDF, pages 3 to 5)",
    "url": "https://jkssb.nic.in/Pdf/SYLLABUS_08OF2026_01012027.pdf"
   },
   {
@@ -260,5 +264,5 @@
   }
  ],
  "notes": [],
- "checked": "2027-01-01"
+ "checked": "2027-01-02"
 }

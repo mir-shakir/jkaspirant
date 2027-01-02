@@ -57,6 +57,17 @@ export function advice({ paper, s, stats, lists, tookMs, timeUp }: { paper: Pape
     });
   }
 
+  // One section for the whole paper (most health papers): the topic with the most marks to gain.
+  if (sections.length === 1) {
+    const gain = (t: TopicStat) => t.of - t.right;
+    const [first, ...rest] = stats.filter((t) => t.of >= MIN_TOPIC && gain(t) > 0).sort((a, b) => gain(b) - gain(a) || share(a) - share(b));
+    if (first)
+      out.push({
+        title: `Start with ${first.topic}`,
+        text: `You got ${first.right} of ${first.of} right, so the most marks to gain are here.${rest.length ? ` Then ${rest.slice(0, 2).map((t) => t.topic).join(" and ")}.` : ""}`,
+      });
+  }
+
   // Wrong answers: what they cost, and whether guessing pays under this marking.
   const lost = s.wrong * paper.negative;
   const acc = s.correct / attempted;

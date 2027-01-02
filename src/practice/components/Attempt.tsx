@@ -6,7 +6,7 @@ import { track } from "@/lib/analytics";
 import { OptionContent, QuestionBody } from "./QuestionText";
 import { LETTERS, fmtDuration, type Paper, paperName } from "../types";
 import { clock, elapsed, loadRun, pause, resumeAt, saveRun, type Run } from "../run";
-import { type CutoffList, scorePaper } from "../score";
+import { type CalledMarks, type CutoffList, scorePaper } from "../score";
 import { addToHistory } from "../report";
 import { Analysing, Report, type MorePaper } from "./Report";
 
@@ -16,7 +16,7 @@ import { Analysing, Report, type MorePaper } from "./Report";
 
 const toTop = () => window.scrollTo({ top: 0, behavior: "instant" });
 
-export function Attempt({ paper, lists, more }: { paper: Paper; lists: CutoffList[]; more: MorePaper[] }) {
+export function Attempt({ paper, lists, called, more }: { paper: Paper; lists: CutoffList[]; called: CalledMarks | null; more: MorePaper[] }) {
   const [run, setRun] = useState<Run | null>(null);
   const [ready, setReady] = useState(false);
   const [now, setNow] = useState(() => Date.now());
@@ -148,7 +148,7 @@ export function Attempt({ paper, lists, more }: { paper: Paper; lists: CutoffLis
   }
 
   if (run.submittedAt && analysing) return <Analysing questions={paper.questions.length} cutoffs={lists.length > 0} onDone={() => setAnalysing(false)} />;
-  if (run.submittedAt) return <Report paper={paper} run={run} lists={lists} more={more} onRestart={() => update(null)} />;
+  if (run.submittedAt) return <Report paper={paper} run={run} lists={lists} called={called} more={more} onRestart={() => update(null)} />;
 
   const blank = paper.questions.length - Object.keys(run.answers).length;
   /** Ask before handing in. Shown at the top of the page, so go there. */

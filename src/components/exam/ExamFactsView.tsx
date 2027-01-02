@@ -116,7 +116,8 @@ export function AtAGlance({ facts }: { facts: ExamFacts }) {
   );
 }
 
-export function ExamFactsView({ facts }: { facts: ExamFacts }) {
+/** `afterSyllabus`: what the last paper asked, from the exam page (this file must not import the papers). */
+export function ExamFactsView({ facts, afterSyllabus }: { facts: ExamFacts; afterSyllabus?: React.ReactNode }) {
   const p = facts.pattern;
   const rules = applyRules(facts);
   const sectionTotal = p ? p.sections.reduce((s, [, n]) => s + n, 0) : 0;
@@ -243,7 +244,7 @@ export function ExamFactsView({ facts }: { facts: ExamFacts }) {
 
       {facts.syllabus && (
         <Section title="Syllabus" id="syllabus">
-          <p className="mb-2 text-[14px] text-[hsl(var(--muted))]">Topics for each section, from the official syllabus notice. Tap a section to open it.</p>
+          <p className="mb-2 text-[14px] text-[hsl(var(--muted))]">{facts.syllabus.intro ?? "Topics for each section, from the official syllabus notice."} Tap a section to open it.</p>
           <div className="border-y">
             {facts.syllabus.sections.map((s) => (
               <details key={s.name} className="group border-b last:border-b-0">
@@ -268,8 +269,15 @@ export function ExamFactsView({ facts }: { facts: ExamFacts }) {
             ))}
           </div>
           {facts.syllabus.note && <p className="mt-2 text-[13px] text-[hsl(var(--muted))]">{facts.syllabus.note}</p>}
+          {facts.syllabus.pages && (
+            <GroupList className="mt-3">
+              <Row href={facts.syllabus.source} external title="Official syllabus (PDF)" sub={`This post is on pages ${facts.syllabus.pages}`} />
+            </GroupList>
+          )}
         </Section>
       )}
+
+      {afterSyllabus}
 
       {(facts.selection?.length || facts.physical || facts.extras.length > 0 || facts.weightage) && (
         <Section title="How selection works" id="selection">

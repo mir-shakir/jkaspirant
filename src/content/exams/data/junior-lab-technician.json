@@ -3,7 +3,7 @@
  "title": "Junior Lab Technician",
  "board": "JKSSB",
  "seoTitle": "JKSSB Junior Lab Technician 2027: Syllabus, 40 Posts & Exam Date",
- "seoDescription": "JKSSB Junior Lab Technician: 40 posts (Advt 08 of 2026). Exam on 10 February 2027. Syllabus of the last exam with marks for each section, posts by category and eligibility.",
+ "seoDescription": "JKSSB Junior Lab Technician: 40 posts (Advt 08 of 2026). Exam on 10 February 2027. Official syllabus with marks for each section, posts by category and eligibility.",
  "advert": {
   "no": "08 of 2026",
   "date": "4 Aug 2026",
@@ -120,70 +120,102 @@
   ]
  ],
  "status": null,
- "pattern": null,
- "negativeText": "One-fourth of the marks of the question for each wrong answer",
- "syllabusNote": "120 questions, 120 marks, 2 hours, on an OMR sheet. JKSSB published the official syllabus on 1 January 2027.",
- "syllabus": null,
- "expectedSyllabus": {
-  "intro": "JKSSB published the official syllabus for this post on 1 January 2027. It is the same as the one for the last exam, held on 14 October 2026: same sections, same marks, same topics, listed here.",
-  "source": "JKSSB syllabus for Advertisement 07 of 2025, 30 August 2025",
-  "pdf": "https://jkssb.nic.in/Pdf/Syllabi_07OF2025_30082025.pdf",
-  "pdfLabel": "Syllabus notice, August 2025 (PDF)",
-  "paper": "120 marks · 2 hours",
+ "pattern": {
+  "questions": 120,
+  "marksEach": 1,
+  "total": 120,
+  "negative": 0.25,
+  "durationMin": 120,
+  "sections": [
+   [
+    "Body Structure and Function",
+    28
+   ],
+   [
+    "Basic Laboratory Techniques",
+    42
+   ],
+   [
+    "Patient Care and Health Assistance",
+    10
+   ],
+   [
+    "Clinical Duties",
+    23
+   ],
+   [
+    "Technical and Administrative Duties",
+    17
+   ]
+  ],
+  "sectionUnit": "marks"
+ },
+ "negativeText": null,
+ "syllabusNote": null,
+ "syllabus": {
+  "source": "https://jkssb.nic.in/Pdf/SYLLABUS_08OF2026_01012027.pdf",
+  "pages": "28 to 31",
+  "intro": "JKSSB's official syllabus of 1 January 2027. It is the same as for the last exam (14 October 2026): same sections, same marks, same topics.",
   "sections": [
    {
     "name": "Body Structure and Function",
+    "questions": 28,
     "marks": 28,
     "topics": [
-     "Anatomical terms, tissues and body systems",
-     "Blood and blood groups",
-     "Physiology of the body systems",
-     "Cerebrospinal fluid"
+     [
+      null,
+      "Anatomical terms, tissues and body systems; Blood and blood groups; Physiology of the body systems; Cerebrospinal fluid."
+     ]
     ]
    },
    {
     "name": "Basic Laboratory Techniques",
+    "questions": 42,
     "marks": 42,
     "topics": [
-     "Laboratory management and ethics",
-     "Cytology and microbiology",
-     "Histopathology",
-     "Blood banking",
-     "Clinical pathology",
-     "Blood and urine examination"
+     [
+      null,
+      "Laboratory management and ethics; Cytology and microbiology; Histopathology; Blood banking; Clinical pathology; Blood and urine examination."
+     ]
     ]
    },
    {
     "name": "Patient Care and Health Assistance",
+    "questions": 10,
     "marks": 10,
     "topics": [
-     "Public health and hygiene",
-     "Home nursing and health education",
-     "Community pharmacy"
+     [
+      null,
+      "Public health and hygiene; Home nursing and health education; Community pharmacy."
+     ]
     ]
    },
    {
     "name": "Clinical Duties",
+    "questions": 23,
     "marks": 23,
     "topics": [
-     "Sterilization and disinfection",
-     "Examination and surgical procedures",
-     "First aid",
-     "Pharmacotherapeutics"
+     [
+      null,
+      "Sterilization and disinfection; Examination and surgical procedures; First aid; Pharmacotherapeutics."
+     ]
     ]
    },
    {
     "name": "Technical and Administrative Duties",
+    "questions": 17,
     "marks": 17,
     "topics": [
-     "Surgical instruments and trays",
-     "Protection of the patient in surgery",
-     "Safety in the operation theatre",
-     "Record keeping"
+     [
+      null,
+      "Surgical instruments and trays; Protection of the patient in surgery; Safety in the operation theatre; Record keeping."
+     ]
     ]
    }
-  ]
+  ],
+  "note": null
  },
+ "expectedSyllabus": null,
  "selection": [
   "Written test (OMR), objective type, in English. Selection is on written marks only",
   "Document verification"
@@ -245,7 +277,7 @@
    "url": "https://jkssb.nic.in/Pdf/Advertisement_08OF2026_04082026.pdf"
   },
   {
-   "label": "Official syllabus, January 2027 (PDF)",
+   "label": "Official syllabus, January 2027 (PDF, pages 28 to 31)",
    "url": "https://jkssb.nic.in/Pdf/SYLLABUS_08OF2026_01012027.pdf"
   },
   {
@@ -258,5 +290,5 @@
   }
  ],
  "notes": [],
- "checked": "2027-01-01"
+ "checked": "2027-01-02"
 }

@@ -3,7 +3,7 @@
  "title": "Sanitary Inspector",
  "board": "JKSSB",
  "seoTitle": "JKSSB Sanitary Inspector 2027: Syllabus, Question Paper & Exam Date",
- "seoDescription": "JKSSB Sanitary Inspector: 14 posts (Advt 08 of 2026). Exam on 10 February 2027. Syllabus of the last exam with marks for each section, the 2026 question paper with answers, posts by category and eligibility.",
+ "seoDescription": "JKSSB Sanitary Inspector: 14 posts (Advt 08 of 2026). Exam on 10 February 2027. Official syllabus with marks for each section, the 2026 question paper with answers, posts by category and eligibility.",
  "advert": {
   "no": "08 of 2026",
   "date": "4 Aug 2026",
@@ -79,147 +79,237 @@
   ]
  ],
  "status": null,
- "pattern": null,
- "negativeText": "One-fourth of the marks of the question for each wrong answer",
- "syllabusNote": "120 questions, 120 marks, 2 hours, on an OMR sheet. JKSSB published the official syllabus on 1 January 2027.",
- "syllabus": null,
- "expectedSyllabus": {
-  "intro": "JKSSB published the official syllabus for this post on 1 January 2027. It is the same as the one for the last exam, held on 9 July 2026: same sections, same marks, same topics, listed here.",
-  "source": "JKSSB syllabus for Advertisement 07 of 2025, 30 August 2025",
-  "pdf": "https://jkssb.nic.in/Pdf/Syllabi_07OF2025_30082025.pdf",
-  "pdfLabel": "Syllabus notice, August 2025 (PDF)",
-  "paper": "120 marks · 2 hours",
+ "pattern": {
+  "questions": 120,
+  "marksEach": 1,
+  "total": 120,
+  "negative": 0.25,
+  "durationMin": 120,
+  "sections": [
+   [
+    "Anatomy",
+    5
+   ],
+   [
+    "Physiology",
+    5
+   ],
+   [
+    "Community Medicine",
+    40
+   ],
+   [
+    "Health Communication",
+    5
+   ],
+   [
+    "Nutrition",
+    10
+   ],
+   [
+    "Sanitation and Hygiene",
+    10
+   ],
+   [
+    "Health Administration",
+    5
+   ],
+   [
+    "MCH and Family Planning",
+    10
+   ],
+   [
+    "Occupational Health",
+    5
+   ],
+   [
+    "International Health",
+    5
+   ],
+   [
+    "Drug Therapy",
+    5
+   ],
+   [
+    "First Aid",
+    5
+   ],
+   [
+    "Store Keeping",
+    5
+   ],
+   [
+    "Municipal Corporations",
+    5
+   ]
+  ],
+  "sectionUnit": "marks"
+ },
+ "negativeText": null,
+ "syllabusNote": null,
+ "syllabus": {
+  "source": "https://jkssb.nic.in/Pdf/SYLLABUS_08OF2026_01012027.pdf",
+  "pages": "6 to 8",
+  "intro": "JKSSB's official syllabus of 1 January 2027. It is the same as for the last exam (9 July 2026), so the 2026 paper is the right one to practise.",
   "sections": [
    {
     "name": "Anatomy",
+    "questions": 5,
     "marks": 5,
     "topics": [
-     "Basic concepts",
-     "Organ systems (elementary)"
+     [
+      null,
+      "Basic concepts; Organ systems (elementary)."
+     ]
     ]
    },
    {
     "name": "Physiology",
+    "questions": 5,
     "marks": 5,
     "topics": [
-     "Basic concepts",
-     "Body systems (elementary)"
+     [
+      null,
+      "Basic concepts; Body systems (elementary)."
+     ]
     ]
    },
    {
     "name": "Community Medicine",
+    "questions": 40,
     "marks": 40,
     "topics": [
-     "History of community medicine and public health",
-     "Concepts of health, disease and prevention",
-     "Epidemiology",
-     "Infectious disease: transmission, control, immunity, immunization, disinfection",
-     "Outbreak investigation",
-     "Non-communicable disease",
-     "Water, air and noise",
-     "Housing and arthropods",
-     "Solid waste, liquid waste and night soil",
-     "Disaster management",
-     "Biomedical waste management"
+     [
+      null,
+      "History of community medicine and public health; Concepts of health, disease and prevention; Epidemiology; Infectious disease: transmission, control, immunity, immunization, disinfection; Outbreak investigation; Non-communicable disease; Water, air and noise; Housing and arthropods; Solid waste, liquid waste and night soil; Disaster management; Biomedical waste management."
+     ]
     ]
    },
    {
     "name": "Health Communication",
+    "questions": 5,
     "marks": 5,
     "topics": [
-     "Approaches and methods in health education",
-     "Planning an IEC activity"
+     [
+      null,
+      "Approaches and methods in health education; Planning an IEC activity."
+     ]
     ]
    },
    {
     "name": "Nutrition",
+    "questions": 10,
     "marks": 10,
     "topics": [
-     "Food components",
-     "Nutritional assessment",
-     "Deficiency diseases",
-     "Food adulteration, food-borne disease, food hygiene",
-     "Nutrition programmes"
+     [
+      null,
+      "Food components; Nutritional assessment; Deficiency diseases; Food adulteration, food-borne disease, food hygiene; Nutrition programmes."
+     ]
     ]
    },
    {
     "name": "Sanitation and Hygiene",
+    "questions": 10,
     "marks": 10,
     "topics": [
-     "Public places and hospitals",
-     "Slaughter houses",
-     "Eating establishments"
+     [
+      null,
+      "Public places and hospitals; Slaughter houses; Eating establishments."
+     ]
     ]
    },
    {
     "name": "Health Administration",
+    "questions": 5,
     "marks": 5,
     "topics": [
-     "Health care delivery system",
-     "National health programmes (selected)",
-     "Health statistics",
-     "Role of the Sanitary Inspector"
+     [
+      null,
+      "Health care delivery system; National health programmes (selected); Health statistics; Role of the Sanitary Inspector."
+     ]
     ]
    },
    {
     "name": "MCH and Family Planning",
+    "questions": 10,
     "marks": 10,
     "topics": [
-     "Antenatal care",
-     "Delivery, postnatal and under-five care",
-     "Family and demography",
-     "Family planning methods"
+     [
+      null,
+      "Antenatal care; Delivery, postnatal and under-five care; Family and demography; Family planning methods."
+     ]
     ]
    },
    {
     "name": "Occupational Health",
+    "questions": 5,
     "marks": 5,
     "topics": [
-     "Hazards",
-     "Diseases"
+     [
+      null,
+      "Hazards; Diseases."
+     ]
     ]
    },
    {
     "name": "International Health",
+    "questions": 5,
     "marks": 5,
     "topics": [
-     "As listed in the notice"
+     [
+      null,
+      "The notice gives only the heading."
+     ]
     ]
    },
    {
     "name": "Drug Therapy",
+    "questions": 5,
     "marks": 5,
     "topics": [
-     "Basic concepts",
-     "Classification of drugs",
-     "Common drugs at primary level"
+     [
+      null,
+      "Basic concepts; Classification of drugs; Common drugs at primary level."
+     ]
     ]
    },
    {
     "name": "First Aid",
+    "questions": 5,
     "marks": 5,
     "topics": [
-     "Common ailments",
-     "Injuries, fractures, road accidents",
-     "Burns, drowning, bites, poisoning"
+     [
+      null,
+      "Common ailments; Injuries, fractures, road accidents; Burns, drowning, bites, poisoning."
+     ]
     ]
    },
    {
     "name": "Store Keeping",
+    "questions": 5,
     "marks": 5,
     "topics": [
-     "Basics"
+     [
+      null,
+      "Basics."
+     ]
     ]
    },
    {
     "name": "Municipal Corporations",
+    "questions": 5,
     "marks": 5,
     "topics": [
-     "Organization and functioning"
+     [
+      null,
+      "Organization and functioning."
+     ]
     ]
    }
-  ]
+  ],
+  "note": null
  },
+ "expectedSyllabus": null,
  "selection": [
   "Written test (OMR), objective type, in English. Selection is on written marks only",
   "Document verification"
@@ -281,7 +371,7 @@
    "url": "https://jkssb.nic.in/Pdf/Advertisement_08OF2026_04082026.pdf"
   },
   {
-   "label": "Official syllabus, January 2027 (PDF)",
+   "label": "Official syllabus, January 2027 (PDF, pages 6 to 8)",
    "url": "https://jkssb.nic.in/Pdf/SYLLABUS_08OF2026_01012027.pdf"
   },
   {
@@ -294,5 +384,5 @@
   }
  ],
  "notes": [],
- "checked": "2027-01-01"
+ "checked": "2027-01-02"
 }

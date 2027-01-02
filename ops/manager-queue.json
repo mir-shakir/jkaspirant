@@ -9,27 +9,21 @@
   },
   {
    "added": "2027-01-01",
-   "what": "Put the official syllabus on the seven exam pages of Advt 08 of 2026 (health-educator, sanitary-inspector, junior-theatre-technician, junior-ophthalmic-technician, junior-lab-technician, junior-staff-nurse, mphw): fill `syllabus` and `pattern`, then set `expectedSyllabus` to null. The notice's text for these posts is word for word the 2025 one (07 of 2025), so the sections, marks and topics already in `expectedSyllabus` are right. Until then the heading still says \"Expected syllabus\" and the page's FAQ data (seo.ts) says JKSSB has not published it. Also decide whether Junior Laboratory Assistant (48 posts, new syllabus in Annexure I, sections 30/40/30/20 marks) gets its own page. Junior Pharmacist is not in this notice: leave its expected syllabus.",
-   "source": "https://jkssb.nic.in/Pdf/SYLLABUS_08OF2026_01012027.pdf",
-   "why": "Syllabus on exam pages is the manager's work; the sync only corrected the lines that said it was not published."
-  },
-  {
-   "added": "2027-01-01",
-   "what": "Exam dates are out for 32 posts, 1 to 13 February 2027. Before 25 January add result pages (src/content/results/index.ts) for the Advt 01 of 2026 posts that have no exam page, whose calendar events use examSlug advt-01-2026: 1 Feb (Technician Lab and Theatre Group, Assistant Cook, Chest Physiotherapist, Vocational Counsellor), 2 Feb (Library Assistant, Junior Basic Physiotherapist, Junior Occupational Therapist, Speech Therapist, Perfusionist, Barber), 3 Feb (Attendant General Cadre, Junior Pharmacist G-II), 5 Feb (Junior Store Clerk), 8 Feb (Medical Record Assistant). Decide which get a page each. content-check turns into an ERROR for these dates seven days before.",
-   "source": "https://jkssb.nic.in/Pdf/ADVANCE_NOTICE_FEB_2027_01012027.pdf",
-   "why": "The ten posts with their own exam page got a result page in this change; which of these small posts deserve one is a judgement call."
-  },
-  {
-   "added": "2027-01-01",
-   "what": "Junior Laboratory Assistant (48 posts, exam 13 February, Shift I) and Para Medical Assistant (12 February, Shift II) have no exam page, so they are in the update and on the Advt 08 page but not in src/content/calendar.ts. Build a page for at least Junior Laboratory Assistant, then add both calendar events and result pages. An event with examSlug advt-08-2026 would make the \"Health posts\" button on /calendar say \"Exam on 12 February\" for every post, including Junior Pharmacist, which has no date. The five posts of Advt 07 of 2025 (Refrigerator Mechanic, Service Engineer, Warden, Extension Educator, Insect Collector) have no page either.",
-   "source": "https://jkssb.nic.in/Pdf/ADVANCE_NOTICE_FEB_2027_01012027.pdf",
-   "why": "Needs new exam pages or a change in src/components/calendar/exam-picks.ts."
-  },
-  {
-   "added": "2027-01-01",
    "what": "Admit cards for the February exams are due 3 days before each one, the first on 29 January 2027. This notice is only the advance notice, so no admit card updates or watch items were made. If JKSSB has not issued an admit card notice by about 25 January, decide how to cover them (one admit card update and one ops/watch.json item per post).",
    "source": "https://jkssb.nic.in/Pdf/ADVANCE_NOTICE_FEB_2027_01012027.pdf",
    "why": "The watch list only learns of an admit card from an admit card update."
+  },
+  {
+   "added": "2027-01-02",
+   "what": "Read the SKIMS syllabus (scanned) for Junior Pharmacist G-II and Technician G-II (Theatre Group) and compare it with our Junior Pharmacist Mock Test 1 and the Junior Theatre Technician 2026 paper. If they fit, add advt-01-2026 to `forExams` of those two and link them in the February exam dates update. Exams: 3 February and 1 February 2027.",
+   "source": "https://jkssb.nic.in/Pdf/syllabus_01OF2026_23102026.pdf",
+   "why": "Two SKIMS posts (7 and 17) have no test linked, and we may already have the right one."
+  },
+  {
+   "added": "2027-01-02",
+   "what": "The result page jkssb-skims-physiotherapist-library-assistant-barber-2027 covers six small SKIMS posts of 2 February. If JKSSB publishes their results as separate PDFs, decide how to show them: a result page holds one PDF.",
+   "source": "https://jkssb.nic.in/Pdf/ADVANCE_NOTICE_FEB_2027_01012027.pdf",
+   "why": "Ten posts in all: a page for each was not worth it."
   }
  ]
 }
